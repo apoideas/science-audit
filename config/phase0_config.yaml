@@ -1,0 +1,65 @@
+# Phase 0 Calibration Audit Configuration
+phase: "Phase 0"
+target_total_papers: 20
+target_top_papers: 15
+target_positive_controls: 5
+min_publication_year: 2020
+max_biomed_human_disease_papers: 3
+
+# Article type rules
+allowed_work_types:
+  - "article"
+exclude_narrative_reviews: true
+include_quantitative_meta_analyses: true
+
+# OpenAlex primary subfield for Insect Science
+openalex_subfield_id: "1109"
+
+# Biomedical human-disease exclusion keywords (capped at <=3 across entire Phase 0)
+biomed_human_disease_keywords:
+  - "alzheimer"
+  - "parkinson"
+  - "huntington"
+  - "tauopathy"
+  - "tumor"
+  - "tumour"
+  - "carcinoma"
+  - "glioma"
+  - "leukemia"
+  - "cancer"
+  - "oncogene"
+  - "human disease"
+  - "clinical trial"
+  - "patients"
+  - "malaria vaccine"
+  - "dengue vaccine"
+  - "zika virus infection in humans"
+  - "sars-cov-2"
+  - "covid-19"
+  - "neurodegeneration"
+  - "amyotrophic lateral sclerosis"
+  - "drosophila model of"
+  - "human immunodeficiency"
+
+# Narrative review title indicators (excluded unless quantitative meta-analysis)
+review_title_indicators:
+  - "a review"
+  - "review of"
+  - "mini-review"
+  - "minireview"
+  - "overview of"
+  - "perspectives on"
+  - "current status and future"
+  - "recent advances in"
+  - "progress and prospects"
+  - "state of the art"
+  - "annual review"
+  - "current opinion"
+
+meta_analysis_indicators:
+  - "meta-analysis"
+  - "meta analysis"
+  - "quantitative synthesis"
+  - "global synthesis"
+  - "global analysis"
+

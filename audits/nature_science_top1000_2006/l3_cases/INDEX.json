@@ -1,0 +1,18 @@
+[
+  {
+    "case_number": 1,
+    "case_slug": "01_rank869_nature_2011_nature10653",
+    "dossier_md": "l3_cases/01_rank869_nature_2011_nature10653/case_dossier.md",
+    "evidence_json": "l3_cases/01_rank869_nature_2011_nature10653/evidence.json",
+    "has_verify_py": true,
+    "has_evidence_crop_png": true,
+    "doi": "10.1038/nature10653",
+    "title": "Alternatively activated macrophages produce catecholamines to sustain adaptive thermogenesis",
+    "journal": "Nature",
+    "publication_year": 2011,
+    "cited_by_count": 1166,
+    "citation_rank": 869,
+    "grants_summary": "NIDDK NIH HHS (R01 DK081405, R01 DK094641, R01 DK076760, DK076760, DK094641); National Institute of Diabetes and Digestive and Kidney Diseases (R01DK081405, R01DK076760, R01DK094641); NHLBI NIH HHS (HL07674, R01 HL076746); NIH HHS (DP1 OD006415, DP1OD006415); National Heart, Lung, and Blood Institute (R01HL076746, HL-07674); NIAID NIH HHS (R01 AI026918)",
+    "headline": "Chimeric cross-analyte splicing with targeted ±0.01 digit perturbations in Quadriceps Dopamine (Supplementary Table 3)"
+  }
+]

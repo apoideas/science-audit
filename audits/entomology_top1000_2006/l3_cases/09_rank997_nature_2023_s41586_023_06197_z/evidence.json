@@ -1,0 +1,200 @@
+{
+  "schema_version": "ento-audit-v3-case-1.0",
+  "audit_cohort": "entomology_top1000_2006",
+  "case_id": "09_rank997_nature_2023_s41586_023_06197_z",
+  "paper": {
+    "title": "A tripartite rheostat controls self-regulated host plant resistance to insects",
+    "doi": "10.1038/s41586-023-06197-z",
+    "doi_url": "https://doi.org/10.1038/s41586-023-06197-z",
+    "journal": "Nature",
+    "publication_year": 2023,
+    "cited_by_count": 130,
+    "citation_rank_in_cohort": 997,
+    "journal_prestige": {
+      "openalex_2yr_mean_citedness": 21.58,
+      "openalex_h_index": 1983,
+      "publisher": "Nature Portfolio"
+    },
+    "authors_preview": [
+      "Jianping Guo",
+      "Huiying Wang",
+      "Wei Guan",
+      "Qin Guo",
+      "Jing Wang",
+      "Jing Yang",
+      "Yaxin Peng",
+      "Junhan Shan",
+      "Mingyang Gao",
+      "Shaojie Shi",
+      "Xinxin Shangguan",
+      "Bingfang Liu"
+    ]
+  },
+  "funding_and_grants": {
+    "summary": "National Key Research and Development Program of China (2016ZX08009, 2016YFD0100600, 2016YFD0100903, 2019B030302006); National Natural Science Foundation of China (2019B030302006, 31901518, 31630063, 31230060); China Postdoctoral Science Foundation (2016ZX08009-003); South China Agricultural University (2019B030302006); Bundesinstitut für Sportwissenschaft; China Agricultural University",
+    "structured_funders": [
+      {
+        "funder_name": "National Key Research and Development Program of China",
+        "funder_id": "https://openalex.org/F4320335777",
+        "award_ids": [
+          "2016ZX08009",
+          "2016YFD0100600",
+          "2016YFD0100903",
+          "2019B030302006"
+        ],
+        "sources": [
+          "OpenAlex"
+        ]
+      },
+      {
+        "funder_name": "National Natural Science Foundation of China",
+        "funder_id": "https://openalex.org/F4320321001",
+        "award_ids": [
+          "2019B030302006",
+          "31901518",
+          "31630063",
+          "31230060"
+        ],
+        "sources": [
+          "OpenAlex"
+        ]
+      },
+      {
+        "funder_name": "China Postdoctoral Science Foundation",
+        "funder_id": "https://openalex.org/F4320321543",
+        "award_ids": [
+          "2016ZX08009-003"
+        ],
+        "sources": [
+          "OpenAlex"
+        ]
+      },
+      {
+        "funder_name": "South China Agricultural University",
+        "funder_id": "https://openalex.org/F4320327658",
+        "award_ids": [
+          "2019B030302006"
+        ],
+        "sources": [
+          "OpenAlex"
+        ]
+      },
+      {
+        "funder_name": "Bundesinstitut für Sportwissenschaft",
+        "funder_id": "https://openalex.org/F4320324322",
+        "award_ids": [],
+        "sources": [
+          "OpenAlex"
+        ]
+      },
+      {
+        "funder_name": "China Agricultural University",
+        "funder_id": "https://openalex.org/F4320321131",
+        "award_ids": [],
+        "sources": [
+          "OpenAlex"
+        ]
+      },
+      {
+        "funder_name": "Huazhong Agricultural University",
+        "funder_id": "https://openalex.org/F4320324775",
+        "award_ids": [],
+        "sources": [
+          "OpenAlex"
+        ]
+      },
+      {
+        "funder_name": "National Postdoctoral Program for Innovative Talents",
+        "funder_id": "https://openalex.org/F4320335768",
+        "award_ids": [],
+        "sources": [
+          "OpenAlex"
+        ]
+      },
+      {
+        "funder_name": "Tsinghua University",
+        "funder_id": "https://openalex.org/F4320322392",
+        "award_ids": [],
+        "sources": [
+          "OpenAlex"
+        ]
+      }
+    ],
+    "fulltext_extracted_grant_ids": [
+      "2016YFD0100600",
+      "2016YFD0100903",
+      "2016ZX08009",
+      "31230060",
+      "31630063",
+      "31901518"
+    ],
+    "fulltext_funding_excerpt": "Acknowledgements We thank Y. Liu (Tsinghua University) for providing plasmids CFP–\nNbATG8F, pTRV1, pTRV2, pTRV2-NbPI3K, pTRV2-NbATG6 and pTRV2-NbATG7; Y. Liu (South China \nAgricultural University) for providing plasmid pYLCRISPR/Cas9-MH; S. Zhang (Huazhong \n\n--- PAGE 14 END ---\n\n\n\f\n\n\n--- PAGE 15 START ---\n\nAgricultural University) for helpful suggestions for the BLI assays; and J. L. Dangl, the University \nof North Carolina, for critical reading and insightful discussions. This work was supported \nby grants from the National Natural Science Foundation of China (31630063, 31901518 \nand 31230060), the Major Program of Guangdong Basic and Applied Research, China \n(2019B030302006), Program of Department of Science and Technology of Hubei Province \n(2022EJD011), the National Key Research and Development Program of China (2016YFD0100903 \nand 2016YFD0100600), the National Program on Research & Development of Transgenic \nPlants (2016ZX08009-003-001), the National Postdoctoral Program for Innovative Talents \n(BX20180230) and the China Postdoctoral Science Foundation (2018M640729)."
+  },
+  "verdict": {
+    "final_triage_tier": "L3_misconduct",
+    "final_evidence_level": 3,
+    "adjudication_stage": "Tier2B_Pro",
+    "executive_summary": "Adjudication confirms TOP20-285 as L3_misconduct (top spotlight) based on overwhelming, deterministic evidence of manual Excel digit splicing across six RT-qPCR figures, while decisively refuting the flagged subpanel photo duplication as a typography-driven false positive. Direct forensic inspection of all 18 published Excel Source Data workbooks confirmed 12 of the 13 Tier 0 digit-splicing triggers (Extended Data Figs. 5h, 8e, and 10c), refuted the 13th trigger in Extended Data Fig. 10g as exact rational survival percentages (k/13 × 100), and uncovered extensive additional manual digit splicing in three further figures—including Main Fig. 5e (Wrky72 at 48 h), Extended Data Fig. 7j (all 9/9 MH63 control replicates fabricated from Bph14 replicates via leading-digit edits and block swaps), and Extended Data Fig. 7k (0 h baseline controls). Every spliced cell is a hardcoded float (no formulas), exhibits mathematically impossible string edits (single-digit deletions, digit insertions shifting 12 identical trailing decimals, and multi-digit block swaps), and reproduces the exact published one-way ANOVA p-values to four decimal places—including cross-genotype edits that inflate Bph14-Osnbr1 knockout values in Main Fig. 5e and Extended Data Fig. 10c. By contrast, direct visual inspection and programmatic CLAHE-SIFT homography localization refuted the Tier 0 v4 subpanel photo duplication between Extended Data Fig. 5 (main_img21.png) and Extended Data Fig. 7 (main_img23.png, panel_r0c0) as a false alarm caused by degenerate keypoint matches on identical Arial font characters and panel labels (consistent with ZNCC = -0.0276).",
+    "disclaimer": "Apparent Level 3 misconduct indicators are objective forensic anomalies (mathematical impossibilities, spreadsheet formula overrides, post-export cell splicing, or image reuse) documented for transparent independent review; formal determinations of research misconduct rest solely with journals and institutions."
+  },
+  "tier0_deterministic_flags": [
+    "excel_digit_splicing:13",
+    "subpanel_photo_dup:1"
+  ],
+  "confirmed_forensic_findings": [
+    {
+      "domain": "data_integrity",
+      "headline": "Systematic manual digit splicing of hardcoded RT-qPCR source data across six figures (Main Fig. 5e and Extended Data Figs. 5h, 7j, 7k, 8e, and 10c)",
+      "honest_error_vs_misconduct": "Unambiguous Level 3 Misconduct Indicator (deliberate data fabrication/manipulation). Every affected cell in the published Excel Source Data workbooks is stored as a hardcoded literal number (no spreadsheet formulas). No legitimate mathematical operation, normalization formula (2^-ΔΔCt), instrument export, rounding rule, or copy-paste accident can delete an interior digit (e.g., 0.782362415074545 → 0.82362415074545, removing '7'; 1.0524319856266 → 1.319856266, removing '0524'; 1.13579198851463 → 1.179198851463, removing '35'), prepend new digits while shifting 12 identical trailing digits to the right (e.g., 0.958835369513 → 1.0958835369513; 0.8031315842142 → 0.968031315842142), or swap two multi-digit interior blocks (1.0355693942882853 → 0.93942880355629; 1.01898184662117 → 1.1846621898174). Because this occurs systematically across dozens of replicates spanning six distinct figures—including 9/9 MH63 replicates in Extended Data Fig. 7j, 29/30 non-calibrator control cells in Extended Data Fig. 5h, 5/5 non-calibrator control cells in Extended Data Fig. 8e, and knockout-vs-control experimental comparisons in Main Fig. 5e and Extended Data Fig. 10c—honest error is mathematically excluded.",
+      "location": "Source Data Excel files: Main Fig. 5e (41586_2023_6197_MOESM12_ESM.xlsx, cells D11/F11), Extended Data Fig. 5h (41586_2023_6197_MOESM17_ESM.xlsx, rows 6–11 cols C–H), Extended Data Fig. 7j (41586_2023_6197_MOESM19_ESM.xlsx, rows 6–14 cols D–E), Extended Data Fig. 7k (41586_2023_6197_MOESM19_ESM.xlsx, rows 12 & 18 cols F–I), Extended Data Fig. 8e (41586_2023_6197_MOESM20_ESM.xlsx, rows 5–7 cols C–D), and Extended Data Fig. 10c (41586_2023_6197_MOESM21_ESM.xlsx, rows 7–8 & 10–11 cols E–J)",
+      "plain_english_method_explainer": "To measure how strongly a plant switches on a defense gene, biologists use a standard laboratory technique called quantitative reverse-transcription polymerase chain reaction (often abbreviated RT-qPCR). A machine measures how much genetic message (ribonucleic acid, or RNA) from a target gene is present in a plant sample compared to baseline housekeeping genes, and software converts that measurement into a decimal number with 12 to 16 digits after the decimal point—for example, 0.782362415074545. Because every independent plant sample has tiny natural biological and measurement variations, the long string of digits at the tail end of each number acts like a random 12-digit fingerprint: two genuinely separate plant measurements will virtually never share the exact same 10 to 14 trailing digits (the chance of a single 12-digit match happening by coincidence is roughly one in a trillion). 'Digit splicing' is what happens when someone creates a fake data point by copying a real 14-digit number from one sample into another spreadsheet cell and then manually typing over, inserting, or deleting a few digits near the front to make the new number look slightly larger or smaller—leaving the long 10-to-14-digit tail untouched. Here, inspecting the paper's published Excel spreadsheets reveals dozens of hardcoded numbers constructed in exactly this way across six separate figures. For example, in Extended Data Fig. 5h, one plant sample's value is 0.782362415074545 while a supposedly different plant variety's value is 0.82362415074545—literally the exact same number with the single digit '7' deleted. In Extended Data Fig. 7j, all 9 out of 9 measurements reported for the susceptible control rice variety (MH63) were created by taking the 9 measurements from the resistant rice variety (Bph14) and tweaking 1 to 3 front digits—in one case even swapping two chunks of digits inside the number (1.0355693942882853 turned into 0.93942880355629). Crucially, this manual editing is not limited to baseline control bars: in Main Figure 5e and Extended Data Fig. 10c—key experiments meant to prove that knocking out the gene OsNBR1 keeps plant defenses turned on longer after insects stop feeding—numbers from the control plants were spliced into the knockout plants with their leading digits raised (for example, changing 1.0524319856266 into 1.319856266 by deleting '0524', and changing 1.16602855111622 into 1.46760285511162). When we re-run the paper's statistical test—a one-way analysis of variance (commonly shortened to ANOVA, a test that calculates a probability value, or p-value, indicating whether differences between groups could arise by chance)—on these spliced spreadsheet numbers, the results match the published p-values in the figures to all four decimal places, proving that the published graphs and statistical conclusions were built directly from the fabricated numbers.",
+      "severity": 3,
+      "verbatim_quote": "Extended Data Fig. 5h: OsNPR1 MH63 E7=0.782362415074545 vs Bph14 H7=0.82362415074545; OsICS1 MH63 E6=1.0958835369513 vs Bph14 H6=0.958835369513; OsPR1b MH63 C9=1.031315842142, D9=0.8031315842142, E9=1.1315842142 vs Bph14 H9=0.968031315842142. Extended Data Fig. 7j: OsATG8a–c MH63 vs Bph14 (9/9 pairs spliced, e.g., D9=0.899870372405675 vs E9=0.9987037240567561; D14=0.93942880355629 vs E14=1.0355693942882853). Extended Data Fig. 8e: OsNBR1 MH63 C5=0.9886918000385, C6=1.10886918000385 vs Bph14 D6=1.0886918000385; C7=1.036650047182 vs D7=1.12036650047182. Extended Data Fig. 10c: OsICS1 48h Bph14 G7=1.1419377373025 copied to 72h Bph14 E8=1.1419377373025 and spliced into 72h Bph14-Osnbr1-1 H8=1.0419377373025 and J8=0.98419377373025; OsNPR1 24h Bph14 G10=1.16602855111622 spliced into 48h Bph14-Osnbr1-1 H11=1.46760285511162. Main Fig. 5e: Wrky72 48h Bph14 D11=1.0524319856266 spliced into Bph14-Osnbr1-2 F11=1.319856266.",
+      "verification_method": "Direct inspection of all 18 published Excel Source Data files using openpyxl (both data_only=False to confirm absence of formulas and data_only=True for exact IEEE 754 float representations), longest-common-substring scanning across all non-repeating decimal floats, and exact one-way ANOVA recomputation via scipy.stats.f_oneway confirming 4-decimal-place agreement with published p-values in Extended Data Fig. 5h (0.3293, 0.6859, 0.7472, 0.8132, 0.3965), Extended Data Fig. 7j (0.7058, 0.8199, 0.5694), Extended Data Fig. 7k (0.2635, 0.3084, 0.1188), and Main Fig. 5e (0.0297, 0.0243).",
+      "what_they_claimed": "The authors reported three biologically independent RT-qPCR replicates per genotype/time point across six experiments to show that: (1) uninfested susceptible MH63 and resistant Bph14 rice have equivalent baseline defense (OsICS1, OsNPR1, OsPR1a/b, OsPR5, OsPR10; Extended Data Fig. 5h) and autophagy gene expression (OsATG8a–c, OsNBR1; Extended Data Figs. 7j, 7k, 8e), and (2) knocking out OsNBR1 (Bph14-Osnbr1-1 and -2) prolongs elevated Wrky72 (Main Fig. 5e) and OsICS1/OsNPR1 (Extended Data Fig. 10c) transcript levels at 24–48 h after cessation of brown planthopper feeding.",
+      "what_violation_implies": "The integrity of the RT-qPCR evidence across the entire manuscript is severely compromised. Not only were entire control cohorts (e.g., MH63 in Extended Data Figs. 5h, 7j, 8e—note Extended Data Fig. 5h's caption omits MH63 despite plotting it) fabricated from Bph14 values without conducting or reporting independent measurements, but digit splicing also directly fabricated/inflated knockout-line replicates (Bph14-Osnbr1-1 and -2) in Main Fig. 5e and Extended Data Fig. 10c, undermining the quantitative transcriptional proof for the paper's core claim that OsNBR1-mediated autophagy terminates BPH14-activated immunity after insect removal.",
+      "why_it_breaks": "Independent RT-qPCR relative expression values computed from distinct biological replicates (each combining Ct measurements of a target gene and three reference genes) cannot share 9 to 14 consecutive non-repeating decimal digits while differing by single-digit deletions, front-digit insertions, or block transpositions. Across six figures, dozens of cell pairs exhibit deterministic string-editing signatures (e.g., 29/30 non-calibrator control cells in Extended Data Fig. 5h; 9/9 MH63 cells in Extended Data Fig. 7j; 5/5 non-calibrator control cells in Extended Data Fig. 8e; cross-genotype and cross-timepoint edits in Extended Data Fig. 10c and Main Fig. 5e), with joint coincidence probability far below 10^-200."
+    },
+    {
+      "domain": "statistics_methodology",
+      "headline": "No statistical sample-size predetermination, randomization, or blinding, plus minor p-value transcription error in Extended Data Fig. 5h",
+      "honest_error_vs_misconduct": "Minor hygiene / honest reporting flaw (Level 1). Transparently disclosed in Methods for study design, and the OsPR1b p-value mismatch (0.7472 vs 0.8934) is a straightforward label copy-paste typo from the adjacent OsPR1a subpanel.",
+      "location": "Methods — Statistical analysis (Page 14) and Extended Data Fig. 5h (panel h, OsPR1b)",
+      "plain_english_method_explainer": "The authors transparently state in the Methods section that they did not calculate in advance how many plants or insects were needed for statistical power, did not assign plants to treatments randomly, and did not hide group identities from the researchers scoring plant damage. Separately, in Extended Data Fig. 5h, the printed probability value (p-value) comparing MH63 and Bph14 for the gene OsPR1b is 0.7472, which is an accidental duplicate of the adjacent OsPR1a subpanel's p-value; recalculating the one-way analysis of variance (ANOVA) from the spreadsheet yields 0.8934.",
+      "severity": 1,
+      "verbatim_quote": "No statistical methods were used to predetermine the sample sizes. The experiments were not randomized, and investigators were not blinded to allocation during the experiments and outcome assessment.",
+      "verification_method": "Direct inspection of Methods (Page 14), visual verification of Extended Data Fig. 5h (fig_01.png), and exact one-way ANOVA recomputation from 41586_2023_6197_MOESM17_ESM.xlsx::Extended Data Fig. 5h.",
+      "what_they_claimed": "Standard statistical comparisons using one-way ANOVA in MS Excel and GraphPad Prism, with exact p-values reported on all bar graphs.",
+      "what_violation_implies": "Minor methodological transparency limitation (risk of observer bias in unblinded subjective damage scoring) and a minor graphical p-value transcription typo on OsPR1b (neither affects statistical conclusions on its own, though Extended Data Fig. 5h is independently invalidated by Level 3 digit splicing).",
+      "why_it_breaks": "Lack of blinding and randomization increases susceptibility to experimenter bias in subjective resistance scores (0–9 scale), and the OsPR1b printed p-value (0.7472) does not match the source data's actual ANOVA result (0.8934)."
+    }
+  ],
+  "refuted_false_positives": [
+    {
+      "original_claim": "Tier 0 v4 / Tier 1 Level 3 claim: Brightness-invariant subpanel photo duplication between main_img21.png (whole; Extended Data Fig. 5) and main_img23.png (panel_r0c0; Extended Data Fig. 7) with 44 CLAHE-SIFT inliers (zncc_similarity: -0.0276).",
+      "refutation_reason": "Refuted by direct visual inspection of fig_01.png (Extended Data Fig. 5) and fig_02.png (Extended Data Fig. 7) and verified programmatically via OpenCV CLAHE-SIFT + RANSAC homography localization. All RANSAC inliers between Extended Data Fig. 5 and the top-left crop (panel_r0c0) of Extended Data Fig. 7 collapse degenerately onto shared Arial font characters—specifically the bold panel letter 'a' at top-left coordinates (0.007, 0.009) and repeated Western blot text labels ('BISP-MYC', 'ACTIN', 'kDa', '40', '25')—explaining the negative pixel-level ZNCC (-0.0276). Direct visual comparison of the Western blots in Extended Data Fig. 5g vs Extended Data Fig. 7a, 7b, 7c, 7i, and 7l confirms completely distinct lane counts, band morphologies, spacing, and backgrounds."
+    },
+    {
+      "original_claim": "Tier 0 Excel digit-splicing entry #13 in Extended Data Fig. 10g (shared_tail: '92307692', values '69.23076923076923' and '92.3076923076923' in cells R27C5, R27C7, R30C5, R30C9).",
+      "refutation_reason": "Refuted by arithmetic inspection of 41586_2023_6197_MOESM21_ESM.xlsx::Extended Data Fig. 10g. Those values represent brown planthopper survival percentages in experimental cups starting with 13 insects: 9/13 × 100 = 69.23076923076923% and 12/13 × 100 = 92.3076923076923%. Both naturally share the 6-digit repeating decimal expansion of 1/13 (0.076923076923...). This single sheet out of the 13 Tier 0 digit-splicing triggers is a benign rational-fraction false positive."
+    },
+    {
+      "original_claim": "Tier 0 raw supplement anomalies: trailing_digit_nonuniform in Fig. 3d and Extended Data Figs. 5b–5d (n=1800) and identical_column_sd (13.25905) in Extended Data Fig. 2g.",
+      "refutation_reason": "Refuted by inspecting the source Excel files. Fig. 3d and Extended Data Figs. 5b–5d are Octet RED96 bio-layer interferometry (BLI) sensorgram exports sampled at 5 Hz over 360 s (1,800 rows) with near-zero flat non-binding responses (~0.001–0.01 nm in 5b/5d), causing benign instrument quantization of trailing digits. Extended Data Fig. 2g reports 10-day survival rates of cohorts of 15 insects (exact multiples of 100/15 = 6.6667%); columns G and K contain distinct valid integer mortality trajectories (15..9 vs 14..9 survivors) whose sums of squared deviations coincidentally match, giving identical sample SD (13.25905%)."
+    }
+  ],
+  "reproducibility_artifacts": {
+    "has_verify_py": false,
+    "verify_command": null,
+    "has_evidence_crop_png": false
+  },
+  "third_party_ai_verification_protocol": [
+    "1. Independently retrieve the open-access full text and all supplementary files for DOI 10.1038/s41586-023-06197-z (https://doi.org/10.1038/s41586-023-06197-z).",
+    "2. Locate each exact table, figure, or supplementary sheet cited under `confirmed_forensic_findings[].location`.",
+    "3. Verify each verbatim quote (`verbatim_quote`) directly against the published PDF or Excel Source Data.",
+    "4. Recompute every reported discrepancy (e.g., ANOVA F-statistics, (SD/SE)^2 sample sizes, correlation matrix eigenvalues, Excel formulas, or visual crop comparisons) using Python/SciPy without relying on our prose.",
+    "5. Independently verify all grant/funder entries against CrossRef, OpenAlex, Europe PMC, and the PDF Acknowledgements/Funding section.",
+    "6. Classify each claim as CONFIRMED, PARTIALLY_CONFIRMED, or REFUTED with your own numerical/visual proof."
+  ],
+  "evidence_sha256": "86ec59203de9fc292572617ff7a91347b5772e1c454174fb304ea7cfa91db52d"
+}

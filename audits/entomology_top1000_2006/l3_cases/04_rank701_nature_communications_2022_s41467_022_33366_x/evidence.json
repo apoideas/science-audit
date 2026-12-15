@@ -1,0 +1,196 @@
+{
+  "schema_version": "ento-audit-v3-case-1.0",
+  "audit_cohort": "entomology_top1000_2006",
+  "case_id": "04_rank701_nature_communications_2022_s41467_022_33366_x",
+  "paper": {
+    "title": "High-resolution silkworm pan-genome provides genetic insights into artificial selection and ecological adaptation",
+    "doi": "10.1038/s41467-022-33366-x",
+    "doi_url": "https://doi.org/10.1038/s41467-022-33366-x",
+    "journal": "Nature Communications",
+    "publication_year": 2022,
+    "cited_by_count": 175,
+    "citation_rank_in_cohort": 701,
+    "journal_prestige": {
+      "openalex_2yr_mean_citedness": 20.81,
+      "openalex_h_index": 790,
+      "publisher": "Nature Portfolio"
+    },
+    "authors_preview": [
+      "Xiaoling Tong",
+      "Min-Jin Han",
+      "Kunpeng Lu",
+      "Shuaishuai Tai",
+      "Shubo Liang",
+      "Yucheng Liu",
+      "Hai Hu",
+      "Jianghong Shen",
+      "Anxing Long",
+      "Chengyu Zhan",
+      "Xin Ding",
+      "Shuo Liu"
+    ]
+  },
+  "funding_and_grants": {
+    "summary": "National Natural Science Foundation of China (31830094, 32002229, U20A2058, SWURC2021001, CARS-18-ZJ0102); Natural Science Foundation of Chongqing (U20A2058, CARS-18); Southwest University (SWURC2021001); Jiangsu University; Soochow University; Zhejiang University",
+    "structured_funders": [
+      {
+        "funder_name": "National Natural Science Foundation of China",
+        "funder_id": "10.13039/501100001809",
+        "award_ids": [
+          "31830094",
+          "32002229",
+          "U20A2058",
+          "SWURC2021001",
+          "CARS-18-ZJ0102",
+          "CARS-18",
+          "32002228"
+        ],
+        "sources": [
+          "CrossRef",
+          "OpenAlex",
+          "EuropePMC"
+        ]
+      },
+      {
+        "funder_name": "Natural Science Foundation of Chongqing",
+        "funder_id": "https://openalex.org/F4320323172",
+        "award_ids": [
+          "U20A2058",
+          "CARS-18"
+        ],
+        "sources": [
+          "OpenAlex"
+        ]
+      },
+      {
+        "funder_name": "Southwest University",
+        "funder_id": "https://openalex.org/F4320323711",
+        "award_ids": [
+          "SWURC2021001"
+        ],
+        "sources": [
+          "OpenAlex"
+        ]
+      },
+      {
+        "funder_name": "Jiangsu University",
+        "funder_id": "https://openalex.org/F4320321410",
+        "award_ids": [],
+        "sources": [
+          "OpenAlex"
+        ]
+      },
+      {
+        "funder_name": "Soochow University",
+        "funder_id": "https://openalex.org/F4320324720",
+        "award_ids": [],
+        "sources": [
+          "OpenAlex"
+        ]
+      },
+      {
+        "funder_name": "Zhejiang University",
+        "funder_id": "https://openalex.org/F4320322927",
+        "award_ids": [],
+        "sources": [
+          "OpenAlex"
+        ]
+      }
+    ],
+    "fulltext_extracted_grant_ids": [
+      "31830094",
+      "32002228",
+      "32002229"
+    ],
+    "fulltext_funding_excerpt": "Acknowledgements\nWe thank Chao Su at Northwest A&F University, Bing Li at Soochow\nUniversity, Keping Chen at Jiangsu University, Yuyin Chen at Zhejiang\nUniversity, Weizheng Cui at Shandong Agriculture University, Chaobin\nLuo at Sericulture Institute of Guizhou, Yongqiang Wang at Zhejiang\nAcademy of Agriculture Science, Wenfu Xiao, Gang Liu, and Yian Chen at\nSericulture Research Institute of Sichuan, Zhanpeng Dong at Sericulture\nand Apicultural Research institute of Yunnan, Anjie Wang at Shandong\nInstitute of Sericulture, Tao Fan at Sericulture Institute of Anhui, Lihui Bi at\nSericulture Institute of Guangxi Zhuang Autonomous Region (GZAR), Fan\nWu at Economy Crops Institute of Hubei, Yuxia Wang at Shanxi Research\nInstitute of Sericulture, and Junwen Ai at the Sericultural Research\nInstitute of Hunan for helping in the collection of silkworm strains. We\nalso thank Desheng Zhang from Southwest University for the figure\n“Phenotypic diversity in silkworms”. This work was supported by the\nNational Natural Science Foundation of China (no. 31830094) to F.D.,\n(no. U20A2058) to X.T., (no. 32002228) to LingLi Z., and (no. 32002229)\nto X.D., China Agriculture Research System of MOF and MARA (no.\nCARS-18-ZJ0102) to F.D., Creative Research Group of the Natural Science\nFoundation of Chongqing to F.D., and High-level Talents Program of\nSouthwest University (no. SWURC2021001) to F.D."
+  },
+  "verdict": {
+    "final_triage_tier": "L3_misconduct",
+    "final_evidence_level": 3,
+    "adjudication_stage": "Tier2B_Pro",
+    "executive_summary": "Adjudication of TOP20-340 (L3_pro_direct) yields a final verdict of **L3_misconduct (Evidence Level 3, Top Spotlight)**, but for a completely different—and airtight—reason than the automated Tier 0/1 triggers. Both automated Tier 0/1 L3/L2 alerts were **refuted as false positives**: (1) the flagged 'excel_digit_splicing' in Source Data sheet Fig. 6d (cells R22C3, R38C3, R46C3 sharing the 11-digit decimal substring '93509680938') is NOT manual digit splicing, but an exact modular-arithmetic consequence of uniformly multiplying all 40 integer-milligram KO cocoon weights by a single batch-normalization constant 1.150531769839106 = 4219/3667 (since 74×4219×100 ≡ 66×4219 ≡ 3429 mod 3667), which actually reduces the apparent KO effect from -31.5% to -21.2% (leaving only a minor undisclosed-rescaling transparency note); and (2) the three 'subpanel_photo_duplication' flags in main_img4.png (actually Fig. 7, misidentified as Fig. 4 by Tier 1) are vector-graphics/axis-layout false alarms with near-zero/negative ZNCC and zero photographic duplication upon visual inspection. However, direct forensic audit of the published Source Data workbook (41467_2022_33366_MOESM14_ESM.xlsx) and Fig. 7 (main_img4.png) uncovered two confirmed substantive issues: **(1) Confirmed Level 3 Data Fabrication in Fig. 7b:** all six 'Sample 3' cells (E4, H4, E5, H5, E6, H6—the ONLY six live formulas in the entire 10-sheet Source Data workbook) literally contain live Excel `=AVERAGE(...)` formulas averaging Samples 1 and 2, yet are presented as three independent biological replicates (`n=3`, 'Three biological duplications were conducted'), plotted as third dots on every bar, and entered into df=4 Student's t-tests—artificially inflating t-statistics by sqrt(3) and turning a non-significant 6-hour difference (`n=2`: p = 0.0575) into a published `p = 0.0023` (and shrinking 12 h and 18 h p-values 50-fold and 131-fold). **(2) Confirmed Level 2 Serious Figure-vs-Source-Data Discordance in Fig. 7f:** pixel-calibrated measurement shows the plotted wild-type control bar (~0.117) is 3.8-fold lower than its own published Source Data mean (0.442 ± 0.096), exaggerating the apparent Wnt1 fold-change from 2.3-fold to 8.5-fold while retaining the Source Data's `p = 0.015` (p = 0.01516). Minor clerical labeling slips in Supplementary Fig. 1 and Fig. 7g are also noted.",
+    "disclaimer": "Apparent Level 3 misconduct indicators are objective forensic anomalies (mathematical impossibilities, spreadsheet formula overrides, post-export cell splicing, or image reuse) documented for transparent independent review; formal determinations of research misconduct rest solely with journals and institutions."
+  },
+  "tier0_deterministic_flags": [
+    "excel_digit_splicing:1",
+    "subpanel_photo_dup:3"
+  ],
+  "confirmed_forensic_findings": [
+    {
+      "domain": "source_data_integrity",
+      "headline": "All six 'Sample 3' biological replicates in Fig. 7b are fabricated via live Excel =AVERAGE() formulas of Samples 1 and 2, turning a non-significant 6-hour result (p = 0.0575) into p = 0.0023",
+      "honest_error_vs_misconduct": "Strong Level 3 Misconduct Indicator (artificial replicate fabrication / sample-size inflation). This cannot be dismissed as an accidentally mislabeled summary column: the six cells are explicitly labeled as 'Sample 3' alongside 'Sample 1' and 'Sample 2', plotted as individual third dots in Fig. 7b, described in the figure legend and caption as 'n=3' and 'Three biological duplications were conducted', and entered as independent n=3 observations (4 degrees of freedom) into two-tailed Student's t-tests. Even under the most charitable hypothesis (undisclosed mean imputation because the lab only ran two biological replicates), manufacturing a synthetic third biological measurement from the average of two existing measurements without disclosure—and claiming three independent biological replicates to achieve p < 0.05 at the 6-hour timepoint—constitutes fabrication of data points and statistical significance.",
+      "location": "Source Data file 41467_2022_33366_MOESM14_ESM.xlsx, sheet 'Fig. 7b' (cells E4, H4, E5, H5, E6, H6), and Main Text Fig. 7b (main_img4.png, page 8)",
+      "plain_english_method_explainer": "In this experiment, the researchers used a laboratory test called quantitative reverse-transcription polymerase chain reaction (a method that measures how actively a specific gene is switched on by counting copies of its genetic message) to compare a gene called BmTret1-like between normal silkworm embryos and mutant embryos at 6, 12, and 18 hours. To show that a difference between two groups is real and not just random luck, scientists repeat the experiment on separate, independent biological samples (called biological replicates) and run a statistical calculation called a two-sample Student's t-test. That test produces a probability value (called a p-value)—the chance of seeing a gap that big purely by coincidence if there were truly no real difference; by convention, scientists require a p-value below 0.05 (less than a 5% chance of coincidence) to call a result statistically significant. Crucially, the t-test depends heavily on how many independent samples were actually measured and how spread out those measurements are (measured by the standard deviation, which captures the typical distance of individual readings from the group average). Here, the researchers only had two real measurements per group, not three. Instead of running a third real experiment, they typed an Excel spreadsheet formula (=AVERAGE) into the 'Sample 3' box for all six groups to create a fake third number equal to the exact midpoint of the first two numbers. Dropping a fake measurement right onto the exact average keeps the average unchanged, artificially shrinks the measured spread (standard deviation) by about 29%, and makes the statistical test think there is 50% more independent evidence than actually exists. That mathematical trick makes the test score 1.73 times larger and cuts the p-value dramatically—here, shrinking the 6-hour p-value 25-fold from 0.0575 (which fails the standard 0.05 cutoff) down to 0.0023 (which looks highly convincing).",
+      "severity": 3,
+      "verbatim_quote": "Caption (p. 8): \"b In embryonic stages at 6, 12, and 18 hours, the expression level of BmTret1-like in homozygotes (pnd/pnd) is significantly lower than that in heterozygotes (+pnd/pnd). Three biological duplications were conducted. Data are shown as mean ± SD.\" | Raw Source Data XML (MOESM14_ESM.xlsx, sheet 'Fig. 7b'): R4: C4=0.062818, D4=0.0546999, E4=FORMULA(AVERAGE(C4:D4))->0.05875895; F4=0.043, G4=0.0417577, H4=FORMULA(AVERAGE(F4:G4))->0.04237885; R5: E5=FORMULA(AVERAGE(C5:D5))->0.1157405, H5=FORMULA(AVERAGE(F5:G5))->0.05984324; R6: E6=FORMULA(AVERAGE(C6:D6))->0.0562329, H6=FORMULA(AVERAGE(F6:G6))->0.02118778.",
+      "verification_method": "Direct XML inspection of 41467_2022_33366_MOESM14_ESM.xlsx (sheet 'Fig. 7b'), exact two-tailed equal-variance Student's t-test recalculation in Python for n=3 vs n=2, and visual inspection of main_img4.png (Fig. 7b) confirming the third plotted dot sits directly on the bar mean in all six bars.",
+      "what_they_claimed": "In Fig. 7b, the authors reported measuring BmTret1-like gene expression across three independent biological replicates (labeled 'pnd/+ (n=3)' and 'pnd/pnd (n=3)' in the chart and 'Three biological duplications were conducted' in the caption) at 6 h, 12 h, and 18 h, reporting statistically significant reductions in pnd/pnd at all three timepoints: p = 0.0023 (6 h), p = 0.0006 (12 h), and p = 8.6e-05 (18 h).",
+      "what_violation_implies": "The claimed sample size (n = 3 biological replicates) is false across the entire Fig. 7b dataset, the plotted standard deviation error bars are artificially compressed by a factor of 1/sqrt(2) (~0.707), and all three published p-values are mathematically invalid—specifically turning a non-significant 6-hour comparison (p = 0.0575) into a seemingly strong p = 0.0023, while inflating apparent significance 50-fold at 12 hours and 131-fold at 18 hours. While the qualitative biological conclusion that BmTret1-like loss disrupts diapause is also supported by independent CRISPR knockout experiments (Fig. 7c), the qRT-PCR expression panel (Fig. 7b) relies on six fabricated data points.",
+      "why_it_breaks": "Inspection of the raw XML of the published Source Data workbook (41467_2022_33366_MOESM14_ESM.xlsx, sheet 'Fig. 7b') reveals that all six cells labeled 'Sample 3' (E4, H4, E5, H5, E6, H6—the ONLY six live formulas anywhere in the 10-sheet Source Data workbook) literally contain live Excel =AVERAGE() formulas averaging Samples 1 and 2. Appending the exact mean (x1+x2)/2 as a synthetic third replicate inflates the two-sample t-statistic by an exact factor of sqrt(3) (1.732x) and doubles degrees of freedom from 2 to 4. Exact two-tailed equal-variance Student's t-tests reproduce the published p-values only when the fabricated Sample 3 values are included: 6 h: t = 6.909, df = 4, p = 0.002302 (published: 0.0023) vs real n=2: t = 3.989, df = 2, p = 0.05748 (NOT significant at alpha = 0.05); 12 h: t = 9.863, df = 4, p = 0.000593 (published: 0.0006) vs real n=2: t = 5.695, df = 2, p = 0.02948; 18 h: t = 16.142, df = 4, p = 8.615e-05 (published: 8.6e-05) vs real n=2: t = 9.320, df = 2, p = 0.01132. Visually in Fig. 7b (main_img4.png), the third data dot sits squarely on the top edge (exact mean) of every single bar."
+    },
+    {
+      "domain": "source_data_integrity",
+      "headline": "Plotted wild-type control bar in Fig. 7f (~0.117) is 3.8-fold lower than its published Source Data mean (0.442), exaggerating the apparent Wnt1 fold-change from 2.3-fold to 8.5-fold while retaining the Source Data p-value (p = 0.015)",
+      "honest_error_vs_misconduct": "Level 2 Serious Honest Error (major figure-versus-source-data discordance). Because the printed p-value (p = 0.015) matches the published Source Data (p = 0.01516) rather than the much smaller p-value implied by the plotted bar heights (p ~ 0.002), this is plausibly an honest version-control or plotting error (e.g., updating the Source Data file and p-value from a newer replicate set while leaving an older or differently scaled bar graphic for the +/+ control in the final figure) rather than conclusively intentional visual manipulation—though it seriously misleads readers about the magnitude of the effect.",
+      "location": "Main Text Fig. 7f (main_img4.png, page 8) vs Source Data file 41467_2022_33366_MOESM14_ESM.xlsx, sheet 'Fig. 7f' (cells B4:G4)",
+      "plain_english_method_explainer": "In Fig. 7f, the authors compare how strongly a color-patterning gene called Wnt1 is switched on in the skin of normal silkworms (+/+, green bar) versus mutant silkworms carrying a large DNA deletion (LC/+, blue bar), using a bar chart where taller bars mean higher gene activity and vertical error lines show the standard deviation (how spread out the three individual measurements are). Nature Communications requires authors to publish a 'Source Data' spreadsheet containing the exact numbers used to draw each chart so independent readers can verify the plot and statistics. When we measured the exact pixel height of the bars in Fig. 7f against the numbered vertical scale (0.0 to 1.5), the mutant blue bar sits at 0.99—matching its Source Data average of 1.00. However, the normal green bar is drawn at just 0.12, nearly four times shorter than the Source Data average of 0.44 for those same normal silkworms. Even more tellingly, the printed probability value (p-value = 0.015, from a two-sample Student's t-test) matches the Source Data numbers (0.44 versus 1.00 gives p = 0.0152), whereas the bars actually drawn in the picture (0.12 versus 1.00) would produce a p-value roughly seven times smaller (around 0.002). This proves the published bar chart and the published raw data table do not match, making the gene's increase look roughly 8.5-fold in the picture when the underlying Source Data only show a 2.3-fold increase.",
+      "severity": 2,
+      "verbatim_quote": "Fig. 7f (main_img4.png): y-axis 0.0–1.5, green (+/+) bar height ~0.117, blue (LC/+) bar height ~0.990, printed p = 0.015. | Source Data (MOESM14_ESM.xlsx, sheet 'Fig. 7f'): WT (B4:D4) = 0.543598, 0.353320, 0.428539 (mean = 0.4418, SD = 0.0958); LC (E4:G4) = 1.210614, 0.777111, 1.012276 (mean = 1.0000, SD = 0.2170).",
+      "verification_method": "Pixel-calibrated y-axis measurement of main_img4.png (Fig. 7f ticks at y=675.5, 750.5, 825.5, 900.5; exact spacing 75.0 px per 0.5 units) compared against raw values and two-tailed Student's t-test recalculation from MOESM14_ESM.xlsx sheet 'Fig. 7f'.",
+      "what_they_claimed": "In Fig. 7f, the authors plotted relative Wnt1 expression in normal (+/+) versus LC/+ mutant epidermis with a two-tailed Student's t-test p-value of 0.015, visually depicting an ~8.5-fold increase in Wnt1 expression in LC/+ (bar ~0.99) relative to +/+ (bar ~0.12), and stated 'Source data are provided as a Source Data file.'",
+      "what_violation_implies": "Readers inspecting Fig. 7f are shown a visually exaggerated (~8.5-fold) upregulation of Wnt1 that directly contradicts the paper's own Source Data (~2.26-fold increase), and the plotted control bar cannot be reproduced from the provided Source Data. The qualitative direction (higher Wnt1 in LC/+) and statistical significance (p = 0.0152) still hold in the Source Data, so the core biological claim survives, but the figure and Source Data require correction to reconcile which dataset is authoritative.",
+      "why_it_breaks": "Pixel measurement of Fig. 7f (with exact tick spacing of 75.0 px per 0.5 y-axis units) places the LC/+ blue bar at 0.990 (matching Source Data LC mean = 1.0000 ± 0.2170) and the +/+ green bar at 0.117 (error bar ~0.08–0.16), whereas the published Source Data for Fig. 7f lists WT values of 0.5436, 0.3533, and 0.4285 (mean = 0.4418 ± 0.0958)—3.79 times higher than plotted. Furthermore, a two-tailed equal-variance Student's t-test on the Source Data yields t = -4.075, df = 4, p = 0.01516 (matching the printed p = 0.015), whereas the plotted bar heights and error bars (~0.117 ± 0.035 vs ~1.000 ± 0.217) would yield p ~ 0.0022. Thus the plotted +/+ bar is irreconcilable with both the Source Data and the printed p-value."
+    },
+    {
+      "domain": "reporting_transparency",
+      "headline": "Undisclosed constant rescaling (×1.150531769839106 = 4219/3667) of all 40 BmE2F1 knockout cocoon shell weights in Fig. 6d Source Data without reporting the normalization or separate wild-type control batch",
+      "honest_error_vs_misconduct": "Minor methodological/reporting transparency omission (Honest Practice Lacking Disclosure; NOT misconduct or digit splicing). Scaling the knockout values upward by 1.15053x actually reduces the apparent knockout effect (from -31.5% relative to the displayed WT column to -21.2%, matching the text's '22%' reduction) and widens the knockout standard deviation (from 0.0138 g to 0.0159 g). This is the opposite of data inflation or fabrication; it is consistent with routine cross-batch normalization (multiplying a separately reared knockout batch by WT_batch1 / WT_batch2, where 4.219 g / 38 = 0.11103 g and 3.667 g / 38 = 0.09650 g) to display WT, KO, and OE on a single shared WT axis—only the lack of disclosure and omission of the contemporary KO-batch WT control data represent a minor reporting shortcoming.",
+      "location": "Source Data file 41467_2022_33366_MOESM14_ESM.xlsx, sheet 'Fig. 6d' (cells C17:C56), and Main Text Fig. 6d caption/Methods",
+      "plain_english_method_explainer": "In Fig. 6d, the researchers weighed dried silkworm cocoon shells in grams to test whether knocking out a gene called BmE2F1 lowers silk yield and overexpressing it raises silk yield. The normal (wild-type) and overexpression weights in the spreadsheet are clean 3-decimal balance readings (like 0.116 grams), rounded to the nearest milligram. Every single one of the 40 knockout weights, however, has 15 to 17 decimal places because each raw milligram weight was multiplied by the exact same constant number: 1.150531769839106 (which equals the fraction 4219 divided by 3667). Because silkworms reared in different batches can differ in baseline cocoon weight, biologists sometimes rescale one batch using the ratio of the two batches' normal control averages so all groups can be drawn next to a single control bar. Importantly, multiplying the knockout weights by 1.15 actually made the knockout reduction look smaller (21.2% instead of 31.5%), so this was not done to exaggerate the result. The minor problem is simply one of transparency: neither the spreadsheet nor the paper explains that the knockout weights were rescaled or provides the separate control batch used to calculate the scaling factor.",
+      "severity": 1,
+      "verbatim_quote": "Source Data (MOESM14_ESM.xlsx, sheet 'Fig. 6d'): R16: Sample | WT (g) | KO (g) | OE (g); R17: B17=0.116, C17=0.081687755658576514 (= 0.071 * 1.150531769839106), D17=0.133; R32: C32=0.1150531769839106 (= 0.100 * 1.150531769839106).",
+      "verification_method": "Exact numerical factorization of all 40 values in MOESM14_ESM.xlsx sheet 'Fig. 6d' (C17:C56) showing 0.00e+00 floating-point residual across all 40/40 cells for raw_mg * 1.150531769839106 / 1000, where 4219/3667 = 1.1505317698391055... and sum(WT[:38]) = 4.219 g.",
+      "what_they_claimed": "The Source Data sheet 'Fig. 6d' presents columns 'WT (g)', 'KO (g)', and 'OE (g)' as raw cocoon shell weights in grams without stating that 'KO (g)' values were linearly rescaled from an underlying raw measurement set.",
+      "what_violation_implies": "Minor transparency gap: independent analysts cannot verify the original KO-versus-contemporary-WT comparison or control variance without the unscaled KO weights and the separate WT control batch, though the biological conclusion (strong reduction in cocoon shell weight upon BmE2F1 knockout) is unaffected.",
+      "why_it_breaks": "While WT (n=39) and OE (n=39) are exact 0.001 g balance measurements, all 40 KO cells (C17:C56) are exact IEEE-754 products of integer-milligram values (0.046–0.106 g, raw mean 0.07610 g) multiplied by 1.150531769839106 (max residual 0.00e+00 across 40/40 cells). Neither the Methods, Fig. 6d caption, nor Source Data notes discloses this rescaling."
+    },
+    {
+      "domain": "editorial_hygiene",
+      "headline": "Minor clerical labeling slips: Supplementary Fig. 1 caption cites '(h)' and '(i)' instead of '(g)' and '(h)', and Fig. 7g caption states 'Scale bar, 5 mm' while printed scale bars in the image read '1 mm'",
+      "honest_error_vs_misconduct": "Purely minor clerical/copy-editing oversights with zero scientific or integrity impact.",
+      "location": "Supplementary Information p. 3 (Supplementary Fig. 1 caption) and Main Text p. 8 (Fig. 7g caption vs main_img4.png)",
+      "plain_english_method_explainer": "These are ordinary proofreading typos in figure captions and labels: in Supplementary Fig. 1, the caption describes two charts labeled g and h but accidentally writes '(h)' and '(i)' in the next sentence; in Fig. 7g, the caption says the scale bar equals 5 millimeters whereas the scale bars printed directly on the photographs say 1 millimeter, and the vertical axis spells 'expression' as 'expreesion'. None of these typos alters the underlying experiments or conclusions.",
+      "severity": 1,
+      "verbatim_quote": "Supplementary Fig. 1 caption (p. 3): \"g and h, The expression of core, softcore, dispensable, and private genes. Core genes expressed at a higher level (h) and in more tissues (i) than dispensable and private genes.\" | Fig. 7g caption (p. 8): \"CT, control (LC/+). Scale bar, 5 mm.\" (vs printed \"1 mm\" scale bars on both CT and RNAi micrographs in main_img4.png).",
+      "verification_method": "Direct text verification in TOP20-340_text.txt (lines 822–825 and 4065–4067) and visual inspection of main_img4.png (fig_01.png).",
+      "what_they_claimed": "Supplementary Fig. 1 caption refers to expression level as '(h)' and tissue breadth as '(i)' while labeling them 'g and h', and Fig. 7g caption states 'Scale bar, 5 mm' for micrographs labeled '1 mm'.",
+      "what_violation_implies": "No impact on scientific validity; routine typographical errata.",
+      "why_it_breaks": "In Supplementary Fig. 1, panel g is expression level (FPKM), panel h is tissue breadth (Percentage of tissues), and panel i is GO annotation percentage; in Fig. 7g, the printed micrograph scale bars explicitly read '1 mm', contradicting the caption's '5 mm'."
+    }
+  ],
+  "refuted_false_positives": [
+    {
+      "original_claim": "Tier 0/1 L3 'excel_digit_splicing' in Source Data sheet 'Fig. 6d', cells R22C3, R38C3 ('0.075935096809381') and R46C3 ('0.08513935096809384') sharing the 11-digit decimal substring '93509680938'.",
+      "refutation_reason": "Disproved by exact mathematical reconstruction across the entire column (C17:C56 of MOESM14_ESM.xlsx, sheet 'Fig. 6d'). Every single one of the 40 KO (g) cells is an exact bit-for-bit IEEE-754 floating-point product (0.00e+00 error across all 40/40 cells) of an integer-milligram cocoon shell weight (0.046–0.106 g; specifically 0.066 g for R22C3/R38C3 and 0.074 g for R46C3) multiplied by the single constant 1.150531769839106 = 4219/3667 (rounded to 15 decimal places, matching cross-batch WT control normalization where sum(WT[:38]) = 4.219 g and 3.667/38 = 0.09650 g). The shared 11-digit substring shifted by two decimal places is a pure modular-arithmetic identity: (66 * 4219) mod 3667 = 3429 and (74 * 4219) mod 3667 = 511, and because 511 * 100 = 13 * 3667 + 3429, 511/3667 = 0.13 + (3429/3667)/100, guaranteeing that 0.074*(4219/3667) and 0.066*(4219/3667) share the exact same infinite decimal expansion ('935096809380965...') shifted by two digits. Moreover, rescaling KO upward by 1.15053x reduces rather than inflates the apparent knockout effect (from -31.5% to -21.2%). Thus manual digit splicing is 100% refuted (with only the undisclosed batch normalization logged separately as a minor Severity 1 transparency omission)."
+    },
+    {
+      "original_claim": "Tier 0/1 L2 'subpanel_photo_duplication' in main_img4.png (mislabeled as Fig. 4 by Tier 1; actually Fig. 7): panel_r2c0 vs panel_r2c1 (105 CLAHE SIFT inliers, ZNCC -0.0019), panel_r0c1 vs panel_r2c1 (46 inliers, ZNCC 0.4975), and panel_r0c0 vs panel_r2c0 (41 inliers, ZNCC -0.1522).",
+      "refutation_reason": "Disproved by direct visual and programmatic inspection of fig_01.png (main_img4.png = Fig. 7, 1978x913 px). The 3x2 grid quadrants flagged by Tier 0 (r0c0, r0c1, r2c0, r2c1) are dominated by vector-graphics diagrams, crisp rectangular gene-structure boxes, repeated sans-serif text/axis ticks, and identical bar-chart axes on flat white backgrounds, which trigger spurious CLAHE-SIFT keypoint matches despite near-zero or negative ZNCC (-0.0019, 0.4975, -0.1522). Direct visual examination confirms that every biological photograph in Fig. 7—all four circular egg/larva clutches in panels a and c (+pnd/+pnd, pnd, WT, KO), the silkworm larvae in panels d, e, and g, and the paired CT and RNAi cuticle micrographs in panel g—are distinct, non-duplicated photographs."
+    }
+  ],
+  "reproducibility_artifacts": {
+    "has_verify_py": true,
+    "verify_command": "uv run audits/entomology_top1000_2006/l3_cases/04_rank701_nature_communications_2022_s41467_022_33366_x/verify.py",
+    "has_evidence_crop_png": false
+  },
+  "third_party_ai_verification_protocol": [
+    "1. Independently retrieve the open-access full text and all supplementary files for DOI 10.1038/s41467-022-33366-x (https://doi.org/10.1038/s41467-022-33366-x).",
+    "2. Locate each exact table, figure, or supplementary sheet cited under `confirmed_forensic_findings[].location`.",
+    "3. Verify each verbatim quote (`verbatim_quote`) directly against the published PDF or Excel Source Data.",
+    "4. Recompute every reported discrepancy (e.g., ANOVA F-statistics, (SD/SE)^2 sample sizes, correlation matrix eigenvalues, Excel formulas, or visual crop comparisons) using Python/SciPy without relying on our prose.",
+    "5. Independently verify all grant/funder entries against CrossRef, OpenAlex, Europe PMC, and the PDF Acknowledgements/Funding section.",
+    "6. Classify each claim as CONFIRMED, PARTIALLY_CONFIRMED, or REFUTED with your own numerical/visual proof."
+  ],
+  "evidence_sha256": "39392b529cf2ee8ac9aa2b64f45fdcbed7bffe0c68c406fd286af0797cb799e0"
+}
