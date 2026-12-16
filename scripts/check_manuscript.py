@@ -17,14 +17,22 @@ SECTIONS = [
 ]
 
 
-def page_title(path):
-    line = path.read_text().splitlines()[0]
+CHUNKS = [part.strip() for p in SECTIONS for part in p.read_text().split(r"\clearpage")]
+PAPER_PAGES = {
+    heading: i
+    for i, chunk in enumerate(CHUNKS, 3)
+    for heading in re.findall(r"^## (.+)$", chunk, re.M)
+}
+
+
+def page_title(chunk):
+    line = chunk.splitlines()[0].removeprefix(r"\MinorBand{")
     return line.removeprefix("\\RegisterGroup{").removesuffix("}").lstrip("# ")
 
 
 PAGES = [
     "Table of contents",
-    *[page_title(p) for p in SECTIONS],
+    *[page_title(p) for p in CHUNKS],
     "References and source notes",
 ]
 
@@ -35,6 +43,8 @@ def check_navigation(doc):
     contents = doc[1]
     targets = {link.get("page") for link in contents.get_links()}
     for number, heading in enumerate(PAGES[1:], 2):
+        if number - 2 < len(CHUNKS) and CHUNKS[number - 2].startswith(r"\MinorBand"):
+            continue
         if number not in targets or normalize(heading) not in normalize(
             contents.get_text()
         ):
@@ -61,7 +71,7 @@ def check_navigation(doc):
     data = json.loads(Path("output/reports/atlas.json").read_text())
     links = {link.get("uri", "").lower() for page in doc for link in page.get_links()}
     for n, item in enumerate(data["navigation"], 1):
-        page = SECTIONS.index(SOURCE / item["section"]) + 3
+        page = PAPER_PAGES[item["paper"]]
         number = f"{major}.{n}"
         expected.append((2, normalize(number + " " + item["paper"]), page))
         if "https://doi.org/" + item["doi"].lower() not in links:
@@ -114,7 +124,18 @@ def check_numbers(directory):
     return dict(counts)
 
 
+def check_minor_graphics():
+    from ento_audit.minor import census, fingerprint
+
+    for key, row in census()["contexts"].items():
+        with Image.open(SOURCE / f"figures/minor-{key.lower()}.png") as graphic:
+            if graphic.info.get("ContextSHA256") != fingerprint(row):
+                raise ValueError(f"Stale context graphic for {key}")
+            graphic.verify()
+
+
 def check_graphics():
+    check_minor_graphics()
     expected = hashlib.sha256(Path("docs/summary.json").read_bytes()).hexdigest()
     data = json.loads(Path("docs/case-data.json").read_text())
     paths = [
@@ -194,9 +215,7 @@ def inspect_pdf(path):
                 1
                 if i == 0
                 else (
-                    SECTIONS[i - 2].read_text().count("](figures/")
-                    if 2 <= i < len(SECTIONS) + 2
-                    else 0
+                    CHUNKS[i - 2].count("](figures/") if 2 <= i < len(CHUNKS) + 2 else 0
                 )
             )
             if len(images) != expected_images:

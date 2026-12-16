@@ -8,9 +8,11 @@
 
 ## Reading and extending Results
 
-The automatic table of contents links to each opening section, the illustrated papers, twelve groups of shorter reviews, the Discussion and the bibliography. The PDF outline includes each individual issue. The printed contents stays on one page by grouping the shorter reviews by citation rank.
+The automatic table of contents links to each opening section, the illustrated papers, the serious and minor L2 registers, the Discussion and the bibliography. The PDF outline includes each individual issue. The printed contents stays on one page by grouping the shorter reviews by citation rank.
 
 Each paper starts with a second-level Markdown heading. Every identified issue has its own third-level heading and a separate account of the observation or proposed check. Keep the headings in the [finding index](../finding-index.json) in reading order. Add the citation inside the corresponding paper section. The renderer generates the section numbers. The layout check verifies all contents destinations, the full paper and issue bookmark hierarchy, and DOI links.
+
+The [minor L2 guide](21_discordance.md) explains the charts. Edit [issue text](../minor-issues.json) and synchronize headings in the finding index. Rebuild the sections and graphics using the [analysis workflow](../explore.md). Each explicit page break starts another group of papers. The page checker verifies the figure count and bookmark targets separately for every group.
 
 ## Data and figures
 
@@ -37,4 +39,4 @@ The script checks the snapshot, supplies computed facts to the evidence registry
 
 ## Print edition checks
 
-The [layout check](../../scripts/check_manuscript.py) reads the rendered PDF with PyMuPDF and verifies cover metadata, page order, all fourteen body figures, text bounds and body density. The five study pages following the contents must each contain at least 300 body words and extend to the configured depth threshold in the checker. The bibliography follows the Discussion. The checker compares BibTeX entries and generated formal references with the source inventory. The script records the PDF hash and per-page measurements in `output/reports/page_checks.json`. Figure files record the SHA-256 of the input summary. A changed input requires figure regeneration and visual review.
+The [layout check](../../scripts/check_manuscript.py) reads the rendered PDF with PyMuPDF and verifies cover metadata, page order, every numbered body figure, text bounds and body density. The five study pages following the contents must each contain at least 300 body words and extend to the configured depth threshold in the checker. The bibliography follows the Discussion. The checker compares BibTeX entries and generated formal references with the source inventory. The script records the PDF hash and per-page measurements in `output/reports/page_checks.json`. Figures carry a digest of their summary or paper context. A changed input requires figure regeneration and visual review.

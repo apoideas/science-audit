@@ -126,6 +126,2823 @@
       "metadata": {
         "alt_text": "Of 33 entomology signals, three ended at minor L2. One of four multidisciplinary signals ended at minor L2."
       }
+    },
+    {
+      "label": "fig:minor-e2",
+      "filename": "minor-e2.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E2 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E2 had 1887 citations. Median 229.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e9",
+      "filename": "minor-e9.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E9 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E9 had 1258 citations. Median 238. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e23",
+      "filename": "minor-e23.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E23 was one of 16 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "E23 had 877 citations. Median 198. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-e31",
+      "filename": "minor-e31.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E31 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E31 had 830 citations. Median 236.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e32",
+      "filename": "minor-e32.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E32 was one of 16 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "E32 had 792 citations. Median 236.5. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-e34",
+      "filename": "minor-e34.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E34 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E34 had 767 citations. Median 231. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e37",
+      "filename": "minor-e37.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E37 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E37 had 733 citations. Median 276.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e38",
+      "filename": "minor-e38.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E38 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E38 had 685 citations. Median 189. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e74",
+      "filename": "minor-e74.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E74 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E74 had 526 citations. Median 238. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e82",
+      "filename": "minor-e82.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E82 was one of 16 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "E82 had 500 citations. Median 212.5. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-e90",
+      "filename": "minor-e90.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E90 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E90 had 473 citations. Median 229.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e94",
+      "filename": "minor-e94.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E94 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E94 had 458 citations. Median 236.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e104",
+      "filename": "minor-e104.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E104 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E104 had 438 citations. Median 231. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e108",
+      "filename": "minor-e108.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E108 was one of 13 minor L2 entries in this cohort ending at stage 2B with numerical level 2.",
+      "metadata": {
+        "alt_text": "E108 had 427 citations. Median 182. Stage 2B, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e114",
+      "filename": "minor-e114.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E114 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E114 had 416 citations. Median 211.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e120",
+      "filename": "minor-e120.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E120 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E120 had 403 citations. Median 212.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e125",
+      "filename": "minor-e125.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E125 was one of 13 minor L2 entries in this cohort ending at stage 2B with numerical level 2.",
+      "metadata": {
+        "alt_text": "E125 had 394 citations. Median 189. Stage 2B, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e126",
+      "filename": "minor-e126.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E126 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E126 had 392 citations. Median 236.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e131",
+      "filename": "minor-e131.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E131 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E131 had 381 citations. Median 276.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e136",
+      "filename": "minor-e136.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E136 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E136 had 374 citations. Median 191.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e137",
+      "filename": "minor-e137.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E137 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E137 had 373 citations. Median 202. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e140",
+      "filename": "minor-e140.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E140 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E140 had 368 citations. Median 156. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e142",
+      "filename": "minor-e142.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E142 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E142 had 368 citations. Median 211.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e145",
+      "filename": "minor-e145.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E145 was one of 16 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "E145 had 366 citations. Median 234. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-e160",
+      "filename": "minor-e160.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E160 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E160 had 349 citations. Median 236.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e165",
+      "filename": "minor-e165.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E165 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E165 had 346 citations. Median 212.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e177",
+      "filename": "minor-e177.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E177 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E177 had 337 citations. Median 276.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e181",
+      "filename": "minor-e181.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E181 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E181 had 331 citations. Median 276.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e183",
+      "filename": "minor-e183.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E183 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E183 had 329 citations. Median 212.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e192",
+      "filename": "minor-e192.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E192 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E192 had 323 citations. Median 182. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e193",
+      "filename": "minor-e193.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E193 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E193 had 323 citations. Median 191.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e202",
+      "filename": "minor-e202.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E202 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E202 had 316 citations. Median 276.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e204",
+      "filename": "minor-e204.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E204 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E204 had 316 citations. Median 202. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e209",
+      "filename": "minor-e209.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E209 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E209 had 310 citations. Median 189. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e213",
+      "filename": "minor-e213.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E213 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E213 had 310 citations. Median 238. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e217",
+      "filename": "minor-e217.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E217 was one of 13 minor L2 entries in this cohort ending at stage 2B with numerical level 2.",
+      "metadata": {
+        "alt_text": "E217 had 308 citations. Median 276.5. Stage 2B, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e226",
+      "filename": "minor-e226.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E226 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E226 had 302 citations. Median 202. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e227",
+      "filename": "minor-e227.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E227 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E227 had 300 citations. Median 238. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e228",
+      "filename": "minor-e228.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E228 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E228 had 300 citations. Median 234. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e230",
+      "filename": "minor-e230.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E230 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E230 had 299 citations. Median 211.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e231",
+      "filename": "minor-e231.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E231 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E231 had 298 citations. Median 165.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e236",
+      "filename": "minor-e236.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E236 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E236 had 296 citations. Median 182. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e246",
+      "filename": "minor-e246.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E246 was one of 3 minor L2 entries in this cohort ending at stage 2A with numerical level 3.",
+      "metadata": {
+        "alt_text": "E246 had 290 citations. Median 191.5. Stage 2A, level 3."
+      }
+    },
+    {
+      "label": "fig:minor-e247",
+      "filename": "minor-e247.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E247 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E247 had 290 citations. Median 212.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e252",
+      "filename": "minor-e252.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E252 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E252 had 287 citations. Median 189. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e255",
+      "filename": "minor-e255.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E255 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E255 had 285 citations. Median 198. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e262",
+      "filename": "minor-e262.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E262 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E262 had 280 citations. Median 182. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e271",
+      "filename": "minor-e271.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E271 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E271 had 275 citations. Median 276.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e272",
+      "filename": "minor-e272.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E272 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E272 had 275 citations. Median 198. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e278",
+      "filename": "minor-e278.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E278 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E278 had 272 citations. Median 238. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e281",
+      "filename": "minor-e281.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E281 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E281 had 271 citations. Median 212.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e283",
+      "filename": "minor-e283.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E283 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E283 had 271 citations. Median 202. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e285",
+      "filename": "minor-e285.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E285 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E285 had 270 citations. Median 202. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e289",
+      "filename": "minor-e289.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E289 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E289 had 269 citations. Median 229.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e291",
+      "filename": "minor-e291.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E291 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E291 had 267 citations. Median 202. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e302",
+      "filename": "minor-e302.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E302 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E302 had 263 citations. Median 182. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e309",
+      "filename": "minor-e309.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E309 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E309 had 261 citations. Median 212.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e313",
+      "filename": "minor-e313.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E313 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E313 had 259 citations. Median 189. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e331",
+      "filename": "minor-e331.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E331 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E331 had 250 citations. Median 169.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e338",
+      "filename": "minor-e338.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E338 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E338 had 248 citations. Median 211.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e339",
+      "filename": "minor-e339.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E339 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E339 had 247 citations. Median 175. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e341",
+      "filename": "minor-e341.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E341 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E341 had 247 citations. Median 189. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e346",
+      "filename": "minor-e346.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E346 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E346 had 246 citations. Median 211.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e347",
+      "filename": "minor-e347.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E347 was one of 13 minor L2 entries in this cohort ending at stage 2B with numerical level 2.",
+      "metadata": {
+        "alt_text": "E347 had 245 citations. Median 165.5. Stage 2B, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e348",
+      "filename": "minor-e348.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E348 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E348 had 245 citations. Median 236.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e349",
+      "filename": "minor-e349.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E349 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E349 had 245 citations. Median 229.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e351",
+      "filename": "minor-e351.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E351 was one of 13 minor L2 entries in this cohort ending at stage 2B with numerical level 2.",
+      "metadata": {
+        "alt_text": "E351 had 244 citations. Median 165.5. Stage 2B, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e353",
+      "filename": "minor-e353.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E353 was one of 16 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "E353 had 244 citations. Median 236.5. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-e354",
+      "filename": "minor-e354.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E354 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E354 had 243 citations. Median 169.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e358",
+      "filename": "minor-e358.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E358 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E358 had 243 citations. Median 236.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e368",
+      "filename": "minor-e368.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E368 was one of 16 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "E368 had 240 citations. Median 198. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-e369",
+      "filename": "minor-e369.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E369 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E369 had 240 citations. Median 276.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e373",
+      "filename": "minor-e373.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E373 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E373 had 238 citations. Median 238. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e375",
+      "filename": "minor-e375.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E375 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E375 had 237 citations. Median 229.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e376",
+      "filename": "minor-e376.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E376 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E376 had 237 citations. Median 212.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e383",
+      "filename": "minor-e383.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E383 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E383 had 235 citations. Median 229.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e384",
+      "filename": "minor-e384.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E384 was one of 16 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "E384 had 234 citations. Median 234. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-e386",
+      "filename": "minor-e386.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E386 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E386 had 234 citations. Median 229.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e391",
+      "filename": "minor-e391.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E391 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E391 had 233 citations. Median 189. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e393",
+      "filename": "minor-e393.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E393 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E393 had 233 citations. Median 212.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e413",
+      "filename": "minor-e413.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E413 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E413 had 227 citations. Median 229.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e420",
+      "filename": "minor-e420.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E420 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E420 had 225 citations. Median 229.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e421",
+      "filename": "minor-e421.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E421 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E421 had 225 citations. Median 276.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e423",
+      "filename": "minor-e423.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E423 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E423 had 224 citations. Median 198. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e437",
+      "filename": "minor-e437.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E437 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E437 had 220 citations. Median 212.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e442",
+      "filename": "minor-e442.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E442 was one of 16 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "E442 had 218 citations. Median 189. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-e445",
+      "filename": "minor-e445.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E445 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E445 had 218 citations. Median 229.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e447",
+      "filename": "minor-e447.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E447 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E447 had 217 citations. Median 211.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e448",
+      "filename": "minor-e448.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E448 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E448 had 217 citations. Median 234. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e461",
+      "filename": "minor-e461.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E461 was one of 16 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "E461 had 215 citations. Median 229.5. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-e468",
+      "filename": "minor-e468.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E468 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E468 had 213 citations. Median 212.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e474",
+      "filename": "minor-e474.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E474 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E474 had 212 citations. Median 212.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e481",
+      "filename": "minor-e481.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E481 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E481 had 211 citations. Median 182. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e482",
+      "filename": "minor-e482.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E482 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E482 had 211 citations. Median 211.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e486",
+      "filename": "minor-e486.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E486 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E486 had 210 citations. Median 229.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e495",
+      "filename": "minor-e495.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E495 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E495 had 208 citations. Median 191.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e496",
+      "filename": "minor-e496.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E496 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E496 had 208 citations. Median 165.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e498",
+      "filename": "minor-e498.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E498 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E498 had 208 citations. Median 211.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e503",
+      "filename": "minor-e503.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E503 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E503 had 207 citations. Median 189. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e507",
+      "filename": "minor-e507.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E507 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E507 had 206 citations. Median 202. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e514",
+      "filename": "minor-e514.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E514 was one of 13 minor L2 entries in this cohort ending at stage 2B with numerical level 2.",
+      "metadata": {
+        "alt_text": "E514 had 205 citations. Median 182. Stage 2B, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e527",
+      "filename": "minor-e527.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E527 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E527 had 203 citations. Median 236.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e540",
+      "filename": "minor-e540.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E540 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E540 had 202 citations. Median 238. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e542",
+      "filename": "minor-e542.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E542 was one of 16 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "E542 had 201 citations. Median 212.5. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-e552",
+      "filename": "minor-e552.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E552 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E552 had 199 citations. Median 229.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e556",
+      "filename": "minor-e556.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E556 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E556 had 198 citations. Median 312. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e560",
+      "filename": "minor-e560.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E560 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E560 had 197 citations. Median 276.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e563",
+      "filename": "minor-e563.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E563 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E563 had 197 citations. Median 202. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e564",
+      "filename": "minor-e564.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E564 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E564 had 197 citations. Median 276.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e570",
+      "filename": "minor-e570.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E570 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E570 had 196 citations. Median 202. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e571",
+      "filename": "minor-e571.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E571 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E571 had 195 citations. Median 165.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e572",
+      "filename": "minor-e572.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E572 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E572 had 195 citations. Median 231. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e574",
+      "filename": "minor-e574.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E574 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E574 had 195 citations. Median 229.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e582",
+      "filename": "minor-e582.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E582 was one of 16 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "E582 had 193 citations. Median 202. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-e596",
+      "filename": "minor-e596.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E596 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E596 had 190 citations. Median 229.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e599",
+      "filename": "minor-e599.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E599 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E599 had 189 citations. Median 211.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e600",
+      "filename": "minor-e600.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E600 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E600 had 189 citations. Median 189. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e601",
+      "filename": "minor-e601.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E601 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E601 had 189 citations. Median 276.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e603",
+      "filename": "minor-e603.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E603 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E603 had 189 citations. Median 211.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e610",
+      "filename": "minor-e610.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E610 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E610 had 188 citations. Median 202. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e632",
+      "filename": "minor-e632.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E632 was one of 3 minor L2 entries in this cohort ending at stage 2A with numerical level 3.",
+      "metadata": {
+        "alt_text": "E632 had 185 citations. Median 182. Stage 2A, level 3."
+      }
+    },
+    {
+      "label": "fig:minor-e636",
+      "filename": "minor-e636.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E636 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E636 had 184 citations. Median 156. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e649",
+      "filename": "minor-e649.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E649 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E649 had 183 citations. Median 191.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e650",
+      "filename": "minor-e650.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E650 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E650 had 183 citations. Median 202. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e652",
+      "filename": "minor-e652.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E652 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E652 had 183 citations. Median 234. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e654",
+      "filename": "minor-e654.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E654 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E654 had 183 citations. Median 202. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e656",
+      "filename": "minor-e656.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E656 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E656 had 182 citations. Median 211.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e662",
+      "filename": "minor-e662.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E662 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E662 had 181 citations. Median 189. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e663",
+      "filename": "minor-e663.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E663 was the only minor L2 entry in this cohort ending at stage 2B with numerical level 1.",
+      "metadata": {
+        "alt_text": "E663 had 180 citations. Median 198. Stage 2B, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-e667",
+      "filename": "minor-e667.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E667 was one of 13 minor L2 entries in this cohort ending at stage 2B with numerical level 2.",
+      "metadata": {
+        "alt_text": "E667 had 180 citations. Median 229.5. Stage 2B, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e682",
+      "filename": "minor-e682.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E682 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E682 had 178 citations. Median 212.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e692",
+      "filename": "minor-e692.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E692 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E692 had 176 citations. Median 212.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e697",
+      "filename": "minor-e697.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E697 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E697 had 176 citations. Median 191.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e700",
+      "filename": "minor-e700.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E700 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E700 had 176 citations. Median 238. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e704",
+      "filename": "minor-e704.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E704 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E704 had 175 citations. Median 189. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e707",
+      "filename": "minor-e707.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E707 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E707 had 175 citations. Median 211.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e708",
+      "filename": "minor-e708.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E708 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E708 had 175 citations. Median 236.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e712",
+      "filename": "minor-e712.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E712 was one of 13 minor L2 entries in this cohort ending at stage 2B with numerical level 2.",
+      "metadata": {
+        "alt_text": "E712 had 174 citations. Median 211.5. Stage 2B, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e714",
+      "filename": "minor-e714.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E714 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E714 had 174 citations. Median 212.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e715",
+      "filename": "minor-e715.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E715 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E715 had 174 citations. Median 182. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e718",
+      "filename": "minor-e718.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E718 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E718 had 173 citations. Median 198. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e723",
+      "filename": "minor-e723.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E723 was one of 16 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "E723 had 172 citations. Median 211.5. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-e724",
+      "filename": "minor-e724.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E724 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E724 had 172 citations. Median 212.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e734",
+      "filename": "minor-e734.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E734 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E734 had 170 citations. Median 212.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e742",
+      "filename": "minor-e742.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E742 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E742 had 169 citations. Median 202. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e744",
+      "filename": "minor-e744.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E744 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E744 had 169 citations. Median 211.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e746",
+      "filename": "minor-e746.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E746 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E746 had 168 citations. Median 189. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e758",
+      "filename": "minor-e758.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E758 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E758 had 166 citations. Median 182. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e760",
+      "filename": "minor-e760.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E760 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E760 had 166 citations. Median 189. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e762",
+      "filename": "minor-e762.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E762 was one of 16 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "E762 had 166 citations. Median 202. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-e767",
+      "filename": "minor-e767.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E767 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E767 had 165 citations. Median 202. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e769",
+      "filename": "minor-e769.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E769 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E769 had 165 citations. Median 165.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e770",
+      "filename": "minor-e770.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E770 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E770 had 165 citations. Median 236.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e771",
+      "filename": "minor-e771.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E771 was one of 13 minor L2 entries in this cohort ending at stage 2B with numerical level 2.",
+      "metadata": {
+        "alt_text": "E771 had 165 citations. Median 202. Stage 2B, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e777",
+      "filename": "minor-e777.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E777 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E777 had 164 citations. Median 182. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e779",
+      "filename": "minor-e779.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E779 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E779 had 164 citations. Median 211.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e791",
+      "filename": "minor-e791.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E791 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E791 had 161 citations. Median 212.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e794",
+      "filename": "minor-e794.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E794 was one of 13 minor L2 entries in this cohort ending at stage 2B with numerical level 2.",
+      "metadata": {
+        "alt_text": "E794 had 161 citations. Median 198. Stage 2B, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e795",
+      "filename": "minor-e795.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E795 was one of 13 minor L2 entries in this cohort ending at stage 2B with numerical level 2.",
+      "metadata": {
+        "alt_text": "E795 had 161 citations. Median 189. Stage 2B, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e808",
+      "filename": "minor-e808.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E808 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E808 had 159 citations. Median 182. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e815",
+      "filename": "minor-e815.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E815 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E815 had 158 citations. Median 229.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e816",
+      "filename": "minor-e816.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E816 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E816 had 158 citations. Median 182. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e820",
+      "filename": "minor-e820.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E820 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E820 had 157 citations. Median 212.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e822",
+      "filename": "minor-e822.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E822 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E822 had 157 citations. Median 236.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e834",
+      "filename": "minor-e834.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E834 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E834 had 156 citations. Median 165.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e860",
+      "filename": "minor-e860.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E860 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E860 had 153 citations. Median 238. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e863",
+      "filename": "minor-e863.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E863 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E863 had 152 citations. Median 189. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e869",
+      "filename": "minor-e869.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E869 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E869 had 152 citations. Median 182. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e876",
+      "filename": "minor-e876.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E876 was one of 3 minor L2 entries in this cohort ending at stage 2A with numerical level 3.",
+      "metadata": {
+        "alt_text": "E876 had 151 citations. Median 182. Stage 2A, level 3."
+      }
+    },
+    {
+      "label": "fig:minor-e878",
+      "filename": "minor-e878.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E878 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E878 had 151 citations. Median 229.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e879",
+      "filename": "minor-e879.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E879 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E879 had 150 citations. Median 156. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e880",
+      "filename": "minor-e880.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E880 was one of 16 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "E880 had 150 citations. Median 198. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-e884",
+      "filename": "minor-e884.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E884 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E884 had 150 citations. Median 189. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e888",
+      "filename": "minor-e888.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E888 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E888 had 150 citations. Median 182. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e890",
+      "filename": "minor-e890.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E890 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E890 had 150 citations. Median 276.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e896",
+      "filename": "minor-e896.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E896 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E896 had 149 citations. Median 212.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e897",
+      "filename": "minor-e897.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E897 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E897 had 149 citations. Median 182. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e905",
+      "filename": "minor-e905.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E905 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E905 had 147 citations. Median 211.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e906",
+      "filename": "minor-e906.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E906 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E906 had 146 citations. Median 156. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e915",
+      "filename": "minor-e915.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E915 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E915 had 145 citations. Median 191.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e919",
+      "filename": "minor-e919.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E919 was one of 16 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "E919 had 144 citations. Median 182. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-e920",
+      "filename": "minor-e920.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E920 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E920 had 143 citations. Median 214. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e925",
+      "filename": "minor-e925.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E925 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E925 had 142 citations. Median 165.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e928",
+      "filename": "minor-e928.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E928 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E928 had 142 citations. Median 182. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e934",
+      "filename": "minor-e934.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E934 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E934 had 142 citations. Median 189. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e935",
+      "filename": "minor-e935.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E935 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E935 had 141 citations. Median 165.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e940",
+      "filename": "minor-e940.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E940 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E940 had 140 citations. Median 212.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e952",
+      "filename": "minor-e952.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E952 was one of 13 minor L2 entries in this cohort ending at stage 2B with numerical level 2.",
+      "metadata": {
+        "alt_text": "E952 had 139 citations. Median 182. Stage 2B, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e955",
+      "filename": "minor-e955.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E955 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E955 had 139 citations. Median 191.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e956",
+      "filename": "minor-e956.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E956 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E956 had 139 citations. Median 212.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e961",
+      "filename": "minor-e961.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E961 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E961 had 138 citations. Median 182. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e964",
+      "filename": "minor-e964.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E964 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E964 had 138 citations. Median 202. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e967",
+      "filename": "minor-e967.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E967 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E967 had 137 citations. Median 212.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e968",
+      "filename": "minor-e968.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E968 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E968 had 137 citations. Median 198. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e974",
+      "filename": "minor-e974.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E974 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E974 had 136 citations. Median 276.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e978",
+      "filename": "minor-e978.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E978 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E978 had 136 citations. Median 182. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e982",
+      "filename": "minor-e982.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E982 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E982 had 134 citations. Median 175. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e985",
+      "filename": "minor-e985.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E985 was one of 16 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "E985 had 133 citations. Median 156. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-e990",
+      "filename": "minor-e990.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E990 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "E990 had 132 citations. Median 165.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e991",
+      "filename": "minor-e991.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E991 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "E991 had 132 citations. Median 198. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-e1000",
+      "filename": "minor-e1000.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "E1000 was one of 13 minor L2 entries in this cohort ending at stage 2B with numerical level 2.",
+      "metadata": {
+        "alt_text": "E1000 had 130 citations. Median 156. Stage 2B, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m18",
+      "filename": "minor-m18.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M18 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M18 had 10154 citations. Median 2064. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m52",
+      "filename": "minor-m52.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M52 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M52 had 6050 citations. Median 1446. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m61",
+      "filename": "minor-m61.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M61 was one of 19 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "M61 had 5599 citations. Median 1781. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-m67",
+      "filename": "minor-m67.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M67 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M67 had 5415 citations. Median 1781.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m70",
+      "filename": "minor-m70.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M70 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M70 had 5178 citations. Median 1870. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m75",
+      "filename": "minor-m75.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M75 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M75 had 4950 citations. Median 1780.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m87",
+      "filename": "minor-m87.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M87 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "M87 had 4527 citations. Median 1627. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m106",
+      "filename": "minor-m106.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M106 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M106 had 4198 citations. Median 1781.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m109",
+      "filename": "minor-m109.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M109 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M109 had 3999 citations. Median 1407. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m132",
+      "filename": "minor-m132.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M132 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M132 had 3353 citations. Median 1781.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m142",
+      "filename": "minor-m142.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M142 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M142 had 3256 citations. Median 1780.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m156",
+      "filename": "minor-m156.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M156 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M156 had 3081 citations. Median 1446. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m178",
+      "filename": "minor-m178.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M178 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M178 had 2813 citations. Median 1570. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m204",
+      "filename": "minor-m204.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M204 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M204 had 2616 citations. Median 1781.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m205",
+      "filename": "minor-m205.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M205 was one of 19 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "M205 had 2614 citations. Median 1781. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-m208",
+      "filename": "minor-m208.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M208 was one of 19 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "M208 had 2595 citations. Median 1407. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-m254",
+      "filename": "minor-m254.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M254 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "M254 had 2324 citations. Median 1698. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m261",
+      "filename": "minor-m261.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M261 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M261 had 2296 citations. Median 1781.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m262",
+      "filename": "minor-m262.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M262 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M262 had 2293 citations. Median 1433. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m284",
+      "filename": "minor-m284.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M284 was one of 19 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "M284 had 2186 citations. Median 1627. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-m294",
+      "filename": "minor-m294.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M294 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M294 had 2159 citations. Median 1780.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m295",
+      "filename": "minor-m295.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M295 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M295 had 2155 citations. Median 1555.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m309",
+      "filename": "minor-m309.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M309 was one of 6 minor L2 entries in this cohort ending at stage 2B with numerical level 2.",
+      "metadata": {
+        "alt_text": "M309 had 2110 citations. Median 1415. Stage 2B, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m319",
+      "filename": "minor-m319.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M319 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M319 had 2085 citations. Median 1780.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m333",
+      "filename": "minor-m333.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M333 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "M333 had 2042 citations. Median 1781.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m335",
+      "filename": "minor-m335.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M335 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M335 had 2029 citations. Median 1627. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m346",
+      "filename": "minor-m346.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M346 was one of 19 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "M346 had 2003 citations. Median 1407. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-m347",
+      "filename": "minor-m347.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M347 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "M347 had 1985 citations. Median 1627. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m357",
+      "filename": "minor-m357.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M357 was one of 6 minor L2 entries in this cohort ending at stage 2B with numerical level 2.",
+      "metadata": {
+        "alt_text": "M357 had 1962 citations. Median 1780.5. Stage 2B, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m362",
+      "filename": "minor-m362.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M362 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "M362 had 1955 citations. Median 1460. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m366",
+      "filename": "minor-m366.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M366 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "M366 had 1950 citations. Median 1781. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m377",
+      "filename": "minor-m377.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M377 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M377 had 1927 citations. Median 1627. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m384",
+      "filename": "minor-m384.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M384 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M384 had 1892 citations. Median 1460. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m385",
+      "filename": "minor-m385.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M385 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M385 had 1891 citations. Median 1415. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m386",
+      "filename": "minor-m386.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M386 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M386 had 1887 citations. Median 1781. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m391",
+      "filename": "minor-m391.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M391 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "M391 had 1869 citations. Median 1780.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m393",
+      "filename": "minor-m393.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M393 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M393 had 1867 citations. Median 1627. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m397",
+      "filename": "minor-m397.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M397 was one of 19 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "M397 had 1849 citations. Median 1627. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-m403",
+      "filename": "minor-m403.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M403 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M403 had 1825 citations. Median 1696. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m417",
+      "filename": "minor-m417.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M417 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M417 had 1811 citations. Median 1446. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m430",
+      "filename": "minor-m430.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M430 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M430 had 1781 citations. Median 1627. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m437",
+      "filename": "minor-m437.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M437 was one of 6 minor L2 entries in this cohort ending at stage 2B with numerical level 2.",
+      "metadata": {
+        "alt_text": "M437 had 1772 citations. Median 1698. Stage 2B, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m449",
+      "filename": "minor-m449.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M449 was one of 19 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "M449 had 1742 citations. Median 1780.5. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-m459",
+      "filename": "minor-m459.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M459 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M459 had 1715 citations. Median 1696. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m465",
+      "filename": "minor-m465.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M465 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M465 had 1700 citations. Median 1415. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m469",
+      "filename": "minor-m469.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M469 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M469 had 1696 citations. Median 1696. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m471",
+      "filename": "minor-m471.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M471 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M471 had 1692 citations. Median 1555.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m523",
+      "filename": "minor-m523.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M523 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M523 had 1588 citations. Median 1415. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m524",
+      "filename": "minor-m524.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M524 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M524 had 1585 citations. Median 1622. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m536",
+      "filename": "minor-m536.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M536 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M536 had 1563 citations. Median 1433. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m541",
+      "filename": "minor-m541.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M541 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M541 had 1552 citations. Median 1627. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m542",
+      "filename": "minor-m542.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M542 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M542 had 1547 citations. Median 1870. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m563",
+      "filename": "minor-m563.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M563 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "M563 had 1514 citations. Median 1781.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m566",
+      "filename": "minor-m566.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M566 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M566 had 1505 citations. Median 1460. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m584",
+      "filename": "minor-m584.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M584 was one of 19 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "M584 had 1482 citations. Median 1627. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-m587",
+      "filename": "minor-m587.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M587 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M587 had 1480 citations. Median 1407. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m593",
+      "filename": "minor-m593.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M593 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M593 had 1460 citations. Median 1460. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m601",
+      "filename": "minor-m601.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M601 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "M601 had 1448 citations. Median 1781. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m608",
+      "filename": "minor-m608.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M608 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M608 had 1433 citations. Median 1433. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m618",
+      "filename": "minor-m618.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M618 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M618 had 1409 citations. Median 1415. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m630",
+      "filename": "minor-m630.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M630 was one of 19 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "M630 had 1395 citations. Median 1870. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-m649",
+      "filename": "minor-m649.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M649 was one of 19 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "M649 had 1376 citations. Median 1622. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-m652",
+      "filename": "minor-m652.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M652 was one of 6 minor L2 entries in this cohort ending at stage 2B with numerical level 2.",
+      "metadata": {
+        "alt_text": "M652 had 1371 citations. Median 1780.5. Stage 2B, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m653",
+      "filename": "minor-m653.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M653 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M653 had 1369 citations. Median 1781. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m655",
+      "filename": "minor-m655.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M655 was one of 6 minor L2 entries in this cohort ending at stage 2B with numerical level 2.",
+      "metadata": {
+        "alt_text": "M655 had 1369 citations. Median 1781. Stage 2B, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m666",
+      "filename": "minor-m666.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M666 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "M666 had 1354 citations. Median 1696. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m668",
+      "filename": "minor-m668.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M668 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M668 had 1352 citations. Median 1415. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m674",
+      "filename": "minor-m674.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M674 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M674 had 1345 citations. Median 1433. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m677",
+      "filename": "minor-m677.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M677 was one of 19 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "M677 had 1342 citations. Median 1407. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-m687",
+      "filename": "minor-m687.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M687 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M687 had 1331 citations. Median 1433. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m696",
+      "filename": "minor-m696.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M696 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M696 had 1320 citations. Median 1622. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m707",
+      "filename": "minor-m707.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M707 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M707 had 1307 citations. Median 1622. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m712",
+      "filename": "minor-m712.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M712 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M712 had 1302 citations. Median 1781.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m713",
+      "filename": "minor-m713.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M713 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M713 had 1302 citations. Median 1433. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m724",
+      "filename": "minor-m724.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M724 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M724 had 1293 citations. Median 1781.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m726",
+      "filename": "minor-m726.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M726 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "M726 had 1289 citations. Median 1407. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m735",
+      "filename": "minor-m735.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M735 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M735 had 1276 citations. Median 1781. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m737",
+      "filename": "minor-m737.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M737 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M737 had 1275 citations. Median 1781. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m743",
+      "filename": "minor-m743.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M743 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M743 had 1268 citations. Median 1627. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m765",
+      "filename": "minor-m765.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M765 was one of 19 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "M765 had 1246 citations. Median 1446. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-m771",
+      "filename": "minor-m771.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M771 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "M771 had 1240 citations. Median 1781.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m787",
+      "filename": "minor-m787.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M787 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M787 had 1226 citations. Median 1460. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m791",
+      "filename": "minor-m791.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M791 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M791 had 1221 citations. Median 1433. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m809",
+      "filename": "minor-m809.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M809 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "M809 had 1211 citations. Median 1870. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m812",
+      "filename": "minor-m812.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M812 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M812 had 1207 citations. Median 1781. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m813",
+      "filename": "minor-m813.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M813 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M813 had 1204 citations. Median 1780.5. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m815",
+      "filename": "minor-m815.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M815 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "M815 had 1201 citations. Median 1781.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m830",
+      "filename": "minor-m830.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M830 was one of 19 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "M830 had 1189 citations. Median 1460. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-m837",
+      "filename": "minor-m837.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M837 was one of 19 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "M837 had 1186 citations. Median 1446. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-m850",
+      "filename": "minor-m850.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M850 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "M850 had 1178 citations. Median 1781.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m873",
+      "filename": "minor-m873.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M873 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M873 had 1162 citations. Median 1407. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m877",
+      "filename": "minor-m877.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M877 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M877 had 1055 citations. Median 1415. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m886",
+      "filename": "minor-m886.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M886 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M886 had 956 citations. Median 1415. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m888",
+      "filename": "minor-m888.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M888 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "M888 had 951 citations. Median 1407. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m898",
+      "filename": "minor-m898.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M898 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M898 had 918 citations. Median 1415. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m900",
+      "filename": "minor-m900.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M900 was one of 19 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "M900 had 913 citations. Median 1781. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-m907",
+      "filename": "minor-m907.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M907 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "M907 had 872 citations. Median 1627. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m909",
+      "filename": "minor-m909.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M909 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "M909 had 867 citations. Median 1627. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m912",
+      "filename": "minor-m912.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M912 was one of 19 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "M912 had 863 citations. Median 1433. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-m920",
+      "filename": "minor-m920.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M920 was one of 19 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "M920 had 850 citations. Median 1555.5. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-m923",
+      "filename": "minor-m923.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M923 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M923 had 848 citations. Median 1407. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m928",
+      "filename": "minor-m928.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M928 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "M928 had 845 citations. Median 1627. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m929",
+      "filename": "minor-m929.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M929 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M929 had 843 citations. Median 1446. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m934",
+      "filename": "minor-m934.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M934 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M934 had 838 citations. Median 1415. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m942",
+      "filename": "minor-m942.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M942 was one of 6 minor L2 entries in this cohort ending at stage 2B with numerical level 2.",
+      "metadata": {
+        "alt_text": "M942 had 828 citations. Median 1555.5. Stage 2B, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m955",
+      "filename": "minor-m955.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M955 was the only minor L2 entry in this cohort ending at stage 2A with numerical level 3.",
+      "metadata": {
+        "alt_text": "M955 had 811 citations. Median 1781. Stage 2A, level 3."
+      }
+    },
+    {
+      "label": "fig:minor-m958",
+      "filename": "minor-m958.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M958 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "M958 had 807 citations. Median 1696. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m964",
+      "filename": "minor-m964.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M964 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.",
+      "metadata": {
+        "alt_text": "M964 had 802 citations. Median 1460. Stage 2A, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m979",
+      "filename": "minor-m979.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M979 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "M979 had 785 citations. Median 1555.5. Stage initial, level 2."
+      }
+    },
+    {
+      "label": "fig:minor-m980",
+      "filename": "minor-m980.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M980 was one of 19 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "M980 had 783 citations. Median 1555.5. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-m995",
+      "filename": "minor-m995.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M995 was one of 19 minor L2 entries in this cohort ending at stage 2A with numerical level 1.",
+      "metadata": {
+        "alt_text": "M995 had 773 citations. Median 1415. Stage 2A, level 1."
+      }
+    },
+    {
+      "label": "fig:minor-m998",
+      "filename": "minor-m998.png",
+      "generated_by": "scripts/minor_figures.py",
+      "caption": "M998 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.",
+      "metadata": {
+        "alt_text": "M998 had 765 citations. Median 1460. Stage initial, level 2."
+      }
     }
   ]
 }

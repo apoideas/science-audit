@@ -8,7 +8,7 @@ Science Audit publishes screening decisions for two cohorts of highly cited empi
 
 [Read the manuscript](docs/publication/Science-Audit.pdf) · [Browse the complete paper register](docs/publication/paper-register.pdf) · [Explore the 2,000 records](docs/publication/all/papers.csv) · [Inspect PDF provenance](docs/publication/README.md)
 
-The Results section contains 129 screening entries for 128 distinct papers and 151 issue headings. The [configurable explorer](docs/explore.md) reproduces the full registry, the four minor L2 records at numerical level three and the additional sixty comparison records. The [issue index](docs/publication/issues.csv) links each paper to a numbered issue and a page in this edition. The supplement retains all 313 minor L2 entries.
+The Results section contains 378 screening entries for 377 distinct papers and 434 issue headings. The [configurable explorer](docs/explore.md) reproduces the full registry, all [313 minor L2 entries](docs/publication/minor/papers.csv) and two narrower historical selections. The [issue index](docs/publication/issues.csv) links each paper to a numbered issue and a page in this edition. Each minor L2 entry has a paper-specific figure and at least one verification question. The [context data](docs/publication/minor/contexts.json) explain which registry field supplied the text. All 93 records without headlines ended at the initial screen. A headline filter would omit that entire stage.
 
 ## From screening signals to case review
 

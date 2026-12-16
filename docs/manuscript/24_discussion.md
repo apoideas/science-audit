@@ -14,9 +14,9 @@ The cases separate checks that require different kinds of evidence. The point es
 
 An assumption about the experimental unit can matter as much as a transcription. In [@fig:silkworm], a spreadsheet formula determines a value exactly from two other cells. The numerical effect of counting it again is reproducible. Establishing which cells entered the published analysis requires a separate record of the test. Similarly, the bound in [@eq:spread] depends on nonnegative observations and a specific definition of dispersion.
 
-## How the choice of comparison papers matters
+## How the reporting fields shape coverage
 
-The four minor L2 entries at level three exhaust a defined cell in the cross-tabulation. The additional comparison papers answer a different question. Requiring a written headline makes it possible to formulate a check, but also selects on the completeness of the screening record. Changing the citation cutoff or the headline rule could change the mix of issues. The supplementary register and configurable filters allow these selections to be examined separately.
+The four minor L2 entries at numerical level three exhaust a defined cell in the cross-tabulation. The full register now includes the remaining minor L2 decisions. Restricting review to entries with a headline would have omitted 71 entomology and 22 multidisciplinary records, all from the initial screen. The availability of a headline therefore reveals part of the review pathway. It cannot establish that later reviewers found more substantive issues.
 
 ## What an independent evaluation should report
 

@@ -54,23 +54,11 @@ def validate_sources():
             "Incorrect figure link",
         )
     expected = {}
-    for profile, section in (
-        ("level3-minor", "21_discordance.md"),
-        ("comparisons", None),
-    ):
-        _, selected = analyze(Path("configs") / (profile + ".toml"))
-        ranks = [r["cohort"] + str(r["citation_rank"]) for r in selected]
-        require(
-            ranks
-            == [
-                r["rank"]
-                for r in index["minor"]
-                if (r["section"] == "21_discordance.md") == bool(section)
-            ],
-            f"Selection drift for {profile}",
-        )
-        for rank, row in zip(ranks, selected, strict=True):
-            expected[rank] = (row["doi"], "L2_minor")
+    _, selected = analyze(Path("configs/minor.toml"))
+    ranks = [r["cohort"] + str(r["citation_rank"]) for r in selected]
+    require(ranks == [r["rank"] for r in index["minor"]], "Selection drift for minor")
+    for rank, row in zip(ranks, selected, strict=True):
+        expected[rank] = (row["doi"], "L2_minor")
     for tag, folder in zip(("E", "M"), COHORTS, strict=True):
         for r in read(Path("audits") / folder / "registry.json"):
             if r["citation_rank"] and r["final_triage_tier"] in (
@@ -120,7 +108,7 @@ def validate_sources():
                 f"Incomplete case review for {rank}",
             )
             require(
-                group == "profiles" or len(issues) == 1,
+                group != "serious" or len(issues) == 1,
                 "Expected one principal concern",
             )
             navigation.append(
@@ -135,6 +123,14 @@ def validate_sources():
             require(
                 "doi = {" + record["doi"] + "}" in bib[key], f"DOI mismatch for {rank}"
             )
+            if group == "minor":
+                label = "minor-" + rank.lower()
+                require(
+                    record["figure"] == label
+                    and f"{{#fig:{label} " in doc
+                    and f"[@fig:{label}]" in doc,
+                    f"Illustration missing from {rank}",
+                )
             if group != "profiles":
                 require(
                     all("https://doi.org/" + u in doc for u in record["updates"]),
@@ -170,7 +166,9 @@ def validate_sources():
         "profiles": len(index["profiles"]),
         "serious": len(index["serious"]),
         "minor": len(index["minor"]),
-        "paper_count": len(records),
+        "paper_count": len({r["doi"] for r in records}),
+        "entry_count": len(records),
+        "minor_issue_count": sum(len(r["findings"]) for r in index["minor"]),
         "issue_count": sum(len(r["findings"]) for r in records),
         "findings": sum(len(x["findings"]) for x in index["profiles"]),
         "bibliography": len(bib),

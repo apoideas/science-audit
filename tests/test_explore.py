@@ -43,11 +43,14 @@ class AnalysisProfiles(unittest.TestCase):
         report, comparisons = analyze(ROOT / "configs/comparisons.toml")
         self.assertEqual(report["totals"]["selected"], 60)
         self.assertEqual([r["selected"] for r in report["groups"]["cohort"]], [30, 30])
-        excluded = {p["doi"] for p in high}
+        _, selected = analyze(ROOT / "configs/minor.toml")
         index = json.loads((ROOT / "docs/finding-index.json").read_text())["minor"]
         self.assertEqual(
-            [(p["cohort"] + str(p["citation_rank"]), p["doi"]) for p in comparisons],
-            [(r["rank"], r["doi"]) for r in index if r["doi"] not in excluded],
+            [(p["cohort"] + str(p["citation_rank"]), p["doi"]) for p in selected],
+            [(r["rank"], r["doi"]) for r in index],
+        )
+        self.assertTrue(
+            {p["doi"] for p in comparisons + high} <= {r["doi"] for r in index}
         )
 
     def test_invalid_settings(self):

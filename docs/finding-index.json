@@ -816,50 +816,6 @@
   ],
   "minor": [
     {
-      "rank": "E246",
-      "doi": "10.3389/fmicb.2018.00025",
-      "citation": "e246",
-      "paper_heading": "E246 — Xia et al.",
-      "section": "21_discordance.md",
-      "findings": [
-        "Overall tests and individual contrasts"
-      ],
-      "updates": []
-    },
-    {
-      "rank": "E632",
-      "doi": "10.3390/insects8010012",
-      "citation": "e632",
-      "paper_heading": "E632 — Caparros Megido et al.",
-      "section": "21_discordance.md",
-      "findings": [
-        "Sample counts and residual degrees of freedom"
-      ],
-      "updates": []
-    },
-    {
-      "rank": "E876",
-      "doi": "10.1038/s41598-017-15308-6",
-      "citation": "e876",
-      "paper_heading": "E876 — Tosi and Nieh",
-      "section": "21_discordance.md",
-      "findings": [
-        "Which comparisons received a correction?"
-      ],
-      "updates": []
-    },
-    {
-      "rank": "M955",
-      "doi": "10.1038/nature11270",
-      "citation": "m955",
-      "paper_heading": "M955 — Atasoy et al.",
-      "section": "21_discordance.md",
-      "findings": [
-        "Repeated observations and error terms"
-      ],
-      "updates": []
-    },
-    {
       "rank": "E2",
       "doi": "10.1126/science.1215039",
       "citation": "e2",
@@ -868,7 +824,9 @@
       "findings": [
         "Bees clustered within colonies"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e2",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "E9",
@@ -879,7 +837,9 @@
       "findings": [
         "Technical repeats and biological variation"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e9",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "E23",
@@ -890,7 +850,23 @@
       "findings": [
         "Chi-square values and reported probabilities"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e23",
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E31",
+      "doi": "10.1371/journal.pone.0004071",
+      "citation": "e31",
+      "paper_heading": "E31 — vanEngelsdorp et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e31",
+      "findings": [
+        "Currency scale in the introduction",
+        "Survey percentages and confidence limits"
+      ],
+      "source_field": "executive_summary"
     },
     {
       "rank": "E32",
@@ -901,7 +877,35 @@
       "findings": [
         "Species totals and infection counts"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e32",
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E34",
+      "doi": "10.1111/j.1365-2583.2006.00681.x",
+      "citation": "e34",
+      "paper_heading": "E34 — Wheeler et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e34",
+      "findings": [
+        "Multiple comparisons among treatments"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E37",
+      "doi": "10.1111/j.1462-2920.2009.02123.x",
+      "citation": "e37",
+      "paper_heading": "E37 — Alaux et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e37",
+      "findings": [
+        "Unit symbols lost in extraction"
+      ],
+      "source_field": "executive_summary"
     },
     {
       "rank": "E38",
@@ -912,7 +916,22 @@
       "findings": [
         "Relatedness among foraging species"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e38",
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E74",
+      "doi": "10.1371/journal.pone.0020656",
+      "citation": "e74",
+      "paper_heading": "E74 — Runckel et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e74",
+      "findings": [
+        "Incomplete colony survey assessment"
+      ],
+      "source_field": "executive_summary"
     },
     {
       "rank": "E82",
@@ -923,7 +942,50 @@
       "findings": [
         "Variant prevalence and axis scaling"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e82",
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E90",
+      "doi": "10.1371/journal.pone.0032151",
+      "citation": "e90",
+      "paper_heading": "E90 — Dainat et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e90",
+      "findings": [
+        "Site and timing differences",
+        "Classification of queen failures"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E94",
+      "doi": "10.1186/1471-2164-9-1",
+      "citation": "e94",
+      "paper_heading": "E94 — Xi et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e94",
+      "findings": [
+        "Enrichment under alternative cutoffs",
+        "Lineage and culture replication"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E104",
+      "doi": "10.1186/1471-2148-6-4",
+      "citation": "e104",
+      "paper_heading": "E104 — Janz et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e104",
+      "findings": [
+        "Direction of the diversity association"
+      ],
+      "source_field": "executive_summary"
     },
     {
       "rank": "E108",
@@ -934,7 +996,35 @@
       "findings": [
         "Concentration units across sections"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e108",
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E114",
+      "doi": "10.1371/journal.pone.0057540",
+      "citation": "e114",
+      "paper_heading": "E114 — Francis et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e114",
+      "findings": [
+        "Concentration of untreated controls"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E120",
+      "doi": "10.1002/ps.3932",
+      "citation": "e120",
+      "paper_heading": "E120 — Nauen et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e120",
+      "findings": [
+        "Estimates and their confidence limits"
+      ],
+      "source_field": "executive_summary"
     },
     {
       "rank": "E125",
@@ -945,7 +1035,9 @@
       "findings": [
         "Extraction yield comparisons"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e125",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "E126",
@@ -956,7 +1048,22 @@
       "findings": [
         "Relative variation in expression measures"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e126",
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E131",
+      "doi": "10.1186/1472-6882-10-47",
+      "citation": "e131",
+      "paper_heading": "E131 — Sherlock et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e131",
+      "findings": [
+        "Endpoint consistency across sections"
+      ],
+      "source_field": "executive_summary"
     },
     {
       "rank": "E136",
@@ -967,12 +1074,27 @@
       "findings": [
         "Algebra of the reversal potential"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e136",
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E137",
+      "doi": "10.1038/ejcn.2015.149",
+      "citation": "e137",
+      "paper_heading": "E137 — Payne et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e137",
+      "findings": [
+        "Nutrient medians on different bases"
+      ],
+      "source_field": "executive_summary"
     },
     {
       "rank": "E140",
       "doi": "10.1038/s41586-021-03787-7",
-      "section": "22_more_0.md",
+      "section": "22_minor_ento.md",
       "paper_heading": "E140 — Siviter et al.",
       "citation": "e140",
       "findings": [
@@ -980,89 +1102,144 @@
       ],
       "updates": [
         "10.1038/s41586-023-05997-7"
-      ]
+      ],
+      "figure": "minor-e140",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "E142",
       "doi": "10.1371/journal.pone.0076548",
-      "section": "22_more_0.md",
+      "section": "22_minor_ento.md",
       "paper_heading": "E142 — Biondi et al.",
       "citation": "e142",
       "findings": [
         "Probability thresholds in treatment comparisons"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e142",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "E145",
       "doi": "10.1083/jcb.200812150",
-      "section": "22_more_0.md",
+      "section": "22_minor_ento.md",
       "paper_heading": "E145 — Fouquet et al.",
       "citation": "e145",
       "findings": [
         "Possible transcription in the methods"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e145",
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E160",
+      "doi": "10.1002/ps.1562",
+      "citation": "e160",
+      "paper_heading": "E160 — Velini et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e160",
+      "findings": [
+        "Scaling in the response tables"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E165",
+      "doi": "10.1007/s10646-014-1189-7",
+      "citation": "e165",
+      "paper_heading": "E165 — Feltham et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e165",
+      "findings": [
+        "Repeated foraging observations"
+      ],
+      "source_field": "executive_summary"
     },
     {
       "rank": "E177",
       "doi": "10.1186/1741-7007-8-152",
-      "section": "22_more_0.md",
+      "section": "22_minor_ento.md",
       "paper_heading": "E177 — Buchon et al.",
       "citation": "e177",
       "findings": [
         "Thickness units for resin sections"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e177",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "E181",
       "doi": "10.1371/journal.pone.0009607",
-      "section": "22_more_0.md",
+      "section": "22_minor_ento.md",
       "paper_heading": "E181 — Everaerts et al.",
       "citation": "e181",
       "findings": [
         "Multiplicity and the confidence limit rule"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e181",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "E183",
       "doi": "10.1371/journal.pone.0103891",
-      "section": "22_more_0.md",
+      "section": "22_minor_ento.md",
       "paper_heading": "E183 — Castillo Lopez et al.",
       "citation": "e183",
       "findings": [
         "Treatment effects in the initial trial"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e183",
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E192",
+      "doi": "10.1038/s41598-017-16560-6",
+      "citation": "e192",
+      "paper_heading": "E192 — Borrelli et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e192",
+      "findings": [
+        "Hen counts and pooled samples"
+      ],
+      "source_field": "executive_summary"
     },
     {
       "rank": "E193",
       "doi": "10.1111/eea.12716",
-      "section": "22_more_0.md",
+      "section": "22_minor_ento.md",
       "paper_heading": "E193 — Barragan‐Fonseca et al.",
       "citation": "e193",
       "findings": [
         "Decimal placement in the survival interaction"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e193",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "E202",
       "doi": "10.1186/1756-3305-3-19",
-      "section": "22_more_0.md",
+      "section": "22_minor_ento.md",
       "paper_heading": "E202 — Ruiz et al.",
       "citation": "e202",
       "findings": [
         "Coefficient scales in supplementary equations"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e202",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "E204",
       "doi": "10.1371/journal.pone.0121157",
-      "section": "22_more_0.md",
+      "section": "22_minor_ento.md",
       "paper_heading": "E204 — Jaffé et al.",
       "citation": "e204",
       "findings": [
@@ -1070,128 +1247,2226 @@
       ],
       "updates": [
         "10.1371/journal.pone.0130111"
-      ]
+      ],
+      "figure": "minor-e204",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "E209",
       "doi": "10.1038/ncomms11629",
-      "section": "22_more_0.md",
+      "section": "22_minor_ento.md",
       "paper_heading": "E209 — Long and Krupke",
       "citation": "e209",
       "findings": [
         "Landscape comparisons and overlapping foraging ranges"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e209",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "E213",
       "doi": "10.1186/1471-2164-12-496",
-      "section": "22_more_1.md",
+      "section": "22_minor_ento.md",
       "paper_heading": "E213 — Alaux et al.",
       "citation": "e213",
       "findings": [
         "Cage clustering and expression normalization"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e213",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "E217",
       "doi": "10.1371/journal.pgen.1001159",
-      "section": "22_more_1.md",
+      "section": "22_minor_ento.md",
       "paper_heading": "E217 — Biteau et al.",
       "citation": "e217",
       "findings": [
         "Shared controls within a figure"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e217",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "E226",
       "doi": "10.1016/j.neuron.2015.03.025",
-      "section": "22_more_1.md",
+      "section": "22_minor_ento.md",
       "paper_heading": "E226 — Owald et al.",
       "citation": "e226",
       "findings": [
         "Paired hemispheres within flies"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e226",
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E227",
+      "doi": "10.1007/s13592-011-0112-y",
+      "citation": "e227",
+      "paper_heading": "E227 — Leonhardt and Blüthgen",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e227",
+      "findings": [
+        "Colony replication and pollen collection"
+      ],
+      "source_field": "executive_summary"
     },
     {
       "rank": "E228",
       "doi": "10.1083/jcb.200812176",
-      "section": "22_more_1.md",
+      "section": "22_minor_ento.md",
       "paper_heading": "E228 — Oser et al.",
       "citation": "e228",
       "findings": [
         "Cell measurements across time and genotype"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e228",
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E230",
+      "doi": "10.1186/1297-9716-44-25",
+      "citation": "e230",
+      "paper_heading": "E230 — Botías et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e230",
+      "findings": [
+        "Apiary and treatment overlap"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E231",
+      "doi": "10.3390/insects11040228",
+      "citation": "e231",
+      "paper_heading": "E231 — Du Plessis et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e231",
+      "findings": [
+        "Post hoc tests for development times"
+      ],
+      "source_field": "executive_summary"
     },
     {
       "rank": "E236",
       "doi": "10.1038/s41598-017-01361-8",
-      "section": "22_more_1.md",
+      "section": "22_minor_ento.md",
       "paper_heading": "E236 — Tosi et al.",
       "citation": "e236",
       "findings": [
         "Chronic exposure and flight distance"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e236",
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E246",
+      "doi": "10.3389/fmicb.2018.00025",
+      "citation": "e246",
+      "paper_heading": "E246 — Xia et al.",
+      "section": "22_minor_ento.md",
+      "findings": [
+        "Overall tests and individual contrasts"
+      ],
+      "updates": [],
+      "figure": "minor-e246",
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E247",
+      "doi": "10.1111/mec.12966",
+      "citation": "e247",
+      "paper_heading": "E247 — Anderson et al.",
+      "updates": [
+        "10.1111/mec.13059"
+      ],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e247",
+      "findings": [
+        "Colony days as repeated measurements",
+        "Detection limit arithmetic"
+      ],
+      "source_field": "executive_summary"
     },
     {
       "rank": "E252",
       "doi": "10.1038/srep32108",
-      "section": "22_more_1.md",
+      "section": "22_minor_ento.md",
       "paper_heading": "E252 — Wu-Smart and Spivak",
       "citation": "e252",
       "findings": [
         "Queen egg production and the reported test"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e252",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "E255",
       "doi": "10.1038/s41467-019-08303-0",
-      "section": "22_more_1.md",
+      "section": "22_minor_ento.md",
       "paper_heading": "E255 — Ellegaard and Engel",
       "citation": "e255",
       "findings": [
         "Count models and relative abundance"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e255",
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E262",
+      "doi": "10.1007/s10530-017-1414-4",
+      "citation": "e262",
+      "paper_heading": "E262 — Kenis et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e262",
+      "findings": [
+        "Independence of introduction records"
+      ],
+      "source_field": "executive_summary"
     },
     {
       "rank": "E271",
       "doi": "10.1371/journal.pone.0013181",
-      "section": "22_more_1.md",
+      "section": "22_minor_ento.md",
       "paper_heading": "E271 — Bromenshenk et al.",
       "citation": "e271",
       "findings": [
         "Group counts in discriminant analysis"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e271",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "E272",
       "doi": "10.1038/s41467-018-07964-7",
-      "section": "22_more_1.md",
+      "section": "22_minor_ento.md",
       "paper_heading": "E272 — Kandul et al.",
       "citation": "e272",
       "findings": [
         "Direction of probability inequalities"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e272",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "E278",
       "doi": "10.1186/1756-3305-4-113",
-      "section": "22_more_1.md",
+      "section": "22_minor_ento.md",
       "paper_heading": "E278 — Atieli et al.",
       "citation": "e278",
       "findings": [
         "Prevalence denominators across reporting sections"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-e278",
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E281",
+      "doi": "10.1007/s10646-014-1283-x",
+      "citation": "e281",
+      "paper_heading": "E281 — Williamson et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e281",
+      "findings": [
+        "Bout comparisons after omnibus tests"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E283",
+      "doi": "10.1155/2015/296186",
+      "citation": "e283",
+      "paper_heading": "E283 — Campos et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e283",
+      "findings": [
+        "Reference identifiers across species"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E285",
+      "doi": "10.1038/srep11779",
+      "citation": "e285",
+      "paper_heading": "E285 — Rand et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e285",
+      "findings": [
+        "False discovery rates for metabolites"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E289",
+      "doi": "10.1186/1756-3305-5-8",
+      "citation": "e289",
+      "paper_heading": "E289 — Jaenson et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e289",
+      "findings": [
+        "Volunteer selection and distant recall"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E291",
+      "doi": "10.1371/journal.pone.0126112",
+      "citation": "e291",
+      "paper_heading": "E291 — Silva and Hernández",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e291",
+      "findings": [
+        "Sex labels and sample totals"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E302",
+      "doi": "10.1038/s41467-017-00525-4",
+      "citation": "e302",
+      "paper_heading": "E302 — Rana et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e302",
+      "findings": [
+        "Attainable rank test probabilities"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E309",
+      "doi": "10.1371/journal.ppat.1004067",
+      "citation": "e309",
+      "paper_heading": "E309 — Binggeli et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e309",
+      "findings": [
+        "Standard error or standard deviation"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E313",
+      "doi": "10.1038/srep33207",
+      "citation": "e313",
+      "paper_heading": "E313 — Traynor et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e313",
+      "findings": [
+        "Colony and wax sample counts"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E331",
+      "doi": "10.1038/s41586-023-06773-3",
+      "citation": "e331",
+      "paper_heading": "E331 — Nicholson et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e331",
+      "findings": [
+        "Colony exclusions and incomplete evidence"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E338",
+      "doi": "10.7554/elife.00886",
+      "citation": "e338",
+      "paper_heading": "E338 — Marianes and Spradling",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e338",
+      "findings": [
+        "Inputs to the boundary comparison"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E339",
+      "doi": "10.1371/journal.pone.0263924",
+      "citation": "e339",
+      "paper_heading": "E339 — Zulkifli et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e339",
+      "findings": [
+        "Meal processing and supplier differences"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E341",
+      "doi": "10.1038/srep32023",
+      "citation": "e341",
+      "paper_heading": "E341 — Simone-Finstrom et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e341",
+      "findings": [
+        "Multivariate traces and test statistics"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E346",
+      "doi": "10.1371/journal.pone.0077193",
+      "citation": "e346",
+      "paper_heading": "E346 — Pilling et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e346",
+      "findings": [
+        "Colony turnover and null conclusions"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E347",
+      "doi": "10.1038/s41598-020-67363-1",
+      "citation": "e347",
+      "paper_heading": "E347 — Rumbos et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e347",
+      "findings": [
+        "Mass balance in feed conversion"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E348",
+      "doi": "10.1007/s10886-008-9429-z",
+      "citation": "e348",
+      "paper_heading": "E348 — Gols et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e348",
+      "findings": [
+        "Host history and plant comparisons"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E349",
+      "doi": "10.3390/ijms130911173",
+      "citation": "e349",
+      "paper_heading": "E349 — Nogueira et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e349",
+      "findings": [
+        "Water activity significance labels"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E351",
+      "doi": "10.1371/journal.pone.0227264",
+      "citation": "e351",
+      "paper_heading": "E351 — Rinkevich",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e351",
+      "findings": [
+        "Means and variances across apiaries"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E353",
+      "doi": "10.1186/1471-2164-9-301",
+      "citation": "e353",
+      "paper_heading": "E353 — Navajas et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e353",
+      "findings": [
+        "Overlap in the gene total"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E354",
+      "doi": "10.3390/insects14010049",
+      "citation": "e354",
+      "paper_heading": "E354 — Laporta et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e354",
+      "findings": [
+        "Spatial independence in model evaluation"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E358",
+      "doi": "10.1051/apido:2008028",
+      "citation": "e358",
+      "paper_heading": "E358 — Francoy et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e358",
+      "findings": [
+        "Colony overlap in classification"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E368",
+      "doi": "10.1371/journal.pone.0211747",
+      "citation": "e368",
+      "paper_heading": "E368 — Roncolini et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e368",
+      "findings": [
+        "Replication counts in figure captions"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E369",
+      "doi": "10.2174/18763960010030100006",
+      "citation": "e369",
+      "paper_heading": "E369 — Khalil et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e369",
+      "findings": [
+        "Attribution in a narrative review",
+        "Chemical abbreviations and units"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E373",
+      "doi": "10.1038/ncomms1347",
+      "citation": "e373",
+      "paper_heading": "E373 — Leroy et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e373",
+      "findings": [
+        "Independent runs in wind tunnel comparisons"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E375",
+      "doi": "10.1371/journal.pone.0034601",
+      "citation": "e375",
+      "paper_heading": "E375 — Simone-Finstrom and Spivak",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e375",
+      "findings": [
+        "Colony counts and residual degrees of freedom",
+        "Exclusion of inactive colonies"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E376",
+      "doi": "10.1186/1756-3305-7-365",
+      "citation": "e376",
+      "paper_heading": "E376 — Jahfari et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e376",
+      "findings": [
+        "Alternative explanations for a genetic pattern"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E383",
+      "doi": "10.1186/1471-2180-12-s1-s2",
+      "citation": "e383",
+      "paper_heading": "E383 — Chouaia et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e383",
+      "findings": [
+        "Independent cages in rank tests"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E384",
+      "doi": "10.1371/journal.pntd.0000516",
+      "citation": "e384",
+      "paper_heading": "E384 — Turley et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e384",
+      "findings": [
+        "Sample size and test probability"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E386",
+      "doi": "10.1371/journal.pone.0049472",
+      "citation": "e386",
+      "paper_heading": "E386 — Yang et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e386",
+      "findings": [
+        "Colony dependence in rank comparisons"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E391",
+      "doi": "10.1007/s10340-016-0793-0",
+      "citation": "e391",
+      "paper_heading": "E391 — Cornara et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e391",
+      "findings": [
+        "Insect totals across sections"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E393",
+      "doi": "10.1038/ncomms4592",
+      "citation": "e393",
+      "paper_heading": "E393 — Lee et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e393",
+      "findings": [
+        "Baseline choice in percentage decreases"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E413",
+      "doi": "10.1371/journal.pone.0036285",
+      "citation": "e413",
+      "paper_heading": "E413 — van Dooremalen et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e413",
+      "findings": [
+        "Baseline selection and subsequent infestation"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E420",
+      "doi": "10.1371/journal.pone.0031051",
+      "citation": "e420",
+      "paper_heading": "E420 — Johnson et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e420",
+      "findings": [
+        "Cup clustering and interval comparisons"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E421",
+      "doi": "10.1371/journal.pone.0012708",
+      "citation": "e421",
+      "paper_heading": "E421 — Wei et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e421",
+      "findings": [
+        "Dependence among genes and genomes"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E423",
+      "doi": "10.3389/fnut.2019.00106",
+      "citation": "e423",
+      "paper_heading": "E423 — Di Mattia et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e423",
+      "findings": [
+        "Moisture basis of antioxidant comparisons"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E437",
+      "doi": "10.1007/s13592-014-0302-5",
+      "citation": "e437",
+      "paper_heading": "E437 — Couvillon et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e437",
+      "findings": [
+        "Repeated dances within colonies",
+        "Dance totals across displays"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E442",
+      "doi": "10.1093/sysbio/syw044",
+      "citation": "e442",
+      "paper_heading": "E442 — Mutanen et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e442",
+      "findings": [
+        "Denominator for nonmonophyletic species"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E445",
+      "doi": "10.7150/ijms.4722",
+      "citation": "e445",
+      "paper_heading": "E445 — AL-Waili et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e445",
+      "findings": [
+        "Definition of a combined effect"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E447",
+      "doi": "10.1371/journal.pone.0061126",
+      "citation": "e447",
+      "paper_heading": "E447 — He et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e447",
+      "findings": [
+        "Diet and colony origin"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E448",
+      "doi": "10.1007/s10886-008-9586-0",
+      "citation": "e448",
+      "paper_heading": "E448 — Leiss et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e448",
+      "findings": [
+        "Replication in follow-up measurements"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E461",
+      "doi": "10.1111/acel.12000",
+      "citation": "e461",
+      "paper_heading": "E461 — Bai et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e461",
+      "findings": [
+        "Survival comparisons across cages"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E468",
+      "doi": "10.1371/journal.pntd.0002965",
+      "citation": "e468",
+      "paper_heading": "E468 — Dodson et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e468",
+      "findings": [
+        "Direction of the expression comparison"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E474",
+      "doi": "10.1371/journal.pone.0103073",
+      "citation": "e474",
+      "paper_heading": "E474 — Simon-Delso et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e474",
+      "findings": [
+        "Assignment of residue means"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E481",
+      "doi": "10.3389/fmicb.2017.00663",
+      "citation": "e481",
+      "paper_heading": "E481 — Xia et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e481",
+      "findings": [
+        "Developmental stages and library replication"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E482",
+      "doi": "10.1371/journal.pone.0077550",
+      "citation": "e482",
+      "paper_heading": "E482 — Stoner and Eitzer",
+      "updates": [
+        "10.1371/journal.pone.0159696"
+      ],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e482",
+      "findings": [
+        "Incomplete table discrepancy record"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E486",
+      "doi": "10.1186/1741-7007-10-51",
+      "citation": "e486",
+      "paper_heading": "E486 — Ant et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e486",
+      "findings": [
+        "Variation across mating cages"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E495",
+      "doi": "10.1016/j.sjbs.2018.02.011",
+      "citation": "e495",
+      "paper_heading": "E495 — Gül and Pehlivan",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e495",
+      "findings": [
+        "Carotenoid content and bleaching inhibition"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E496",
+      "doi": "10.1653/024.103.0211",
+      "citation": "e496",
+      "paper_heading": "E496 — Deshmukh et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e496",
+      "findings": [
+        "Grouping letters after repeated treatment"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E498",
+      "doi": "10.1371/journal.pone.0072587",
+      "citation": "e498",
+      "paper_heading": "E498 — Biddinger et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e498",
+      "findings": [
+        "Matching summaries for different species"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E503",
+      "doi": "10.7554/elife.13254",
+      "citation": "e503",
+      "paper_heading": "E503 — Ni et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e503",
+      "findings": [
+        "Cells nested within imaging samples"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E507",
+      "doi": "10.1093/gbe/evv170",
+      "citation": "e507",
+      "paper_heading": "E507 — Luan et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e507",
+      "findings": [
+        "Expression comparisons between pooled libraries"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E514",
+      "doi": "10.1186/s13068-017-0986-7",
+      "citation": "e514",
+      "paper_heading": "E514 — Wang et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e514",
+      "findings": [
+        "Biodiesel yield denominator"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E527",
+      "doi": "10.1007/s10886-008-9434-2",
+      "citation": "e527",
+      "paper_heading": "E527 — Verheggen et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e527",
+      "findings": [
+        "Directional tests of egg counts"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E540",
+      "doi": "10.1038/nn.2800",
+      "citation": "e540",
+      "paper_heading": "E540 — Wang et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e540",
+      "findings": [
+        "Dependence along cumulative event curves"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E542",
+      "doi": "10.1038/ncomms4985",
+      "citation": "e542",
+      "paper_heading": "E542 — Baldini et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e542",
+      "findings": [
+        "Female counts across reporting sections"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E552",
+      "doi": "10.1371/journal.pbio.1001392",
+      "citation": "e552",
+      "paper_heading": "E552 — Lihoreau et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e552",
+      "findings": [
+        "Interaction probabilities in mixed models"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E556",
+      "doi": "10.1093/ecam/nem177",
+      "citation": "e556",
+      "paper_heading": "E556 — Teixeira et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e556",
+      "findings": [
+        "Scope of the antioxidant comparison"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E560",
+      "doi": "10.1371/journal.pntd.0000748",
+      "citation": "e560",
+      "paper_heading": "E560 — McMeniman and O'Neill",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e560",
+      "findings": [
+        "Repeated observations in productivity comparisons"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E563",
+      "doi": "10.1007/s10709-015-9829-2",
+      "citation": "e563",
+      "paper_heading": "E563 — Dumas et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e563",
+      "findings": [
+        "Strain history and geographic origin"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E564",
+      "doi": "10.1673/031.010.20201",
+      "citation": "e564",
+      "paper_heading": "E564 — Zhang et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e564",
+      "findings": [
+        "Hatch outcomes in the abstract"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E570",
+      "doi": "10.7554/elife.07956",
+      "citation": "e570",
+      "paper_heading": "E570 — Bothma et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e570",
+      "findings": [
+        "Comparability of genetic controls"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E571",
+      "doi": "10.3389/fmicb.2020.00993",
+      "citation": "e571",
+      "paper_heading": "E571 — Klammsteiner et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e571",
+      "findings": [
+        "Mass balance for substrate fat"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E572",
+      "doi": "10.1371/journal.ppat.0020043",
+      "citation": "e572",
+      "paper_heading": "E572 — Bordenstein et al.",
+      "updates": [
+        "10.1371/journal.ppat.0020106"
+      ],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e572",
+      "findings": [
+        "Sensitivity to excluded observations"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E574",
+      "doi": "10.1186/1756-3305-5-81",
+      "citation": "e574",
+      "paper_heading": "E574 — Pullan and Brooker",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e574",
+      "findings": [
+        "Regional sums and global totals"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E582",
+      "doi": "10.7554/elife.06930",
+      "citation": "e582",
+      "paper_heading": "E582 — Reiff et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e582",
+      "findings": [
+        "Coverage of significance symbols"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E596",
+      "doi": "10.1111/j.1365-294x.2012.05673.x",
+      "citation": "e596",
+      "paper_heading": "E596 — OROZCO‐terWENGEL et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e596",
+      "findings": [
+        "False discovery rate units"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E599",
+      "doi": "10.1371/journal.pone.0072106",
+      "citation": "e599",
+      "paper_heading": "E599 — Vojvodic et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e599",
+      "findings": [
+        "Apiary and bee type"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E600",
+      "doi": "10.1021/acs.jafc.6b03286",
+      "citation": "e600",
+      "paper_heading": "E600 — Latunde-Dada et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e600",
+      "findings": [
+        "Iron uptake rankings"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E601",
+      "doi": "10.1371/journal.pone.0015829",
+      "citation": "e601",
+      "paper_heading": "E601 — Verhulst et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e601",
+      "findings": [
+        "Pooling across trials",
+        "Multiplicity across contrasts"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E603",
+      "doi": "10.1101/gr.155408.113",
+      "citation": "e603",
+      "paper_heading": "E603 — Simola et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e603",
+      "findings": [
+        "Shared ancestry among social species"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E610",
+      "doi": "10.1007/s13592-015-0386-6",
+      "citation": "e610",
+      "paper_heading": "E610 — DeGrandi-Hoffman et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e610",
+      "findings": [
+        "Forage treatment and apiary",
+        "Overwinter survival claims"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E632",
+      "doi": "10.3390/insects8010012",
+      "citation": "e632",
+      "paper_heading": "E632 — Caparros Megido et al.",
+      "section": "22_minor_ento.md",
+      "findings": [
+        "Sample counts and residual degrees of freedom"
+      ],
+      "updates": [],
+      "figure": "minor-e632",
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E636",
+      "doi": "10.1038/s41598-021-93518-9",
+      "citation": "e636",
+      "paper_heading": "E636 — Thabet et al.",
+      "updates": [
+        "10.1038/s41598-021-95389-6"
+      ],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e636",
+      "findings": [
+        "Year effect in the model"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E649",
+      "doi": "10.1007/s13592-018-0565-3",
+      "citation": "e649",
+      "paper_heading": "E649 — Clarke and Robert",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e649",
+      "findings": [
+        "Collection dates across seasons"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E650",
+      "doi": "10.1098/rsos.150170",
+      "citation": "e650",
+      "paper_heading": "E650 — Ben-Yosef et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e650",
+      "findings": [
+        "Omnibus probability and explained variance"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E652",
+      "doi": "10.1051/apido/2009055",
+      "citation": "e652",
+      "paper_heading": "E652 — Pirk et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e652",
+      "findings": [
+        "Cages nested within colonies"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E654",
+      "doi": "10.1038/nature14602",
+      "citation": "e654",
+      "paper_heading": "E654 — Inaba et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e654",
+      "findings": [
+        "Nanotube frequency by genotype"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E656",
+      "doi": "10.1186/gb-2013-14-2-r20",
+      "citation": "e656",
+      "paper_heading": "E656 — Ferreira et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e656",
+      "findings": [
+        "Totals and contingency tests"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E662",
+      "doi": "10.1371/journal.pone.0155411",
+      "citation": "e662",
+      "paper_heading": "E662 — Porrini et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e662",
+      "findings": [
+        "Unequal variances in pesticide comparisons"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E663",
+      "doi": "10.3390/antiox8100465",
+      "citation": "e663",
+      "paper_heading": "E663 — Nna et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e663",
+      "findings": [
+        "Glutathione reductase activity",
+        "Enzyme names in the results"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E667",
+      "doi": "10.1371/journal.pone.0036583",
+      "citation": "e667",
+      "paper_heading": "E667 — Pasco and Léopold",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e667",
+      "findings": [
+        "Error bars and significance markers"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E682",
+      "doi": "10.1371/journal.pone.0092453",
+      "citation": "e682",
+      "paper_heading": "E682 — Jonason et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e682",
+      "findings": [
+        "Confidence limits for model coefficients"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E692",
+      "doi": "10.1007/s10531-014-0750-2",
+      "citation": "e692",
+      "paper_heading": "E692 — Luke et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e692",
+      "findings": [
+        "Seasonal and spatial coverage"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E697",
+      "doi": "10.1016/j.heliyon.2018.e00874",
+      "citation": "e697",
+      "paper_heading": "E697 — Al-Farsi et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e697",
+      "findings": [
+        "Honey samples versus floral means"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E700",
+      "doi": "10.1186/1756-3305-4-146",
+      "citation": "e700",
+      "paper_heading": "E700 — Khan et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e700",
+      "findings": [
+        "Correlation significance annotations"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E704",
+      "doi": "10.1038/srep33846",
+      "citation": "e704",
+      "paper_heading": "E704 — Mains et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e704",
+      "findings": [
+        "Trap observations across weeks"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E707",
+      "doi": "10.1038/hdy.2013.118",
+      "citation": "e707",
+      "paper_heading": "E707 — Xie et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e707",
+      "findings": [
+        "Numerical summary in the discussion"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E708",
+      "doi": "10.1673/031.008.2401",
+      "citation": "e708",
+      "paper_heading": "E708 — Cui et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e708",
+      "findings": [
+        "Missing characters in extracted text"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E712",
+      "doi": "10.1371/journal.pone.0068191",
+      "citation": "e712",
+      "paper_heading": "E712 — Derecka et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e712",
+      "findings": [
+        "Overlapping hive pools",
+        "Uncertainty in expression contrasts"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E714",
+      "doi": "10.1186/1756-3305-7-333",
+      "citation": "e714",
+      "paper_heading": "E714 — Roiz et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e714",
+      "findings": [
+        "Rainfall association for Ochlerotatus detritus"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E715",
+      "doi": "10.5851/kosfa.2017.37.6.955",
+      "citation": "e715",
+      "paper_heading": "E715 — Choi et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e715",
+      "findings": [
+        "Absolute yield versus improvement",
+        "Protein measurement units"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E718",
+      "doi": "10.1002/ps.5651",
+      "citation": "e718",
+      "paper_heading": "E718 — Hunter et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e718",
+      "findings": [
+        "Precision under observed class frequencies"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E723",
+      "doi": "10.1371/journal.pone.0082231",
+      "citation": "e723",
+      "paper_heading": "E723 — Jaworski et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e723",
+      "findings": [
+        "Handling times in the discussion"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E724",
+      "doi": "10.1155/2014/737490",
+      "citation": "e724",
+      "paper_heading": "E724 — Moniruzzaman et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e724",
+      "findings": [
+        "Compound detection labels",
+        "Antioxidant capacity mass basis"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E734",
+      "doi": "10.1186/preaccept-1961934091135119",
+      "citation": "e734",
+      "paper_heading": "E734 — Nkya et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e734",
+      "findings": [
+        "Independent selection lines"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E742",
+      "doi": "10.1371/journal.pone.0123911",
+      "citation": "e742",
+      "paper_heading": "E742 — Kapheim et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e742",
+      "findings": [
+        "Queen status and storage history"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E744",
+      "doi": "10.1007/s10340-013-0535-5",
+      "citation": "e744",
+      "paper_heading": "E744 — Goławska et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e744",
+      "findings": [
+        "Uncertainty in feeding durations"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E746",
+      "doi": "10.1371/journal.pone.0147220",
+      "citation": "e746",
+      "paper_heading": "E746 — Pettis et al.",
+      "updates": [
+        "10.1371/journal.pone.0155833"
+      ],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e746",
+      "findings": [
+        "Pairing across unequal groups"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E758",
+      "doi": "10.1371/journal.pgen.1006946",
+      "citation": "e758",
+      "paper_heading": "E758 — Zhu et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e758",
+      "findings": [
+        "Follow-up comparisons and multiplicity"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E760",
+      "doi": "10.1111/pbi.12554",
+      "citation": "e760",
+      "paper_heading": "E760 — Li et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e760",
+      "findings": [
+        "Sequencing libraries and network modules"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E762",
+      "doi": "10.1371/journal.pone.0136459",
+      "citation": "e762",
+      "paper_heading": "E762 — Augustinos et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e762",
+      "findings": [
+        "Recovery after heat treatment"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E767",
+      "doi": "10.1371/journal.ppat.1004713",
+      "citation": "e767",
+      "paper_heading": "E767 — Galbraith et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e767",
+      "findings": [
+        "Colony coverage and pooled measurements"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E769",
+      "doi": "10.3390/insects11090604",
+      "citation": "e769",
+      "paper_heading": "E769 — Harsányi et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e769",
+      "findings": [
+        "Substrate nitrogen and protein units"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E770",
+      "doi": "10.1371/journal.pone.0002083",
+      "citation": "e770",
+      "paper_heading": "E770 — Brennan et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e770",
+      "findings": [
+        "Evidence for an oxidative response"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E771",
+      "doi": "10.1371/journal.pone.0121731",
+      "citation": "e771",
+      "paper_heading": "E771 — Scofield and Mattila",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e771",
+      "findings": [
+        "Dance precision within individuals"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E777",
+      "doi": "10.1038/s41467-017-01935-0",
+      "citation": "e777",
+      "paper_heading": "E777 — Frago et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e777",
+      "findings": [
+        "Direction of olfactometer tests"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E779",
+      "doi": "10.3390/insects4010071",
+      "citation": "e779",
+      "paper_heading": "E779 — DeGrandi-Hoffman et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e779",
+      "findings": [
+        "Enclosure and pollen exposure"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E791",
+      "doi": "10.7717/peerj.652",
+      "citation": "e791",
+      "paper_heading": "E791 — Cutler et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e791",
+      "findings": [
+        "Residues at control sites"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E794",
+      "doi": "10.3389/fphys.2019.00152",
+      "citation": "e794",
+      "paper_heading": "E794 — Souza et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e794",
+      "findings": [
+        "Nutrient mass and body weight"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E795",
+      "doi": "10.1371/journal.pone.0160333",
+      "citation": "e795",
+      "paper_heading": "E795 — Woodgate et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e795",
+      "findings": [
+        "Baseline effects and bee contrasts"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E808",
+      "doi": "10.1186/s13071-017-2271-9",
+      "citation": "e808",
+      "paper_heading": "E808 — Ngugi et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e808",
+      "findings": [
+        "Regional summaries and text"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E815",
+      "doi": "10.1371/journal.pone.0036168",
+      "citation": "e815",
+      "paper_heading": "E815 — Tian et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e815",
+      "findings": [
+        "Defense response in mature fruit"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E816",
+      "doi": "10.3390/insects8030102",
+      "citation": "e816",
+      "paper_heading": "E816 — Fombong et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e816",
+      "findings": [
+        "Calcium summary arithmetic",
+        "Mineral ratio orientation"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E820",
+      "doi": "10.1186/s13071-014-0593-4",
+      "citation": "e820",
+      "paper_heading": "E820 — Moller-Jacobs et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e820",
+      "findings": [
+        "Vector density test assignments"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E822",
+      "doi": "10.1371/journal.pone.0002751",
+      "citation": "e822",
+      "paper_heading": "E822 — Nieberding et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e822",
+      "findings": [
+        "Repeated omnibus statistics",
+        "Expected frequencies in pooled counts"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E834",
+      "doi": "10.1016/j.cub.2020.09.020",
+      "citation": "e834",
+      "paper_heading": "E834 — Guo et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e834",
+      "findings": [
+        "Supplementary panel references and labels"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E860",
+      "doi": "10.1186/1756-3305-4-60",
+      "citation": "e860",
+      "paper_heading": "E860 — Yadouleton et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e860",
+      "findings": [
+        "Allele frequency denominators"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E863",
+      "doi": "10.1038/srep29608",
+      "citation": "e863",
+      "paper_heading": "E863 — Mogren and Lundgren",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e863",
+      "findings": [
+        "Nectar comparisons after pooling"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E869",
+      "doi": "10.1038/srep46554",
+      "citation": "e869",
+      "paper_heading": "E869 — McArt et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e869",
+      "findings": [
+        "Regression statistic labels"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E876",
+      "doi": "10.1038/s41598-017-15308-6",
+      "citation": "e876",
+      "paper_heading": "E876 — Tosi and Nieh",
+      "section": "22_minor_ento.md",
+      "findings": [
+        "Which comparisons received a correction?"
+      ],
+      "updates": [],
+      "figure": "minor-e876",
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E878",
+      "doi": "10.1186/1756-3305-5-234",
+      "citation": "e878",
+      "paper_heading": "E878 — Nyasembe et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e878",
+      "findings": [
+        "Sugar comparison significance"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E879",
+      "doi": "10.1128/mbio.00503-21",
+      "citation": "e879",
+      "paper_heading": "E879 — Miller et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e879",
+      "findings": [
+        "Infection counts and percentages",
+        "Test results across versions"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E880",
+      "doi": "10.1093/sysbio/syz002",
+      "citation": "e880",
+      "paper_heading": "E880 — Chazot et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e880",
+      "findings": [
+        "Lognormal prior parameter ordering"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E884",
+      "doi": "10.1038/srep27242",
+      "citation": "e884",
+      "paper_heading": "E884 — Overend et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e884",
+      "findings": [
+        "Omeprazole concentration labels"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E888",
+      "doi": "10.1371/journal.pone.0182533",
+      "citation": "e888",
+      "paper_heading": "E888 — Varotto Boccazzi et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e888",
+      "findings": [
+        "Diet and rearing container"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E890",
+      "doi": "10.1007/s10646-010-0546-4",
+      "citation": "e890",
+      "paper_heading": "E890 — Han et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e890",
+      "findings": [
+        "Cage dependence in permutation tests"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E896",
+      "doi": "10.1186/1756-3305-7-235",
+      "citation": "e896",
+      "paper_heading": "E896 — Sharma et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e896",
+      "findings": [
+        "Pooled libraries and biological variation",
+        "Richness at unequal sampling depths"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E897",
+      "doi": "10.3390/ijerph14050521",
+      "citation": "e897",
+      "paper_heading": "E897 — Adámková et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e897",
+      "findings": [
+        "Protein differences and grouping letters"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E905",
+      "doi": "10.3389/fphys.2013.00013",
+      "citation": "e905",
+      "paper_heading": "E905 — Williamson et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e905",
+      "findings": [
+        "Quantitative interpretation of endpoint measurements"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E906",
+      "doi": "10.1038/s41598-021-83341-7",
+      "citation": "e906",
+      "paper_heading": "E906 — Willis Chan and Raine",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e906",
+      "findings": [
+        "Nest establishment by year"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E915",
+      "doi": "10.3382/ps/pey118",
+      "citation": "e915",
+      "paper_heading": "E915 — Mwaniki et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e915",
+      "findings": [
+        "Repeated cage observations across weeks"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E919",
+      "doi": "10.1128/msphere.00287-17",
+      "citation": "e919",
+      "paper_heading": "E919 — Simhadri et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e919",
+      "findings": [
+        "Pooled read counts and independence"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E920",
+      "doi": "10.1038/s41467-024-44915-x",
+      "citation": "e920",
+      "paper_heading": "E920 — Han et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e920",
+      "findings": [
+        "Multiplicity in metabolite and pathway screens"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E925",
+      "doi": "10.3390/insects11080474",
+      "citation": "e925",
+      "paper_heading": "E925 — Yang et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e925",
+      "findings": [
+        "Agreement among concentration summaries"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E928",
+      "doi": "10.1371/journal.pone.0182814",
+      "citation": "e928",
+      "paper_heading": "E928 — Glenny et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e928",
+      "findings": [
+        "Sample inclusion and identification counts"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E934",
+      "doi": "10.1016/j.bjm.2016.01.012",
+      "citation": "e934",
+      "paper_heading": "E934 — Ramya et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e934",
+      "findings": [
+        "Taxonomic percentages and isolate counts"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E935",
+      "doi": "10.1038/s41477-020-0656-9",
+      "citation": "e935",
+      "paper_heading": "E935 — Blundell et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e935",
+      "findings": [
+        "Units in supplementary headings"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E940",
+      "doi": "10.1186/1756-3305-7-380",
+      "citation": "e940",
+      "paper_heading": "E940 — Bayoh et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e940",
+      "findings": [
+        "Historical comparisons of biting patterns"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E952",
+      "doi": "10.3389/fphar.2017.00104",
+      "citation": "e952",
+      "paper_heading": "E952 — Sun et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e952",
+      "findings": [
+        "Phenolic extract and vitamin comparison"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E955",
+      "doi": "10.1016/j.jsps.2018.04.013",
+      "citation": "e955",
+      "paper_heading": "E955 — Aljohar et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e955",
+      "findings": [
+        "Mutually exclusive source assignments",
+        "Table and section references"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E956",
+      "doi": "10.1093/jis/14.1.14",
+      "citation": "e956",
+      "paper_heading": "E956 — Shantibala et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e956",
+      "findings": [
+        "Calorimetry equation and reported energy"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E961",
+      "doi": "10.1371/journal.ppat.1006751",
+      "citation": "e961",
+      "paper_heading": "E961 — Fraser et al.",
+      "updates": [
+        "10.1371/journal.ppat.1006751"
+      ],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e961",
+      "findings": [
+        "Hatch percentages in supporting data"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E964",
+      "doi": "10.1186/s13071-015-0933-z",
+      "citation": "e964",
+      "paper_heading": "E964 — Li et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e964",
+      "findings": [
+        "Regional clustering in population correlations"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E967",
+      "doi": "10.7717/peerj.522",
+      "citation": "e967",
+      "paper_heading": "E967 — Graystock et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e967",
+      "findings": [
+        "Site contrasts and worker sampling"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E968",
+      "doi": "10.1038/s41598-019-40396-x",
+      "citation": "e968",
+      "paper_heading": "E968 — Burden et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e968",
+      "findings": [
+        "Copper and cadmium test labels",
+        "Order of antennal comparisons"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E974",
+      "doi": "10.1186/1756-3305-3-40",
+      "citation": "e974",
+      "paper_heading": "E974 — Balkew et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e974",
+      "findings": [
+        "Reporting consistency across resistance summaries"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E978",
+      "doi": "10.1111/1744-7917.12538",
+      "citation": "e978",
+      "paper_heading": "E978 — Hu et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e978",
+      "findings": [
+        "Gene counts in overlapping sets"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E982",
+      "doi": "10.3390/plants11091203",
+      "citation": "e982",
+      "paper_heading": "E982 — Kurek-Górecka et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e982",
+      "findings": [
+        "Geographic scope of sample comparisons",
+        "Repeated antioxidant results"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E985",
+      "doi": "10.1016/j.envpol.2021.116566",
+      "citation": "e985",
+      "paper_heading": "E985 — Traynor et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e985",
+      "findings": [
+        "Multiple tests on skewed outcomes",
+        "Standard error transcription"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E990",
+      "doi": "10.1371/journal.pone.0226534",
+      "citation": "e990",
+      "paper_heading": "E990 — Hochmair et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e990",
+      "findings": [
+        "Error rate for Incisitermes"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "E991",
+      "doi": "10.3390/insects10100324",
+      "citation": "e991",
+      "paper_heading": "E991 — Cavalieri et al.",
+      "updates": [],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e991",
+      "findings": [
+        "Seasonal totals and monthly averages",
+        "Post hoc grouping letters"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "E1000",
+      "doi": "10.7554/elife.68583",
+      "citation": "e1000",
+      "paper_heading": "E1000 — Brochet et al.",
+      "updates": [
+        "10.7554/elife.78825"
+      ],
+      "section": "22_minor_ento.md",
+      "figure": "minor-e1000",
+      "findings": [
+        "Identifiers in a spreadsheet denominator"
+      ],
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "M18",
@@ -1202,7 +3477,9 @@
       "findings": [
         "Locations and event counts"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m18",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "M52",
@@ -1213,7 +3490,9 @@
       "findings": [
         "Boundary values in the analysis script"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m52",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "M61",
@@ -1224,7 +3503,9 @@
       "findings": [
         "Duration labels across experiments"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m61",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "M67",
@@ -1235,7 +3516,9 @@
       "findings": [
         "Column labels in a supplementary table"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m67",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "M70",
@@ -1246,7 +3529,9 @@
       "findings": [
         "Panel assignments for genetic associations"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m70",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "M75",
@@ -1257,7 +3542,22 @@
       "findings": [
         "Fields nested within specimens"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m75",
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M87",
+      "doi": "10.1038/nature12730",
+      "citation": "m87",
+      "paper_heading": "M87 — Wang et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m87",
+      "findings": [
+        "Replication in validation panels"
+      ],
+      "source_field": "executive_summary"
     },
     {
       "rank": "M106",
@@ -1268,7 +3568,9 @@
       "findings": [
         "Purity measurements and eligibility"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m106",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "M109",
@@ -1279,7 +3581,9 @@
       "findings": [
         "Replication behind confidence intervals"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m109",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "M132",
@@ -1290,7 +3594,9 @@
       "findings": [
         "Current amplitude and unit prefixes"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m132",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "M142",
@@ -1301,67 +3607,92 @@
       "findings": [
         "Training and evaluation patterns"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m142",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "M156",
       "doi": "10.1038/nature16932",
-      "section": "23_more_0.md",
+      "section": "23_minor_multi.md",
       "paper_heading": "M156 — Baker et al.",
       "citation": "m156",
       "findings": [
         "Wounds nested within animals"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m156",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "M178",
       "doi": "10.1126/science.adj0998",
-      "section": "23_more_0.md",
+      "section": "23_minor_multi.md",
       "paper_heading": "M178 — Eloundou et al.",
       "citation": "m178",
       "findings": [
         "Row alignment in the labor exposure table"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m178",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "M204",
       "doi": "10.1038/nature09342",
-      "section": "23_more_0.md",
+      "section": "23_minor_multi.md",
       "paper_heading": "M204 — Kim et al.",
       "citation": "m204",
       "findings": [
         "Denominators for fibroblast gene enrichment"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m204",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "M205",
       "doi": "10.1038/nature10809",
-      "section": "23_more_0.md",
+      "section": "23_minor_multi.md",
       "paper_heading": "M205 — Henao-Mejia et al.",
       "citation": "m205",
       "findings": [
         "Filtering criteria and missing citation"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m205",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "M208",
       "doi": "10.1126/science.aav1910",
-      "section": "23_more_0.md",
+      "section": "23_minor_multi.md",
       "paper_heading": "M208 — Yankowitz et al.",
       "citation": "m208",
       "findings": [
         "Magnetic field units under pressure"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m208",
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M254",
+      "doi": "10.1038/nature07823",
+      "citation": "m254",
+      "paper_heading": "M254 — Gao et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m254",
+      "findings": [
+        "Technical repeats in expression tests"
+      ],
+      "source_field": "executive_summary"
     },
     {
       "rank": "M261",
       "doi": "10.1038/nature09380",
-      "section": "23_more_0.md",
+      "section": "23_minor_multi.md",
       "paper_heading": "M261 — Kagey et al.",
       "citation": "m261",
       "findings": [
@@ -1369,161 +3700,1265 @@
       ],
       "updates": [
         "10.1038/nature09930"
-      ]
+      ],
+      "figure": "minor-m261",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "M262",
       "doi": "10.1038/nature13148",
-      "section": "23_more_0.md",
+      "section": "23_minor_multi.md",
       "paper_heading": "M262 — Mancias et al.",
       "citation": "m262",
       "findings": [
         "Cell counts and directional tests"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m262",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "M284",
       "doi": "10.1038/nature12005",
-      "section": "23_more_0.md",
+      "section": "23_minor_multi.md",
       "paper_heading": "M284 — Raj et al.",
       "citation": "m284",
       "findings": [
         "Donor counts and technical repeats"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m284",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "M294",
       "doi": "10.1038/nature14156",
-      "section": "23_more_0.md",
+      "section": "23_minor_multi.md",
       "paper_heading": "M294 — West et al.",
       "citation": "m294",
       "findings": [
         "Image calibration and nucleoid area"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m294",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "M295",
       "doi": "10.1038/s41586-018-0617-x",
-      "section": "23_more_0.md",
+      "section": "23_minor_multi.md",
       "paper_heading": "M295 — Stewart et al.",
       "citation": "m295",
       "findings": [
         "Direction of microbial abundance differences"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m295",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "M309",
       "doi": "10.1038/s41586-020-2588-y",
-      "section": "23_more_1.md",
+      "section": "23_minor_multi.md",
       "paper_heading": "M309 — Lucas et al.",
       "citation": "m309",
       "findings": [
         "Repeated measurements within patients"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m309",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "M319",
       "doi": "10.1038/nature14234",
-      "section": "23_more_1.md",
+      "section": "23_minor_multi.md",
       "paper_heading": "M319 — Liu et al.",
       "citation": "m319",
       "findings": [
         "Consistency of materials identifiers"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m319",
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M333",
+      "doi": "10.1038/nature09247",
+      "citation": "m333",
+      "paper_heading": "M333 — Berry et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m333",
+      "findings": [
+        "Vaccination totals across clinical cohorts",
+        "Country of origin percentages"
+      ],
+      "source_field": "executive_summary"
     },
     {
       "rank": "M335",
       "doi": "10.1038/nature12531",
-      "section": "23_more_1.md",
+      "section": "23_minor_multi.md",
       "paper_heading": "M335 — Lappalainen et al.",
       "citation": "m335",
       "findings": [
         "Upper bound on the combined gene count"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m335",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "M346",
       "doi": "10.1038/s41586-019-1201-8",
-      "section": "23_more_1.md",
+      "section": "23_minor_multi.md",
       "paper_heading": "M346 — Drozdov et al.",
       "citation": "m346",
       "findings": [
         "Structural assumption in the isotope comparison"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m346",
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M347",
+      "doi": "10.1038/nature12486",
+      "citation": "m347",
+      "paper_heading": "M347 — Anguera et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m347",
+      "findings": [
+        "Sphericity corrections and printed degrees of freedom"
+      ],
+      "source_field": "executive_summary"
     },
     {
       "rank": "M357",
       "doi": "10.1038/nature15748",
-      "section": "23_more_1.md",
+      "section": "23_minor_multi.md",
       "paper_heading": "M357 — Fischer et al.",
       "citation": "m357",
       "findings": [
         "Recipient strain and control terminology"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m357",
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M362",
+      "doi": "10.1038/nature24297",
+      "citation": "m362",
+      "paper_heading": "M362 — Hangauer et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m362",
+      "findings": [
+        "Small samples and parametric inference"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "M366",
+      "doi": "10.1038/nature11028",
+      "citation": "m366",
+      "paper_heading": "M366 — Liu et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m366",
+      "findings": [
+        "Significance marker for the behavioral comparison",
+        "Supplementary panel references"
+      ],
+      "source_field": "executive_summary"
     },
     {
       "rank": "M377",
       "doi": "10.1038/nature12711",
-      "section": "23_more_1.md",
+      "section": "23_minor_multi.md",
       "paper_heading": "M377 — Ge et al.",
       "citation": "m377",
       "findings": [
         "Repetition across extended tables"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m377",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "M384",
       "doi": "10.1038/nature23449",
-      "section": "23_more_1.md",
+      "section": "23_minor_multi.md",
       "paper_heading": "M384 — Mackenzie et al.",
       "citation": "m384",
       "findings": [
         "Replication and masking in secondary controls"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m384",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "M385",
       "doi": "10.1126/science.aax8156",
-      "section": "23_more_1.md",
+      "section": "23_minor_multi.md",
       "paper_heading": "M385 — Deng et al.",
       "citation": "m385",
       "findings": [
         "Conductivity and resistivity notation"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m385",
+      "source_field": "top_finding_headline"
     },
     {
       "rank": "M386",
       "doi": "10.1126/science.1215039",
-      "section": "23_more_1.md",
+      "section": "23_minor_multi.md",
       "paper_heading": "M386 — Henry et al.",
       "citation": "e2",
       "findings": [
         "Colony representation across experiments"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m386",
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M391",
+      "doi": "10.1038/nature14282",
+      "citation": "m391",
+      "paper_heading": "M391 — Coffelt et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m391",
+      "findings": [
+        "Multiplicity in expression screening"
+      ],
+      "source_field": "executive_summary"
     },
     {
       "rank": "M393",
       "doi": "10.1038/nature12822",
-      "section": "23_more_1.md",
+      "section": "23_minor_multi.md",
       "paper_heading": "M393 — Liao et al.",
       "citation": "m393",
       "findings": [
         "Figure placement in the archived manuscript"
       ],
-      "updates": []
+      "updates": [],
+      "figure": "minor-m393",
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M397",
+      "doi": "10.1038/nature12138",
+      "citation": "m397",
+      "paper_heading": "M397 — Commisso et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m397",
+      "findings": [
+        "Pairwise tests across several groups"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M403",
+      "doi": "10.1038/nature09817",
+      "citation": "m403",
+      "paper_heading": "M403 — Sahay et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m403",
+      "findings": [
+        "Thresholds for supplementary F tests"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M417",
+      "doi": "10.1038/nature16504",
+      "citation": "m417",
+      "paper_heading": "M417 — Sonnenburg et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m417",
+      "findings": [
+        "Litter and isolator effects"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M430",
+      "doi": "10.1038/nature11971",
+      "citation": "m430",
+      "paper_heading": "M430 — Ma et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m430",
+      "findings": [
+        "Normalization in template matching"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M437",
+      "doi": "10.1038/nature07925",
+      "citation": "m437",
+      "paper_heading": "M437 — Guan et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m437",
+      "findings": [
+        "Repeated learning measurements"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M449",
+      "doi": "10.1038/nature14222",
+      "citation": "m449",
+      "paper_heading": "M449 — Dixon et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m449",
+      "findings": [
+        "Contingency totals and exact inference"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M459",
+      "doi": "10.1038/nature09965",
+      "citation": "m459",
+      "paper_heading": "M459 — Peça et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m459",
+      "findings": [
+        "Adjusted contrasts after an omnibus test"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M465",
+      "doi": "10.1038/s41586-020-2622-0",
+      "citation": "m465",
+      "paper_heading": "M465 — Corbett et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m465",
+      "findings": [
+        "Scope of the control comparison",
+        "Allocation and masking"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M469",
+      "doi": "10.1038/nature10287",
+      "citation": "m469",
+      "paper_heading": "M469 — Snyder et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m469",
+      "findings": [
+        "Supplementary probability transcription"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M471",
+      "doi": "10.1038/nature25432",
+      "citation": "m471",
+      "paper_heading": "M471 — Bakhoum et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m471",
+      "findings": [
+        "Replication in invasion and fluorescence measurements"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M523",
+      "doi": "10.1038/s41586-020-2895-3",
+      "citation": "m523",
+      "paper_heading": "M523 — Plante et al.",
+      "updates": [
+        "10.1038/s41586-021-03657-2"
+      ],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m523",
+      "findings": [
+        "Pooling across replicate measurements"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M524",
+      "doi": "10.1038/s41586-021-03582-4",
+      "citation": "m524",
+      "paper_heading": "M524 — Ebadi et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m524",
+      "findings": [
+        "Fitted Bloch vector component"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M536",
+      "doi": "10.1038/nature13233",
+      "citation": "m536",
+      "paper_heading": "M536 — Chong et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m536",
+      "findings": [
+        "Macaque counts across analysis stages"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M541",
+      "doi": "10.1038/nature12715",
+      "citation": "m541",
+      "paper_heading": "M541 — Jones and Klin",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m541",
+      "findings": [
+        "Standard errors across developmental groups"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M542",
+      "doi": "10.1038/s41586-023-06555-x",
+      "citation": "m542",
+      "paper_heading": "M542 — Zhou et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m542",
+      "findings": [
+        "Inference over random seeds"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M563",
+      "doi": "10.1038/nature08899",
+      "citation": "m563",
+      "paper_heading": "M563 — Jopling et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m563",
+      "findings": [
+        "Image averages within individual hearts"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "M566",
+      "doi": "10.1038/nature23465",
+      "citation": "m566",
+      "paper_heading": "M566 — Goel et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m566",
+      "findings": [
+        "Sparse replication in xenograft and cell panels"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M584",
+      "doi": "10.1038/nature11885",
+      "citation": "m584",
+      "paper_heading": "M584 — Ding and Morrison",
+      "updates": [
+        "10.1038/nature13880"
+      ],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m584",
+      "findings": [
+        "Serial comparisons after transplantation"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M587",
+      "doi": "10.1038/s41586-019-1456-0",
+      "citation": "m587",
+      "paper_heading": "M587 — Barkal et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m587",
+      "findings": [
+        "Longitudinal tumor measurements",
+        "Degrees of freedom in legends"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M593",
+      "doi": "10.1038/nature22330",
+      "citation": "m593",
+      "paper_heading": "M593 — Birey et al.",
+      "updates": [
+        "10.1038/s41586-026-11472-w"
+      ],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m593",
+      "findings": [
+        "Test statistics in figure legends"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M601",
+      "doi": "10.1038/nature10832",
+      "citation": "m601",
+      "paper_heading": "M601 — Allesina and Tang",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m601",
+      "findings": [
+        "Parameter headers and predicted outcomes"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "M608",
+      "doi": "10.1038/nature13270",
+      "citation": "m608",
+      "paper_heading": "M608 — Madiraju et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m608",
+      "findings": [
+        "Glucose concentration unit prefix"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M618",
+      "doi": "10.1038/s41586-020-2275-z",
+      "citation": "m618",
+      "paper_heading": "M618 — Zhang et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m618",
+      "findings": [
+        "Wave speed in the modulus equation"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M630",
+      "doi": "10.1038/s41586-023-05896-x",
+      "citation": "m630",
+      "paper_heading": "M630 — Liao et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m630",
+      "findings": [
+        "Percentage of pruned acrocentric variants"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M649",
+      "doi": "10.1038/s41586-020-03045-2",
+      "citation": "m649",
+      "paper_heading": "M649 — Watson et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m649",
+      "findings": [
+        "Sample planning and acquisition masking"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M652",
+      "doi": "10.1038/nature15726",
+      "citation": "m652",
+      "paper_heading": "M652 — Piskounova et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m652",
+      "findings": [
+        "Scope of tumor growth comparisons"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M653",
+      "doi": "10.1038/nature10821",
+      "citation": "m653",
+      "paper_heading": "M653 — Israel et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m653",
+      "findings": [
+        "Cultures nested within donors"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M655",
+      "doi": "10.1038/nature11228",
+      "citation": "m655",
+      "paper_heading": "M655 — Hashimoto et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m655",
+      "findings": [
+        "Pairing in unequal mouse groups",
+        "Repeated time contrasts"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M666",
+      "doi": "10.1038/nature10202",
+      "citation": "m666",
+      "paper_heading": "M666 — Pang et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m666",
+      "findings": [
+        "Volume denominators in the methods"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "M668",
+      "doi": "10.1038/s41586-020-2077-3",
+      "citation": "m668",
+      "paper_heading": "M668 — Van Nostrand et al.",
+      "updates": [
+        "10.1038/s41586-020-03067-w"
+      ],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m668",
+      "findings": [
+        "Documentation of cell line identity"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M674",
+      "doi": "10.1038/nature13421",
+      "citation": "m674",
+      "paper_heading": "M674 — Subramanian et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m674",
+      "findings": [
+        "Alignment of maturity estimates across phases"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M677",
+      "doi": "10.1038/s41586-019-1006-9",
+      "citation": "m677",
+      "paper_heading": "M677 — Gui et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m677",
+      "findings": [
+        "Consistency of the methods transcription"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M687",
+      "doi": "10.1038/nature13991",
+      "citation": "m687",
+      "paper_heading": "M687 — Suga et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m687",
+      "findings": [
+        "Metal distances and their dispersion"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M696",
+      "doi": "10.1038/s41586-021-03324-6",
+      "citation": "m696",
+      "paper_heading": "M696 — Wang et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m696",
+      "findings": [
+        "Directional tests across multiple comparisons"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M707",
+      "doi": "10.1038/s41586-021-04387-1",
+      "citation": "m707",
+      "paper_heading": "M707 — Cele et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m707",
+      "findings": [
+        "Pairing and pooling across time"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M712",
+      "doi": "10.1038/nature09042",
+      "citation": "m712",
+      "paper_heading": "M712 — Owen et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m712",
+      "findings": [
+        "Attrition and analysis population"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M713",
+      "doi": "10.1126/science.1248494",
+      "citation": "m713",
+      "paper_heading": "M713 — Ducrot et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m713",
+      "findings": [
+        "Small strain inset and source curves"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M724",
+      "doi": "10.1038/nature09582",
+      "citation": "m724",
+      "paper_heading": "M724 — Chao et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m724",
+      "findings": [
+        "Multiple tests across trials",
+        "Supplementary probability transcription"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M726",
+      "doi": "10.1038/s41586-019-1390-1",
+      "citation": "m726",
+      "paper_heading": "M726 — Tomašev et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m726",
+      "findings": [
+        "Dependence among prediction steps"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "M735",
+      "doi": "10.1038/nature11713",
+      "citation": "m735",
+      "paper_heading": "M735 — Chaudhury et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m735",
+      "findings": [
+        "Sample sizes and test denominators"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M737",
+      "doi": "10.1038/nature11585",
+      "citation": "m737",
+      "paper_heading": "M737 — Gill et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m737",
+      "findings": [
+        "Dispersion in colony count models"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M743",
+      "doi": "10.1038/nature12172",
+      "citation": "m743",
+      "paper_heading": "M743 — Shalek et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m743",
+      "findings": [
+        "Naming the dispersion statistic"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M765",
+      "doi": "10.1038/nature19356",
+      "citation": "m765",
+      "paper_heading": "M765 — Dickinson et al.",
+      "updates": [
+        "10.1038/nature24643"
+      ],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m765",
+      "findings": [
+        "Extended figure panel references"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M771",
+      "doi": "10.1038/nature08851",
+      "citation": "m771",
+      "paper_heading": "M771 — Raaijmakers et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m771",
+      "findings": [
+        "Technical repeats in a supplementary contrast"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "M787",
+      "doi": "10.1038/nature24462",
+      "citation": "m787",
+      "paper_heading": "M787 — Balachandran et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m787",
+      "findings": [
+        "Cohort orientation in the paired plots"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M791",
+      "doi": "10.1038/nature13236",
+      "citation": "m791",
+      "paper_heading": "M791 — Fan et al.",
+      "updates": [
+        "10.1038/nature13675"
+      ],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m791",
+      "findings": [
+        "Extended figure placement in the archive"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M809",
+      "doi": "10.1038/s41586-023-06373-1",
+      "citation": "m809",
+      "paper_heading": "M809 — Gulen et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m809",
+      "findings": [
+        "Selection of adipose tissue donors"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "M812",
+      "doi": "10.1038/nature11139",
+      "citation": "m812",
+      "paper_heading": "M812 — Song et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m812",
+      "findings": [
+        "Sections sampled within mice"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M813",
+      "doi": "10.1038/nature14443",
+      "citation": "m813",
+      "paper_heading": "M813 — McHugh et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m813",
+      "findings": [
+        "Cells within a single experiment",
+        "Meaning of significance symbols"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M815",
+      "doi": "10.1038/nature08891",
+      "citation": "m815",
+      "paper_heading": "M815 — Nagy et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m815",
+      "findings": [
+        "Dependence among ordered bird pairs"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "M830",
+      "doi": "10.1038/nature24265",
+      "citation": "m830",
+      "paper_heading": "M830 — Tukiainen et al.",
+      "updates": [
+        "10.1038/nature25993"
+      ],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m830",
+      "findings": [
+        "Exponent in the binomial probability"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M837",
+      "doi": "10.1038/nature17655",
+      "citation": "m837",
+      "paper_heading": "M837 — Beura et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m837",
+      "findings": [
+        "Threshold for gene set enrichment"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M850",
+      "doi": "10.1038/nature09588",
+      "citation": "m850",
+      "paper_heading": "M850 — Flagel et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m850",
+      "findings": [
+        "Degrees of freedom for session effects"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "M873",
+      "doi": "10.1038/s41586-019-1289-x",
+      "citation": "m873",
+      "paper_heading": "M873 — Velasco et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m873",
+      "findings": [
+        "Organoid totals by age"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M877",
+      "doi": "10.1126/science.abd3871",
+      "citation": "m877",
+      "paper_heading": "M877 — Mateus et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m877",
+      "findings": [
+        "Rank correlation or linear correlation"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M886",
+      "doi": "10.1126/science.abc2241",
+      "citation": "m886",
+      "paper_heading": "M886 — Wu et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m886",
+      "findings": [
+        "Error bars and significance markers"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M888",
+      "doi": "10.1038/s41586-019-1064-z",
+      "citation": "m888",
+      "paper_heading": "M888 — El-Brolosy et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m888",
+      "findings": [
+        "Multiplicity in expression screening",
+        "Precision of small replicate comparisons"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "M898",
+      "doi": "10.1038/s41586-020-2777-8",
+      "citation": "m898",
+      "paper_heading": "M898 — Badimon et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m898",
+      "findings": [
+        "Cohort effects in histology",
+        "Naming the contingency test"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M900",
+      "doi": "10.1038/nature10744",
+      "citation": "m900",
+      "paper_heading": "M900 — Thurston et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m900",
+      "findings": [
+        "Coverslips and condition comparisons"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M907",
+      "doi": "10.1038/nature11743",
+      "citation": "m907",
+      "paper_heading": "M907 — Maddocks et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m907",
+      "findings": [
+        "Directional comparisons of serum amino acids",
+        "Changing serum sample counts"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "M909",
+      "doi": "10.1038/nature12503",
+      "citation": "m909",
+      "paper_heading": "M909 — Ng et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m909",
+      "findings": [
+        "Distributional assumptions for count ratios"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "M912",
+      "doi": "10.1038/nature13028",
+      "citation": "m912",
+      "paper_heading": "M912 — Hitti and Siegelbaum",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m912",
+      "findings": [
+        "Group variances and pooled tests"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M920",
+      "doi": "10.1038/s41586-018-0023-4",
+      "citation": "m920",
+      "paper_heading": "M920 — Wendeln et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m920",
+      "findings": [
+        "Graphical summaries and median tests"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M923",
+      "doi": "10.1038/s41586-019-0916-x",
+      "citation": "m923",
+      "paper_heading": "M923 — Han et al.",
+      "updates": [
+        "10.1038/s41586-019-1046-1"
+      ],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m923",
+      "findings": [
+        "Direction of supplementary t tests"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M928",
+      "doi": "10.1038/nature11984",
+      "citation": "m928",
+      "paper_heading": "M928 — Wu et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m928",
+      "findings": [
+        "Sample counts in supplementary comparisons"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "M929",
+      "doi": "10.1038/nature18325",
+      "citation": "m929",
+      "paper_heading": "M929 — Ray Chaudhuri et al.",
+      "updates": [
+        "10.1038/nature19826"
+      ],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m929",
+      "findings": [
+        "Concentration prefix in cytometry reporting"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M934",
+      "doi": "10.1126/science.abe8499",
+      "citation": "m934",
+      "paper_heading": "M934 — Hou et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m934",
+      "findings": [
+        "Matching donors across paired tests"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M942",
+      "doi": "10.1038/nature25486",
+      "citation": "m942",
+      "paper_heading": "M942 — Wong et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m942",
+      "findings": [
+        "Cell counts and stated minimum",
+        "Contact duration within cells"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M955",
+      "doi": "10.1038/nature11270",
+      "citation": "m955",
+      "paper_heading": "M955 — Atasoy et al.",
+      "section": "23_minor_multi.md",
+      "findings": [
+        "Repeated observations and error terms"
+      ],
+      "updates": [],
+      "figure": "minor-m955",
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M958",
+      "doi": "10.1038/nature09737",
+      "citation": "m958",
+      "paper_heading": "M958 — Kasturi et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m958",
+      "findings": [
+        "Replicates drawn from a common pool",
+        "Microarray discovery criteria"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "M964",
+      "doi": "10.1038/nature21671",
+      "citation": "m964",
+      "paper_heading": "M964 — Xiang et al.",
+      "updates": [
+        "10.1038/nature24007"
+      ],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m964",
+      "findings": [
+        "Representative image across treatment panels"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M979",
+      "doi": "10.1038/s41586-018-0326-5",
+      "citation": "m979",
+      "paper_heading": "M979 — Roth et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m979",
+      "findings": [
+        "Diploid counting and conditional probability"
+      ],
+      "source_field": "executive_summary"
+    },
+    {
+      "rank": "M980",
+      "doi": "10.1038/s41586-018-0409-3",
+      "citation": "m980",
+      "paper_heading": "M980 — Ben-David et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m980",
+      "findings": [
+        "Evidence for the reported visual observation"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M995",
+      "doi": "10.1126/science.abc4776",
+      "citation": "m995",
+      "paper_heading": "M995 — Chandrashekar et al.",
+      "updates": [],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m995",
+      "findings": [
+        "Serial measurements in individual macaques"
+      ],
+      "source_field": "top_finding_headline"
+    },
+    {
+      "rank": "M998",
+      "doi": "10.1038/nature22815",
+      "citation": "m998",
+      "paper_heading": "M998 — Sulzer et al.",
+      "updates": [
+        "10.1038/nature23896"
+      ],
+      "section": "23_minor_multi.md",
+      "figure": "minor-m998",
+      "findings": [
+        "Incomplete account of statistical limitations"
+      ],
+      "source_field": "executive_summary"
     }
   ]
 }

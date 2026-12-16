@@ -12,11 +12,12 @@ from pathlib import Path
 
 import pymupdf
 from ento_audit.explore import write_analysis
-from scripts import atlas, check_manuscript, supplement
+from ento_audit.minor import census
+from scripts import minor_sections, atlas, check_manuscript, supplement
 
 ROOT = Path("docs/publication")
 REPORTS = Path("output/reports")
-PROFILES = ("all", "level3-minor", "comparisons")
+PROFILES = ("all", "level3-minor", "comparisons", "minor")
 MANUSCRIPT = "Science-Audit.pdf"
 
 
@@ -70,6 +71,7 @@ def check_articles():
 
 
 def issues(target, articles, report):
+    questions = atlas.read(Path("docs/minor-issues.json"))
     groups = atlas.read(Path("docs/finding-index.json"))
     by_heading = {
         r["paper_heading"]: (group, r) for group, items in groups.items() for r in items
@@ -99,6 +101,9 @@ def issues(target, articles, report):
                 "Publisher link",
                 "Archived PDF",
                 "Source section",
+                "Minor L2 review prompt",
+                "Registry field",
+                "Figure",
             ]
         )
         for i, item in enumerate(report["navigation"], 1):
@@ -127,6 +132,11 @@ def issues(target, articles, report):
                         article["article_url"],
                         (article["pdf"] or {}).get("path", ""),
                         item["section"],
+                        questions[rank][j - 1][1] if group == "minor" else "",
+                        record.get("source_field", ""),
+                        f"../manuscript/figures/{record['figure']}.png"
+                        if record.get("figure")
+                        else "",
                     ]
                 )
     atlas.require(not bookmarks, "Extra issue bookmarks")
@@ -163,6 +173,9 @@ def source_files():
         Path("src/ento_audit/release.py"),
         Path("uv.lock"),
         Path("docs/finding-index.json"),
+        Path("docs/minor-issues.json"),
+        Path("src/ento_audit/minor.py"),
+        ROOT / "articles.json",
         Path("docs/summary.json"),
         Path("docs/case-data.json"),
         Path("docs/pollen-check.json"),
@@ -206,6 +219,8 @@ def render_complete():
 
 
 def assemble(refresh=False):
+    minor_sections.generate(check=True)
+    check_manuscript.check_minor_graphics()
     report = atlas.validate_sources()
     articles = check_articles()
     stats = supplement.check(ROOT / "paper-register.pdf", supplement.records())
@@ -253,6 +268,7 @@ def assemble(refresh=False):
         folder = Path(tmp)
         for profile in PROFILES:
             write_analysis(Path("configs") / (profile + ".toml"), folder / profile)
+        write(folder / "minor" / "contexts.json", census())
         issues(folder / "issues.csv", articles, report)
         for file in folder.rglob("*"):
             if not file.is_file():

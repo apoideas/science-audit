@@ -2,6 +2,7 @@
 
 ```latex
 \usepackage{graphicx}
+\usepackage{float}
 \usepackage{microtype}
 \usepackage{listings}
 \usepackage{amsthm}
@@ -33,7 +34,7 @@
   \vfill
   {\color{Sea}\hrule height 0.6pt}\vspace{7pt}
   {\sffamily\bfseries\color{Sea}Principal findings\par}
-  Of 37 empirical entries at numerical level three, ten received final L3 decisions. The other 27 received L2 decisions. The first ten illustrated cases follow the final decision.\par
+  Of 37 empirical entries at numerical level three, ten received final L3 decisions. The other 27 received L2 decisions. The minor L2 register includes every entry in both lists.\par
   All 15 synthetic controls matched their intended broad tier. Five repeated challenges cannot measure missed natural errors.\par
   \vspace{5pt}
   {\sffamily\bfseries\color{Sea}How to follow a finding\par}
@@ -58,6 +59,14 @@
   \titleformat{\subsubsection}[runin]{\sffamily\bfseries\color{Sea}\fontsize{10}{12}\selectfont}{\thesubsubsection}{0.55em}{}[.]%
   \titlespacing*{\subsubsection}{0pt}{0pt}{0.5em}%
 }
+\newcommand{\MinorStyle}{%
+  \floatplacement{figure}{H}%
+  \setlength{\intextsep}{3pt}%
+  \captionsetup{font={footnotesize,sf},skip=2pt}%
+  \titleformat{\subsection}{\sffamily\bfseries\color{Ink}\fontsize{12}{14}\selectfont}{\textcolor{Sea}{\thesubsection}}{0.6em}{}%
+  \titlespacing*{\subsection}{0pt}{7pt}{0pt}%
+}
+\newcommand{\MinorBand}[1]{{\sffamily\bfseries\fontsize{13}{15}\selectfont #1\par}}
 \newcommand{\EndRegister}{%
   \fontsize{10.5}{13.5}\selectfont\setlength{\parskip}{5pt}%
   \titleformat{\subsection}{\sffamily\bfseries\color{Sea}\fontsize{12}{14}\selectfont}{\thesubsection}{0.55em}{}%

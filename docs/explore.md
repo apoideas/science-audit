@@ -9,12 +9,13 @@ From the repository root with the locked Python environment installed, run
 ```sh
 uv run --no-sync python -m ento_audit.explore configs/all.toml --output output/analysis/all
 uv run --no-sync python -m ento_audit.explore configs/level3-minor.toml --output output/analysis/level3-minor
+uv run --no-sync python -m ento_audit.explore configs/minor.toml --output output/analysis/minor
 uv run --no-sync python -m ento_audit.explore configs/comparisons.toml --output output/analysis/comparisons
 ```
 
 The [full profile](../configs/all.toml) retains 2,000 empirical entries representing 1,996 distinct normalized DOIs. Four DOIs occur in both cohorts. The [minor L2 profile](../configs/level3-minor.toml) selects the four empirical entries at numerical level three with final minor L2 triage. E246, E632 and E876 come from entomology and M955 from the multidisciplinary cohort. The selected fraction is 4/2,000 across both cohorts and 4/37 within numerical level three. These are proportions of screening decisions. They cannot estimate an underlying prevalence of error.
 
-The [comparison profile](../configs/comparisons.toml) selects minor L2 entries at numerical levels zero through two. Setting `require_headline = true` under `[filters]` requires text in `top_finding_headline` after trimming whitespace. The top-level `limit_per_cohort = 30` keeps up to thirty qualifying entries per cohort in ascending citation rank, after all filters. Omit the limit for all matches. Both settings leave the empirical denominator unchanged. These 60 entries plus the four level-three entries reproduce the minor L2 selection in the [finding index](finding-index.json). Availability of a headline and citation rank shape this descriptive comparison.
+The [comparison profile](../configs/comparisons.toml) selects minor L2 entries at numerical levels zero through two. Setting `require_headline = true` under `[filters]` requires text in `top_finding_headline` after trimming whitespace. The top-level `limit_per_cohort = 30` keeps up to thirty qualifying entries per cohort in ascending citation rank, after all filters. Omit the limit for all matches. Both settings leave the empirical denominator unchanged. These 60 entries plus the four level-three entries reproduce the earlier 64-entry selection. Availability of a headline and citation rank shape this descriptive comparison.
 
 Each output directory contains two files. Running again replaces the same two names, so give each saved profile a separate directory.
 
@@ -71,5 +72,21 @@ uv run --no-sync python -m ento_audit.standardize configs/all.toml --by rank_blo
 ```
 
 The default outcome combines serious L2 and L3. The command also accepts journal as a grouping field. Review the excluded counts before interpreting the comparison. If no group occurs in both cohorts the command stops. With one common group it omits the sensitivity range. Removing one group at a time and recalculating pooled weights measures sensitivity to those groups. This procedure cannot compensate for differential access to supporting data or establish a causal effect.
+
+## Reproduce the minor L2 figures and questions
+
+The [complete tier](../configs/minor.toml) selects by final decision alone. The 201 entomology and 112 multidisciplinary screenings contribute 347 questions. The 93 records available only through an executive summary all ended at the initial screen. The other 220 have a headline. Some summaries are truncated. The questions are editorial prompts for checking an article, not independent confirmations of errors.
+
+Run from the repository root after setting up the manuscript dependencies.
+
+```sh
+uv run --no-sync python -m ento_audit.minor > output/minor.json
+uv run --no-sync python scripts/minor_figures.py
+uv run --no-sync python scripts/minor_sections.py
+uv run --no-sync python scripts/minor_sections.py --check
+uv run --no-sync python scripts/atlas.py > output/atlas.json
+```
+
+Use `census(Path("configs/minor.toml"))` from `ento_audit.minor` with another profile for a separate analysis. Each median includes every ranked paper in the same registry cohort and year. The highlighted stage-by-level cell counts only selected entries. The record hash is over sorted JSON fields encoded as UTF-8. The [review copy](minor-issues.json) supplies ordered heading and prompt pairs. The [finding index](finding-index.json) binds these to ranks, citations, source fields and figures. The published sections require matching keys in both files. For a new selection, curate the prompts and references before regenerating the paper.
 
 The [comparison register](atlas.md) preserves Henry et al. at E2 and M386. The rank and issue fields describe separate screening events. Use the normalized DOI for a count of unique publications.
