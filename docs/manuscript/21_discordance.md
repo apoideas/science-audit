@@ -16,6 +16,8 @@ The earlier comparison required a finding headline. Of the 313 records, 220 have
 
 The left panel compares the paper’s citation count with the median for all empirical entries from the same cohort and registry year, including the paper itself. Registry and citation years can differ. M907 belongs to the 2013 comparison but the article is dated 2012 [@m907]. Both bars start at zero. The scale changes between papers. Each right panel counts minor L2 decisions in that cohort by numerical level and last recorded stage. The orange cell includes the paper under review. The matrix repeats within a cohort to keep the comparison visible beside each question.
 
-**What can be concluded?**
+**What the source checks establish**
 
-The charts describe where a paper sits in the archive. Neither citation rank nor the size of a highlighted cell establishes a problem with the article. The issue headings identify checks suggested by the released text. Some summaries end mid-sentence. Where the excerpt does not establish a specific concern, we record the gap or explain which apparent signal was dismissed. A linked publisher notice may address a different issue.
+We inspected article text for 312 screenings, including nine preprints, two accepted manuscripts and 135 further repository copies. For E834 only the supplementary material was available [@e834]. A manuscript version can differ from the final paper. Follow the version link beside each citation. Physical pages start with the first PDF page. Passage numbers refer to the indexed repository text.
+
+The 347 checks include 158 reported observations, 60 qualifications, 69 recalculations and 60 unresolved questions. *Reported* describes a feature we located. *Qualified* identifies evidence limiting the original interpretation. *Recomputed* indicates a conditional calculation, which can agree or disagree with the paper. *Unresolved* marks insufficient evidence. No category establishes intent. The strip below each figure follows issue order. Publisher notices can address unrelated matters.

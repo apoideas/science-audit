@@ -52,6 +52,6 @@ class MinorTests(unittest.TestCase):
     def test_stale_figure_input(self):
         with (
             patch("ento_audit.minor.fingerprint", return_value="changed"),
-            self.assertRaisesRegex(ValueError, "Stale context graphic for E2"),
+            self.assertRaisesRegex(ValueError, "Stale context graphic"),
         ):
             check_manuscript.check_minor_graphics()

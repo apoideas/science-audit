@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 from ento_audit.minor import census
 from ento_audit.analysis import ROUTES
+from ento_audit.fulltext import ledger, locator, VERSIONS
 
 DOCS = Path("docs")
 SOURCE = DOCS / "manuscript"
@@ -13,23 +14,37 @@ STAGES = dict(zip(ROUTES, ("initial", "2A", "2B"), strict=True))
 
 
 def batches(items):
-    # Preserve rank order. Reserve extra space for longer multi-contrast checks.
-    while items:
-        count = (
-            2
-            if len(items) == 4
-            or any(n["rank"] in {"E246", "E632", "E876", "M955"} for n in items[:3])
-            else 3
-        )
-        yield items[:count]
-        items = items[count:]
+    # Use the longest entry as a single page when the cohort count is odd.
+    if len(items) % 2:
+        mid = max(range(0, len(items), 2), key=lambda i: len(str(items[i]["findings"])))
+        yield from batches(items[:mid])
+        yield [items[mid]]
+        items = items[mid + 1 :]
+    for i in range(0, len(items), 2):
+        yield items[i : i + 2]
 
 
 def generate(check=False):
+    checks = ledger()
     contexts = census()["contexts"]
     registry = SOURCE / "figures/figure_registry.json"
     info = json.loads(registry.read_text())
-    figures = [f for f in info["figures"] if not f["label"].startswith("fig:minor-")]
+    figures = [
+        f
+        for f in info["figures"]
+        if not f["label"].startswith("fig:minor-") and f["label"] != "fig:tails"
+    ]
+    figures.append(
+        dict(
+            label="fig:tails",
+            filename="tails.png",
+            generated_by="scripts/minor_figures.py",
+            caption="Printed and recomputed probabilities for selected F tests. The dashed line marks 0.05.",
+            metadata={
+                "alt_text": "Ten of thirteen pairs straddle the 0.05 threshold after allowing for rounding."
+            },
+        )
+    )
     records = json.loads((DOCS / "finding-index.json").read_text())["minor"]
     questions = json.loads((DOCS / "minor-issues.json").read_text())
     if list(contexts) != [r["rank"] for r in records] or set(questions) != set(
@@ -42,7 +57,11 @@ def generate(check=False):
         parts = []
         for i, batch in enumerate(batches(rows)):
             title = f"Minor L2 — {group}"
-            span = f"{batch[0]['rank']} to {batch[-1]['rank']}"
+            span = (
+                batch[0]["rank"]
+                if len(batch) == 1
+                else f"{batch[0]['rank']} to {batch[-1]['rank']}"
+            )
             if i == 0:
                 parts.append(r"\RegisterGroup{" + title + "}\n\n" + r"\MinorStyle")
             else:
@@ -67,6 +86,18 @@ def generate(check=False):
                         "one of 1 minor L2 entries", "the only minor L2 entry"
                     )
                 alt = f"{key} had {row['citations']} citations. Median {row['peer_median']:g}. Stage {stage}, level {row['level']}."
+                entry = checks[key]
+                source = entry["source"]
+                alt += (
+                    " "
+                    + VERSIONS[source["version"]]
+                    + ". "
+                    + " ".join(
+                        i["status"] + " at " + locator(source, i["locator"])
+                        for i in entry["issues"]
+                    )
+                )
+                source_link = f"[{VERSIONS[source['version']]}]({source['source_url']})"
                 file = record["figure"] + ".png"
                 figures.append(
                     dict(
@@ -88,12 +119,22 @@ def generate(check=False):
                 parts.extend(
                     [
                         "## " + record["paper_heading"],
-                        f"[@{record['citation']}] · [@{label}] · {origin}" + updates,
+                        f"[@{record['citation']}] · [@{label}] · {origin} · {source_link}"
+                        + updates,
                         f'![{caption}](figures/{file}){{#{label} width=97% fig-alt="{alt}"}}',
                     ]
                 )
-                for issue, text in questions[key]:
-                    parts.extend(["### " + issue, text])
+                for (issue, text), finding in zip(
+                    questions[key], entry["issues"], strict=True
+                ):
+                    label = locator(source, finding["locator"])
+                    parts.extend(
+                        [
+                            "### " + issue,
+                            text,
+                            f"**{finding['status'].capitalize()} · {label}.** {finding['note']}",
+                        ]
+                    )
         outputs[SOURCE / rows[0]["section"]] = "\n\n".join(parts) + "\n"
     info["figures"] = figures
     outputs[registry] = json.dumps(info, indent=2, ensure_ascii=False) + "\n"

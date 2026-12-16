@@ -34,11 +34,11 @@
   \vfill
   {\color{Sea}\hrule height 0.6pt}\vspace{7pt}
   {\sffamily\bfseries\color{Sea}Principal findings\par}
-  Of 37 empirical entries at numerical level three, ten received final L3 decisions. The other 27 received L2 decisions. The minor L2 register includes every entry in both lists.\par
+  Of 37 empirical entries at numerical level three, ten received final L3 decisions. The other 27 received L2 decisions. The minor L2 register includes all 313 screenings and 347 source checks.\par
   All 15 synthetic controls matched their intended broad tier. Five repeated challenges cannot measure missed natural errors.\par
   \vspace{5pt}
   {\sffamily\bfseries\color{Sea}How to follow a finding\par}
-  Each paper has a numbered subsection in Results. Open its PDF bookmark to jump to an individual issue. Shorter reviews follow by tier and cohort.\par
+  Each paper has a numbered subsection in Results. Open its PDF bookmark to jump to an individual issue. Each minor L2 graphic identifies the version and location checked.\par
 }
 \renewcommand*\l@subsection{\@dottedtocline{2}{1.5em}{3em}}
 \makeatother

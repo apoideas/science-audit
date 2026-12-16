@@ -8,6 +8,7 @@ from matplotlib import get_data_path
 from PIL import Image, ImageDraw, ImageFont, PngImagePlugin
 from ento_audit.minor import census, fingerprint
 from ento_audit.analysis import ROUTES
+from ento_audit.fulltext import ledger, locator, VERSIONS, probabilities
 
 FIGURES = Path("docs/manuscript/figures")
 S = 3
@@ -25,8 +26,8 @@ def font(size, bold):
     )
 
 
-def draw(key, r, destination):
-    im = Image.new("RGB", (720 * S, 139 * S), "white")
+def draw(key, r, entry, destination):
+    im = Image.new("RGB", (720 * S, 173 * S), "white")
     pen = ImageDraw.Draw(im)
 
     def rect(x, y, w, h, c):
@@ -84,15 +85,101 @@ def draw(key, r, destination):
             chosen = i == ROUTES.index(r["stage"]) and j == r["level"]
             rect(x - 25, y - 8, 50, 17, RUST if chosen else "#D7E8E9" if v else "white")
             label(x, y, v, 10, "white" if chosen else INK if v else SLATE, True, "mm")
+    source = entry["source"]
+    rect(0, 139, 720, 34, "#DFEBEB")
+    label(12, 156, VERSIONS[source["version"]], 12, INK, True)
+    for j, issue in enumerate(entry["issues"]):
+        x = 205 + 255 * j
+        status = issue["status"]
+        rect(x, 146, 3, 20, RUST if status == "unresolved" else TEAL)
+        label(
+            x + 10,
+            156,
+            f"{j + 1}  {status.capitalize()}   /   {locator(source, issue['locator'])}",
+            12,
+            INK,
+            True,
+        )
     metadata = PngImagePlugin.PngInfo()
+    metadata.add_text("ReviewSHA256", fingerprint(entry))
     metadata.add_text("ContextSHA256", fingerprint(r))
     metadata.add_text("Title", title)
     im.save(destination, pnginfo=metadata, dpi=(300, 300))
 
 
+def probability_plot(report):
+    import matplotlib.pyplot as plt
+    from matplotlib.lines import Line2D
+
+    fig, ax = plt.subplots(figsize=(9.5, 4.9), layout="constrained")
+    rows = report["tests"]
+    ax.set_xscale("log")
+    ax.set_xlim(1e-34, 2)
+    ticks = [1e-32, 1e-24, 1e-16, 1e-8, 1e-4, 1]
+    ax.set_xticks(ticks, ["1e−32", "1e−24", "1e−16", "1e−8", "1e−4", "1"])
+    ax.axvline(report["alpha"], ls="--", color=SLATE, lw=1)
+    ax.set_ylim(len(rows) - 0.5, -1.5)
+    ax.set_yticks(
+        range(len(rows)),
+        [f"{r['rank']}    F({r['df'][0]}, {r['df'][1]}) = {r['F']}" for r in rows],
+    )
+    for i, row in enumerate(rows):
+        x, y = float(row["reported"]), row["upper_tail"]
+        ax.plot([x, y], [i, i], color="#9DB5BB", lw=2)
+        ax.scatter([x], [i], color=RUST, marker="s", s=39, zorder=3)
+        ax.scatter([y], [i], color=TEAL, marker="o", s=27, zorder=4)
+        for col, value, color in [
+            (1.03, row["reported"], RUST),
+            (1.22, f"{y:.3g}", TEAL),
+        ]:
+            ax.text(
+                col,
+                i,
+                value,
+                color=color,
+                transform=ax.get_yaxis_transform(),
+                va="center",
+                fontsize=10,
+            )
+    for x, label, color in [(1.03, "Printed", RUST), (1.22, "Upper tail", TEAL)]:
+        ax.text(
+            x,
+            -1,
+            label,
+            color=color,
+            transform=ax.get_yaxis_transform(),
+            va="center",
+            weight="bold",
+        )
+    ax.set_xlabel("Probability on a logarithmic scale", color=INK)
+    ax.tick_params(length=0, colors=INK, pad=6)
+    ax.spines[:].set_visible(False)
+    ax.grid(axis="y", color="#E5EBEE")
+    ax.legend(
+        handles=[
+            Line2D([], [], marker=m, linestyle="", color=c, label=t)
+            for m, c, t in [("s", RUST, "Printed"), ("o", TEAL, "Recomputed")]
+        ],
+        loc="upper left",
+        ncol=2,
+        frameon=False,
+        borderaxespad=0,
+    )
+    fig.savefig(
+        FIGURES / "tails.png",
+        dpi=220,
+        bbox_inches="tight",
+        pad_inches=0.12,
+        metadata={"TestsSHA256": fingerprint(report)},
+    )
+    plt.close(fig)
+
+
 def render():
+    checks = ledger()
+    probability_plot(probabilities(checks))
     for key, row in census()["contexts"].items():
-        draw(key, row, FIGURES / f"minor-{key.lower()}.png")
+        draw(key, row, checks[key], FIGURES / f"minor-{key.lower()}.png")
 
 
 if __name__ == "__main__":

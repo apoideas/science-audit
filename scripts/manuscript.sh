@@ -9,6 +9,7 @@ mkdir -p output/reports
 uv run --no-sync --python 3.12 python -c 'from scripts.publication import render_start; render_start()'
 uv run --no-sync --python 3.12 python scripts/minor_sections.py --check
 uv run --no-sync --python 3.12 python -m ento_audit.minor > output/reports/minor.json
+uv run --no-sync --python 3.12 python -m ento_audit.fulltext > output/reports/fulltext.json
 summary=output/reports/registry_summary.json
 uv run --no-sync --python 3.12 python -m ento_audit.release > "$summary"
 cmp docs/summary.json "$summary"

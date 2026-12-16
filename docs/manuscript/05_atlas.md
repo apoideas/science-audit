@@ -1,6 +1,6 @@
 # Results
 
-The numerical screen and the final decision select different sets of papers. We traced all ten L3 referrals to 32 individual findings. The 55 serious L2 decisions add a second group of papers, each represented by its principal review question. We also examine all 313 minor L2 decisions, including all four with numerical level three.
+The numerical screen and the final decision select different sets of papers. We traced all ten L3 referrals to 32 individual findings. The 55 serious L2 decisions add a second group of papers, each represented by its principal review question. For all 313 minor L2 decisions we pair each review question with a source location and an assessment. Four of these entries reached numerical level three.
 
 The first ten subsections follow the public case manifests [@release]. Each illustration tests one question. The surrounding text distinguishes observations that can be checked directly from interpretations requiring original records. The paper citation identifies the object of review. The archived dossier supplies the screening claim.
 

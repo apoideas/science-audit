@@ -1820,7 +1820,13 @@
     "year": 2017,
     "metadata_url": "https://api.crossref.org/works/10.1186/s40168-017-0236-z",
     "article_url": "https://doi.org/10.1186/s40168-017-0236-z",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/s40168-017-0236-z.pdf",
+      "path": "sources/E108.pdf",
+      "sha256": "5323444d209a5c6cff88ba55db33f3ff6669f48caa236af052a6756221435e3a",
+      "pages": 12
+    }
   },
   "E125": {
     "doi": "10.1371/journal.pone.0147791",
@@ -2412,7 +2418,13 @@
     "year": 2010,
     "metadata_url": "https://api.crossref.org/works/10.1186/1756-3305-3-19",
     "article_url": "https://doi.org/10.1186/1756-3305-3-19",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/1756-3305-3-19.pdf",
+      "path": "sources/E202.pdf",
+      "sha256": "89c03d736fbead75545c53d1039484696c3ca1ce7769cfdd3ea626f96b386c48",
+      "pages": 16
+    }
   },
   "E204": {
     "doi": "10.1371/journal.pone.0121157",
@@ -2475,7 +2487,13 @@
     "year": 2011,
     "metadata_url": "https://api.crossref.org/works/10.1186/1471-2164-12-496",
     "article_url": "https://doi.org/10.1186/1471-2164-12-496",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/1471-2164-12-496.pdf",
+      "path": "sources/E213.pdf",
+      "sha256": "9d3ab745271faadf07344c48a239710d1adef76339e47b8eda9318593eaea3a1",
+      "pages": 14
+    }
   },
   "E217": {
     "doi": "10.1371/journal.pgen.1001159",
@@ -3367,7 +3385,13 @@
     "journal": "PLoS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0020656",
     "article_url": "https://doi.org/10.1371/journal.pone.0020656",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0020656&type=printable",
+      "path": "sources/E74.pdf",
+      "sha256": "d91d3020114aeca976024c20fa330189db468e6e3ce860091942ebcef8b88a97",
+      "pages": 18
+    }
   },
   "E90": {
     "doi": "10.1371/journal.pone.0032151",
@@ -3398,7 +3422,13 @@
     "journal": "BMC Genomics",
     "metadata_url": "https://api.crossref.org/works/10.1186/1471-2164-9-1",
     "article_url": "https://doi.org/10.1186/1471-2164-9-1",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/1471-2164-9-1.pdf",
+      "path": "sources/E94.pdf",
+      "sha256": "ab2dad3104f005198b0d5635e950d484a114b88b846c92a3fe9953d154ef231a",
+      "pages": 12
+    }
   },
   "E104": {
     "doi": "10.1186/1471-2148-6-4",
@@ -3412,7 +3442,13 @@
     "journal": "BMC Evolutionary Biology",
     "metadata_url": "https://api.crossref.org/works/10.1186/1471-2148-6-4",
     "article_url": "https://doi.org/10.1186/1471-2148-6-4",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/1471-2148-6-4.pdf",
+      "path": "sources/E104.pdf",
+      "sha256": "c8464010077981ae765325377a29d36bf4c9e70850c312512bb6bd1a668204e6",
+      "pages": 10
+    }
   },
   "E114": {
     "doi": "10.1371/journal.pone.0057540",
@@ -3426,7 +3462,13 @@
     "journal": "PLoS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0057540",
     "article_url": "https://doi.org/10.1371/journal.pone.0057540",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0057540&type=printable",
+      "path": "sources/E114.pdf",
+      "sha256": "84f0ab41d786e1cd30d013b72e219dc9bbb4238b86cc3319ed1cb1ac22f2cf7b",
+      "pages": 9
+    }
   },
   "E120": {
     "doi": "10.1002/ps.3932",
@@ -3465,7 +3507,13 @@
     "journal": "BMC Complementary and Alternative Medicine",
     "metadata_url": "https://api.crossref.org/works/10.1186/1472-6882-10-47",
     "article_url": "https://doi.org/10.1186/1472-6882-10-47",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/1472-6882-10-47.pdf",
+      "path": "sources/E131.pdf",
+      "sha256": "ae481be7e4e55cc4e99880e040bc9fc6cfa9fc5bc4b58b6fc344a655ee2726ee",
+      "pages": 5
+    }
   },
   "E137": {
     "doi": "10.1038/ejcn.2015.149",
@@ -3531,7 +3579,13 @@
     "journal": "Scientific Reports",
     "metadata_url": "https://api.crossref.org/works/10.1038/s41598-017-16560-6",
     "article_url": "https://doi.org/10.1038/s41598-017-16560-6",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.nature.com/articles/s41598-017-16560-6.pdf",
+      "path": "sources/E192.pdf",
+      "sha256": "346a70d7024212b24d71c31751eb640efa0b209fce8739b3fd58b426067e8fe8",
+      "pages": 11
+    }
   },
   "E227": {
     "doi": "10.1007/s13592-011-0112-y",
@@ -3560,7 +3614,13 @@
     "journal": "Veterinary Research",
     "metadata_url": "https://api.crossref.org/works/10.1186/1297-9716-44-25",
     "article_url": "https://doi.org/10.1186/1297-9716-44-25",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/1297-9716-44-25.pdf",
+      "path": "sources/E230.pdf",
+      "sha256": "000e0ed4704ea5c68fbe6a84d9beba5d5d08044cd1ebfb9d5d13d28eb3589ca3",
+      "pages": 15
+    }
   },
   "E231": {
     "doi": "10.3390/insects11040228",
@@ -3574,7 +3634,13 @@
     "journal": "Insects",
     "metadata_url": "https://api.crossref.org/works/10.3390/insects11040228",
     "article_url": "https://doi.org/10.3390/insects11040228",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.mdpi.com/2075-4450/11/4/228/pdf",
+      "path": "sources/E231.pdf",
+      "sha256": "99c6d911526117a193da6275ffce9a4c889a022bc1ad51abfd74415300f9aab0",
+      "pages": 11
+    }
   },
   "E247": {
     "doi": "10.1111/mec.12966",
@@ -3606,7 +3672,13 @@
     "journal": "Biological Invasions",
     "metadata_url": "https://api.crossref.org/works/10.1007/s10530-017-1414-4",
     "article_url": "https://doi.org/10.1007/s10530-017-1414-4",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s10530-017-1414-4.pdf",
+      "path": "sources/E262.pdf",
+      "sha256": "9f4be4e42720adb381cd0b865f9601f9822884b54ba8c63c9539d3bebe6e0dbd",
+      "pages": 17
+    }
   },
   "E281": {
     "doi": "10.1007/s10646-014-1283-x",
@@ -3620,7 +3692,13 @@
     "journal": "Ecotoxicology",
     "metadata_url": "https://api.crossref.org/works/10.1007/s10646-014-1283-x",
     "article_url": "https://doi.org/10.1007/s10646-014-1283-x",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s10646-014-1283-x.pdf",
+      "path": "sources/E281.pdf",
+      "sha256": "58b410083589b6ed91e3dd3673341ef74ec950ccade3927709c12ac35d9d24e7",
+      "pages": 10
+    }
   },
   "E283": {
     "doi": "10.1155/2015/296186",
@@ -3658,7 +3736,13 @@
     "journal": "Scientific Reports",
     "metadata_url": "https://api.crossref.org/works/10.1038/srep11779",
     "article_url": "https://doi.org/10.1038/srep11779",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.nature.com/articles/srep11779.pdf",
+      "path": "sources/E285.pdf",
+      "sha256": "7684bb4b3e0578b4c2d8ed04970edc7fe4cc6f23d0b83daa6a81cdbd5d7b4347",
+      "pages": 11
+    }
   },
   "E289": {
     "doi": "10.1186/1756-3305-5-8",
@@ -3674,7 +3758,13 @@
     "journal": "Parasites & Vectors",
     "metadata_url": "https://api.crossref.org/works/10.1186/1756-3305-5-8",
     "article_url": "https://doi.org/10.1186/1756-3305-5-8",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/1756-3305-5-8.pdf",
+      "path": "sources/E289.pdf",
+      "sha256": "c3ffb499d7f55e7000838d900e89eac3b46ef074b2f25ba2988014d440e40e31",
+      "pages": 15
+    }
   },
   "E291": {
     "doi": "10.1371/journal.pone.0126112",
@@ -3687,7 +3777,13 @@
     "journal": "PLOS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0126112",
     "article_url": "https://doi.org/10.1371/journal.pone.0126112",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0126112&type=printable",
+      "path": "sources/E291.pdf",
+      "sha256": "de4e96430f746d0fc647fa758d222946b629bb7a712bc5173958a12e733506a6",
+      "pages": 18
+    }
   },
   "E302": {
     "doi": "10.1038/s41467-017-00525-4",
@@ -3705,7 +3801,13 @@
     "journal": "Nature Communications",
     "metadata_url": "https://api.crossref.org/works/10.1038/s41467-017-00525-4",
     "article_url": "https://doi.org/10.1038/s41467-017-00525-4",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.nature.com/articles/s41467-017-00525-4.pdf",
+      "path": "sources/E302.pdf",
+      "sha256": "d5f0dd0763e939dad285b921e0f48665a3354d1d29817057ada49d8a2470ba5f",
+      "pages": 14
+    }
   },
   "E309": {
     "doi": "10.1371/journal.ppat.1004067",
@@ -3720,7 +3822,13 @@
     "journal": "PLoS Pathogens",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.ppat.1004067",
     "article_url": "https://doi.org/10.1371/journal.ppat.1004067",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plospathogens/article/file?id=10.1371/journal.ppat.1004067&type=printable",
+      "path": "sources/E309.pdf",
+      "sha256": "d82acef99730c2ec22d6594aa8ead3e325a1360a1570c39d0a3937f465754587",
+      "pages": 15
+    }
   },
   "E313": {
     "doi": "10.1038/srep33207",
@@ -3738,7 +3846,13 @@
     "journal": "Scientific Reports",
     "metadata_url": "https://api.crossref.org/works/10.1038/srep33207",
     "article_url": "https://doi.org/10.1038/srep33207",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.nature.com/articles/srep33207.pdf",
+      "path": "sources/E313.pdf",
+      "sha256": "da57800a956d415743cda87e0e06376182f0cc98a521c655c258c907469ab080",
+      "pages": 16
+    }
   },
   "E331": {
     "doi": "10.1038/s41586-023-06773-3",
@@ -3779,7 +3893,13 @@
     "journal": "Nature",
     "metadata_url": "https://api.crossref.org/works/10.1038/s41586-023-06773-3",
     "article_url": "https://doi.org/10.1038/s41586-023-06773-3",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.nature.com/articles/s41586-023-06773-3.pdf",
+      "path": "sources/E331.pdf",
+      "sha256": "40dc6e737ff3f297d323a4b4d65c798c3aa4efa393e9af0745423e30faa6ec06",
+      "pages": 24
+    }
   },
   "E338": {
     "doi": "10.7554/elife.00886",
@@ -3792,7 +3912,13 @@
     "journal": "eLife",
     "metadata_url": "https://api.crossref.org/works/10.7554/elife.00886",
     "article_url": "https://doi.org/10.7554/elife.00886",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://cdn.elifesciences.org/articles/00886/elife-00886-v1.pdf",
+      "path": "sources/E338.pdf",
+      "sha256": "5f7019d6355fe573e47ad234dedaf5129fdb4a92d5e8512811af4f5b2d8da972",
+      "pages": 19
+    }
   },
   "E339": {
     "doi": "10.1371/journal.pone.0263924",
@@ -3809,7 +3935,13 @@
     "journal": "PLOS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0263924",
     "article_url": "https://doi.org/10.1371/journal.pone.0263924",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0263924&type=printable",
+      "path": "sources/E339.pdf",
+      "sha256": "b417e832162087d94ca5c65fa441b9ee0b0ea8ee335954f60b683ca8c8aa7944",
+      "pages": 14
+    }
   },
   "E341": {
     "doi": "10.1038/srep32023",
@@ -3826,7 +3958,13 @@
     "journal": "Scientific Reports",
     "metadata_url": "https://api.crossref.org/works/10.1038/srep32023",
     "article_url": "https://doi.org/10.1038/srep32023",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.nature.com/articles/srep32023.pdf",
+      "path": "sources/E341.pdf",
+      "sha256": "ed2efc5d66fad42d367e3256f77a31333d5db51184b7c11a266accea34699ae8",
+      "pages": 10
+    }
   },
   "E346": {
     "doi": "10.1371/journal.pone.0077193",
@@ -3842,7 +3980,13 @@
     "journal": "PLoS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0077193",
     "article_url": "https://doi.org/10.1371/journal.pone.0077193",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0077193&type=printable",
+      "path": "sources/E346.pdf",
+      "sha256": "06648154c51bb19b7b7c5fa21a89f408aba0b8c9c51cb26424ecce118884ea57",
+      "pages": 14
+    }
   },
   "E347": {
     "doi": "10.1038/s41598-020-67363-1",
@@ -3858,7 +4002,13 @@
     "journal": "Scientific Reports",
     "metadata_url": "https://api.crossref.org/works/10.1038/s41598-020-67363-1",
     "article_url": "https://doi.org/10.1038/s41598-020-67363-1",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.nature.com/articles/s41598-020-67363-1.pdf",
+      "path": "sources/E347.pdf",
+      "sha256": "9f168219ea55b2b4a71190f886efb8768b32268ecb674a877d7e487701d40cd8",
+      "pages": 10
+    }
   },
   "E348": {
     "doi": "10.1007/s10886-008-9429-z",
@@ -3890,7 +4040,13 @@
     "journal": "International Journal of Molecular Sciences",
     "metadata_url": "https://api.crossref.org/works/10.3390/ijms130911173",
     "article_url": "https://doi.org/10.3390/ijms130911173",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://www.mdpi.com/1422-0067/13/9/11173/pdf",
+      "path": "sources/E349.pdf",
+      "sha256": "3b7327aa9afe2f85afdb14f58f463f12ac5ac2be6a0b8044d6061b6d3dd1ecfd",
+      "pages": 15
+    }
   },
   "E351": {
     "doi": "10.1371/journal.pone.0227264",
@@ -3922,7 +4078,13 @@
     "journal": "BMC Genomics",
     "metadata_url": "https://api.crossref.org/works/10.1186/1471-2164-9-301",
     "article_url": "https://doi.org/10.1186/1471-2164-9-301",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/1471-2164-9-301.pdf",
+      "path": "sources/E353.pdf",
+      "sha256": "9005761822716ac8c33ed5cdb9247179b0fd39249a51692f5967a5db58589094",
+      "pages": 11
+    }
   },
   "E354": {
     "doi": "10.3390/insects14010049",
@@ -3939,7 +4101,13 @@
     "journal": "Insects",
     "metadata_url": "https://api.crossref.org/works/10.3390/insects14010049",
     "article_url": "https://doi.org/10.3390/insects14010049",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.mdpi.com/2075-4450/14/1/49/pdf",
+      "path": "sources/E354.pdf",
+      "sha256": "c85c812a432ea37138f21dfccafb8ce07a35acae0eab6c0a1a6c5e354ec65826",
+      "pages": 18
+    }
   },
   "E358": {
     "doi": "10.1051/apido:2008028",
@@ -3986,7 +4154,13 @@
     "journal": "PLOS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0211747",
     "article_url": "https://doi.org/10.1371/journal.pone.0211747",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0211747&type=printable",
+      "path": "sources/E368.pdf",
+      "sha256": "f0b41c2a002f04553e66f3a297711fcc9b11a50645418c66b7aca9c0fa16aabf",
+      "pages": 29
+    }
   },
   "E369": {
     "doi": "10.2174/18763960010030100006",
@@ -4034,7 +4208,13 @@
     "journal": "PLoS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0034601",
     "article_url": "https://doi.org/10.1371/journal.pone.0034601",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0034601&type=printable",
+      "path": "sources/E375.pdf",
+      "sha256": "a41ae23e9b51d032fad5f7a6b53f4bdbe8920fdafe20cdf760b5315cdd7f12cf",
+      "pages": 7
+    }
   },
   "E376": {
     "doi": "10.1186/1756-3305-7-365",
@@ -4064,7 +4244,13 @@
     "journal": "Parasites & Vectors",
     "metadata_url": "https://api.crossref.org/works/10.1186/1756-3305-7-365",
     "article_url": "https://doi.org/10.1186/1756-3305-7-365",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/1756-3305-7-365.pdf",
+      "path": "sources/E376.pdf",
+      "sha256": "0252aee41e565bc6186de2c5e50adfafe2ca7cef0daa6f863531ff1656c6ed19",
+      "pages": 11
+    }
   },
   "E383": {
     "doi": "10.1186/1471-2180-12-s1-s2",
@@ -4086,7 +4272,13 @@
     "journal": "BMC Microbiology",
     "metadata_url": "https://api.crossref.org/works/10.1186/1471-2180-12-s1-s2",
     "article_url": "https://doi.org/10.1186/1471-2180-12-s1-s2",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/1471-2180-12-s1-s2.pdf",
+      "path": "sources/E383.pdf",
+      "sha256": "987204f4cc9ec1f5b54a6e14a005b0bec6f935c35cc1939f1d8281bcf52ee3a1",
+      "pages": 8
+    }
   },
   "E384": {
     "doi": "10.1371/journal.pntd.0000516",
@@ -4101,7 +4293,13 @@
     "journal": "PLoS Neglected Tropical Diseases",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pntd.0000516",
     "article_url": "https://doi.org/10.1371/journal.pntd.0000516",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosntds/article/file?id=10.1371/journal.pntd.0000516&type=printable",
+      "path": "sources/E384.pdf",
+      "sha256": "b4c3ef7e7a82529b1819625385e203a28bea30f1489a5f33553db81b3af1f3b3",
+      "pages": 6
+    }
   },
   "E386": {
     "doi": "10.1371/journal.pone.0049472",
@@ -4116,7 +4314,13 @@
     "journal": "PLoS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0049472",
     "article_url": "https://doi.org/10.1371/journal.pone.0049472",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0049472&type=printable",
+      "path": "sources/E386.pdf",
+      "sha256": "1d854e5386e8036d6dfde4fae55e96b36a3a36df02ca90167e9afb0dcf93f8bb",
+      "pages": 8
+    }
   },
   "E391": {
     "doi": "10.1007/s10340-016-0793-0",
@@ -4137,7 +4341,13 @@
     "journal": "Journal of Pest Science",
     "metadata_url": "https://api.crossref.org/works/10.1007/s10340-016-0793-0",
     "article_url": "https://doi.org/10.1007/s10340-016-0793-0",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s10340-016-0793-0.pdf",
+      "path": "sources/E391.pdf",
+      "sha256": "dd7e383ba06a88b9034f7983c7a333b25a82d89abdc5cf0585c2d3a5f6ae98de",
+      "pages": 10
+    }
   },
   "E393": {
     "doi": "10.1038/ncomms4592",
@@ -4174,7 +4384,13 @@
     "journal": "PLoS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0036285",
     "article_url": "https://doi.org/10.1371/journal.pone.0036285",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0036285&type=printable",
+      "path": "sources/E413.pdf",
+      "sha256": "aa8d873d6bf773c171f917d783cecc69b0f2323291619c640b6cfa9d0d3d3f23",
+      "pages": 8
+    }
   },
   "E420": {
     "doi": "10.1371/journal.pone.0031051",
@@ -4191,7 +4407,13 @@
     "journal": "PLoS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0031051",
     "article_url": "https://doi.org/10.1371/journal.pone.0031051",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0031051&type=printable",
+      "path": "sources/E420.pdf",
+      "sha256": "acafadcb8cdebff1191507ed1d0c699080420874ea6906b69462956a50418195",
+      "pages": 9
+    }
   },
   "E421": {
     "doi": "10.1371/journal.pone.0012708",
@@ -4209,7 +4431,13 @@
     "journal": "PLoS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0012708",
     "article_url": "https://doi.org/10.1371/journal.pone.0012708",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0012708&type=printable",
+      "path": "sources/E421.pdf",
+      "sha256": "46142c185c15fdf8287bbb2fb3757598c079e94190bec466955d695ca01367fc",
+      "pages": 10
+    }
   },
   "E423": {
     "doi": "10.3389/fnut.2019.00106",
@@ -4224,7 +4452,13 @@
     "journal": "Frontiers in Nutrition",
     "metadata_url": "https://api.crossref.org/works/10.3389/fnut.2019.00106",
     "article_url": "https://doi.org/10.3389/fnut.2019.00106",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fnut.2019.00106/pdf",
+      "path": "sources/E423.pdf",
+      "sha256": "5d66784bfccc4e4ad29ffa0fd28e1346f7930bda854836b1e21af88045554fd7",
+      "pages": 7
+    }
   },
   "E437": {
     "doi": "10.1007/s13592-014-0302-5",
@@ -4360,7 +4594,13 @@
     "journal": "PLoS Neglected Tropical Diseases",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pntd.0002965",
     "article_url": "https://doi.org/10.1371/journal.pntd.0002965",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosntds/article/file?id=10.1371/journal.pntd.0002965&type=printable",
+      "path": "sources/E468.pdf",
+      "sha256": "baac1b4d7a00fe0a22c811fa4dfe1fdc8be9d0a1b7f82ee5b98f342b439c2d71",
+      "pages": 7
+    }
   },
   "E474": {
     "doi": "10.1371/journal.pone.0103073",
@@ -4377,7 +4617,13 @@
     "journal": "PLoS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0103073",
     "article_url": "https://doi.org/10.1371/journal.pone.0103073",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0103073&type=printable",
+      "path": "sources/E474.pdf",
+      "sha256": "a306b2000cb8d323b143e1899e0ed316d04fef85a9742343834c04305e0a5b50",
+      "pages": 16
+    }
   },
   "E481": {
     "doi": "10.3389/fmicb.2017.00663",
@@ -4413,7 +4659,13 @@
     "journal": "PLoS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0077550",
     "article_url": "https://doi.org/10.1371/journal.pone.0077550",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0077550&type=printable",
+      "path": "sources/E482.pdf",
+      "sha256": "586c4dbea2791c4ed73b66de3fe0716de080539722574d4bf2d181798382ce9a",
+      "pages": 10
+    }
   },
   "E486": {
     "doi": "10.1186/1741-7007-10-51",
@@ -4431,7 +4683,13 @@
     "journal": "BMC Biology",
     "metadata_url": "https://api.crossref.org/works/10.1186/1741-7007-10-51",
     "article_url": "https://doi.org/10.1186/1741-7007-10-51",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/1741-7007-10-51.pdf",
+      "path": "sources/E486.pdf",
+      "sha256": "109a57a6b25318f5101a86220099d24cc21356ccb5757c2b75577732e64e22b8",
+      "pages": 8
+    }
   },
   "E495": {
     "doi": "10.1016/j.sjbs.2018.02.011",
@@ -4480,7 +4738,13 @@
     "journal": "PLoS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0072587",
     "article_url": "https://doi.org/10.1371/journal.pone.0072587",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0072587&type=printable",
+      "path": "sources/E498.pdf",
+      "sha256": "7aa610923e9db7e4287511be8a49f3ba377a547519488b5048c2c5eb1067104d",
+      "pages": 6
+    }
   },
   "E503": {
     "doi": "10.7554/elife.13254",
@@ -4500,7 +4764,13 @@
     "journal": "eLife",
     "metadata_url": "https://api.crossref.org/works/10.7554/elife.13254",
     "article_url": "https://doi.org/10.7554/elife.13254",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://cdn.elifesciences.org/articles/13254/elife-13254-v2.pdf",
+      "path": "sources/E503.pdf",
+      "sha256": "5ee84a9c22973936b867f5c403ad256c48693e95695e1abf9793f602d8614337",
+      "pages": 12
+    }
   },
   "E507": {
     "doi": "10.1093/gbe/evv170",
@@ -4541,7 +4811,13 @@
     "journal": "Biotechnology for Biofuels",
     "metadata_url": "https://api.crossref.org/works/10.1186/s13068-017-0986-7",
     "article_url": "https://doi.org/10.1186/s13068-017-0986-7",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/s13068-017-0986-7.pdf",
+      "path": "sources/E514.pdf",
+      "sha256": "f8f865615eb3bfee9d5a58ae1d19c0c8c4dbbc8ad88e5f4d9b7557095a7d7549",
+      "pages": 13
+    }
   },
   "E527": {
     "doi": "10.1007/s10886-008-9434-2",
@@ -4616,7 +4892,13 @@
     "journal": "PLoS Biology",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pbio.1001392",
     "article_url": "https://doi.org/10.1371/journal.pbio.1001392",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.1001392&type=printable",
+      "path": "sources/E552.pdf",
+      "sha256": "305ea32147403d4fbec742659be98238a88483f1a7cc5afe15107a074f897c5f",
+      "pages": 13
+    }
   },
   "E556": {
     "doi": "10.1093/ecam/nem177",
@@ -4645,7 +4927,13 @@
     "journal": "PLoS Neglected Tropical Diseases",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pntd.0000748",
     "article_url": "https://doi.org/10.1371/journal.pntd.0000748",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosntds/article/file?id=10.1371/journal.pntd.0000748&type=printable",
+      "path": "sources/E560.pdf",
+      "sha256": "2343239c03af1c125e68b0bf5ff0cccb60f0144af5229b8a7a390f9520202385",
+      "pages": 6
+    }
   },
   "E563": {
     "doi": "10.1007/s10709-015-9829-2",
@@ -4670,7 +4958,13 @@
     "journal": "Genetica",
     "metadata_url": "https://api.crossref.org/works/10.1007/s10709-015-9829-2",
     "article_url": "https://doi.org/10.1007/s10709-015-9829-2",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s10709-015-9829-2.pdf",
+      "path": "sources/E563.pdf",
+      "sha256": "f7522ea361fb970dfaf5750c87d37ebf520bf4cb50e868150a3dceaa17309184",
+      "pages": 12
+    }
   },
   "E564": {
     "doi": "10.1673/031.010.20201",
@@ -4707,7 +5001,13 @@
     "journal": "eLife",
     "metadata_url": "https://api.crossref.org/works/10.7554/elife.07956",
     "article_url": "https://doi.org/10.7554/elife.07956",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://cdn.elifesciences.org/articles/07956/elife-07956-v1.pdf",
+      "path": "sources/E570.pdf",
+      "sha256": "38061ebcc223a144d50cd770559fbcc54acd9d941413aa56ef718890b7810a70",
+      "pages": 14
+    }
   },
   "E571": {
     "doi": "10.3389/fmicb.2020.00993",
@@ -4727,7 +5027,13 @@
     "journal": "Frontiers in Microbiology",
     "metadata_url": "https://api.crossref.org/works/10.3389/fmicb.2020.00993",
     "article_url": "https://doi.org/10.3389/fmicb.2020.00993",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2020.00993/pdf",
+      "path": "sources/E571.pdf",
+      "sha256": "db329974cf9fe5db9c21f23014b5ddef115ea3e048240c3b95e8d345e83cbf83",
+      "pages": 14
+    }
   },
   "E572": {
     "doi": "10.1371/journal.ppat.0020043",
@@ -4743,7 +5049,13 @@
     "journal": "PLoS Pathogens",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.ppat.0020043",
     "article_url": "https://doi.org/10.1371/journal.ppat.0020043",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plospathogens/article/file?id=10.1371/journal.ppat.0020043&type=printable",
+      "path": "sources/E572.pdf",
+      "sha256": "1adb3fa0e0a010ad7079befb262e99706e123d68b7100822542be9d7c9877600",
+      "pages": 10
+    }
   },
   "E574": {
     "doi": "10.1186/1756-3305-5-81",
@@ -4756,7 +5068,13 @@
     "journal": "Parasites & Vectors",
     "metadata_url": "https://api.crossref.org/works/10.1186/1756-3305-5-81",
     "article_url": "https://doi.org/10.1186/1756-3305-5-81",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/1756-3305-5-81.pdf",
+      "path": "sources/E574.pdf",
+      "sha256": "969945d81da097cf459d29ac3705f7f5e39ca1ec24e8754daebc02f7c2665883",
+      "pages": 14
+    }
   },
   "E582": {
     "doi": "10.7554/elife.06930",
@@ -4776,7 +5094,13 @@
     "journal": "eLife",
     "metadata_url": "https://api.crossref.org/works/10.7554/elife.06930",
     "article_url": "https://doi.org/10.7554/elife.06930",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://cdn.elifesciences.org/articles/06930/elife-06930-v1.pdf",
+      "path": "sources/E582.pdf",
+      "sha256": "3f8755fb06c5efceafee8dd485d4ba3f0e057f35911ee358f99e35897dd70f4a",
+      "pages": 19
+    }
   },
   "E596": {
     "doi": "10.1111/j.1365-294x.2012.05673.x",
@@ -4841,7 +5165,13 @@
     "journal": "PLoS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0015829",
     "article_url": "https://doi.org/10.1371/journal.pone.0015829",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0015829&type=printable",
+      "path": "sources/E601.pdf",
+      "sha256": "e5cbbfb6938931c2de85061db9549e966bf07815929b599acfe301445a133e90",
+      "pages": 9
+    }
   },
   "E603": {
     "doi": "10.1101/gr.155408.113",
@@ -4908,7 +5238,13 @@
     "journal": "Apidologie",
     "metadata_url": "https://api.crossref.org/works/10.1007/s13592-015-0386-6",
     "article_url": "https://doi.org/10.1007/s13592-015-0386-6",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s13592-015-0386-6.pdf",
+      "path": "sources/E610.pdf",
+      "sha256": "a779f639c7d5ce50b69e69703be9c717c1443b0e9108b9934cb62aa8f95955f8",
+      "pages": 11
+    }
   },
   "E636": {
     "doi": "10.1038/s41598-021-93518-9",
@@ -4929,7 +5265,13 @@
     "journal": "Scientific Reports",
     "metadata_url": "https://api.crossref.org/works/10.1038/s41598-021-93518-9",
     "article_url": "https://doi.org/10.1038/s41598-021-93518-9",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.nature.com/articles/s41598-021-93518-9.pdf",
+      "path": "sources/E636.pdf",
+      "sha256": "29a9876690cb80901b23b9ae04d1b8c3c9fa2f394922242a6f6e9cd9bf061947",
+      "pages": 13
+    }
   },
   "E649": {
     "doi": "10.1007/s13592-018-0565-3",
@@ -4942,7 +5284,13 @@
     "journal": "Apidologie",
     "metadata_url": "https://api.crossref.org/works/10.1007/s13592-018-0565-3",
     "article_url": "https://doi.org/10.1007/s13592-018-0565-3",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s13592-018-0565-3.pdf",
+      "path": "sources/E649.pdf",
+      "sha256": "80d31c29c838333c11bc17fd7f8d12d6f5275a9c9405740f9912e98b13cdf131",
+      "pages": 11
+    }
   },
   "E650": {
     "doi": "10.1098/rsos.150170",
@@ -5004,7 +5352,13 @@
     "journal": "Genome Biology",
     "metadata_url": "https://api.crossref.org/works/10.1186/gb-2013-14-2-r20",
     "article_url": "https://doi.org/10.1186/gb-2013-14-2-r20",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/gb-2013-14-2-r20.pdf",
+      "path": "sources/E656.pdf",
+      "sha256": "8824a25eec938c598c7d5c38717da27823a3fce61e7723133e26e92d398aa210",
+      "pages": 15
+    }
   },
   "E662": {
     "doi": "10.1371/journal.pone.0155411",
@@ -5043,7 +5397,13 @@
     "journal": "Antioxidants",
     "metadata_url": "https://api.crossref.org/works/10.3390/antiox8100465",
     "article_url": "https://doi.org/10.3390/antiox8100465",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.mdpi.com/2076-3921/8/10/465/pdf",
+      "path": "sources/E663.pdf",
+      "sha256": "727c3268206f10b7df7ea505c5b0a776c8d5bf5185c61e91ec4f603c3a2817ad",
+      "pages": 23
+    }
   },
   "E667": {
     "doi": "10.1371/journal.pone.0036583",
@@ -5056,7 +5416,13 @@
     "journal": "PLoS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0036583",
     "article_url": "https://doi.org/10.1371/journal.pone.0036583",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0036583&type=printable",
+      "path": "sources/E667.pdf",
+      "sha256": "c09b703d1f3dc1b773fa27704ac6ac0d0bbaa80cc0655a76f373ed534860cbe4",
+      "pages": 8
+    }
   },
   "E682": {
     "doi": "10.1371/journal.pone.0092453",
@@ -5070,7 +5436,13 @@
     "journal": "PLoS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0092453",
     "article_url": "https://doi.org/10.1371/journal.pone.0092453",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0092453&type=printable",
+      "path": "sources/E682.pdf",
+      "sha256": "fa7f0a9e7b21e5d8bb91d926dbb8fc0189ebe59a781b35b705c3cd10c624aa25",
+      "pages": 7
+    }
   },
   "E692": {
     "doi": "10.1007/s10531-014-0750-2",
@@ -5086,7 +5458,13 @@
     "journal": "Biodiversity and Conservation",
     "metadata_url": "https://api.crossref.org/works/10.1007/s10531-014-0750-2",
     "article_url": "https://doi.org/10.1007/s10531-014-0750-2",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s10531-014-0750-2.pdf",
+      "path": "sources/E692.pdf",
+      "sha256": "cc64aba8c2f692f7bf1c5eac89d4b1a1549ab631fe3e4429adadca765ea7e9fe",
+      "pages": 16
+    }
   },
   "E697": {
     "doi": "10.1016/j.heliyon.2018.e00874",
@@ -5116,7 +5494,13 @@
     "journal": "Parasites & Vectors",
     "metadata_url": "https://api.crossref.org/works/10.1186/1756-3305-4-146",
     "article_url": "https://doi.org/10.1186/1756-3305-4-146",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/1756-3305-4-146.pdf",
+      "path": "sources/E700.pdf",
+      "sha256": "66ac6703a98d4ffbacf581e624f8f2f12895c7d21e7f5c323492adc4fc25c9bc",
+      "pages": 11
+    }
   },
   "E704": {
     "doi": "10.1038/srep33846",
@@ -5131,7 +5515,13 @@
     "journal": "Scientific Reports",
     "metadata_url": "https://api.crossref.org/works/10.1038/srep33846",
     "article_url": "https://doi.org/10.1038/srep33846",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.nature.com/articles/srep33846.pdf",
+      "path": "sources/E704.pdf",
+      "sha256": "cb4c02fa2389b6e297fcee64d669f5aca63b3ec1b7610e7503db8172ae7120ce",
+      "pages": 7
+    }
   },
   "E707": {
     "doi": "10.1038/hdy.2013.118",
@@ -5185,7 +5575,13 @@
     "journal": "PLoS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0068191",
     "article_url": "https://doi.org/10.1371/journal.pone.0068191",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0068191&type=printable",
+      "path": "sources/E712.pdf",
+      "sha256": "ece707965a9d502c31bb05be464f714a94c93183edf0ef05e2d66f45e6f12ffc",
+      "pages": 11
+    }
   },
   "E714": {
     "doi": "10.1186/1756-3305-7-333",
@@ -5200,7 +5596,13 @@
     "journal": "Parasites & Vectors",
     "metadata_url": "https://api.crossref.org/works/10.1186/1756-3305-7-333",
     "article_url": "https://doi.org/10.1186/1756-3305-7-333",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/1756-3305-7-333.pdf",
+      "path": "sources/E714.pdf",
+      "sha256": "3037b459e5398b9319da8d66cbc11285786a3834eb2732437150d193375b90af",
+      "pages": 13
+    }
   },
   "E715": {
     "doi": "10.5851/kosfa.2017.37.6.955",
@@ -5246,7 +5648,13 @@
     "journal": "PLoS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0082231",
     "article_url": "https://doi.org/10.1371/journal.pone.0082231",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0082231&type=printable",
+      "path": "sources/E723.pdf",
+      "sha256": "24c5f4b6d05558f57a8283f779fd945985048ca57c0fc25853c8cc9679710f09",
+      "pages": 10
+    }
   },
   "E724": {
     "doi": "10.1155/2014/737490",
@@ -5283,7 +5691,13 @@
     "journal": "Parasites & Vectors",
     "metadata_url": "https://api.crossref.org/works/10.1186/preaccept-1961934091135119",
     "article_url": "https://doi.org/10.1186/preaccept-1961934091135119",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://parasitesandvectors.biomedcentral.com/counter/pdf/10.1186/s13071-014-0480-z",
+      "path": "sources/E734.pdf",
+      "sha256": "146717d9d971b22b2871bb29d12a8a602591185b0d56e481e72f5f58cd81ff96",
+      "pages": 12
+    }
   },
   "E742": {
     "doi": "10.1371/journal.pone.0123911",
@@ -5301,7 +5715,13 @@
     "journal": "PLOS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0123911",
     "article_url": "https://doi.org/10.1371/journal.pone.0123911",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0123911&type=printable",
+      "path": "sources/E742.pdf",
+      "sha256": "bc5ca79039045a3f9224acdcedf975f49eed0f5f49cac10902e5204fafc83e25",
+      "pages": 14
+    }
   },
   "E744": {
     "doi": "10.1007/s10340-013-0535-5",
@@ -5316,7 +5736,13 @@
     "journal": "Journal of Pest Science",
     "metadata_url": "https://api.crossref.org/works/10.1007/s10340-013-0535-5",
     "article_url": "https://doi.org/10.1007/s10340-013-0535-5",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s10340-013-0535-5.pdf",
+      "path": "sources/E744.pdf",
+      "sha256": "192aaab2084ab0b60d2163e0f96ccf372d8cc72d9f018522a8a9f1ec6ff0ebe6",
+      "pages": 8
+    }
   },
   "E746": {
     "doi": "10.1371/journal.pone.0147220",
@@ -5360,7 +5786,13 @@
     "journal": "PLOS Genetics",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pgen.1006946",
     "article_url": "https://doi.org/10.1371/journal.pgen.1006946",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1006946&type=printable",
+      "path": "sources/E758.pdf",
+      "sha256": "44d3280d2f8df55fa922c94e92aca715ed9faaa0dce93a52f1a549095c6dfd3a",
+      "pages": 23
+    }
   },
   "E760": {
     "doi": "10.1111/pbi.12554",
@@ -5395,7 +5827,13 @@
     "journal": "PLOS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0136459",
     "article_url": "https://doi.org/10.1371/journal.pone.0136459",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0136459&type=printable",
+      "path": "sources/E762.pdf",
+      "sha256": "23274e9d82873fb84c9bfcbbf5e0c2a9dfefc3204c99bec0d9dc341c69556eeb",
+      "pages": 17
+    }
   },
   "E767": {
     "doi": "10.1371/journal.ppat.1004713",
@@ -5411,7 +5849,13 @@
     "journal": "PLOS Pathogens",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.ppat.1004713",
     "article_url": "https://doi.org/10.1371/journal.ppat.1004713",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plospathogens/article/file?id=10.1371/journal.ppat.1004713&type=printable",
+      "path": "sources/E767.pdf",
+      "sha256": "9ce1fc5da2dc6ee115625040b60142176184eaa6432b8034b8e838e950ddb6c6",
+      "pages": 24
+    }
   },
   "E769": {
     "doi": "10.3390/insects11090604",
@@ -5431,7 +5875,13 @@
     "journal": "Insects",
     "metadata_url": "https://api.crossref.org/works/10.3390/insects11090604",
     "article_url": "https://doi.org/10.3390/insects11090604",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.mdpi.com/2075-4450/11/9/604/pdf",
+      "path": "sources/E769.pdf",
+      "sha256": "c8beecc059097b0cb0d748091a2b149fe71f268eb4b09b51a26e894d6bbf4b0f",
+      "pages": 17
+    }
   },
   "E770": {
     "doi": "10.1371/journal.pone.0002083",
@@ -5446,7 +5896,13 @@
     "journal": "PLoS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0002083",
     "article_url": "https://doi.org/10.1371/journal.pone.0002083",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0002083&type=printable",
+      "path": "sources/E770.pdf",
+      "sha256": "106f751788028555349fcfdf4e168ed49857e60ecf43e9d846889a547c1e8fb5",
+      "pages": 8
+    }
   },
   "E771": {
     "doi": "10.1371/journal.pone.0121731",
@@ -5459,7 +5915,13 @@
     "journal": "PLOS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0121731",
     "article_url": "https://doi.org/10.1371/journal.pone.0121731",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0121731&type=printable",
+      "path": "sources/E771.pdf",
+      "sha256": "22739463ba5d3c57e3aa86f46669d5fede2406974585cb04d049ec6d54170432",
+      "pages": 19
+    }
   },
   "E777": {
     "doi": "10.1038/s41467-017-01935-0",
@@ -5478,7 +5940,13 @@
     "journal": "Nature Communications",
     "metadata_url": "https://api.crossref.org/works/10.1038/s41467-017-01935-0",
     "article_url": "https://doi.org/10.1038/s41467-017-01935-0",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.nature.com/articles/s41467-017-01935-0.pdf",
+      "path": "sources/E777.pdf",
+      "sha256": "625818082c7ca8f11cd2791671e180f1266c45a3d98dcc8da7db217a03893ae7",
+      "pages": 9
+    }
   },
   "E779": {
     "doi": "10.3390/insects4010071",
@@ -5492,7 +5960,13 @@
     "journal": "Insects",
     "metadata_url": "https://api.crossref.org/works/10.3390/insects4010071",
     "article_url": "https://doi.org/10.3390/insects4010071",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://www.mdpi.com/2075-4450/4/1/71/pdf",
+      "path": "sources/E779.pdf",
+      "sha256": "61de74ae1466bb708f874360dff98500767abd3e77e2456592bca982f67672b7",
+      "pages": 19
+    }
   },
   "E791": {
     "doi": "10.7717/peerj.652",
@@ -5525,7 +5999,13 @@
     "journal": "Frontiers in Physiology",
     "metadata_url": "https://api.crossref.org/works/10.3389/fphys.2019.00152",
     "article_url": "https://doi.org/10.3389/fphys.2019.00152",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fphys.2019.00152/pdf",
+      "path": "sources/E794.pdf",
+      "sha256": "d38f568f16ac99915d5b82701ba8702256840b9bcedadbf897cb69e1f6bfde22",
+      "pages": 24
+    }
   },
   "E795": {
     "doi": "10.1371/journal.pone.0160333",
@@ -5541,7 +6021,13 @@
     "journal": "PLOS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0160333",
     "article_url": "https://doi.org/10.1371/journal.pone.0160333",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0160333&type=printable",
+      "path": "sources/E795.pdf",
+      "sha256": "225a5c9de634fbd8af27129b3bae5ae89c80e9820fc1aeec199af24525c4e2e7",
+      "pages": 22
+    }
   },
   "E808": {
     "doi": "10.1186/s13071-017-2271-9",
@@ -5563,7 +6049,13 @@
     "journal": "Parasites & Vectors",
     "metadata_url": "https://api.crossref.org/works/10.1186/s13071-017-2271-9",
     "article_url": "https://doi.org/10.1186/s13071-017-2271-9",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/s13071-017-2271-9.pdf",
+      "path": "sources/E808.pdf",
+      "sha256": "8550be95da71d46076fbea3e12c62af93cb2a22657fb7d7710fd5b6dccbba688",
+      "pages": 12
+    }
   },
   "E815": {
     "doi": "10.1371/journal.pone.0036168",
@@ -5582,7 +6074,13 @@
     "journal": "PLoS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0036168",
     "article_url": "https://doi.org/10.1371/journal.pone.0036168",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0036168&type=printable",
+      "path": "sources/E815.pdf",
+      "sha256": "b542812bb48eabf3ae2470f1f25401f8a69abd40cde6c66857305fa29fb42b81",
+      "pages": 11
+    }
   },
   "E816": {
     "doi": "10.3390/insects8030102",
@@ -5596,7 +6094,13 @@
     "journal": "Insects",
     "metadata_url": "https://api.crossref.org/works/10.3390/insects8030102",
     "article_url": "https://doi.org/10.3390/insects8030102",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.mdpi.com/2075-4450/8/3/102/pdf",
+      "path": "sources/E816.pdf",
+      "sha256": "c78081bbe879b9b38c90d6855ec51ad1c482de9f76206e0f435b5f11bc2faecb",
+      "pages": 14
+    }
   },
   "E820": {
     "doi": "10.1186/s13071-014-0593-4",
@@ -5610,7 +6114,13 @@
     "journal": "Parasites & Vectors",
     "metadata_url": "https://api.crossref.org/works/10.1186/s13071-014-0593-4",
     "article_url": "https://doi.org/10.1186/s13071-014-0593-4",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/s13071-014-0593-4.pdf",
+      "path": "sources/E820.pdf",
+      "sha256": "e9bd3893f86d0ba1efae3cbb7acdd2dbb8caa2fc8921b0af0b28a86c977b4609",
+      "pages": 12
+    }
   },
   "E822": {
     "doi": "10.1371/journal.pone.0002751",
@@ -5631,7 +6141,13 @@
     "journal": "PLoS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0002751",
     "article_url": "https://doi.org/10.1371/journal.pone.0002751",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0002751&type=printable",
+      "path": "sources/E822.pdf",
+      "sha256": "31494aded8752633f5f54bc914a59de1e85169ba6c58fc8164aec6e89151d0b5",
+      "pages": 12
+    }
   },
   "E834": {
     "doi": "10.1016/j.cub.2020.09.020",
@@ -5674,7 +6190,13 @@
     "journal": "Parasites & Vectors",
     "metadata_url": "https://api.crossref.org/works/10.1186/1756-3305-4-60",
     "article_url": "https://doi.org/10.1186/1756-3305-4-60",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/1756-3305-4-60.pdf",
+      "path": "sources/E860.pdf",
+      "sha256": "83596f04afa38936974e37d883c02d776dac885718cba2d8e764307c8a26034a",
+      "pages": 11
+    }
   },
   "E863": {
     "doi": "10.1038/srep29608",
@@ -5687,7 +6209,13 @@
     "journal": "Scientific Reports",
     "metadata_url": "https://api.crossref.org/works/10.1038/srep29608",
     "article_url": "https://doi.org/10.1038/srep29608",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.nature.com/articles/srep29608.pdf",
+      "path": "sources/E863.pdf",
+      "sha256": "2111b68feb066dd6e3bb724a83c6a4591c9962e6569be489bc119e61fe6c3ad8",
+      "pages": 10
+    }
   },
   "E869": {
     "doi": "10.1038/srep46554",
@@ -5703,7 +6231,13 @@
     "journal": "Scientific Reports",
     "metadata_url": "https://api.crossref.org/works/10.1038/srep46554",
     "article_url": "https://doi.org/10.1038/srep46554",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.nature.com/articles/srep46554.pdf",
+      "path": "sources/E869.pdf",
+      "sha256": "d99b7c9d0883e8f808ad2b53597f7d08c1f05e1c4119fe4021b4d4b90a2a788a",
+      "pages": 10
+    }
   },
   "E878": {
     "doi": "10.1186/1756-3305-5-234",
@@ -5719,7 +6253,13 @@
     "journal": "Parasites & Vectors",
     "metadata_url": "https://api.crossref.org/works/10.1186/1756-3305-5-234",
     "article_url": "https://doi.org/10.1186/1756-3305-5-234",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/1756-3305-5-234.pdf",
+      "path": "sources/E878.pdf",
+      "sha256": "1d56c8f0b132a0b31112961af77b07dfac675f1fe8df1efcaacf70eb7f6c0795",
+      "pages": 11
+    }
   },
   "E879": {
     "doi": "10.1128/mbio.00503-21",
@@ -5771,7 +6311,13 @@
     "journal": "Scientific Reports",
     "metadata_url": "https://api.crossref.org/works/10.1038/srep27242",
     "article_url": "https://doi.org/10.1038/srep27242",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.nature.com/articles/srep27242.pdf",
+      "path": "sources/E884.pdf",
+      "sha256": "3e7cf37dd5aad03ad4f776989aba3e23b462d584088f08028e0e1c67dbc2b35a",
+      "pages": 11
+    }
   },
   "E888": {
     "doi": "10.1371/journal.pone.0182533",
@@ -5792,7 +6338,13 @@
     "journal": "PLOS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0182533",
     "article_url": "https://doi.org/10.1371/journal.pone.0182533",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0182533&type=printable",
+      "path": "sources/E888.pdf",
+      "sha256": "096f4628e4a5b04a586ef7e2346ff574388c7eee78a952e1aabc6647a8900885",
+      "pages": 15
+    }
   },
   "E890": {
     "doi": "10.1007/s10646-010-0546-4",
@@ -5829,7 +6381,13 @@
     "journal": "Parasites & Vectors",
     "metadata_url": "https://api.crossref.org/works/10.1186/1756-3305-7-235",
     "article_url": "https://doi.org/10.1186/1756-3305-7-235",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/1756-3305-7-235.pdf",
+      "path": "sources/E896.pdf",
+      "sha256": "9a5fd62387f74419485045141d9bdb91b98ee44f85472e64faf744f395f8815a",
+      "pages": 7
+    }
   },
   "E897": {
     "doi": "10.3390/ijerph14050521",
@@ -5848,7 +6406,13 @@
     "journal": "International Journal of Environmental Research and Public Health",
     "metadata_url": "https://api.crossref.org/works/10.3390/ijerph14050521",
     "article_url": "https://doi.org/10.3390/ijerph14050521",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.mdpi.com/1660-4601/14/5/521/pdf",
+      "path": "sources/E897.pdf",
+      "sha256": "4bb6a275acf736b763634ee3c9a47ea08f9e2a721c94d4f4caff6b97ed02facf",
+      "pages": 10
+    }
   },
   "E905": {
     "doi": "10.3389/fphys.2013.00013",
@@ -5878,7 +6442,13 @@
     "journal": "Scientific Reports",
     "metadata_url": "https://api.crossref.org/works/10.1038/s41598-021-83341-7",
     "article_url": "https://doi.org/10.1038/s41598-021-83341-7",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.nature.com/articles/s41598-021-83341-7.pdf",
+      "path": "sources/E906.pdf",
+      "sha256": "6ee519350d7bb7722ebbdad58fb12ba77c57cb0a2245fa28f3c4330e985bc29d",
+      "pages": 11
+    }
   },
   "E915": {
     "doi": "10.3382/ps/pey118",
@@ -5930,7 +6500,13 @@
     "journal": "Nature Communications",
     "metadata_url": "https://api.crossref.org/works/10.1038/s41467-024-44915-x",
     "article_url": "https://doi.org/10.1038/s41467-024-44915-x",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.nature.com/articles/s41467-024-44915-x.pdf",
+      "path": "sources/E920.pdf",
+      "sha256": "a02dd4d84d75d2c45f5cae3f9370707af399e57e8d5a6bce9776108e6da36618",
+      "pages": 15
+    }
   },
   "E925": {
     "doi": "10.3390/insects11080474",
@@ -5944,7 +6520,13 @@
     "journal": "Insects",
     "metadata_url": "https://api.crossref.org/works/10.3390/insects11080474",
     "article_url": "https://doi.org/10.3390/insects11080474",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.mdpi.com/2075-4450/11/8/474/pdf",
+      "path": "sources/E925.pdf",
+      "sha256": "ff5354cdaf22b38c1c3295b30f2643e659a6226e51247f6e4c9ea1ce5b3dbaab",
+      "pages": 15
+    }
   },
   "E928": {
     "doi": "10.1371/journal.pone.0182814",
@@ -5961,7 +6543,13 @@
     "journal": "PLOS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0182814",
     "article_url": "https://doi.org/10.1371/journal.pone.0182814",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0182814&type=printable",
+      "path": "sources/E928.pdf",
+      "sha256": "6be8b08e0c4292e7daffdadd6245d49f58ae64792350db83ca5bca6a697811d0",
+      "pages": 24
+    }
   },
   "E934": {
     "doi": "10.1016/j.bjm.2016.01.012",
@@ -6020,7 +6608,13 @@
     "journal": "Parasites & Vectors",
     "metadata_url": "https://api.crossref.org/works/10.1186/1756-3305-7-380",
     "article_url": "https://doi.org/10.1186/1756-3305-7-380",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/1756-3305-7-380.pdf",
+      "path": "sources/E940.pdf",
+      "sha256": "72e0fa475f0f898da46a49e4a7dbad3a6e46889d9c04c844cb37a6f67a38bca2",
+      "pages": 13
+    }
   },
   "E952": {
     "doi": "10.3389/fphar.2017.00104",
@@ -6085,7 +6679,13 @@
     "journal": "PLOS Pathogens",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.ppat.1006751",
     "article_url": "https://doi.org/10.1371/journal.ppat.1006751",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plospathogens/article/file?id=10.1371/journal.ppat.1006751&type=printable",
+      "path": "sources/E961.pdf",
+      "sha256": "b972633d92b6695ebc2ad64e49382842da777127d9df9ab3601a51f2f56f15fc",
+      "pages": 19
+    }
   },
   "E964": {
     "doi": "10.1186/s13071-015-0933-z",
@@ -6108,7 +6708,13 @@
     "journal": "Parasites & Vectors",
     "metadata_url": "https://api.crossref.org/works/10.1186/s13071-015-0933-z",
     "article_url": "https://doi.org/10.1186/s13071-015-0933-z",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/s13071-015-0933-z.pdf",
+      "path": "sources/E964.pdf",
+      "sha256": "9689af813add5bf938ab599dd5be25a81a8f1500887682f07014b046ea4f9000",
+      "pages": 9
+    }
   },
   "E967": {
     "doi": "10.7717/peerj.522",
@@ -6139,7 +6745,13 @@
     "journal": "Scientific Reports",
     "metadata_url": "https://api.crossref.org/works/10.1038/s41598-019-40396-x",
     "article_url": "https://doi.org/10.1038/s41598-019-40396-x",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.nature.com/articles/s41598-019-40396-x.pdf",
+      "path": "sources/E968.pdf",
+      "sha256": "ac9fa5b4eff1d09887d3db02297b7254aa68c40cdce48ece35f7e68f3018fd60",
+      "pages": 10
+    }
   },
   "E974": {
     "doi": "10.1186/1756-3305-3-40",
@@ -6158,7 +6770,13 @@
     "journal": "Parasites & Vectors",
     "metadata_url": "https://api.crossref.org/works/10.1186/1756-3305-3-40",
     "article_url": "https://doi.org/10.1186/1756-3305-3-40",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/1756-3305-3-40.pdf",
+      "path": "sources/E974.pdf",
+      "sha256": "154fc67e2254452798d36e7b279a83c8eb2507cef4826988755fd1edb6df239f",
+      "pages": 6
+    }
   },
   "E978": {
     "doi": "10.1111/1744-7917.12538",
@@ -6197,7 +6815,13 @@
     "journal": "Plants",
     "metadata_url": "https://api.crossref.org/works/10.3390/plants11091203",
     "article_url": "https://doi.org/10.3390/plants11091203",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.mdpi.com/2223-7747/11/9/1203/pdf",
+      "path": "sources/E982.pdf",
+      "sha256": "a992ee2e0a6832899fcc3053bee728cb5eaa4d25ad8f62b29bc5ef8b0dc76b6a",
+      "pages": 17
+    }
   },
   "E985": {
     "doi": "10.1016/j.envpol.2021.116566",
@@ -6237,7 +6861,13 @@
     "journal": "PLOS ONE",
     "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0226534",
     "article_url": "https://doi.org/10.1371/journal.pone.0226534",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0226534&type=printable",
+      "path": "sources/E990.pdf",
+      "sha256": "5267cf90c834efa6db80a77a9b75c671fe52a0755a0a00c1af2ccf5fefecbb3d",
+      "pages": 19
+    }
   },
   "E991": {
     "doi": "10.3390/insects10100324",
@@ -6256,7 +6886,13 @@
     "journal": "Insects",
     "metadata_url": "https://api.crossref.org/works/10.3390/insects10100324",
     "article_url": "https://doi.org/10.3390/insects10100324",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.mdpi.com/2075-4450/10/10/324/pdf",
+      "path": "sources/E991.pdf",
+      "sha256": "861823ff574ca56204d900296811ee093dbe9db926776793190fbece8c9758bc",
+      "pages": 12
+    }
   },
   "E1000": {
     "doi": "10.7554/elife.68583",
@@ -6273,7 +6909,13 @@
     "journal": "eLife",
     "metadata_url": "https://api.crossref.org/works/10.7554/elife.68583",
     "article_url": "https://doi.org/10.7554/elife.68583",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://cdn.elifesciences.org/articles/68583/elife-68583-v4.pdf",
+      "path": "sources/E1000.pdf",
+      "sha256": "6f109f4948b2428c7269f62c51bd30168b4b5e6e0440d9006cc7ee442c135da2",
+      "pages": 23
+    }
   },
   "M87": {
     "doi": "10.1038/nature12730",
@@ -6936,7 +7578,13 @@
     "journal": "Nature",
     "metadata_url": "https://api.crossref.org/works/10.1038/s41586-023-06555-x",
     "article_url": "https://doi.org/10.1038/s41586-023-06555-x",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.nature.com/articles/s41586-023-06555-x.pdf",
+      "path": "sources/M542.pdf",
+      "sha256": "fe4cdfb0aaa4fb539b89bfb0280731f2619820c2dc97440360e1bf74f3bee798",
+      "pages": 26
+    }
   },
   "M563": {
     "doi": "10.1038/nature08899",
@@ -7237,7 +7885,13 @@
     "journal": "Nature",
     "metadata_url": "https://api.crossref.org/works/10.1038/s41586-023-05896-x",
     "article_url": "https://doi.org/10.1038/s41586-023-05896-x",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.nature.com/articles/s41586-023-05896-x.pdf",
+      "path": "sources/M630.pdf",
+      "sha256": "f850d6528541c068348f53497a9b8cf2f88db95b58c25bf1ed8ecb52bfb5972e",
+      "pages": 63
+    }
   },
   "M649": {
     "doi": "10.1038/s41586-020-03045-2",
@@ -7418,7 +8072,13 @@
     "journal": "Nature",
     "metadata_url": "https://api.crossref.org/works/10.1038/s41586-020-2077-3",
     "article_url": "https://doi.org/10.1038/s41586-020-2077-3",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.nature.com/articles/s41586-020-2077-3.pdf",
+      "path": "sources/M668.pdf",
+      "sha256": "28067c32b1ecea2a2f6b23bb396c85669c4c5be01c3c7c25c9cbed5a8cf45f3c",
+      "pages": 39
+    }
   },
   "M674": {
     "doi": "10.1038/nature13421",
@@ -7606,7 +8266,13 @@
     "journal": "Nature",
     "metadata_url": "https://api.crossref.org/works/10.1038/s41586-021-04387-1",
     "article_url": "https://doi.org/10.1038/s41586-021-04387-1",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.nature.com/articles/s41586-021-04387-1.pdf",
+      "path": "sources/M707.pdf",
+      "sha256": "8c6f00eb5903b245531d9f8db5b501290bbb70393256e2e5eb44ee52d572a078",
+      "pages": 14
+    }
   },
   "M712": {
     "doi": "10.1038/nature09042",
@@ -7994,7 +8660,13 @@
     "journal": "Nature",
     "metadata_url": "https://api.crossref.org/works/10.1038/s41586-023-06373-1",
     "article_url": "https://doi.org/10.1038/s41586-023-06373-1",
-    "pdf": null
+    "pdf": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.nature.com/articles/s41586-023-06373-1.pdf",
+      "path": "sources/M809.pdf",
+      "sha256": "cc45f8ffbaf2d980a09499cee39d3564ee7dfd042ce3ce21e84c268469ac2b40",
+      "pages": 28
+    }
   },
   "M812": {
     "doi": "10.1038/nature11139",

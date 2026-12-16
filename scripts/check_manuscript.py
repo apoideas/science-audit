@@ -127,9 +127,18 @@ def check_numbers(directory):
 def check_minor_graphics():
     from ento_audit.minor import census, fingerprint
 
+    from ento_audit.fulltext import ledger, probabilities
+
+    checks = ledger()
+    with Image.open(SOURCE / "figures/tails.png") as graphic:
+        if graphic.info.get("TestsSHA256") != fingerprint(probabilities(checks)):
+            raise ValueError("Stale context graphic for probability checks")
+        graphic.verify()
     for key, row in census()["contexts"].items():
         with Image.open(SOURCE / f"figures/minor-{key.lower()}.png") as graphic:
-            if graphic.info.get("ContextSHA256") != fingerprint(row):
+            if graphic.info.get("ContextSHA256") != fingerprint(
+                row
+            ) or graphic.info.get("ReviewSHA256") != fingerprint(checks[key]):
                 raise ValueError(f"Stale context graphic for {key}")
             graphic.verify()
 
