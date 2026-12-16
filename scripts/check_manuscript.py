@@ -74,7 +74,8 @@ def check_navigation(doc):
         )
     return {
         "contents_destinations": len(targets),
-        "papers": len(data["navigation"]),
+        "entries": len(data["navigation"]),
+        "papers": len({row["doi"] for row in data["navigation"]}),
         "issues": len(expected) - len(data["navigation"]),
     }
 

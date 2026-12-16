@@ -63,7 +63,7 @@ For reproducibility, preserve the TOML, source registries, software revision and
 
 ## Compare cohorts after standardization
 
-The [year analysis](standardized.json) uses a common distribution of publication years. Each cohort contributes its empirical counts to the same pool. Only years represented in both cohorts receive weight. The percentage-point difference uses the order of the two aliases in the TOML file, with the second cohort subtracted from the first. Each year’s weight is proportional to the combined number of selected entries in that year.
+The [year analysis](standardized.json) groups by the original registry field `publication_year`. A bibliographic record can carry a different publication date. For example, E937 is dated 2017 in the registry and 2018 in the article catalogue. The calculation uses a common distribution of publication years. Each cohort contributes its empirical counts to the same pool. Only years represented in both cohorts receive weight. The percentage-point difference uses the order of the two aliases in the TOML file, with the second cohort subtracted from the first. Each year’s weight is proportional to the combined number of selected entries in that year.
 
 ```sh
 uv run --no-sync python -m ento_audit.standardize configs/all.toml

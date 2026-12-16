@@ -8,11 +8,13 @@ Science Audit publishes screening decisions for two cohorts of highly cited empi
 
 [Read the manuscript](docs/publication/Science-Audit.pdf) · [Browse the complete paper register](docs/publication/paper-register.pdf) · [Explore the 2,000 records](docs/publication/all/papers.csv) · [Inspect PDF provenance](docs/publication/README.md)
 
-The Results section contains 89 cited papers and 111 issue headings. The [configurable explorer](docs/explore.md) reproduces the full registry, the four minor L2 records at numerical level three and the additional twenty comparison records. The [issue index](docs/publication/issues.csv) links each paper to a numbered issue and a page in this edition. The supplement retains all 313 minor L2 entries.
+The Results section contains 129 screening entries for 128 distinct papers and 151 issue headings. The [configurable explorer](docs/explore.md) reproduces the full registry, the four minor L2 records at numerical level three and the additional sixty comparison records. The [issue index](docs/publication/issues.csv) links each paper to a numbered issue and a page in this edition. The supplement retains all 313 minor L2 entries.
 
 ## From screening signals to case review
 
 The [methods paper by Tucker Chambers and Daniel Ari Friedman](docs/manuscript/README.md) examines why queries on numerical evidence and final triage produce different case lists. Its [illustrated atlas](docs/atlas.md) follows all ten L3 dossiers and gives each serious L2 entry a cited review question. See the [unit correction](docs/manuscript/11_pollen.md) before using the archived pollen case.
+
+The [publication-year analysis](docs/standardized.json) compares the combined serious L2 and L3 percentages. The observed gap of 4.5 percentage points changes to 4.474 after both cohorts are weighted to the same distribution of shared years. These percentages describe screening outcomes in the selected lists.
 
 ![Of 37 empirical entries carrying numerical evidence level three, ten received L3 triage, 23 serious L2 and four minor L2.](docs/manuscript/assets/graphical-abstract.png)
 
