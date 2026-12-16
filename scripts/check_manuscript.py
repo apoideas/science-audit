@@ -121,11 +121,20 @@ def check_graphics():
         "figures/levels.png",
         "figures/ranks.png",
         "figures/signals.png",
+        "figures/yearmix.png",
     ]
     for path in paths + [f"figures/{key}.png" for key in data]:
         with Image.open(SOURCE / path) as graphic:
             if graphic.info.get("SummarySHA256") != expected:
                 raise ValueError(f"Stale {path}. Regenerate with scripts/figures.py")
+            if (
+                path == "figures/yearmix.png"
+                and graphic.info.get("AnalysisSHA256")
+                != hashlib.sha256(
+                    Path("docs/standardized.json").read_bytes()
+                ).hexdigest()
+            ):
+                raise ValueError("Stale year comparison figure")
             if path not in paths:
                 digest = hashlib.sha256(
                     json.dumps(data[Path(path).stem], sort_keys=True).encode()

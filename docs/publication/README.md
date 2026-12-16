@@ -2,7 +2,7 @@
 
 [Current manuscript](Science-Audit.pdf) · [Complete paper register](paper-register.pdf) · [Issue index](issues.csv) · [Article metadata and attribution](articles.json)
 
-The manuscript reviews 89 papers. The register covers all 2,000 empirical entries and keeps repeated papers in their respective cohorts. The two PDFs answer different questions. Consult the [selection rules](../explore.md) before drawing comparisons.
+The manuscript reviews 129 entries representing 128 distinct papers. The register covers all 2,000 empirical entries and keeps repeated papers in their respective cohorts. The two PDFs answer different questions. Consult the [selection rules](../explore.md) before drawing comparisons.
 
 ## Tracked material
 
@@ -10,15 +10,15 @@ The manuscript reviews 89 papers. The register covers all 2,000 empirical entrie
 |---|---|
 | [Full selection](all/papers.csv) and [counts](all/analysis.json) | DOI, title, journal, year, cohort, original rank, citations, review stage, tier and numerical level. |
 | [Discordant selections](level3-minor/papers.csv) and [counts](level3-minor/analysis.json) | Four level-three signals that ended at minor L2. |
-| [Comparison selections](comparisons/papers.csv) and [counts](comparisons/analysis.json) | Ten additional minor L2 papers per cohort in citation order with a recorded headline. |
+| [Comparison selections](comparisons/papers.csv) and [counts](comparisons/analysis.json) | Thirty additional minor L2 papers per cohort in citation order with a recorded headline. |
 | [Issues](issues.csv) | A row for each issue with section number, page, DOI, tier and archived copy when available. |
 | [Source articles](sources/) | Unmodified publisher files stored by cohort and rank. |
-| [History](history/) | Superseded initial, illustrated, case atlas and Results editions. Refer to the current edition for qualifications and corrections. |
+| [History](history/) | Superseded initial, illustrated, case atlas, Results and expanded editions. Refer to the current edition for qualifications and corrections. |
 | [Build record](build.json) and [checksums](manifest.json) | Source revision, renderer revision, validation results, input hashes, page counts, PDF metadata and SHA-256 digests. The manifest excludes itself. |
 
 ## Rights and provenance
 
-The [article catalogue](articles.json) records each reviewed paper’s authors, journal, year, DOI, publisher link and Crossref endpoint. A non-null PDF entry identifies the exact archived version, source URL, license link, page count and checksum. The archive contains 42 source PDFs with Creative Commons attribution or public domain dedication notices checked in the article files. Respect any separately credited material, individual license conditions and the original authors’ attribution. Article copies retain their original notices. No publisher files were altered.
+The [article catalogue](articles.json) records each reviewed paper’s authors, journal, year, DOI, publisher link and Crossref endpoint. A non-null PDF entry identifies the exact archived version, source URL, license link, page count and checksum. The archive contains 56 source PDFs with Creative Commons attribution or public domain dedication notices checked in the article files. Respect any separately credited material, individual license conditions and the original authors’ attribution. Article copies retain their original notices. No publisher files were altered.
 
 An empty PDF field means that no copy was included. Reasons include unavailable publisher downloads and unclear or more restrictive reuse terms. It says nothing about the paper’s quality or whether a copy might be obtained elsewhere. The source inventory covers the papers in Results. The full register supplies bibliographic metadata for the remaining records. Its DOI links can resolve to subsequent versions.
 

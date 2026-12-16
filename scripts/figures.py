@@ -226,6 +226,63 @@ def signals(data):
     save(fig, ROOT / "figures/signals.png")
 
 
+def yearmix():
+    from ento_audit.standardize import run
+
+    data = run(
+        Path("configs/all.toml"), "publication_year", ["L2_serious", "L3_misconduct"]
+    )
+    if data != json.loads(Path("docs/standardized.json").read_text()):
+        raise ValueError("Stale standardization results")
+    result = data["comparison"]
+    pairs = sorted(result["omit_one_gap_pp"].items())
+    fig, ax = canvas(230)
+    label(
+        ax,
+        4,
+        14,
+        "Serious L2 or L3   /   Entomology minus Nature and Science",
+        11,
+        INK,
+        "bold",
+    )
+    label(ax, 715, 14, "Omitted year", 10, MUTED, "bold", "right")
+
+    def y(v):
+        return 184 - (v - 4) * 149
+
+    for tick in (4, 4.2, 4.4, 4.6, 4.8):
+        label(ax, 32, y(tick), f"{tick:.1f}", 9, MUTED, "normal", "right")
+        rect(ax, 44, y(tick), 668, 1, "#d9e5eb")
+    baseline = result["standardized"]["gap_pp"]
+    ax.plot([44, 712], [y(baseline)] * 2, color=INK, lw=1, ls="--")
+    for j, (yr, value) in enumerate(pairs):
+        x = 56 + 35.7 * j
+        color = TEAL if value >= baseline else ORANGE
+        ax.plot([x, x], [y(baseline), y(value)], color=color, lw=1.35)
+        ax.scatter([x], [y(value)], s=28, color=color, zorder=3)
+        if value in result["range_pp"]:
+            label(
+                ax,
+                x,
+                y(value) + (-14 if value > baseline else 14),
+                f"{value:.3f}",
+                9,
+                color,
+                "bold",
+                "center",
+            )
+        if j % 2 == 0 or value in result["range_pp"]:
+            label(ax, x, 205, yr, 8, INK, "normal", "center")
+    save(
+        fig,
+        ROOT / "figures/yearmix.png",
+        AnalysisSHA256=hashlib.sha256(
+            Path("docs/standardized.json").read_bytes()
+        ).hexdigest(),
+    )
+
+
 if __name__ == "__main__":
     report = summary(Path("audits"))
     if report != json.loads(Path("docs/summary.json").read_text()):
@@ -234,3 +291,4 @@ if __name__ == "__main__":
     matrix(report)
     rank(report)
     signals(report)
+    yearmix()

@@ -1,4 +1,4 @@
-limit_per_cohort = 10
+limit_per_cohort = 30
 block_width = 100
 group_by = ["cohort", "final_triage_tier", "final_evidence_level", "adjudicated_by", "publication_year", "rank_block"]
 

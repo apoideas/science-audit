@@ -41,8 +41,8 @@ class AnalysisProfiles(unittest.TestCase):
     def test_comparison_index(self):
         _, high = analyze(ROOT / "configs/level3-minor.toml")
         report, comparisons = analyze(ROOT / "configs/comparisons.toml")
-        self.assertEqual(report["totals"]["selected"], 20)
-        self.assertEqual([r["selected"] for r in report["groups"]["cohort"]], [10, 10])
+        self.assertEqual(report["totals"]["selected"], 60)
+        self.assertEqual([r["selected"] for r in report["groups"]["cohort"]], [30, 30])
         excluded = {p["doi"] for p in high}
         index = json.loads((ROOT / "docs/finding-index.json").read_text())["minor"]
         self.assertEqual(

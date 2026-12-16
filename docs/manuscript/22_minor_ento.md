@@ -1,6 +1,6 @@
 \RegisterGroup{Minor L2 — Entomology comparison papers}
 
-To examine questions outside numerical level three, we selected the first ten minor L2 entries with a nonempty finding headline in each cohort after excluding level-three signals. Ordering follows citation rank. The selection favors highly cited papers and entries with a recorded headline [@release].
+To examine questions outside numerical level three, we selected the first thirty minor L2 entries with a nonempty finding headline in each cohort after excluding level-three signals. Ordering follows citation rank. The selection favors highly cited papers and entries with a recorded headline [@release].
 
 ## E2 — Henry et al.
 

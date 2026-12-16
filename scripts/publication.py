@@ -157,6 +157,8 @@ def source_files():
         *Path("scripts").glob("*.py"),
         Path("scripts/manuscript.sh"),
         Path("src/ento_audit/explore.py"),
+        Path("src/ento_audit/standardize.py"),
+        Path("docs/standardized.json"),
         Path("src/ento_audit/analysis.py"),
         Path("src/ento_audit/release.py"),
         Path("uv.lock"),
@@ -274,7 +276,8 @@ def assemble(refresh=False):
     return dict(
         pdfs=sum(k.endswith(".pdf") for k in manifest),
         source_pdfs=sum(bool(a["pdf"]) for a in articles.values()),
-        papers=len(articles),
+        entries=len(articles),
+        papers=len({a["doi"] for a in articles.values()}),
         issues=report["issue_count"],
         register=stats,
     )

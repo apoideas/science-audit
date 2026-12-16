@@ -970,6 +970,230 @@
       "updates": []
     },
     {
+      "rank": "E140",
+      "doi": "10.1038/s41586-021-03787-7",
+      "section": "22_more_0.md",
+      "paper_heading": "E140 — Siviter et al.",
+      "citation": "e140",
+      "findings": [
+        "Bee mortality and cage dependence"
+      ],
+      "updates": [
+        "10.1038/s41586-023-05997-7"
+      ]
+    },
+    {
+      "rank": "E142",
+      "doi": "10.1371/journal.pone.0076548",
+      "section": "22_more_0.md",
+      "paper_heading": "E142 — Biondi et al.",
+      "citation": "e142",
+      "findings": [
+        "Probability thresholds in treatment comparisons"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E145",
+      "doi": "10.1083/jcb.200812150",
+      "section": "22_more_0.md",
+      "paper_heading": "E145 — Fouquet et al.",
+      "citation": "e145",
+      "findings": [
+        "Possible transcription in the methods"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E177",
+      "doi": "10.1186/1741-7007-8-152",
+      "section": "22_more_0.md",
+      "paper_heading": "E177 — Buchon et al.",
+      "citation": "e177",
+      "findings": [
+        "Thickness units for resin sections"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E181",
+      "doi": "10.1371/journal.pone.0009607",
+      "section": "22_more_0.md",
+      "paper_heading": "E181 — Everaerts et al.",
+      "citation": "e181",
+      "findings": [
+        "Multiplicity and the confidence limit rule"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E183",
+      "doi": "10.1371/journal.pone.0103891",
+      "section": "22_more_0.md",
+      "paper_heading": "E183 — Castillo Lopez et al.",
+      "citation": "e183",
+      "findings": [
+        "Treatment effects in the initial trial"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E193",
+      "doi": "10.1111/eea.12716",
+      "section": "22_more_0.md",
+      "paper_heading": "E193 — Barragan‐Fonseca et al.",
+      "citation": "e193",
+      "findings": [
+        "Decimal placement in the survival interaction"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E202",
+      "doi": "10.1186/1756-3305-3-19",
+      "section": "22_more_0.md",
+      "paper_heading": "E202 — Ruiz et al.",
+      "citation": "e202",
+      "findings": [
+        "Coefficient scales in supplementary equations"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E204",
+      "doi": "10.1371/journal.pone.0121157",
+      "section": "22_more_0.md",
+      "paper_heading": "E204 — Jaffé et al.",
+      "citation": "e204",
+      "findings": [
+        "Changing survey samples during variable selection"
+      ],
+      "updates": [
+        "10.1371/journal.pone.0130111"
+      ]
+    },
+    {
+      "rank": "E209",
+      "doi": "10.1038/ncomms11629",
+      "section": "22_more_0.md",
+      "paper_heading": "E209 — Long and Krupke",
+      "citation": "e209",
+      "findings": [
+        "Landscape comparisons and overlapping foraging ranges"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E213",
+      "doi": "10.1186/1471-2164-12-496",
+      "section": "22_more_1.md",
+      "paper_heading": "E213 — Alaux et al.",
+      "citation": "e213",
+      "findings": [
+        "Cage clustering and expression normalization"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E217",
+      "doi": "10.1371/journal.pgen.1001159",
+      "section": "22_more_1.md",
+      "paper_heading": "E217 — Biteau et al.",
+      "citation": "e217",
+      "findings": [
+        "Shared controls within a figure"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E226",
+      "doi": "10.1016/j.neuron.2015.03.025",
+      "section": "22_more_1.md",
+      "paper_heading": "E226 — Owald et al.",
+      "citation": "e226",
+      "findings": [
+        "Paired hemispheres within flies"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E228",
+      "doi": "10.1083/jcb.200812176",
+      "section": "22_more_1.md",
+      "paper_heading": "E228 — Oser et al.",
+      "citation": "e228",
+      "findings": [
+        "Cell measurements across time and genotype"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E236",
+      "doi": "10.1038/s41598-017-01361-8",
+      "section": "22_more_1.md",
+      "paper_heading": "E236 — Tosi et al.",
+      "citation": "e236",
+      "findings": [
+        "Chronic exposure and flight distance"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E252",
+      "doi": "10.1038/srep32108",
+      "section": "22_more_1.md",
+      "paper_heading": "E252 — Wu-Smart and Spivak",
+      "citation": "e252",
+      "findings": [
+        "Queen egg production and the reported test"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E255",
+      "doi": "10.1038/s41467-019-08303-0",
+      "section": "22_more_1.md",
+      "paper_heading": "E255 — Ellegaard and Engel",
+      "citation": "e255",
+      "findings": [
+        "Count models and relative abundance"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E271",
+      "doi": "10.1371/journal.pone.0013181",
+      "section": "22_more_1.md",
+      "paper_heading": "E271 — Bromenshenk et al.",
+      "citation": "e271",
+      "findings": [
+        "Group counts in discriminant analysis"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E272",
+      "doi": "10.1038/s41467-018-07964-7",
+      "section": "22_more_1.md",
+      "paper_heading": "E272 — Kandul et al.",
+      "citation": "e272",
+      "findings": [
+        "Direction of probability inequalities"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E278",
+      "doi": "10.1186/1756-3305-4-113",
+      "section": "22_more_1.md",
+      "paper_heading": "E278 — Atieli et al.",
+      "citation": "e278",
+      "findings": [
+        "Prevalence denominators across reporting sections"
+      ],
+      "updates": []
+    },
+    {
       "rank": "M18",
       "doi": "10.1038/nature06536",
       "citation": "m18",
@@ -1076,6 +1300,228 @@
       "section": "23_minor_multi.md",
       "findings": [
         "Training and evaluation patterns"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M156",
+      "doi": "10.1038/nature16932",
+      "section": "23_more_0.md",
+      "paper_heading": "M156 — Baker et al.",
+      "citation": "m156",
+      "findings": [
+        "Wounds nested within animals"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M178",
+      "doi": "10.1126/science.adj0998",
+      "section": "23_more_0.md",
+      "paper_heading": "M178 — Eloundou et al.",
+      "citation": "m178",
+      "findings": [
+        "Row alignment in the labor exposure table"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M204",
+      "doi": "10.1038/nature09342",
+      "section": "23_more_0.md",
+      "paper_heading": "M204 — Kim et al.",
+      "citation": "m204",
+      "findings": [
+        "Denominators for fibroblast gene enrichment"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M205",
+      "doi": "10.1038/nature10809",
+      "section": "23_more_0.md",
+      "paper_heading": "M205 — Henao-Mejia et al.",
+      "citation": "m205",
+      "findings": [
+        "Filtering criteria and missing citation"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M208",
+      "doi": "10.1126/science.aav1910",
+      "section": "23_more_0.md",
+      "paper_heading": "M208 — Yankowitz et al.",
+      "citation": "m208",
+      "findings": [
+        "Magnetic field units under pressure"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M261",
+      "doi": "10.1038/nature09380",
+      "section": "23_more_0.md",
+      "paper_heading": "M261 — Kagey et al.",
+      "citation": "m261",
+      "findings": [
+        "Technical variation in chromatin measurements"
+      ],
+      "updates": [
+        "10.1038/nature09930"
+      ]
+    },
+    {
+      "rank": "M262",
+      "doi": "10.1038/nature13148",
+      "section": "23_more_0.md",
+      "paper_heading": "M262 — Mancias et al.",
+      "citation": "m262",
+      "findings": [
+        "Cell counts and directional tests"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M284",
+      "doi": "10.1038/nature12005",
+      "section": "23_more_0.md",
+      "paper_heading": "M284 — Raj et al.",
+      "citation": "m284",
+      "findings": [
+        "Donor counts and technical repeats"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M294",
+      "doi": "10.1038/nature14156",
+      "section": "23_more_0.md",
+      "paper_heading": "M294 — West et al.",
+      "citation": "m294",
+      "findings": [
+        "Image calibration and nucleoid area"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M295",
+      "doi": "10.1038/s41586-018-0617-x",
+      "section": "23_more_0.md",
+      "paper_heading": "M295 — Stewart et al.",
+      "citation": "m295",
+      "findings": [
+        "Direction of microbial abundance differences"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M309",
+      "doi": "10.1038/s41586-020-2588-y",
+      "section": "23_more_1.md",
+      "paper_heading": "M309 — Lucas et al.",
+      "citation": "m309",
+      "findings": [
+        "Repeated measurements within patients"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M319",
+      "doi": "10.1038/nature14234",
+      "section": "23_more_1.md",
+      "paper_heading": "M319 — Liu et al.",
+      "citation": "m319",
+      "findings": [
+        "Consistency of materials identifiers"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M335",
+      "doi": "10.1038/nature12531",
+      "section": "23_more_1.md",
+      "paper_heading": "M335 — Lappalainen et al.",
+      "citation": "m335",
+      "findings": [
+        "Upper bound on the combined gene count"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M346",
+      "doi": "10.1038/s41586-019-1201-8",
+      "section": "23_more_1.md",
+      "paper_heading": "M346 — Drozdov et al.",
+      "citation": "m346",
+      "findings": [
+        "Structural assumption in the isotope comparison"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M357",
+      "doi": "10.1038/nature15748",
+      "section": "23_more_1.md",
+      "paper_heading": "M357 — Fischer et al.",
+      "citation": "m357",
+      "findings": [
+        "Recipient strain and control terminology"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M377",
+      "doi": "10.1038/nature12711",
+      "section": "23_more_1.md",
+      "paper_heading": "M377 — Ge et al.",
+      "citation": "m377",
+      "findings": [
+        "Repetition across extended tables"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M384",
+      "doi": "10.1038/nature23449",
+      "section": "23_more_1.md",
+      "paper_heading": "M384 — Mackenzie et al.",
+      "citation": "m384",
+      "findings": [
+        "Replication and masking in secondary controls"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M385",
+      "doi": "10.1126/science.aax8156",
+      "section": "23_more_1.md",
+      "paper_heading": "M385 — Deng et al.",
+      "citation": "m385",
+      "findings": [
+        "Conductivity and resistivity notation"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M386",
+      "doi": "10.1126/science.1215039",
+      "section": "23_more_1.md",
+      "paper_heading": "M386 — Henry et al.",
+      "citation": "e2",
+      "findings": [
+        "Colony representation across experiments"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M393",
+      "doi": "10.1038/nature12822",
+      "section": "23_more_1.md",
+      "paper_heading": "M393 — Liao et al.",
+      "citation": "m393",
+      "findings": [
+        "Figure placement in the archived manuscript"
       ],
       "updates": []
     }

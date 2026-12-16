@@ -1,0 +1,350 @@
+{
+  "comparison": {
+    "by": "publication_year",
+    "cohorts": [
+      "E",
+      "M"
+    ],
+    "common_support": {
+      "gap_pp": 4.494,
+      "percent": {
+        "E": 5.5,
+        "M": 1.006
+      }
+    },
+    "excluded": {
+      "E": 0,
+      "M": 6
+    },
+    "omit_one_gap_pp": {
+      "2006": 4.636,
+      "2007": 4.559,
+      "2008": 4.671,
+      "2009": 4.297,
+      "2010": 4.708,
+      "2011": 4.804,
+      "2012": 4.181,
+      "2013": 4.268,
+      "2014": 4.555,
+      "2015": 4.605,
+      "2016": 4.667,
+      "2017": 4.25,
+      "2018": 4.63,
+      "2019": 4.448,
+      "2020": 4.222,
+      "2021": 4.241,
+      "2022": 4.368,
+      "2023": 4.379,
+      "2024": 4.513
+    },
+    "range_pp": [
+      4.181,
+      4.804
+    ],
+    "standardized": {
+      "gap_pp": 4.474,
+      "percent": {
+        "E": 5.55,
+        "M": 1.076
+      }
+    },
+    "strata": [
+      {
+        "cells": {
+          "E": {
+            "events": 0,
+            "n": 13
+          },
+          "M": {
+            "events": 1,
+            "n": 22
+          }
+        },
+        "pooled_count": 35,
+        "value": 2006
+      },
+      {
+        "cells": {
+          "E": {
+            "events": 0,
+            "n": 18
+          },
+          "M": {
+            "events": 0,
+            "n": 19
+          }
+        },
+        "pooled_count": 37,
+        "value": 2007
+      },
+      {
+        "cells": {
+          "E": {
+            "events": 1,
+            "n": 42
+          },
+          "M": {
+            "events": 1,
+            "n": 41
+          }
+        },
+        "pooled_count": 83,
+        "value": 2008
+      },
+      {
+        "cells": {
+          "E": {
+            "events": 3,
+            "n": 39
+          },
+          "M": {
+            "events": 0,
+            "n": 65
+          }
+        },
+        "pooled_count": 104,
+        "value": 2009
+      },
+      {
+        "cells": {
+          "E": {
+            "events": 1,
+            "n": 64
+          },
+          "M": {
+            "events": 0,
+            "n": 84
+          }
+        },
+        "pooled_count": 148,
+        "value": 2010
+      },
+      {
+        "cells": {
+          "E": {
+            "events": 2,
+            "n": 69
+          },
+          "M": {
+            "events": 2,
+            "n": 79
+          }
+        },
+        "pooled_count": 148,
+        "value": 2011
+      },
+      {
+        "cells": {
+          "E": {
+            "events": 7,
+            "n": 96
+          },
+          "M": {
+            "events": 0,
+            "n": 92
+          }
+        },
+        "pooled_count": 188,
+        "value": 2012
+      },
+      {
+        "cells": {
+          "E": {
+            "events": 6,
+            "n": 86
+          },
+          "M": {
+            "events": 0,
+            "n": 66
+          }
+        },
+        "pooled_count": 152,
+        "value": 2013
+      },
+      {
+        "cells": {
+          "E": {
+            "events": 3,
+            "n": 86
+          },
+          "M": {
+            "events": 0,
+            "n": 65
+          }
+        },
+        "pooled_count": 151,
+        "value": 2014
+      },
+      {
+        "cells": {
+          "E": {
+            "events": 6,
+            "n": 92
+          },
+          "M": {
+            "events": 2,
+            "n": 54
+          }
+        },
+        "pooled_count": 146,
+        "value": 2015
+      },
+      {
+        "cells": {
+          "E": {
+            "events": 3,
+            "n": 79
+          },
+          "M": {
+            "events": 1,
+            "n": 45
+          }
+        },
+        "pooled_count": 124,
+        "value": 2016
+      },
+      {
+        "cells": {
+          "E": {
+            "events": 7,
+            "n": 81
+          },
+          "M": {
+            "events": 1,
+            "n": 70
+          }
+        },
+        "pooled_count": 151,
+        "value": 2017
+      },
+      {
+        "cells": {
+          "E": {
+            "events": 2,
+            "n": 54
+          },
+          "M": {
+            "events": 1,
+            "n": 46
+          }
+        },
+        "pooled_count": 100,
+        "value": 2018
+      },
+      {
+        "cells": {
+          "E": {
+            "events": 3,
+            "n": 61
+          },
+          "M": {
+            "events": 0,
+            "n": 53
+          }
+        },
+        "pooled_count": 114,
+        "value": 2019
+      },
+      {
+        "cells": {
+          "E": {
+            "events": 5,
+            "n": 60
+          },
+          "M": {
+            "events": 1,
+            "n": 101
+          }
+        },
+        "pooled_count": 161,
+        "value": 2020
+      },
+      {
+        "cells": {
+          "E": {
+            "events": 3,
+            "n": 25
+          },
+          "M": {
+            "events": 0,
+            "n": 35
+          }
+        },
+        "pooled_count": 60,
+        "value": 2021
+      },
+      {
+        "cells": {
+          "E": {
+            "events": 2,
+            "n": 21
+          },
+          "M": {
+            "events": 0,
+            "n": 20
+          }
+        },
+        "pooled_count": 41,
+        "value": 2022
+      },
+      {
+        "cells": {
+          "E": {
+            "events": 1,
+            "n": 10
+          },
+          "M": {
+            "events": 0,
+            "n": 24
+          }
+        },
+        "pooled_count": 34,
+        "value": 2023
+      },
+      {
+        "cells": {
+          "E": {
+            "events": 0,
+            "n": 4
+          },
+          "M": {
+            "events": 0,
+            "n": 13
+          }
+        },
+        "pooled_count": 17,
+        "value": 2024
+      }
+    ],
+    "tiers": [
+      "L2_serious",
+      "L3_misconduct"
+    ],
+    "unrestricted": {
+      "gap_pp": 4.5,
+      "percent": {
+        "E": 5.5,
+        "M": 1.0
+      }
+    }
+  },
+  "config_sha256": "eb4b2801c0d817a8a87f5fe65ac38ef4aa64efe99f5e086b72ec88f59fea6212",
+  "inputs": {
+    "E": {
+      "empirical": 1000,
+      "excluded_controls": {
+        "retracted_control": 15,
+        "synthetic_control": 10
+      },
+      "sha256": "25526c334a813e6061ebe7a2a3bf6c4bbda8fe5d0b54dbaf6f00b75f370721f6"
+    },
+    "M": {
+      "empirical": 1000,
+      "excluded_controls": {
+        "retracted_control": 3,
+        "synthetic_control": 5
+      },
+      "sha256": "2d053b881d94294578b48c3dc1e448d30dbecd3712810d51163362385007efa6"
+    }
+  }
+}

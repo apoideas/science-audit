@@ -20,6 +20,15 @@
       }
     },
     {
+      "label": "fig:yearmix",
+      "filename": "yearmix.png",
+      "generated_by": "scripts/figures.py",
+      "caption": "Each point shows the standardized gap after dropping the indicated year and recalculating all weights. The horizontal line uses all shared years. The vertical scale shows percentage points.",
+      "metadata": {
+        "alt_text": "Omitting individual years gives gaps from 4.181 to 4.804 percentage points."
+      }
+    },
+    {
       "label": "fig:mao",
       "filename": "mao.png",
       "generated_by": "scripts/case_figures.py",

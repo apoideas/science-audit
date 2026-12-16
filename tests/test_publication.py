@@ -6,7 +6,7 @@ from scripts import publication
 class PublicationTests(unittest.TestCase):
     def test_catalogue_binding(self):
         records = publication.check_articles()
-        self.assertEqual(len(records), 89)
+        self.assertEqual(len(records), 129)
         self.assertTrue(records["E876"]["pdf"])
         self.assertIsNone(records["M955"]["pdf"])
 

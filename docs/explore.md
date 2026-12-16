@@ -14,7 +14,7 @@ uv run --no-sync python -m ento_audit.explore configs/comparisons.toml --output 
 
 The [full profile](../configs/all.toml) retains 2,000 empirical entries representing 1,996 distinct normalized DOIs. Four DOIs occur in both cohorts. The [minor L2 profile](../configs/level3-minor.toml) selects the four empirical entries at numerical level three with final minor L2 triage. E246, E632 and E876 come from entomology and M955 from the multidisciplinary cohort. The selected fraction is 4/2,000 across both cohorts and 4/37 within numerical level three. These are proportions of screening decisions. They cannot estimate an underlying prevalence of error.
 
-The [comparison profile](../configs/comparisons.toml) selects minor L2 entries at numerical levels zero through two. Setting `require_headline = true` under `[filters]` requires text in `top_finding_headline` after trimming whitespace. The top-level `limit_per_cohort = 10` keeps up to ten qualifying entries per cohort in ascending citation rank, after all filters. Omit the limit for all matches. Both settings leave the empirical denominator unchanged. These 20 entries plus the four level-three entries reproduce the minor L2 selection in the [finding index](finding-index.json). Availability of a headline and citation rank shape this descriptive comparison.
+The [comparison profile](../configs/comparisons.toml) selects minor L2 entries at numerical levels zero through two. Setting `require_headline = true` under `[filters]` requires text in `top_finding_headline` after trimming whitespace. The top-level `limit_per_cohort = 30` keeps up to thirty qualifying entries per cohort in ascending citation rank, after all filters. Omit the limit for all matches. Both settings leave the empirical denominator unchanged. These 60 entries plus the four level-three entries reproduce the minor L2 selection in the [finding index](finding-index.json). Availability of a headline and citation rank shape this descriptive comparison.
 
 Each output directory contains two files. Running again replaces the same two names, so give each saved profile a separate directory.
 
@@ -60,3 +60,16 @@ Each cohort alias points to a JSON array containing one empirical cohort and opt
 Additional registry fields are ignored. Ranks may be sparse. Ranks and normalized DOIs must each be unique within one registry. DOI normalization trims surrounding whitespace, lowercases text and removes a leading DOI label or DOI resolver URL. An identifier passing this syntax check may still refer to the wrong paper. The explorer rejects identical input files supplied twice, unknown configuration keys, reversed ranges, invalid types and malformed empirical records even when a filter would exclude them.
 
 For reproducibility, preserve the TOML, source registries, software revision and both output files. The hashes bind exact file bytes. Before consuming an output pair, compare the digest of `papers.csv` with `papers_csv_sha256` in the report. Python callers can import `analyze(Path(...))` from `ento_audit.explore` to obtain a report and selected rows in memory, or call `write_analysis(config_path, output_path)` for the file pair.
+
+## Compare cohorts after standardization
+
+The [year analysis](standardized.json) uses a common distribution of publication years. Each cohort contributes its empirical counts to the same pool. Only years represented in both cohorts receive weight. The percentage-point difference uses the order of the two aliases in the TOML file, with the second cohort subtracted from the first. Each year’s weight is proportional to the combined number of selected entries in that year.
+
+```sh
+uv run --no-sync python -m ento_audit.standardize configs/all.toml
+uv run --no-sync python -m ento_audit.standardize configs/all.toml --by rank_block --tiers L2_serious
+```
+
+The default outcome combines serious L2 and L3. The command also accepts journal as a grouping field. Review the excluded counts before interpreting the comparison. If no group occurs in both cohorts the command stops. With one common group it omits the sensitivity range. Removing one group at a time and recalculating pooled weights measures sensitivity to those groups. This procedure cannot compensate for differential access to supporting data or establish a causal effect.
+
+The [comparison register](atlas.md) preserves Henry et al. at E2 and M386. The rank and issue fields describe separate screening events. Use the normalized DOI for a count of unique publications.
