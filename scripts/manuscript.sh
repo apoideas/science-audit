@@ -33,10 +33,10 @@ uv run --no-sync python scripts/pipeline/stage_03_render.py --project "$project"
     cd "$root"
     uv run --no-sync --python 3.12 python scripts/check_manuscript.py \
         "output/pdf/${root##*/}_combined.pdf" > output/reports/page_checks.json
+    uv run --no-sync --python 3.12 python -c 'from scripts.publication import render_complete; render_complete()'
 )
 uv run --no-sync python scripts/pipeline/stage_04_validate.py --project "$project"
 (
     cd "$root"
     uv run --no-sync --python 3.12 python scripts/check_manuscript.py --verify-manifest
-    uv run --no-sync --python 3.12 python -c 'from scripts.publication import render_complete; render_complete()'
 )
