@@ -3,6 +3,7 @@
 | Goal | Start here |
 |---|---|
 | Read the current PDFs and check their source records | [Publication files](publication/README.md) and [supplement](supplement.md) |
+| Trace all 347 minor L2 checks to their sources and rerun the F comparisons | [Source review](fulltext.md) and [issue ledger](fulltext.json) |
 | Change the cohorts, filters, grouping or rank windows | [Configurable analysis](explore.md) |
 | Understand the release, corrections and remaining risks | [Review findings](review.md) |
 | Reconcile the two exports or evaluate one allegation | [Verification protocol and field guide](verification.md) |

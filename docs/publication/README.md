@@ -12,14 +12,15 @@ The manuscript reviews 378 entries representing 377 distinct papers. The registe
 | [Discordant selections](level3-minor/papers.csv) and [counts](level3-minor/analysis.json) | Four level-three signals that ended at minor L2. |
 | [Minor L2](minor/papers.csv), [counts](minor/analysis.json) and [chart data](minor/contexts.json) | Complete tier with stage, text source, record digest and year-specific comparison. |
 | [Comparison selections](comparisons/papers.csv) and [counts](comparisons/analysis.json) | Historical sample of thirty minor L2 papers per cohort in citation order with a recorded headline. |
-| [Issues](issues.csv) | A row for each issue with section number, page, DOI, tier and archived copy when available. Minor L2 rows include the review prompt, source field and figure path. |
+| [Issues](issues.csv) | A row for each issue with section number, page, DOI, tier and archived copy when available. Minor L2 rows include the review prompt, source field, figure path, assessment, locator, version and inspected URL. |
+| [Source checks](minor/verification.json) and [ledger](../fulltext.json) | Coverage, issue outcomes and selected probability calculations. Read the [version and locator guide](../fulltext.md). |
 | [Source articles](sources/) | Unmodified publisher files stored by cohort and rank. |
-| [History](history/) | Superseded initial, illustrated, case atlas, Results, expanded and year-standardized editions. Refer to the current edition for qualifications and corrections. |
+| [History](history/) | Superseded initial, illustrated, case atlas, Results, expanded, year-standardized and first complete minor L2 editions. Refer to the current edition for qualifications and corrections. |
 | [Build record](build.json) and [checksums](manifest.json) | Source revision, renderer revision, validation results, input hashes, page counts, PDF metadata and SHA-256 digests. The manifest excludes itself. |
 
 ## Rights and provenance
 
-The [article catalogue](articles.json) records each reviewed paper’s authors, journal, year, DOI, publisher link and bibliographic source. A non-null PDF entry identifies the exact archived version, source URL, license link, page count and checksum. The archive contains 56 source PDFs with Creative Commons attribution or public domain dedication notices checked in the article files. Respect any separately credited material, individual license conditions and the original authors’ attribution. Article copies retain their original notices. No publisher files were altered.
+The [article catalogue](articles.json) records each reviewed paper’s authors, journal, year, DOI, publisher link and bibliographic source. A non-null PDF entry identifies the exact archived version, source URL, license link, page count and checksum. The archive contains 168 source PDFs with Creative Commons attribution or public domain dedication notices checked in the article files. Respect any separately credited material, individual license conditions and the original authors’ attribution. Article copies retain their original notices. No publisher files were altered.
 
 An empty PDF field means that no copy was included. Reasons include unavailable publisher downloads and unclear or more restrictive reuse terms. It says nothing about the paper’s quality or whether a copy might be obtained elsewhere. The source inventory covers the papers in Results. The full register supplies bibliographic metadata for the remaining records. Its DOI links can resolve to subsequent versions.
 

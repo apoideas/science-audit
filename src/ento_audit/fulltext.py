@@ -116,10 +116,37 @@ def probabilities(checks, config=Path("configs/probabilities.toml")):
     )
 
 
+def numeric_index(entries):
+    """Index source-note quantities for traceability, without asserting correctness."""
+    index = {}
+    for rank, entry in entries.items():
+        rows = []
+        for issue in entry["issues"]:
+            tokens = re.findall(
+                r"(?<![A-Za-z0-9_.])-?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?",
+                issue["note"],
+            )
+            values = [t.replace(",", "") for t in tokens]
+            rows.append(
+                dict(
+                    issue=issue["issue"],
+                    locator=issue["locator"],
+                    status=issue["status"],
+                    literals=tokens,
+                    values=[float(t) if "." in t else int(t) for t in values],
+                )
+            )
+        index[rank] = dict(
+            doi=entry["doi"], source_url=entry["source"]["source_url"], issues=rows
+        )
+    return index
+
+
 def report():
     entries = ledger()
     return dict(
         entries=len(entries),
+        quantities=numeric_index(entries),
         versions=Counter(e["source"]["version"] for e in entries.values()),
         formats=Counter(e["source"]["format"] for e in entries.values()),
         status=Counter(i["status"] for e in entries.values() for i in e["issues"]),

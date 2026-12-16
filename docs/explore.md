@@ -2,7 +2,7 @@
 
 Use the offline explorer to ask which screened entries satisfy a documented selection rule. Use the [release checks](verification.md) separately to reconcile the original exports and case digests. The explorer does not retrieve papers, invoke models or reassess historical classifications.
 
-## Reproduce the three profiles
+## Reproduce the four selection profiles
 
 From the repository root with the locked Python environment installed, run
 
@@ -75,12 +75,14 @@ The default outcome combines serious L2 and L3. The command also accepts journal
 
 ## Reproduce the minor L2 figures and questions
 
-The [complete tier](../configs/minor.toml) selects by final decision alone. The 201 entomology and 112 multidisciplinary screenings contribute 347 questions. The 93 records available only through an executive summary all ended at the initial screen. The other 220 have a headline. Some summaries are truncated. The questions are editorial prompts for checking an article, not independent confirmations of errors.
+The [complete tier](../configs/minor.toml) selects by final decision alone. The 201 entomology and 112 multidisciplinary screenings contribute 347 questions. The 93 records available only through an executive summary all ended at the initial screen. The other 220 have a headline. Some summaries are truncated. Each editorial prompt is paired with a [source assessment](fulltext.md) that records the evidence and limitations.
 
 Run from the repository root after setting up the manuscript dependencies.
 
 ```sh
+mkdir -p output
 uv run --no-sync python -m ento_audit.minor > output/minor.json
+uv run --no-sync python -m ento_audit.fulltext > output/fulltext.json
 uv run --no-sync python scripts/minor_figures.py
 uv run --no-sync python scripts/minor_sections.py
 uv run --no-sync python scripts/minor_sections.py --check

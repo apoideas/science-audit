@@ -162,6 +162,7 @@ def validate_sources():
     require(actual == expected, "Empirical referral and register coverage differ")
     return {
         "navigation": navigation,
+        "rank_by_entry": {rank: int(rank[1:]) for rank in actual},
         "ranks": sorted(int(rank[1:]) for rank in actual),
         "profiles": len(index["profiles"]),
         "serious": len(index["serious"]),

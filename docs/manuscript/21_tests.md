@@ -10,6 +10,6 @@ In [@fig:tails] all 13 recomputed intervals are disjoint from their printed coun
 
 **Two kinds of disagreement**
 
-For E815 [@e815], 4.43 with five and twelve degrees of freedom gives 0.0162, below the conventional threshold, while the article gives 0.058. For E636 [@e636], the year effect remains above 0.05 under either calculation. A mismatch can therefore matter to numerical reproducibility even when the verbal interpretation survives.
+For E815 [@e815], 4.43 with five and twelve degrees of freedom gives 0.01615, below the conventional threshold, while the article gives 0.058. For E636 [@e636], the year effect remains above 0.05 under either calculation. A mismatch can therefore matter to numerical reproducibility even when the verbal interpretation survives.
 
 The calculation cannot identify whether a statistic, a degree of freedom, a test label or a probability was transcribed incorrectly. A probability attached to an adjusted contrast can also differ from the omnibus probability. The review for E246 [@e246] illustrates that ambiguity. Inspect the relevant model output before revising a conclusion.

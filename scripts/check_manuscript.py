@@ -5,6 +5,7 @@ import json
 import re
 import sys
 import unicodedata
+from urllib.parse import unquote
 from pathlib import Path
 
 import pymupdf
@@ -70,14 +71,30 @@ def check_navigation(doc):
     expected = []
     data = json.loads(Path("output/reports/atlas.json").read_text())
     links = {link.get("uri", "").lower() for page in doc for link in page.get_links()}
+    from ento_audit.fulltext import ledger
+
+    reviewed = ledger()
     for n, item in enumerate(data["navigation"], 1):
         page = PAPER_PAGES[item["paper"]]
+        rank = item["paper"].split()[0]
+        if rank in reviewed:
+            review = reviewed.pop(rank)
+            printed = doc[page - 1]
+            urls = {unquote(link.get("uri", "")) for link in printed.get_links()}
+            if unquote(review["source"]["source_url"]) not in urls:
+                raise ValueError(f"Source link missing at {rank}")
+            page_text = normalize(printed.get_text())
+            for issue in review["issues"]:
+                if normalize(issue["note"]) not in page_text:
+                    raise ValueError(f"Source assessment missing at {rank}")
         number = f"{major}.{n}"
         expected.append((2, normalize(number + " " + item["paper"]), page))
         if "https://doi.org/" + item["doi"].lower() not in links:
             raise ValueError(f"Missing DOI link for {item['paper']}")
         for j, issue in enumerate(item["issues"], 1):
             expected.append((3, normalize(f"{number}.{j} {issue}"), page))
+    if reviewed:
+        raise ValueError(f"Unreviewed entries: {sorted(reviewed)}")
     if actual != expected:
         raise ValueError(
             f"Results bookmarks differ from sources: {next((pair for pair in zip(actual, expected) if pair[0] != pair[1]), (len(actual), len(expected)))}"
