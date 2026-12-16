@@ -8,12 +8,13 @@
 from __future__ import annotations
 
 import csv
+import os
 import html
 import json
 from pathlib import Path
 from typing import Any
 
-ARTIFACT_DIR = Path("/Users/tuckerchambers/.gemini/antigravity/brain/e9d9e95d-5518-474c-9194-1d5b8ec61e04")
+from ento_audit.paths import ARTIFACT_DIR
 OUT_DIR = Path("reports/v2/master_1000")
 
 MASTER = json.loads((OUT_DIR / "master_1000_audit.json").read_text(encoding="utf-8"))
@@ -958,15 +959,15 @@ def build_report_markdown() -> str:
     lines.append("")
     lines.append(
         "**Interactive \"Clean White PDF\" Dashboard (with Dark Mode Toggle, Plain-English Glossary & Full 1,040-Paper Searchable Registry):** "
-        "[master_1000_dashboard.html](file:///Users/tuckerchambers/.gemini/antigravity/brain/e9d9e95d-5518-474c-9194-1d5b8ec61e04/master_1000_dashboard.html) · "
-        "**Complete CSV Export:** [master_1000_registry.csv](file:///Users/tuckerchambers/Developer/antigravity-projects/ento-audit/reports/v2/master_1000/master_1000_registry.csv)"
+        "[master_1000_dashboard.html](master_1000_dashboard.html) · "
+        "**Complete CSV Export:** [master_1000_registry.csv](master_1000_registry.csv)"
     )
     lines.append("")
     lines.append("---")
     lines.append("")
     lines.append("## 1. Executive Summary & Cross-Wave Landscape")
     lines.append("")
-    lines.append(f"![Entomology Integrity Audit v2 Master Landscape & Trends]({ARTIFACT_DIR}/master1000_fig1_landscape_and_trends.png)")
+    lines.append(f"![Entomology Integrity Audit v2 Master Landscape & Trends]({os.path.relpath(ARTIFACT_DIR, OUT_DIR)}/master1000_fig1_landscape_and_trends.png)")
     lines.append("")
     lines.append("### Plain-English Guide: What Our Two Core Categories Mean")
     lines.append("- **Level 3 — Misconduct Indicator (`42 / 1,000 = 4.2%`):** Objective documentary evidence that cannot plausibly come from ordinary scientific mistakes or typos—such as reusing brightness-shifted microscope photos across different experimental groups, pasting identical Petri dishes across four bacterial species, stripping four minus signs from a regression table so the math implies `250.7%` variance explained, copying 40 insects twice to pretend the sample size was 80, generating fake error bars with a flat percentage formula, or leaking verbatim ChatGPT replies into published Discussion sections.")
@@ -992,7 +993,7 @@ def build_report_markdown() -> str:
     lines.append("")
     lines.append("## 2. Blind Journal Stratification (20 Venues with ≥10 Empirical Papers)")
     lines.append("")
-    lines.append(f"![Journal Stratification Across 20 Venues]({ARTIFACT_DIR}/master1000_fig2_journal_stratification.png)")
+    lines.append(f"![Journal Stratification Across 20 Venues]({os.path.relpath(ARTIFACT_DIR, OUT_DIR)}/master1000_fig2_journal_stratification.png)")
     lines.append("")
     lines.append(
         "During auditing, every paper was stripped of journal prestige cues and evaluated strictly from internal text, tables, raw Excel supplements, and figures. "
@@ -1005,7 +1006,7 @@ def build_report_markdown() -> str:
     lines.append("")
     lines.append("## 3. Primary-Verified Level 3 Misconduct Proofs (Plain-English Deep Dives)")
     lines.append("")
-    lines.append(f"![Primary-Verified Level 3 Misconduct Proofs]({ARTIFACT_DIR}/master1000_fig3_l3_visual_and_math_proofs.png)")
+    lines.append(f"![Primary-Verified Level 3 Misconduct Proofs]({os.path.relpath(ARTIFACT_DIR, OUT_DIR)}/master1000_fig3_l3_visual_and_math_proofs.png)")
     lines.append("")
     lines.append("### Spotlight Case 1 — *Climate seasonality drives ant–plant–herbivore interactions via plant phenology in an extrafloral nectary-bearing plant community* (*Journal of Ecology*, 2020, 102 citations)")
     lines.append("- **DOI:** [https://doi.org/10.1111/1365-2745.13492](https://doi.org/10.1111/1365-2745.13492) (Wave 4)")
@@ -1046,7 +1047,7 @@ def build_report_markdown() -> str:
     lines.append("")
     lines.append("## 4. Flagship Level 2 Serious Analytical Errors (*Error ≠ Fraud*)")
     lines.append("")
-    lines.append(f"![Flagship Level 2 Serious Analytical Errors]({ARTIFACT_DIR}/master1000_fig4_l2_serious_impact.png)")
+    lines.append(f"![Flagship Level 2 Serious Analytical Errors]({os.path.relpath(ARTIFACT_DIR, OUT_DIR)}/master1000_fig4_l2_serious_impact.png)")
     lines.append("")
     lines.append(
         "Nearly one-third of all audited empirical entomology papers (**`312 / 1,000 = 31.2%`**, accumulating **`17,376` citations**) contain objective, verifiable mathematical, unit, or coding errors **without evidence of fraud**. "
@@ -1077,12 +1078,13 @@ def build_report_markdown() -> str:
     )
     lines.append("")
     lines.append("> [!NOTE]")
-    lines.append("> **Complete 1,040-Paper Clickable Registry & Data Files:** All 1,040 v2 papers with clickable DOI URLs, full titles, verdicts, and expandable audit summaries are browsable and filterable inside [master_1000_dashboard.html](file:///Users/tuckerchambers/.gemini/antigravity/brain/e9d9e95d-5518-474c-9194-1d5b8ec61e04/master_1000_dashboard.html) and exported in [master_1000_registry.csv](file:///Users/tuckerchambers/Developer/antigravity-projects/ento-audit/reports/v2/master_1000/master_1000_registry.csv) and [master_1000_audit.json](file:///Users/tuckerchambers/Developer/antigravity-projects/ento-audit/reports/v2/master_1000/master_1000_audit.json). Bibliographic metadata and open-access links were sourced from [OpenAlex](https://openalex.org).")
+    lines.append("> **Complete 1,040-Paper Clickable Registry & Data Files:** All 1,040 v2 papers with clickable DOI URLs, full titles, verdicts, and expandable audit summaries are browsable and filterable inside [master_1000_dashboard.html](master_1000_dashboard.html) and exported in [master_1000_registry.csv](master_1000_registry.csv) and [master_1000_audit.json](master_1000_audit.json). Bibliographic metadata and open-access links were sourced from [OpenAlex](https://openalex.org).")
     lines.append("")
     return "\n".join(lines)
 
 
 def main() -> None:
+    ARTIFACT_DIR.mkdir(parents=True, exist_ok=True)
     export_csv()
     spotlights, registry = build_compact_records()
     dash_html = build_dashboard_html(spotlights, registry)

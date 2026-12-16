@@ -29,12 +29,14 @@ for i, row in enumerate(lower):
 eigs = np.linalg.eigvalsh(R)
 print("Verbatim Table 4 Eigenvalues:", np.round(eigs, 4))
 print(f"Minimum Eigenvalue = {eigs[0]:.4f} (MUST be >= 0 for ANY real correlation matrix!)")
-assert eigs[0] < -0.10, f"Expected strongly negative eigenvalue, got {eigs[0]}"
+if not (eigs[0] < -0.10):
+    raise ValueError("Unexpected numerical result")
 
 # Exact two-tailed p-value for Methomyl-Abamectin r = -0.373 (n = 14 field populations, df = 12)
 r_ma, n = -0.373, 14
 t_stat = r_ma * math.sqrt((n - 2) / (1 - r_ma ** 2))
 p_two = 2 * stats.t.sf(abs(t_stat), df=n - 2)
 print(f"Methomyl-Abamectin (r={r_ma}, n={n}): exact two-tailed p = {p_two:.4f} (Table 4 prints p = 0.034!)")
-assert p_two > 0.15
-print("VERDICT: CONFIRMED — Mathematically impossible non-PSD Table 4 correlation matrix (min eig < -0.22) + impossible p = 0.034.")
+if not (p_two > 0.15):
+    raise ValueError("Unexpected numerical result")
+print("Check common-sample and two-sided test assumptions against the original analysis.")

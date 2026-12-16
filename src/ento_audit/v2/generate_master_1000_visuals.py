@@ -17,7 +17,7 @@ import matplotlib.patches as patches
 import numpy as np
 from PIL import Image
 
-ARTIFACT_DIR = Path("/Users/tuckerchambers/.gemini/antigravity/brain/e9d9e95d-5518-474c-9194-1d5b8ec61e04")
+from ento_audit.paths import ARTIFACT_DIR
 LOCAL_FIG_DIR = Path("reports/v2/master_1000/figures")
 LOCAL_FIG_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -456,6 +456,7 @@ def build_fig4_l2_serious() -> None:
 
 
 if __name__ == "__main__":
+    ARTIFACT_DIR.mkdir(parents=True, exist_ok=True)
     build_fig1_landscape()
     build_fig2_journals()
     build_fig3_l3_proofs()

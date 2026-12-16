@@ -1,0 +1,24 @@
+paper:
+  title: "Reading the Science Audit registries"
+  subtitle: "A reproducibility study of two highly cited cohorts"
+authors:
+  - name: "Tucker Chambers"
+  - name: "Daniel Ari Friedman"
+publication:
+  repository_url: "https://github.com/apoideas/science-audit"
+  release_status: "unreleased"
+metadata:
+  language: "en"
+keywords:
+  - scientific integrity
+  - reproducibility
+  - triage
+  - research software
+manuscript_dir: "docs/manuscript"
+render:
+  formats:
+    pdf: true
+    html: false
+    slides: false
+    docx: false
+    epub: false

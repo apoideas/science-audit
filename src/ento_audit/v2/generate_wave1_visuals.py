@@ -12,7 +12,7 @@ import matplotlib.patches as patches
 import numpy as np
 import pymupdf
 
-ART_DIR = Path("/Users/tuckerchambers/.gemini/antigravity/brain/e9d9e95d-5518-474c-9194-1d5b8ec61e04")
+from ento_audit.paths import ART_DIR
 MASTER = json.loads(Path("reports/v2/wave1/wave1_master_audit.json").read_text(encoding="utf-8"))
 MMAP = {p["opaque_id"]: p for p in MASTER}
 
@@ -326,6 +326,7 @@ def build_fig3_l2_spotlights() -> None:
 
 
 def main() -> None:
+    ART_DIR.mkdir(parents=True, exist_ok=True)
     build_fig1_landscape()
     print("Saved v2w1_fig1_editorial_landscape.png")
     build_fig2_l3_spotlights()

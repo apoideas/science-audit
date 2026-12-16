@@ -10,6 +10,9 @@ from collections import Counter
 from pathlib import Path
 from typing import Any
 
+from ento_audit.release import TIERS
+from ento_audit.v3.integrity import index, require_ids, validate_queues
+
 
 def main() -> None:
     ap = argparse.ArgumentParser()
@@ -21,25 +24,36 @@ def main() -> None:
     out_dir = Path(args.out_dir)
 
     sealed = json.loads((cohort_dir / "SEALED_KEY_MAP.json").read_text(encoding="utf-8"))
-    t0_map = {p["opaque_id"]: p for p in json.loads((out_dir / "tier0_v4_summary.json").read_text(encoding="utf-8"))["papers"]}
-    t1_map = {r["opaque_id"]: r for r in json.loads((out_dir / "tier1_results.json").read_text(encoding="utf-8"))}
-    t2a_path = out_dir / "tier2a_adjudicated.json"
-    t2b_path = out_dir / "tier2b_adjudicated.json"
-    t2a_map = {r["opaque_id"]: r for r in (json.loads(t2a_path.read_text(encoding="utf-8")) if t2a_path.exists() else [])}
-    t2b_map = {r["opaque_id"]: r for r in (json.loads(t2b_path.read_text(encoding="utf-8")) if t2b_path.exists() else [])}
+
+    def load(name):
+        return json.loads((out_dir / name).read_text(encoding="utf-8"))
+
+    ids = index(sealed, "sealed key")
+    if not ids:
+        raise ValueError("Empty sealed key")
+    t0_map = index(load("tier0_v4_summary.json")["papers"], "Tier 0")
+    t1_map = index(load("tier1_results.json"), "Tier 1", "triage_tier")
+    require_ids(t0_map, ids, "Tier 0")
+    require_ids(t1_map, ids, "Tier 1")
+
+    def decisions(stage):
+        name = f"tier{stage}_adjudicated.json"
+        return index(load(name) if (out_dir / name).exists() else [], stage, "final_triage_tier")
+
+    t2a_map, t2b_map = decisions("2a"), decisions("2b")
+    validate_queues(load("tier2_queue.json"), t1_map, t2a_map, t2b_map, t0_map)
 
     master = []
     for rec in sealed:
         oid = rec["opaque_id"]
-        t0 = t0_map.get(oid, {})
-        t1 = t1_map.get(oid, {})
+        t0 = t0_map[oid]
+        t1 = t1_map[oid]
         t2b = t2b_map.get(oid)
         t2a = t2a_map.get(oid)
         final = t2b or t2a
 
-        final_tier = final["final_triage_tier"] if final else t1.get("triage_tier", "clean")
-        tier_to_lvl = {"clean": 0, "minor_hygiene": 1, "L2_minor": 2, "L2_serious": 2, "L3_misconduct": 3}
-        final_lvl = final["final_evidence_level"] if final else tier_to_lvl.get(final_tier, 0)
+        final_tier = final["final_triage_tier"] if final else t1["triage_tier"]
+        final_lvl = final["final_evidence_level"] if final else TIERS[final_tier]
         real_doi = (rec.get("source_donor_doi") or rec["doi"]).lower().strip()
 
         master.append({
@@ -57,7 +71,7 @@ def main() -> None:
             "text_chars": t0.get("text_chars", 0),
             "trimmed_chars": t0.get("trimmed_chars", 0),
             "tier0_flags": t0.get("tier0_flags", []),
-            "tier1_triage": t1.get("triage_tier", "clean"),
+            "tier1_triage": t1["triage_tier"],
             "adjudicated_by": "Tier2B_Pro" if t2b else ("Tier2A_Flash" if t2a else "Tier1_SingleTurn_Flash"),
             "final_triage_tier": final_tier,
             "final_evidence_level": final_lvl,

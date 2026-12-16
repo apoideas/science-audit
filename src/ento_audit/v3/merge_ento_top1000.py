@@ -7,6 +7,7 @@ attach OpenAlex journal prestige metrics (`2yr_mean_citedness`, `h_index`), and 
 from __future__ import annotations
 
 import json
+from ento_audit.v3.integrity import require_locked
 import re
 from collections import Counter
 from pathlib import Path
@@ -118,13 +119,10 @@ def main() -> None:
             audit_by_doi[d] = rec
 
     unified_main: list[dict[str, Any]] = []
-    missing = 0
+    require_locked(locked, audit_by_doi)
     for rk, lock_rec in enumerate(locked, 1):
         doi = lock_rec["doi"].lower().strip()
-        aud = audit_by_doi.get(doi)
-        if not aud:
-            missing += 1
-            continue
+        aud = audit_by_doi[doi]
         merged = dict(aud)
         merged["citation_rank"] = rk
         merged["cited_by_count"] = int(lock_rec.get("cited_by_count") or merged.get("cited_by_count") or 0)
@@ -167,7 +165,7 @@ def main() -> None:
     l2s_rows = [r for r in unified_main if r["final_triage_tier"] == "L2_serious"]
     has_prest = sum(1 for r in unified_main if r.get("journal_2yr_citedness") is not None)
 
-    print(f"Unified Top-1,000 Entomology: n={len(unified_main)} (missing={missing}), controls={len(controls)}")
+    print(f"Unified Top-1,000 Entomology: n={len(unified_main)}, controls={len(controls)}")
     print(f"  Tiers: {dict(tiers)} | Journal prestige coverage: {has_prest}/{len(unified_main)}")
     print(f"  L3 count={len(l3_rows)} ({100*len(l3_rows)/len(unified_main):.2f}%), L2_serious={len(l2s_rows)} ({100*len(l2s_rows)/len(unified_main):.2f}%)")
 

@@ -1,0 +1,168 @@
+{
+  "cohorts": {
+    "entomology_top1000_2006": {
+      "citations": 269587,
+      "controls": {
+        "retracted_control": {
+          "L2_minor": 3,
+          "L2_serious": 2,
+          "L3_misconduct": 8,
+          "minor_hygiene": 2
+        },
+        "synthetic_control": {
+          "L2_serious": 2,
+          "L3_misconduct": 8
+        }
+      },
+      "empirical": 1000,
+      "evidence_level_3": 33,
+      "l3_by_decile": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        4
+      ],
+      "median": 207.5,
+      "median_ranks": [
+        500,
+        501
+      ],
+      "percent": {
+        "L2_minor": 20.1,
+        "L2_serious": 4.6,
+        "L3_misconduct": 0.9,
+        "clean": 36.3,
+        "minor_hygiene": 38.1
+      },
+      "registry_sha256": "25526c334a813e6061ebe7a2a3bf6c4bbda8fe5d0b54dbaf6f00b75f370721f6",
+      "scripts": 5,
+      "tiers": {
+        "L2_minor": 201,
+        "L2_serious": 46,
+        "L3_misconduct": 9,
+        "clean": 363,
+        "minor_hygiene": 381
+      }
+    },
+    "nature_science_top1000_2006": {
+      "citations": 2350420,
+      "controls": {
+        "retracted_control": {
+          "clean": 1,
+          "minor_hygiene": 2
+        },
+        "synthetic_control": {
+          "L2_serious": 1,
+          "L3_misconduct": 4
+        }
+      },
+      "empirical": 1000,
+      "evidence_level_3": 4,
+      "l3_by_decile": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "median": 1627.0,
+      "median_ranks": [
+        500,
+        501
+      ],
+      "percent": {
+        "L2_minor": 11.2,
+        "L2_serious": 0.9,
+        "L3_misconduct": 0.1,
+        "clean": 49.9,
+        "minor_hygiene": 37.9
+      },
+      "registry_sha256": "2d053b881d94294578b48c3dc1e448d30dbecd3712810d51163362385007efa6",
+      "scripts": 1,
+      "tiers": {
+        "L2_minor": 112,
+        "L2_serious": 9,
+        "L3_misconduct": 1,
+        "clean": 499,
+        "minor_hygiene": 379
+      }
+    }
+  },
+  "controls_per_cohort": {
+    "entomology_top1000_2006": 25,
+    "nature_science_top1000_2006": 8
+  },
+  "controls_total": {
+    "retracted_control": 18,
+    "synthetic_control": 15
+  },
+  "difference_points": {
+    "L2_serious": 3.7,
+    "L3_misconduct": 0.8
+  },
+  "distinct_dois": 1996,
+  "evidence_level_3": 37,
+  "excess_over_triage": 27,
+  "overlap": {
+    "10.1038/nature09715": {
+      "entomology_top1000_2006": {
+        "citations": 1349,
+        "rank": 6,
+        "tier": "clean"
+      },
+      "nature_science_top1000_2006": {
+        "citations": 1669,
+        "rank": 484,
+        "tier": "clean"
+      }
+    },
+    "10.1038/nature10811": {
+      "entomology_top1000_2006": {
+        "citations": 1557,
+        "rank": 4,
+        "tier": "minor_hygiene"
+      },
+      "nature_science_top1000_2006": {
+        "citations": 1833,
+        "rank": 400,
+        "tier": "minor_hygiene"
+      }
+    },
+    "10.1038/nature11585": {
+      "entomology_top1000_2006": {
+        "citations": 1275,
+        "rank": 8,
+        "tier": "clean"
+      },
+      "nature_science_top1000_2006": {
+        "citations": 1275,
+        "rank": 737,
+        "tier": "L2_minor"
+      }
+    },
+    "10.1126/science.1215039": {
+      "entomology_top1000_2006": {
+        "citations": 1887,
+        "rank": 2,
+        "tier": "L2_minor"
+      },
+      "nature_science_top1000_2006": {
+        "citations": 1887,
+        "rank": 386,
+        "tier": "L2_minor"
+      }
+    }
+  },
+  "synthetic_l3": 12
+}

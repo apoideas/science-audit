@@ -8,16 +8,9 @@ Welcome, external researchers and agentic verification teams. This repository is
 
 ## 1. Quick-Start Verification Protocol (For Autonomous AI Agents)
 
-### Step A — Run All Standalone Deterministic Verifiers (< 5 seconds, offline)
-Every mathematical/spreadsheet contradiction with a deterministic proof ships with a zero-external-file Python verifier:
+### Step A — Check the release and run the calculation suite
 
-```bash
-uv sync
-for f in audits/*/l3_cases/*/verify.py; do
-  echo "=== $f ==="
-  uv run "$f"
-done
-```
+Follow [the offline quick start](README.md#reproduce-the-table) and [verification protocol](docs/verification.md). Standalone scripts test supplied values and illustrative examples. Do not treat a successful exit as a primary-source verdict. Keep unresolved cases open when evidence is missing.
 
 ### Step B — Machine-Readable Case Discovery
 Parse the case manifests directly:
@@ -36,7 +29,7 @@ To independently evaluate any claim:
 3. Confirm the `verbatim_quote` matches the published primary document verbatim.
 4. Recompute every reported discrepancy (e.g., `(SD/SE)^2` sample sizes, `SS_within / MS_within` degrees of freedom, correlation matrix eigenvalues, ANOVA F-ratios, Excel formulas, or visual image crops) independently in your own code.
 5. Cross-check all grant IDs in `funding_and_grants` against CrossRef, OpenAlex, Europe PMC, and the PDF Acknowledgments/Funding section.
-6. Emit an independent verdict per finding: `CONFIRMED`, `PARTIALLY_CONFIRMED`, or `REFUTED`, along with your reproducible script or visual proof.
+6. Emit an independent verdict per finding: `CONFIRMED`, `PARTIALLY_CONFIRMED`, `REFUTED`, or `UNRESOLVED`, along with your reproducible script or visual proof.
 
 ---
 
@@ -63,7 +56,7 @@ Our code is organized under `src/ento_audit/v3/` and `workflows/v3/`:
 | **Grants & Prestige** | `src/ento_audit/v3/enrich_grants_and_prestige.py` | OpenAlex Sources prestige metrics (`2yr_mean_citedness`, `h_index`) + 4-source grant triangulation |
 | **Publishing Pack** | `src/ento_audit/v3/build_l3_dossiers.py`, `build_github_audit_pack.py` | Generates AI-verifiable dossiers, editorial charts, registries, and Clean White PDF dashboards |
 
-> **Portability Note:** `workflows/v3/` scripts use async `agent()` / `parallel()` workflow primitives, and `prepare_and_tier0_v3.py` calls an external PDF decomposition helper (`PROCESS_SCRIPT`). When adapting to another agent harness (Claude Code, LangGraph, CrewAI, Codex, etc.), swap `PROCESS_SCRIPT` for PyMuPDF/pdfplumber + image extraction and bind `agent()` to your preferred fast/frontier LLM endpoints while keeping all deterministic checks in `src/ento_audit/v3/tier0_v4.py` and `src/ento_audit/checks/` unchanged.
+> **Portability Note:** `workflows/v3/` scripts use async `agent()` / `parallel()` workflow primitives, and `prepare_and_tier0_v3.py` calls an external PDF decomposition helper (`PROCESS_SCRIPT`). When adapting to another agent harness (Claude Code, LangGraph, CrewAI, Codex, etc.), swap `PROCESS_SCRIPT` for PyMuPDF/pdfplumber + image extraction and bind `agent()` to your preferred fast/frontier LLM endpoints while keeping all deterministic checks in `src/ento_audit/v3/tier0_v4.py` and `src/ento_audit/checks/` under regression tests. See [the operating guide](docs/pipeline.md).
 
 ---
 

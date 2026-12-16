@@ -15,7 +15,7 @@ import openpyxl
 import pymupdf
 from scipy import stats
 
-ART_DIR = Path("/Users/tuckerchambers/.gemini/antigravity/brain/e9d9e95d-5518-474c-9194-1d5b8ec61e04")
+from ento_audit.paths import ART_DIR
 MASTER = json.loads(Path("reports/phase1/phase1_master_audit.json").read_text(encoding="utf-8"))
 MMAP = {p["opaque_id"]: p for p in MASTER}
 METRICS = json.loads(Path("reports/phase1/phase1_calibration_metrics.json").read_text(encoding="utf-8"))
@@ -870,6 +870,7 @@ def build_case7_controls() -> None:
 
 
 def main() -> None:
+    ART_DIR.mkdir(parents=True, exist_ok=True)
     build_fig0()
     print("Saved p1_fig0_landscape_calibration.png")
     build_case1a_p057_digits()

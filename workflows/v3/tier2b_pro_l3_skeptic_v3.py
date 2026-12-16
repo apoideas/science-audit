@@ -10,6 +10,7 @@ Uses selective vision (ONLY flagged figures) and produces crisp, zero-jargon pla
 import asyncio
 import json
 from pathlib import Path
+from ento_audit.v3.integrity import checked_result, checkpoint_path
 
 OUT_DIR = Path((args or {}).get("out_dir", "reports/v3/gordon_lab"))
 CONCURRENCY = int((args or {}).get("concurrency", 10))
@@ -128,21 +129,23 @@ done = 0
 async def run_one(q):
     global done
     oid = q["opaque_id"]
-    ck = ckpt_dir / f"{oid}.json"
+    prompt = build_prompt(q)
+    ck = checkpoint_path(ckpt_dir, q, prompt, TIER2B_SCHEMA, "inherit")
     if ck.exists():
         done += 1
-        return json.loads(ck.read_text(encoding="utf-8"))
+        return checked_result(json.loads(ck.read_text(encoding="utf-8")), oid)
     async with sem:
         last_err = None
         for _ in range(2):
             try:
                 res = await agent(
-                    build_prompt(q),
+                    prompt,
                     schema=TIER2B_SCHEMA,
                     role=f"v3 T2B Pro {oid}",
                     type_name="research",
                     model="inherit",
                 )
+                checked_result(res, oid)
                 ck.write_text(json.dumps(res, indent=2), encoding="utf-8")
                 done += 1
                 log(f"Progress: {done}/{len(queue_2b)} Tier 2B Pro done (last={oid}: {res['final_triage_tier']})")

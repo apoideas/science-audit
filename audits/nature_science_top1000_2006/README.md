@@ -1,6 +1,6 @@
 # Top 1,000 *Nature* & *Science* Papers Since 2006 — Lean v3 Scientific Integrity Audit
 
-> **Landmark Multidisciplinary Audit (`2006–2026`):** `1,000` of the most-cited open-access original empirical research papers published in flagship ***Nature*** (`n = 847`, OpenAlex `2yr-IF = 21.58`, `h = 1,983`) and ***Science*** (`n = 153`, OpenAlex `2yr-IF = 22.26`, `h = 1,894`) spanning **`2,350,420` combined citations** (`763–51,564` citations each; median `1,629`) across Life Sciences (`542`), Physical Sciences (`263`), Health Sciences (`175`), and Social Sciences (`20`). Audited triple-blind with the **Lean v3 Pipeline** (`4.9%` Pro share; `806` false alarms pruned). Metadata via [OpenAlex](https://openalex.org), CrossRef, and Europe PMC.
+> **Landmark Multidisciplinary Audit (`2006–2026`):** `1,000` of the most-cited open-access original empirical research papers published in flagship ***Nature*** (`n = 847`, OpenAlex `2yr-IF = 21.58`, `h = 1,983`) and ***Science*** (`n = 153`, OpenAlex `2yr-IF = 22.26`, `h = 1,894`) spanning **`2,350,420` combined citations** (`763–51,564` citations each; median `1,627`) across Life Sciences (`542`), Physical Sciences (`263`), Health Sciences (`175`), and Social Sciences (`20`). Audited triple-blind with the **Lean v3 Pipeline** (`4.9%` Pro share; `806` false alarms pruned). Metadata via [OpenAlex](https://openalex.org), CrossRef, and Europe PMC.
 
 ## Executive Summary
 

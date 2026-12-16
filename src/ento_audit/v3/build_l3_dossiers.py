@@ -13,7 +13,7 @@ For every apparent Level 3 misconduct paper in an audit cohort, generates:
 
 from __future__ import annotations
 
-import hashlib
+from ento_audit.release import evidence_digest
 import json
 import re
 import shutil
@@ -150,8 +150,7 @@ def build_case_dossiers(
                 "6. Classify each claim as CONFIRMED, PARTIALLY_CONFIRMED, or REFUTED with your own numerical/visual proof.",
             ],
         }
-        ev_bytes = json.dumps(evidence_obj, indent=2, ensure_ascii=False).encode("utf-8")
-        evidence_obj["evidence_sha256"] = hashlib.sha256(ev_bytes).hexdigest()
+        evidence_obj["evidence_sha256"] = evidence_digest(evidence_obj)
         (cdir / "evidence.json").write_text(json.dumps(evidence_obj, indent=2, ensure_ascii=False), encoding="utf-8")
 
         # Build straightforward, layman-digestible + rigorously documented case_dossier.md

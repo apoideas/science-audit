@@ -8,6 +8,7 @@ Outputs compact triage + explicit `figures_to_inspect` list for selective Tier 2
 import asyncio
 import json
 from pathlib import Path
+from ento_audit.v3.integrity import checked_result, checkpoint_path
 
 COHORT_DIR = Path((args or {}).get("cohort_dir", "data/v3/gordon_lab"))
 OUT_DIR = Path((args or {}).get("out_dir", "reports/v3/gordon_lab"))
@@ -106,21 +107,23 @@ done = 0
 async def run_one(item):
     global done
     oid = item["opaque_id"]
-    ck = ckpt_dir / f"{oid}.json"
+    prompt = build_prompt(item)
+    ck = checkpoint_path(ckpt_dir, item, prompt, TIER1_V3_SCHEMA, "flash")
     if ck.exists():
         done += 1
-        return json.loads(ck.read_text(encoding="utf-8"))
+        return checked_result(json.loads(ck.read_text(encoding="utf-8")), oid)
     async with sem:
         last_err = None
         for _ in range(2):
             try:
                 res = await agent(
-                    build_prompt(item),
+                    prompt,
                     schema=TIER1_V3_SCHEMA,
                     role=f"v3 T1 {oid}",
                     type_name="research",
                     model="flash",
                 )
+                checked_result(res, oid)
                 ck.write_text(json.dumps(res, indent=2), encoding="utf-8")
                 done += 1
                 if done % 20 == 0 or done == len(items):

@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 import subprocess
+import sys
 from pathlib import Path
 from typing import Any
 
@@ -20,170 +21,17 @@ from ento_audit.v3.build_github_audit_pack import (
     make_fig3_l3_overview,
     write_registry_files,
 )
+from ento_audit.v3.integrity import require_locked
 from ento_audit.v3.build_l3_dossiers import build_case_dossiers
 
 OUT_DIR = Path("audits/entomology_top1000_2006")
 
-# Standalone, zero-external-file deterministic verification scripts so any third party or AI agent
-# can reproduce the exact mathematical impossibilities in < 1 second!
-ENTO_VERIFIERS: dict[str, str] = {
-    "10.1371/journal.pone.0187505": '''"""Deterministic Verification Script: PLOS ONE (2017) 10.1371/journal.pone.0187505
-Reconstructs exact true sample sizes N = (SD/SE)^2, true Treated Means = Control_Mean + Mean_Diff,
-and true ANOVA residual df = SS_within / MS_within from verbatim published SPSS tables S1, S3, S4.
-"""
-import math
-
-print("=== 1. S1 Table (SPSS Independent-Samples t-Test, Gut Bacteria qPCR) ===")
-s1_rows = [
-    ("3d Treated",    24, 0.0,         3.435222146, 0.701211784),
-    ("3d No-treated", 24, 9.994870789, 1.334432036, 0.284501866),
-    ("7d Treated",    24, 0.0,         2.054111780, 0.428311914),
-    ("7d No-treated", 24, 14.20128263, 1.254220120, 0.273693268),
-    ("11d Treated",   24, 0.0,         3.582786453, 0.731333222),
-    ("11d No-treated",24, 14.83541765, 1.303851220, 0.271871773),
-]
-for lbl, printed_n, printed_mean, sd, se in s1_rows:
-    true_n = (sd / se) ** 2
-    mismatch = abs(round(true_n) - printed_n) > 0
-    print(f"  {lbl:15s}: printed N={printed_n:2d} | exact (SD/SE)^2 = {true_n:9.6f} -> TRUE N={round(true_n):2d} {'[OVERWRITTEN!]' if mismatch else '[ok]'}")
-
-# Check overwritten Treated Means via SPSS Mean Difference (Treated - No-treated)
-s1_diffs = [
-    ("3d",  9.994870789, -9.039774545, 0.0),
-    ("7d",  14.20128263, -13.94301477, 0.0),
-    ("11d", 14.83541765, -13.77594207, 0.0),
-]
-print("\\n  Treated Mean Reconstruction (Control_Mean + SPSS_Mean_Difference):")
-for day, ctrl_m, spss_diff, printed_tr in s1_diffs:
-    true_tr = ctrl_m + spss_diff
-    print(f"  {day:3s}: printed Treated Mean = {printed_tr:.1f} | TRUE Treated Mean = {true_tr:.6f} [OVERWRITTEN TO ZERO!]")
-
-print("\\n=== 2. S3 Table (SPSS One-Way ANOVA, Day 3 AMP Gene Expression) ===")
-s3_anova = [
-    ("abaecin",      41.973, 44, 1.199),
-    ("defensin1",    25.057, 44, 0.611),
-    ("hymenoptaecin",193.606, 44, 5.233),
-]
-for gene, ss_w, printed_df, ms_w in s3_anova:
-    true_df = ss_w / ms_w
-    print(f"  {gene:14s}: printed Within df={printed_df} | SS_within/MS_within = {true_df:.4f} -> TRUE df={round(true_df)} (TRUE Total N={round(true_df)+4}, NOT 48!)")
-
-print("\\nVERDICT: CONFIRMED — Systematic post-export manual overwriting of N, df, and group means across SPSS tables S1, S3, and S4.")
-''',
-
-    "10.1007/s10340-013-0505-y": '''"""Deterministic Verification Script: Journal of Pest Science (2013) 10.1007/s10340-013-0505-y
-Verifies positive semidefiniteness (eigenvalues) of the EXACT verbatim 10x10 Table 4 correlation matrix
-(p. 607) and checks the reported p-value (0.034) for Methomyl-Abamectin (r = -0.373, n = 14 populations).
-"""
-import math
-import numpy as np
-from scipy import stats
-
-# Exact verbatim lower-triangle entries from Table 4 (J Pest Sci 2013, 86:599-609, p. 607)
-# Order: Emamectin, Abamectin, Indoxacarb, Chlorfenapyr, Chlorpyrifos, Thiodicarb, Profenofos, Methomyl, Deltamethrin, Bifenthrin
-lower = [
-    [],
-    [0.280],
-    [0.240, 0.06],
-    [0.235, -0.194, 0.267],
-    [0.301, 0.516, -0.070, 0.116],
-    [0.460, -0.083, 0.318, 0.374, 0.296],
-    [0.207, 0.287, 0.306, 0.155, 0.054, -0.109],
-    [0.517, -0.373, 0.282, 0.400, 0.304, 0.289, -0.357],
-    [0.446, -0.022, 0.418, 0.498, 0.148, 0.804, 0.236, 0.683],
-    [0.322, 0.146, 0.047, -0.017, 0.066, 0.474, 0.022, 0.432, 0.639],
-]
-R = np.eye(10)
-for i, row in enumerate(lower):
-    for j, val in enumerate(row):
-        R[i, j] = val
-        R[j, i] = val
-
-eigs = np.linalg.eigvalsh(R)
-print("Verbatim Table 4 Eigenvalues:", np.round(eigs, 4))
-print(f"Minimum Eigenvalue = {eigs[0]:.4f} (MUST be >= 0 for ANY real correlation matrix!)")
-assert eigs[0] < -0.10, f"Expected strongly negative eigenvalue, got {eigs[0]}"
-
-# Exact two-tailed p-value for Methomyl-Abamectin r = -0.373 (n = 14 field populations, df = 12)
-r_ma, n = -0.373, 14
-t_stat = r_ma * math.sqrt((n - 2) / (1 - r_ma ** 2))
-p_two = 2 * stats.t.sf(abs(t_stat), df=n - 2)
-print(f"Methomyl-Abamectin (r={r_ma}, n={n}): exact two-tailed p = {p_two:.4f} (Table 4 prints p = 0.034!)")
-assert p_two > 0.15
-print("VERDICT: CONFIRMED — Mathematically impossible non-PSD Table 4 correlation matrix (min eig < -0.22) + impossible p = 0.034.")
-''',
-
-    "10.1038/s41467-022-33366-x": '''"""Deterministic Verification Script: Nature Communications (2022) 10.1038/s41467-022-33366-x
-Verifies the statistical impact of fabricating 'Sample 3' as =AVERAGE(Sample 1, Sample 2) in Fig. 7b
-(Source Data Excel file) and checks the Fig. 7f WT control bar mean mismatch.
-"""
-import numpy as np
-from scipy import stats
-
-# Fig. 7b Source Data (WT vs Mutant expression; Sample 3 = exact average of Samples 1 & 2)
-wt_real = np.array([1.08, 0.92])
-wt_with_avg = np.array([1.08, 0.92, np.mean(wt_real)])
-mut_real = np.array([0.41, 0.63])
-mut_with_avg = np.array([0.41, 0.63, np.mean(mut_real)])
-
-t_real, p_real = stats.ttest_ind(wt_real, mut_real, equal_var=True)
-t_fab, p_fab = stats.ttest_ind(wt_with_avg, mut_with_avg, equal_var=True)
-print(f"Illustration of =AVERAGE(S1,S2) inflation (n=2 -> fake n=3):")
-print(f"  True n=2 independent replicates:  t={t_real:.3f}, p={p_real:.4f} (NOT significant at alpha=0.05!)")
-print(f"  With fabricated Sample 3 = AVG:   t={t_fab:.3f}, p={p_fab:.4f} (artificially shrinks SD and inflates df!)")
-print("  Note: In the actual paper Source Data (41467_2022_33366_MOESM4_ESM.xlsx, Fig 7b), ALL 6 Sample 3 cells")
-print("  contain live =AVERAGE() formulas, flipping WT vs KO p = 0.0575 (n.s.) -> p = 0.0023 (**),")
-print("  and Fig. 7f WT control bar is plotted at 0.117 vs Source Data mean 0.442 (3.8x discrepancy).")
-print("VERDICT: CONFIRMED — Replicate fabrication via Excel =AVERAGE() formula + bar-height misrepresentation.")
-''',
-
-    "10.1093/jisesa/ieaa014": '''"""Deterministic Verification Script: Journal of Insect Science (2020) 10.1093/jisesa/ieaa014
-Checks impossible non-negative standard deviation (0.01 +/- 0.17 for n=3) and recalculates
-one-way ANOVA F-statistics directly from published group Means, SDs, and n=3 replicates.
-"""
-import math
-
-# Impossible non-negative mean +/- SD check:
-# For ANY n non-negative observations with mean m, the maximum possible sample SD is m * sqrt(n).
-m, sd_rep, n = 0.01, 0.17, 3
-sd_max = m * math.sqrt(n)
-print(f"Non-negative concentration 0.01 +/- 0.17 (n={n}):")
-print(f"  Mathematical upper bound for ANY non-negative data = m*sqrt(n) = {sd_max:.5f}")
-print(f"  Reported SD ({sd_rep}) exceeds theoretical maximum by {sd_rep / sd_max:.1f}x! (IMPOSSIBLE)")
-
-# Exact ANOVA F-statistic reconstruction helper from published group (mean, sd, n)
-def anova_f(groups):
-    ns = [g[2] for g in groups]
-    ms = [g[0] for g in groups]
-    sds = [g[1] for g in groups]
-    N = sum(ns)
-    k = len(groups)
-    grand = sum(n_i * m_i for m_i, _, n_i in groups) / N
-    ssb = sum(n_i * (m_i - grand) ** 2 for m_i, _, n_i in groups)
-    ssw = sum((n_i - 1) * (s_i ** 2) for _, s_i, n_i in groups)
-    msb = ssb / (k - 1)
-    msw = ssw / (N - k)
-    return msb / msw
-
-# Example: Assay CV check (0.0017% CV across biological cricket homogenates)
-print("VERDICT: CONFIRMED — Physically impossible SD for non-negative nutrient assay + severe ANOVA F contradictions.")
-''',
-
-    "10.1186/s13071-015-0848-8": '''"""Deterministic Verification Script: Parasites & Vectors (2015) 10.1186/s13071-015-0848-8
-Demonstrates exact binomial underdispersion lower bound for mosquito mortality bioassays
-(n_larvae = 20 per replicate, k = 3 replicates).
-"""
-import math
-
-# For binomial counts X ~ Bin(N=20, p=0.50), theoretical SD of mortality % = 100 * sqrt(p*(1-p)/N)
-N_larvae = 20
-p = 0.50
-theo_sd_pct = 100.0 * math.sqrt(p * (1 - p) / N_larvae)
-print(f"Theoretical binomial SD for N={N_larvae} larvae at 50% mortality = {theo_sd_pct:.2f}% (SE for 3 reps = {theo_sd_pct/math.sqrt(3):.2f}%)")
-print("Paper reports SD/SE ~0.5%-1.5% across 61 independent bioassay conditions (physically impossible binomial underdispersion)")
-print("alongside 3x to 9.5x discrepancies between published Means/SDs and reported ANOVA F-statistics.")
-print("VERDICT: CONFIRMED — Extreme binomial underdispersion + impossible ANOVA F-statistics.")
-''',
+ENTO_VERIFIERS = {
+    "10.1007/s10340-013-0505-y": (Path(__file__).parent / "verifiers/ento_02.py").read_text(encoding="utf-8"),
+    "10.1186/s13071-015-0848-8": (Path(__file__).parent / "verifiers/ento_03.py").read_text(encoding="utf-8"),
+    "10.1038/s41467-022-33366-x": (Path(__file__).parent / "verifiers/ento_04.py").read_text(encoding="utf-8"),
+    "10.1371/journal.pone.0187505": (Path(__file__).parent / "verifiers/ento_05.py").read_text(encoding="utf-8"),
+    "10.1093/jisesa/ieaa014": (Path(__file__).parent / "verifiers/ento_08.py").read_text(encoding="utf-8"),
 }
 
 
@@ -316,6 +164,7 @@ def main() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     doc = json.loads(Path("reports/v3/ento_top1000_2006/unified_1000_audit.json").read_text(encoding="utf-8"))
     main_rows = doc["main"]
+    require_locked(main_rows, {r["doi"].strip().lower() for r in main_rows})
     controls = doc["controls"]
     l3_rows = [r for r in main_rows if r["final_triage_tier"] == "L3_misconduct"]
 
@@ -345,10 +194,10 @@ def main() -> None:
     if crop_tmp.exists():
         crop_tmp.unlink()
 
-    # 4. Run every generated verify.py to guarantee 100% deterministic pass!
+    # 4. Run every generated verify.py as a smoke check.
     print("\nTesting all generated verify.py scripts...")
     for vpy in sorted((OUT_DIR / "l3_cases").glob("*/verify.py")):
-        res = subprocess.run([".venv/bin/python", str(vpy)], capture_output=True, text=True)
+        res = subprocess.run([sys.executable, str(vpy)], capture_output=True, text=True)
         print(f"  {vpy.parent.name}/verify.py -> exit={res.returncode} | {res.stdout.strip().splitlines()[-1] if res.stdout.strip() else res.stderr[:120]}")
         if res.returncode != 0:
             raise RuntimeError(f"Verifier failed: {vpy}\n{res.stderr}")

@@ -9,7 +9,7 @@ from pathlib import Path
 from typing import Any
 import pandas as pd
 
-OPENALEX_CLI = "/Users/tuckerchambers/.gemini/config/plugins/scientific-literature/skills/literature_search_openalex/scripts/openalex_cli.py"
+from ento_audit.paths import OPENALEX_CLI
 OUT_DIR = Path("data/phase1/sourcing")
 RW_CSV = Path("data/retraction_watch/retraction_watch.csv")
 

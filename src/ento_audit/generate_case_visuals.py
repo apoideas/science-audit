@@ -17,7 +17,7 @@ import pandas as pd
 from PIL import Image
 from scipy import stats
 
-ARTIFACT_DIR = Path("/Users/tuckerchambers/.gemini/antigravity/brain/e9d9e95d-5518-474c-9194-1d5b8ec61e04")
+from ento_audit.paths import ARTIFACT_DIR
 CASES_DIR = Path("reports/evidence/cases")
 
 BG = "#0b1120"
@@ -554,6 +554,7 @@ def build_case7_controls_triptych() -> Path:
 
 
 def main() -> None:
+    ARTIFACT_DIR.mkdir(parents=True, exist_ok=True)
     paths = [
         build_case0_self_audit(),
         build_case1_e03(),

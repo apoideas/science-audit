@@ -6,7 +6,7 @@ import json
 import subprocess
 from pathlib import Path
 
-PROCESS_SCRIPT = "/Users/tuckerchambers/.gemini/config/plugins/scientific-literature/skills/paper_processing/scripts/process_paper.py"
+from ento_audit.paths import PROCESS_SCRIPT
 
 
 def main() -> None:

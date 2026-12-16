@@ -9,7 +9,7 @@ import subprocess
 from pathlib import Path
 from typing import Any
 
-OPENALEX_CLI = "/Users/tuckerchambers/.gemini/config/plugins/scientific-literature/skills/literature_search_openalex/scripts/openalex_cli.py"
+from ento_audit.paths import OPENALEX_CLI
 TSUTSUI_ID = "A5029894710"
 BERKELEY_ID = "I95457486"
 OUT_DIR = Path("data/v3/tsutsui_lab/sourcing")

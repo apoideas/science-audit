@@ -7,6 +7,7 @@ and escalating (`escalate_to_pro_l3: true`) ANY paper where deeper inspection re
 import asyncio
 import json
 from pathlib import Path
+from ento_audit.v3.integrity import checked_result, checkpoint_path
 
 OUT_DIR = Path((args or {}).get("out_dir", "reports/v3/gordon_lab"))
 CONCURRENCY = int((args or {}).get("concurrency", 20))
@@ -110,21 +111,23 @@ done = 0
 async def run_one(q):
     global done
     oid = q["opaque_id"]
-    ck = ckpt_dir / f"{oid}.json"
+    prompt = build_prompt(q)
+    ck = checkpoint_path(ckpt_dir, q, prompt, TIER2A_SCHEMA, "flash")
     if ck.exists():
         done += 1
-        return json.loads(ck.read_text(encoding="utf-8"))
+        return checked_result(json.loads(ck.read_text(encoding="utf-8")), oid)
     async with sem:
         last_err = None
         for _ in range(2):
             try:
                 res = await agent(
-                    build_prompt(q),
+                    prompt,
                     schema=TIER2A_SCHEMA,
                     role=f"v3 T2A {oid}",
                     type_name="research",
                     model="flash",
                 )
+                checked_result(res, oid)
                 ck.write_text(json.dumps(res, indent=2), encoding="utf-8")
                 done += 1
                 if done % 10 == 0 or done == len(queue_2a):

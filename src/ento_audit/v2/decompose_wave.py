@@ -8,7 +8,7 @@ import subprocess
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
-PROCESS_SCRIPT = "/Users/tuckerchambers/.gemini/config/plugins/scientific-literature/skills/paper_processing/scripts/process_paper.py"
+from ento_audit.paths import PROCESS_SCRIPT
 
 
 def _process_one(item: tuple[str, Path]) -> tuple[str, str, str]:

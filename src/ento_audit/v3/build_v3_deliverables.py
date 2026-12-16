@@ -19,7 +19,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 from PIL import Image
 
-ARTIFACT_DIR = Path("/Users/tuckerchambers/.gemini/antigravity/brain/e9d9e95d-5518-474c-9194-1d5b8ec61e04")
+from ento_audit.paths import ARTIFACT_DIR
 OUT_DIR = Path("reports/v3/combined_deliverables")
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -638,6 +638,7 @@ renderEras(); renderCases(); renderTsutsui(); renderReg();
 
 
 def main() -> None:
+    ARTIFACT_DIR.mkdir(parents=True, exist_ok=True)
     build_plates()
     export_csvs()
     html_str = build_dashboard_html()

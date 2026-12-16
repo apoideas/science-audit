@@ -48,9 +48,10 @@ from ento_audit.phase1_run_tier0 import (
     load_paper_text,
 )
 from ento_audit.v2.gate_and_lock import verify_empirical_or_meta_pdf
+from ento_audit.v3.integrity import index, require_ids, route
 from ento_audit.v3.tier0_v4 import build_trimmed_tier1_text, run_tier0_v4_checks
 
-PROCESS_SCRIPT = "/Users/tuckerchambers/.gemini/config/plugins/scientific-literature/skills/paper_processing/scripts/process_paper.py"
+from ento_audit.paths import PROCESS_SCRIPT
 
 
 def _find_dir(doi: str, papers_dir: Path) -> Path | None:
@@ -279,7 +280,7 @@ def gate_lock_decompose_tier0(
         if (od / "paper_manifest.json").exists():
             return oid, "skip"
         res = subprocess.run(["uv", "run", "--offline", PROCESS_SCRIPT, "--paper_dir", str(pdir.resolve()), "--output_dir", str(od.resolve())], capture_output=True, text=True)
-        return oid, "ok" if res.returncode == 0 else "warn"
+        return oid, "ok" if res.returncode == 0 and (od / "paper_manifest.json").is_file() else "warn"
 
     print(f"Decomposing {len(unique_dirs)} unique PDFs across {workers} workers...", flush=True)
     ok = skip = warn = 0
@@ -290,6 +291,9 @@ def gate_lock_decompose_tier0(
             elif st == "skip": skip += 1
             else: warn += 1
     print(f"Decomposition DONE: ok={ok}, skip={skip}, warn={warn}", flush=True)
+
+    if warn:
+        raise RuntimeError(f"Decomposition failed for {warn} papers")
 
     # 3. Tier 0 v3 + Tier 0 v4 Forensics + Smart Trimmer
     t1_dir = cohort_dir / "tier1_inputs"
@@ -305,6 +309,8 @@ def gate_lock_decompose_tier0(
         oid = item["opaque_id"]
         pdir = Path(item["local_dir"])
         raw_text = load_paper_text(pdir)
+        if not raw_text.strip():
+            raise ValueError(f"Empty manuscript for {oid}")
         blinded = build_zero_truncation_blinded_text(raw_text, item.get("title", ""), item.get("doi", ""))
         cov_pct = round(100.0 * len(blinded) / max(1, len(raw_text)), 1)
         if item.get("is_synthetic") and item.get("synthetic_kind"):
@@ -410,12 +416,14 @@ def gate_lock_decompose_tier0(
 def prepare_split_tier2_queues(cohort_dir: Path, out_dir: Path) -> None:
     """Build v3 Token-Optimized Split Tier 2 Queues:
     - queue_2b_pro: ONLY L3_misconduct candidates + v4 hard-evidence photo/matrix/splicing triggers
-    - queue_2a_flash: L2_serious + other Tier 0 HP alerts + 5% random clean calibration sample
+    - queue_2a_flash: L2_serious + other Tier 0 HP alerts + 8% random (minimum four where available) clean calibration sample
     Also applies SELECTIVE VISION (symlinks ONLY figures flagged by Tier 0 or Tier 1!).
     """
     t1_list = json.loads((out_dir / "tier1_results.json").read_text(encoding="utf-8"))
-    t0_map = {p["opaque_id"]: p for p in json.loads((out_dir / "tier0_v4_summary.json").read_text(encoding="utf-8"))["papers"]}
-    blind_manifest = {x["opaque_id"]: x for x in json.loads((cohort_dir / "blind_manifest.json").read_text(encoding="utf-8"))}
+    t0_map = index(json.loads((out_dir / "tier0_v4_summary.json").read_text(encoding="utf-8"))["papers"], "Tier 0")
+    blind_manifest = index(json.loads((cohort_dir / "blind_manifest.json").read_text(encoding="utf-8")), "blind manifest")
+    require_ids(t0_map, blind_manifest, "Tier 0")
+    require_ids(index(t1_list, "Tier 1", "triage_tier"), blind_manifest, "Tier 1")
 
     fig_root = cohort_dir / "tier2_figures"
     fig_root.mkdir(parents=True, exist_ok=True)
@@ -424,21 +432,18 @@ def prepare_split_tier2_queues(cohort_dir: Path, out_dir: Path) -> None:
     for r in t1_list:
         oid = r["opaque_id"]
         t0 = t0_map[oid]
-        tier = r.get("triage_tier", "clean")
+        tier = r["triage_tier"]
         pdir = Path(blind_manifest[oid]["local_dir"])
-        proc = pdir / "processed"
 
         # Selective Vision: symlink ONLY figures flagged by Tier 0 photo dups OR Tier 1 figures_to_inspect
         flagged_names: set[str] = set()
         for dup in t0.get("subpanel_photo_duplicates", []):
             flagged_names.add(dup["img_a"]); flagged_names.add(dup["img_b"])
         t1_figs = r.get("figures_to_inspect") or []
-        all_imgs = sorted(proc.glob("main_img*.png")) if proc.is_dir() else []
-        chosen_imgs: list[Path] = []
-        if flagged_names:
-            chosen_imgs = [p for p in all_imgs if p.name in flagged_names][:6]
-        elif t1_figs:
-            # Stage up to 4 candidate figures when Tier 1 explicitly flags a figure
+        all_imgs = collect_paper_images(pdir) if flagged_names or t1_figs else []
+        chosen_imgs = [p for p in all_imgs if p.name in flagged_names or p.name in t1_figs][:6]
+        # PDF extraction order need not match printed figure numbers.
+        if t1_figs and not chosen_imgs:
             chosen_imgs = all_imgs[:4]
 
         sel_paths: list[str] = []
@@ -447,7 +452,9 @@ def prepare_split_tier2_queues(cohort_dir: Path, out_dir: Path) -> None:
             od.mkdir(parents=True, exist_ok=True)
             for idx, src in enumerate(chosen_imgs, 1):
                 dst = od / f"fig_{idx:02d}.png"
-                if not dst.exists() and not dst.is_symlink():
+                if dst.is_symlink() and dst.resolve() != src.resolve():
+                    dst.unlink()
+                if not dst.is_symlink():
                     os.symlink(src.resolve(), dst)
                 sel_paths.append(str(dst.absolute()))
 
@@ -458,11 +465,11 @@ def prepare_split_tier2_queues(cohort_dir: Path, out_dir: Path) -> None:
             "text_path": t0["text_path"],
             "selective_figures": sel_paths,
         }
-        hard_v4 = any(f.startswith(("excel_digit_splicing", "non_psd_excel_matrix", "llm_template_leak", "flat_cv_sd_template", "subpanel_photo_duplicate")) for f in t0.get("tier0_flags", []))
-        if tier == "L3_misconduct" or hard_v4:
+        target = route(tier, t0)
+        if target == "pro":
             entry["routing_group"] = "L3_pro_direct"
             q_pro.append(entry)
-        elif tier == "L2_serious" or t0.get("high_precision_trigger"):
+        elif target == "flash":
             entry["routing_group"] = "L2_or_tier0_flash_skeptic"
             q_flash.append(entry)
         else:

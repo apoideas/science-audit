@@ -8,9 +8,13 @@ from typing import Any
 from scipy import stats
 
 
+# Consume the whole exponent before considering a plain decimal.
+_P_VALUE = r"((?:\d*\.\d+|\d+)(?:[eE][+-]?\d+|\s*[×xX]\s*10\s*\^?\s*[+-]?\d+)?)(?!\w|\.\d|\s*[×xX]\s*10)"
+
+
 def _parse_p(op: str, val_str: str) -> tuple[str, float] | None:
     try:
-        val_str = val_str.replace("−", "-").replace("×10", "e").replace("x10", "e").replace(" ", "")
+        val_str = re.sub(r"[×xX]10\^?", "e", "".join(val_str.split()).replace("−", "-"))
         val = float(val_str)
         if not (0.0 <= val <= 1.0):
             return None
@@ -20,7 +24,7 @@ def _parse_p(op: str, val_str: str) -> tuple[str, float] | None:
 
 
 def run_statcheck(text: str) -> dict[str, Any]:
-    """Extract t, F, chi2, r, z test statistics and verify reported p-values via scipy.stats."""
+    """Extract t, F, chi2, r test statistics and verify reported p-values via scipy.stats."""
     findings: list[dict[str, Any]] = []
 
     # Normalize common unicode minus and spacing
@@ -30,33 +34,33 @@ def run_statcheck(text: str) -> dict[str, Any]:
         (
             "t",
             re.compile(
-                r"\bt\s*(?:\(\s*(\d+(?:\.\d+)?)\s*\)|[_ ]?(\d+(?:\.\d+)?))\s*=\s*(-?\d+(?:\.\d+)?)\s*[,;]\s*[pP]\s*([=<>≤≥])\s*(0?\.\d+(?:[eE]-?\d+)?|\d+(?:\.\d+)?\s*[×x]\s*10\s*[-^]?\d+)",
+                r"\bt\s*(?:\(\s*(\d+(?:\.\d+)?)\s*\)|[_ ]?(\d+(?:\.\d+)?))\s*=\s*(-?\d+(?:\.\d+)?)\s*[,;]\s*[pP]\s*([=<>≤≥])\s*" + _P_VALUE,
             ),
         ),
         (
             "F",
             re.compile(
-                r"\bF\s*(?:\(\s*(\d+(?:\.\d+)?)\s*,\s*(\d+(?:\.\d+)?)\s*\)|(\d+)\s*,\s*(\d+))\s*=\s*(\d+(?:\.\d+)?)\s*[,;]\s*[pP]\s*([=<>≤≥])\s*(0?\.\d+(?:[eE]-?\d+)?|\d+(?:\.\d+)?\s*[×x]\s*10\s*[-^]?\d+)",
+                r"\bF\s*(?:\(\s*(\d+(?:\.\d+)?)\s*,\s*(\d+(?:\.\d+)?)\s*\)|(\d+)\s*,\s*(\d+))\s*=\s*(\d+(?:\.\d+)?)\s*[,;]\s*[pP]\s*([=<>≤≥])\s*" + _P_VALUE,
             ),
         ),
         (
             "F_df",
             re.compile(
-                r"\bF\s*=\s*(\d+(?:\.\d+)?)\s*[,;]\s*d\.?f\.?\s*=\s*(\d+(?:\.\d+)?)\s*,\s*(\d+(?:\.\d+)?)\s*[,;]\s*[pP]\s*([=<>≤≥])\s*(0?\.\d+(?:[eE]-?\d+)?)",
+                r"\bF\s*=\s*(\d+(?:\.\d+)?)\s*[,;]\s*d\.?f\.?\s*=\s*(\d+(?:\.\d+)?)\s*,\s*(\d+(?:\.\d+)?)\s*[,;]\s*[pP]\s*([=<>≤≥])\s*" + _P_VALUE,
                 re.IGNORECASE,
             ),
         ),
         (
             "chi2",
             re.compile(
-                r"(?:χ2|χ²|chi2|chi-square)\s*\(\s*(?:df\s*=\s*)?(\d+(?:\.\d+)?)(?:\s*,\s*N\s*=\s*\d+)?\s*\)\s*=\s*(\d+(?:\.\d+)?)\s*[,;]\s*[pP]\s*([=<>≤≥])\s*(0?\.\d+(?:[eE]-?\d+)?)",
+                r"(?:χ2|χ²|chi2|chi-square)\s*\(\s*(?:df\s*=\s*)?(\d+(?:\.\d+)?)(?:\s*,\s*N\s*=\s*\d+)?\s*\)\s*=\s*(\d+(?:\.\d+)?)\s*[,;]\s*[pP]\s*([=<>≤≥])\s*" + _P_VALUE,
                 re.IGNORECASE,
             ),
         ),
         (
             "r",
             re.compile(
-                r"\br\s*\(\s*(\d+)\s*\)\s*=\s*(-?0?\.\d+)\s*[,;]\s*[pP]\s*([=<>≤≥])\s*(0?\.\d+(?:[eE]-?\d+)?)",
+                r"\br\s*\(\s*(\d+)\s*\)\s*=\s*(-?0?\.\d+)\s*[,;]\s*[pP]\s*([=<>≤≥])\s*" + _P_VALUE,
             ),
         ),
     ]
@@ -162,13 +166,10 @@ def run_p_clustering_check(text: str) -> dict[str, Any]:
     """Check clustering of exact reported p-values near the 0.05 threshold."""
     norm = text.replace("−", "-")
     p_vals = []
-    for m in re.finditer(r"\bp\s*=\s*(0?\.\d+)\b", norm, re.IGNORECASE):
-        try:
-            v = float(m.group(1))
-            if 0.0 <= v <= 1.0:
-                p_vals.append(v)
-        except ValueError:
-            pass
+    for m in re.finditer(r"\bp\s*=\s*" + _P_VALUE, norm, re.IGNORECASE):
+        parsed = _parse_p("=", m.group(1))
+        if parsed:
+            p_vals.append(parsed[1])
     just_below = [v for v in p_vals if 0.040 <= v < 0.050]
     just_above = [v for v in p_vals if 0.050 <= v <= 0.060]
     return {

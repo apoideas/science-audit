@@ -1,7 +1,7 @@
 [project]
 name = "ento-audit"
 version = "0.1.0"
-description = "Scientific integrity and inaccuracy audit pipeline for entomology literature (2020-2026)"
+description = "Scientific integrity screening and offline registry verification for Lean v3 cohorts"
 requires-python = ">=3.11"
 dependencies = [
     "duckdb>=1.1.0",

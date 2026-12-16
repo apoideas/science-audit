@@ -90,6 +90,8 @@ def collect_paper_images(paper_dir: Path) -> list[Path]:
         imgs = sorted(p for p in proc_dir.glob("main_img*.png") if p.is_file())
         if not imgs:
             imgs = sorted(p for p in proc_dir.glob("*_img*.png") if p.is_file())
+        if not imgs:
+            imgs = sorted(p for p in (proc_dir / "figures").glob("*_img*.png") if p.is_file())
     if not imgs:
         emb_dir = paper_dir / "embedded_imgs"
         for pdf in sorted(paper_dir.glob("main.pdf")):

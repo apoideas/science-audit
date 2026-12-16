@@ -10,7 +10,7 @@ from collections import Counter
 from pathlib import Path
 from typing import Any
 
-OPENALEX_CLI = "/Users/tuckerchambers/.gemini/config/plugins/scientific-literature/skills/literature_search_openalex/scripts/openalex_cli.py"
+from ento_audit.paths import OPENALEX_CLI
 GORDON_ID = "A5080218242"
 STANFORD_ID = "I97018004"
 OUT_DIR = Path("data/v3/gordon_lab/sourcing")
