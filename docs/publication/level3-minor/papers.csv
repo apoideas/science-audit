@@ -1,0 +1,5 @@
+cohort,citation_rank,doi,title,journal,publication_year,cited_by_count,final_triage_tier,final_evidence_level,adjudicated_by,source_cohort,rank_block
+E,246,10.3389/fmicb.2018.00025,"Gut Microbiota Mediate Insecticide Resistance in the Diamondback Moth, Plutella xylostella (L.)",Frontiers in Microbiology,2018,290,L2_minor,3,Tier2A_Flash,ento_top1000_since2006,201
+E,632,10.3390/insects8010012,Microbiological Load of Edible Insects Found in Belgium,Insects,2017,185,L2_minor,3,Tier2A_Flash,ento_top1000_since2006,601
+E,876,10.1038/s41598-017-15308-6,"A common neonicotinoid pesticide, thiamethoxam, alters honey bee activity, motor functions, and movement to light",Scientific Reports,2017,151,L2_minor,3,Tier2A_Flash,ento_top1000_since2006,801
+M,955,10.1038/nature11270,Deconstruction of a neural circuit for hunger,Nature,2012,811,L2_minor,3,Tier2A_Flash,nature_science_top1000,901

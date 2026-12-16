@@ -1,0 +1,21 @@
+cohort,citation_rank,doi,title,journal,publication_year,cited_by_count,final_triage_tier,final_evidence_level,adjudicated_by,source_cohort,rank_block
+E,2,10.1126/science.1215039,A Common Pesticide Decreases Foraging Success and Survival in Honey Bees,Science,2012,1887,L2_minor,2,Tier2A_Flash,ento_top1000_since2006,1
+E,9,10.1105/tpc.110.080788,The Arabidopsis bHLH Transcription Factors MYC3 and MYC4 Are Targets of JAZ Repressors and Act Additively with MYC2 in the Activation of Jasmonate Responses,The Plant Cell,2011,1258,L2_minor,2,Tier2A_Flash,ento_top1000_since2006,1
+E,23,10.1073/pnas.1818371116,Varroa destructor feeds primarily on honey bee fat body tissue and not hemolymph,Proceedings of the National Academy of Sciences,2019,877,L2_minor,1,Tier2A_Flash,ento_top1000_since2006,1
+E,32,10.1186/1741-7007-6-27,The diversity of reproductive parasites among arthropods: Wolbachiado not walk alone,BMC Biology,2008,792,L2_minor,1,Tier2A_Flash,ento_top1000_since2006,1
+E,38,10.1038/ncomms12459,Impacts of neonicotinoid use on long-term population changes in wild bees in England,Nature Communications,2016,685,L2_minor,2,Tier2A_Flash,ento_top1000_since2006,1
+E,82,10.1371/journal.pgen.1004775,Genomic evidence of rapid and stable adaptive oscillations over seasonal time scales in Drosophila,PLoS Genetics,2014,500,L2_minor,1,Tier2A_Flash,ento_top1000_since2006,1
+E,108,10.1186/s40168-017-0236-z,"Gut symbiont enhances insecticide resistance in a significant pest, the oriental fruit fly Bactrocera dorsalis (Hendel)",Microbiome,2017,427,L2_minor,2,Tier2B_Pro,ento_top1000_since2006,101
+E,125,10.1371/journal.pone.0147791,Yellow Mealworm Protein for Food Purposes - Extraction and Functional Properties,PLOS ONE,2016,394,L2_minor,2,Tier2B_Pro,ento_top1000_since2006,101
+E,126,10.1051/apido:2008015,"Validation of reference genes for gene expression studies in the honey bee,Apis mellifera, by quantitative real-time RT-PCR",Apidologie,2008,392,L2_minor,2,Tier2A_Flash,ento_top1000_since2006,101
+E,136,10.1038/s41586-018-0420-8,Cryo-EM structure of the insect olfactory receptor Orco,Nature,2018,374,L2_minor,2,Tier2A_Flash,ento_top1000_since2006,101
+M,18,10.1038/nature06536,Global trends in emerging infectious diseases,Nature,2008,10154,L2_minor,2,Tier2A_Flash,nature_science_top1000,1
+M,52,10.1038/nature17946,Programmable editing of a target base in genomic DNA without double-stranded DNA cleavage,Nature,2016,6050,L2_minor,2,Tier2A_Flash,nature_science_top1000,1
+M,61,10.1038/nature10777,A PGC1-α-dependent myokine that drives brown-fat-like development of white fat and thermogenesis,Nature,2012,5599,L2_minor,1,Tier2A_Flash,nature_science_top1000,1
+M,67,10.1038/nature08975,Long non-coding RNA HOTAIR reprograms chromatin state to promote cancer metastasis,Nature,2010,5415,L2_minor,2,Tier2A_Flash,nature_science_top1000,1
+M,70,10.1038/s41586-022-05473-8,FinnGen provides genetic insights from a well-phenotyped isolated population,Nature,2023,5178,L2_minor,2,Tier2A_Flash,nature_science_top1000,1
+M,75,10.1038/nature14432,Structural and functional features of central nervous system lymphatic vessels,Nature,2015,4950,L2_minor,2,Tier2A_Flash,nature_science_top1000,1
+M,106,10.1038/nature08780,Circulating mitochondrial DAMPs cause inflammatory responses to injury,Nature,2010,4198,L2_minor,2,Tier2A_Flash,nature_science_top1000,101
+M,109,10.1038/s41586-019-1705-2,The CoQ oxidoreductase FSP1 acts parallel to GPX4 to inhibit ferroptosis,Nature,2019,3999,L2_minor,2,Tier2A_Flash,nature_science_top1000,101
+M,132,10.1038/nature08797,Direct conversion of fibroblasts to functional neurons by defined factors,Nature,2010,3353,L2_minor,2,Tier2A_Flash,nature_science_top1000,101
+M,142,10.1038/nature14441,Training and operation of an integrated neuromorphic network based on metal-oxide memristors,Nature,2015,3256,L2_minor,2,Tier2A_Flash,nature_science_top1000,101

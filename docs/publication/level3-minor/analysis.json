@@ -1,0 +1,341 @@
+{
+  "config_sha256": "aef4c8259e845c1d3c2dcbd1aee16c8a6334c531a30a5e08115884d159bdb1fa",
+  "groups": {
+    "adjudicated_by": [
+      {
+        "empirical": 1054,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": "Tier1_SingleTurn_Flash"
+      },
+      {
+        "empirical": 833,
+        "fraction": 0.004801920768307323,
+        "selected": 4,
+        "value": "Tier2A_Flash"
+      },
+      {
+        "empirical": 113,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": "Tier2B_Pro"
+      }
+    ],
+    "cohort": [
+      {
+        "empirical": 1000,
+        "fraction": 0.003,
+        "selected": 3,
+        "value": "E"
+      },
+      {
+        "empirical": 1000,
+        "fraction": 0.001,
+        "selected": 1,
+        "value": "M"
+      }
+    ],
+    "final_evidence_level": [
+      {
+        "empirical": 849,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 0
+      },
+      {
+        "empirical": 803,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 1
+      },
+      {
+        "empirical": 311,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 2
+      },
+      {
+        "empirical": 37,
+        "fraction": 0.10810810810810811,
+        "selected": 4,
+        "value": 3
+      }
+    ],
+    "final_triage_tier": [
+      {
+        "empirical": 313,
+        "fraction": 0.012779552715654952,
+        "selected": 4,
+        "value": "L2_minor"
+      },
+      {
+        "empirical": 55,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": "L2_serious"
+      },
+      {
+        "empirical": 10,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": "L3_misconduct"
+      },
+      {
+        "empirical": 862,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": "clean"
+      },
+      {
+        "empirical": 760,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": "minor_hygiene"
+      }
+    ],
+    "publication_year": [
+      {
+        "empirical": 35,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 2006
+      },
+      {
+        "empirical": 37,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 2007
+      },
+      {
+        "empirical": 83,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 2008
+      },
+      {
+        "empirical": 104,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 2009
+      },
+      {
+        "empirical": 148,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 2010
+      },
+      {
+        "empirical": 148,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 2011
+      },
+      {
+        "empirical": 188,
+        "fraction": 0.005319148936170213,
+        "selected": 1,
+        "value": 2012
+      },
+      {
+        "empirical": 152,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 2013
+      },
+      {
+        "empirical": 151,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 2014
+      },
+      {
+        "empirical": 146,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 2015
+      },
+      {
+        "empirical": 124,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 2016
+      },
+      {
+        "empirical": 151,
+        "fraction": 0.013245033112582781,
+        "selected": 2,
+        "value": 2017
+      },
+      {
+        "empirical": 100,
+        "fraction": 0.01,
+        "selected": 1,
+        "value": 2018
+      },
+      {
+        "empirical": 114,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 2019
+      },
+      {
+        "empirical": 161,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 2020
+      },
+      {
+        "empirical": 60,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 2021
+      },
+      {
+        "empirical": 41,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 2022
+      },
+      {
+        "empirical": 34,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 2023
+      },
+      {
+        "empirical": 17,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 2024
+      },
+      {
+        "empirical": 4,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 2025
+      },
+      {
+        "empirical": 2,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 2026
+      }
+    ],
+    "rank_block": [
+      {
+        "empirical": 200,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 1
+      },
+      {
+        "empirical": 200,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 101
+      },
+      {
+        "empirical": 200,
+        "fraction": 0.005,
+        "selected": 1,
+        "value": 201
+      },
+      {
+        "empirical": 200,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 301
+      },
+      {
+        "empirical": 200,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 401
+      },
+      {
+        "empirical": 200,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 501
+      },
+      {
+        "empirical": 200,
+        "fraction": 0.005,
+        "selected": 1,
+        "value": 601
+      },
+      {
+        "empirical": 200,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 701
+      },
+      {
+        "empirical": 200,
+        "fraction": 0.005,
+        "selected": 1,
+        "value": 801
+      },
+      {
+        "empirical": 200,
+        "fraction": 0.005,
+        "selected": 1,
+        "value": 901
+      }
+    ]
+  },
+  "inputs": {
+    "E": {
+      "empirical": 1000,
+      "excluded_controls": {
+        "retracted_control": 15,
+        "synthetic_control": 10
+      },
+      "sha256": "25526c334a813e6061ebe7a2a3bf6c4bbda8fe5d0b54dbaf6f00b75f370721f6"
+    },
+    "M": {
+      "empirical": 1000,
+      "excluded_controls": {
+        "retracted_control": 3,
+        "synthetic_control": 5
+      },
+      "sha256": "2d053b881d94294578b48c3dc1e448d30dbecd3712810d51163362385007efa6"
+    }
+  },
+  "papers_csv_sha256": "a3232fdccfacb69bdcae52985fffaa97921d8fee057a303420aaf5426ffce2f7",
+  "plan": {
+    "block_width": 100,
+    "cohorts": {
+      "E": "../audits/entomology_top1000_2006/registry.json",
+      "M": "../audits/nature_science_top1000_2006/registry.json"
+    },
+    "filters": {
+      "levels": [
+        3
+      ],
+      "rank_max": null,
+      "rank_min": 1,
+      "tiers": [
+        "L2_minor"
+      ],
+      "year_max": null,
+      "year_min": 1
+    },
+    "group_by": [
+      "cohort",
+      "final_triage_tier",
+      "final_evidence_level",
+      "adjudicated_by",
+      "publication_year",
+      "rank_block"
+    ]
+  },
+  "schema_version": 1,
+  "shared_dois": {},
+  "totals": {
+    "empirical": 2000,
+    "fraction": 0.002,
+    "selected": 4
+  },
+  "unique_dois": 4
+}
