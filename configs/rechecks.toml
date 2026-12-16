@@ -1,0 +1,17 @@
+# Inputs follow the source observations in docs/referrals.json.
+# Each tuple gives rank, distribution or test, and numeric inputs.
+tests = [
+  ["E21", "Chi-square", [1.47, 6]],
+  ["E259", "One-sample t", [1.18, 1, 0.051, 14]],
+  ["E561", "Pearson", [0.542, 5]],
+  ["E585", "Normal", [2.32]],
+  ["E681", "Pearson", [0.569, 8]],
+  ["E937", "Normal ratio", [77.03, 53.37]],
+  ["E981", "Pearson", [-0.025, 388]],
+  ["M816", "Minimum rank p", [3, 3]],
+]
+[area]
+rank = "M513"
+minutes = [0, 15, 30, 60, 90]
+readings = [150, 240, 280, 220, 150]
+plotted = 900

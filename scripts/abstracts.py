@@ -12,6 +12,7 @@ import yaml
 
 from ento_audit.release import COHORTS
 from ento_audit.fulltext import report
+from ento_audit.rechecks import report as rechecks
 from ento_audit.minor import fingerprint
 
 DOCS = Path("docs")
@@ -99,6 +100,7 @@ def inputs():
         entries=entries,
         issues=issues,
         review=review,
+        checks=rechecks(),
         papers=papers,
         cases=read(DOCS / "case-data.json"),
         year=read(DOCS / "standardized.json")["comparison"]["standardized"],
@@ -250,7 +252,7 @@ def front(doc, d):
     a.wrap(
         39,
         728,
-        "Results cover every L2 and L3 entry. A screening decision identifies a question for review. It cannot establish the cause of a discrepancy or an author’s intent.",
+        f"Each issue links to source evidence. We recalculated quantities for {d['checks']['status']['recomputed']} issues. For {d['checks']['status']['unresolved']}, the available material leaves the question open. These outcomes cannot establish intent.",
         530,
         10.8,
         16,
@@ -399,8 +401,8 @@ def coverage(doc, d):
     a.txt(39, 311, "All reviewed tiers", 10, "b")
     a.txt(200, 311, sum(d["entries"]), 12, "b", NAVY, "right")
     a.txt(573, 311, sum(d["issues"]), 12, "b", NAVY, "right")
-    a.band(352, "How the 347 minor L2 checks ended", "One status per issue")
-    statuses = d["review"]["status"]
+    a.band(352, "How all 434 source checks ended", "One status per issue")
+    statuses = d["checks"]["status"]
     descriptions = [
         ("reported", BLUE, "Located a relevant observation in the source."),
         ("recomputed", SEA, "Recalculated a quantity under stated assumptions."),
@@ -418,24 +420,28 @@ def coverage(doc, d):
         a.box(39, y - 9, 9, 9, color)
         a.txt(57, y, key.capitalize(), 10.5, "b", color)
         a.txt(170, y, desc, 10.3)
-    a.band(552, "What a headline filter would leave out", "313 minor L2 entries")
-    counts = [
-        row.get("L2_minor", 0)
-        for _, row in sorted(d["summary"]["pooled"]["by_stage"].items())
-    ]
-    for i, (name, n) in enumerate(
-        zip(["Initial screen", "Stage 2A", "Stage 2B"], counts, strict=True)
+    a.band(552, "Checks by historical tier", "Counts of issues")
+    for j, (key, color, _) in enumerate(descriptions):
+        a.txt(270 + j * 100, 578, key.capitalize(), 9, "b", color, "right")
+    for i, (key, title) in enumerate(
+        [("minor", "Minor L2"), ("serious", "Serious L2"), ("profiles", "L3")]
     ):
-        y = 585 + 22 * i
-        a.txt(39, y, name, 10, "b")
-        a.box(150, y - 10, n * 1.35, 10, RUST if i == 0 else SEA)
-        a.txt(
-            436, y, f"{n}  ·  " + ("summary only" if i == 0 else "headline"), 9.2, "b"
-        )
+        y = 598 + i * 18
+        a.txt(39, y, title, 10, "b")
+        for j, (status, color, _) in enumerate(descriptions):
+            a.txt(
+                270 + j * 100,
+                y,
+                d["checks"]["tiers"][key][status],
+                10,
+                "b",
+                color,
+                "right",
+            )
     a.note(
         650,
-        "Article text was available for 312 screenings",
-        "E834 could be checked only against the supplement. Its legend distinguishes the outcomes, but the main article’s references remain unresolved. The statuses describe the checks performed. They cannot establish an error rate.",
+        "Two limits on interpretation",
+        "For E21, the printed chi-square statistic gives an upper tail near 0.96, far from the reported 0.01. The calculation cannot identify which input is wrong. For E834, only the supplement was available. The main article’s panel references remain open.",
         84,
     )
 

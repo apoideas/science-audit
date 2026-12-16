@@ -22,6 +22,6 @@ $$ {#eq:effective}
 
 ### Missing time points and treatment effects
 
-**S3 and Results.** The supporting table appears to cover fewer days than its caption describes. Group ordering, denominator degrees of freedom and the stated time points need a joint check. The dossier also raises multiple survival comparisons and the possibility of direct antibiotic effects independent of gut bacteria.
+**S3 and Results.** S3 lacks day labels, leaving the number of days uncertain. Group ordering, denominator degrees of freedom and the stated time points need a joint check. The dossier also raises multiple survival comparisons and the possibility of direct antibiotic effects independent of gut bacteria.
 
 **Next check.** Start with the [publisher’s S1 table](https://doi.org/10.1371/journal.pone.0187505.s001). Request an observation map linking wells to individual bees and cages. Missing values, model-based errors and unequal weights can each break the simple identity.

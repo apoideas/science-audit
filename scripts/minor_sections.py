@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 from ento_audit.minor import census
 from ento_audit.analysis import ROUTES
-from ento_audit.fulltext import ledger, locator, VERSIONS
+from ento_audit.fulltext import inspected, ledger, locator, VERSIONS
 
 DOCS = Path("docs")
 SOURCE = DOCS / "manuscript"
@@ -93,7 +93,9 @@ def generate(check=False):
                     + VERSIONS[source["version"]]
                     + ". "
                     + " ".join(
-                        i["status"] + " at " + locator(source, i["locator"])
+                        i["status"]
+                        + " at "
+                        + locator(inspected(entry, i), i["locator"])
                         for i in entry["issues"]
                     )
                 )
@@ -127,7 +129,10 @@ def generate(check=False):
                 for (issue, text), finding in zip(
                     questions[key], entry["issues"], strict=True
                 ):
-                    label = locator(source, finding["locator"])
+                    target = inspected(entry, finding)
+                    label = locator(target, finding["locator"])
+                    if target is not source:
+                        label = f"[Source · {label}]({target['source_url']})"
                     parts.extend(
                         [
                             "### " + issue,

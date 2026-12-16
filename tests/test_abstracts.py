@@ -41,4 +41,4 @@ class AbstractTests(unittest.TestCase):
                 self.assertEqual(p.get_images(), [])
             self.assertIn("0.01615", doc[5].get_text())
             self.assertIn("1,996", doc[0].get_text())
-        self.assertEqual(PAPER_PAGES["E815 — Tian et al."], 112)
+        self.assertEqual(PAPER_PAGES["E815 — Tian et al."], 128)

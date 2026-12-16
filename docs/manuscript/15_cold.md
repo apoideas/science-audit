@@ -14,10 +14,10 @@ $$ {#eq:distance}
 
 ### Agreement at the reported precision
 
-**Supplementary Table 3.** Four pairs coincide and five differ by at most 0.01 in either component. One differs considerably more. [@fig:cold] reconstructs the archive’s transcription and selected comparator rule. The original supplement has not been independently retranscribed for this analysis. Correlated quantities, rounding and the choice of comparator all affect the chance of agreement.
+**Supplementary Table 3.** Four pairs coincide and five differ by at most 0.01 in either component. One differs considerably more. [@fig:cold] reconstructs the archive’s transcription and selected comparator rule. We checked all ten selected quadriceps comparisons against the supplement. Correlated quantities, rounding and the choice of comparator all affect the chance of agreement.
 
 ### Standard deviations or standard errors?
 
-**Supplementary Table 1.** The dossier questions whether weight-loss spreads are standard deviations or standard errors and whether the significance marks agree. The distinction depends on group sizes, pairing and the test used. The published symbols alone cannot settle it.
+**Supplementary Table 1.** The table specifies standard errors. Whether the calculations and significance marks follow that convention remains open. The distinction depends on group sizes, pairing and the test used. The published symbols alone cannot settle it.
 
 **Next check.** Obtain the table-generating analysis, sample sizes and replicate measurements. Compare each analyte with all plausible alternatives under a fixed rule. A dispute over the biological mechanism and a numerical comparison of the table are separate questions.

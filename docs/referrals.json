@@ -1,0 +1,1577 @@
+{
+  "E307": {
+    "doi": "10.1038/ncomms13925",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://www.nature.com/articles/ncomms13925.pdf",
+      "path": "sources/E307.pdf",
+      "sha256": "124861a626d14b289350e7f0731579c9e05457f9ac97abe3b3fd801166b5f921",
+      "pages": 13,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 23,
+        "status": "recomputed",
+        "note": "Supplementary Table 2 gives SD/mean of 2.27/11.34 and 3.61/18.04, both about 20%. Table 6 totals give about 17.6% instead.",
+        "issue": "Proportional standard deviations",
+        "article_locator": 8,
+        "additional_source": {
+          "format": "PDF",
+          "version": "supplement",
+          "source_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fncomms13925/MediaObjects/41467_2017_BFncomms13925_MOESM613_ESM.pdf",
+          "sha256": "bafb1cdfb97f068212414d989d1d7cb7fbb0e39960914db258d3c9d371448de6",
+          "pages": 29
+        }
+      },
+      {
+        "locator": 26,
+        "status": "recomputed",
+        "note": "Five of seven pairs match between Supplementary Tables 2 and 5. The 4MSOB means differ by 0.30 and I3M by 0.10.",
+        "issue": "Five matching pairs across samples",
+        "article_locator": 8,
+        "additional_source": {
+          "format": "PDF",
+          "version": "supplement",
+          "source_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fncomms13925/MediaObjects/41467_2017_BFncomms13925_MOESM613_ESM.pdf",
+          "sha256": "bafb1cdfb97f068212414d989d1d7cb7fbb0e39960914db258d3c9d371448de6",
+          "pages": 29
+        }
+      },
+      {
+        "locator": 27,
+        "status": "unresolved",
+        "note": "Supplementary Table 6 totals differ by 8.32 for intact versus cut leaves. The caption gives no group sizes or pairing information.",
+        "issue": "Leaf removal and the choice of contrast",
+        "article_locator": 8,
+        "additional_source": {
+          "format": "PDF",
+          "version": "supplement",
+          "source_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fncomms13925/MediaObjects/41467_2017_BFncomms13925_MOESM613_ESM.pdf",
+          "sha256": "bafb1cdfb97f068212414d989d1d7cb7fbb0e39960914db258d3c9d371448de6",
+          "pages": 29
+        }
+      }
+    ]
+  },
+  "E441": {
+    "doi": "10.1007/s10340-013-0505-y",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s10340-013-0505-y.pdf",
+      "path": "sources/E441.pdf",
+      "sha256": "070804f42e2dcf8b5d55b7bb50fee60c15ffa7070966831916188bf05184563f",
+      "pages": 11,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 9,
+        "status": "recomputed",
+        "note": "For 14 independent populations, a Pearson correlation of −0.373 gives two-sided p about 0.19. Missing pairs would change the calculation.",
+        "issue": "Compatibility of the reported correlations"
+      },
+      {
+        "locator": 7,
+        "status": "reported",
+        "note": "Both August 2012 Yiyang rows give 6.29 with limits 5.40 and 7.19, resistance ratio 22.5 and slope 1.35. The fitted records are needed.",
+        "issue": "Repeated estimates and resistance ratios"
+      },
+      {
+        "locator": 6,
+        "status": "qualified",
+        "note": "The limits 16.59 and 29.17 center exactly on 22.88. The estimator and interval procedure determine whether symmetry is expected.",
+        "issue": "Symmetry of the reported limits"
+      },
+      {
+        "locator": 3,
+        "status": "recomputed",
+        "note": "Six concentrations with four groups of ten account for 240 larvae, the table count. It remains unclear how controls were counted.",
+        "issue": "Counting treated and control larvae"
+      }
+    ]
+  },
+  "E523": {
+    "doi": "10.1186/s13071-015-0848-8",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/s13071-015-0848-8.pdf",
+      "path": "sources/E523.pdf",
+      "sha256": "c7844d6f8157ed2dc93a9d77f5c1d9f9cb85fa80cc5f5ac6e4277c182fa9d6d1",
+      "pages": 14,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 11,
+        "status": "qualified",
+        "note": "Table 6 includes 0 and 100 percent mortality. Identical outcomes across replicates can produce zero observed spread.",
+        "issue": "Observed variation in mortality"
+      },
+      {
+        "locator": 6,
+        "status": "reported",
+        "note": "Correction and an arcsine square-root transformation precede the analysis. Table 6 lacks the individual inputs needed to reproduce it.",
+        "issue": "Reconstructing the transformed analysis"
+      },
+      {
+        "locator": 7,
+        "status": "qualified",
+        "note": "Oleic and palmitic acid lists share a proton signal at 0.88. The oleic acid carbon list also has peaks at 130.0 and 130.2 absent from the other.",
+        "issue": "Differences between spectral peak lists"
+      },
+      {
+        "locator": 8,
+        "status": "recomputed",
+        "note": "The Table 3 lower limit exceeds the palmitic acid estimate by 36.36 minus 34.50, or 1.86. The fit is needed to locate the error.",
+        "issue": "The palmitic acid concentration estimate"
+      },
+      {
+        "locator": 2,
+        "status": "reported",
+        "note": "Methods give 400 and 100 MHz for the spectra. Results on page 7 and the file descriptions on page 13 give 600 and 150 MHz.",
+        "issue": "Instrument and compound descriptions"
+      }
+    ]
+  },
+  "E701": {
+    "doi": "10.1038/s41467-022-33366-x",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://www.nature.com/articles/s41467-022-33366-x.pdf",
+      "path": "sources/E701.pdf",
+      "sha256": "63b06ee97f277b3c195f71f974f56507d96ec94d85c7eeddb58447b9ac42b778",
+      "pages": 15,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 4,
+        "status": "reported",
+        "note": "Sheet 7b labels three samples per group, but E4 through E6 and H4 through H6 average the first two. The test input file is missing.",
+        "issue": "Which cells contain independent measurements?",
+        "article_locator": 8,
+        "additional_source": {
+          "format": "XLSX",
+          "version": "supplement",
+          "source_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-022-33366-x/MediaObjects/41467_2022_33366_MOESM14_ESM.xlsx",
+          "sha256": "6f951232ba07e7ee93e23e2f07141cc37a3c0599bdb96238dd8b304ee905ada2",
+          "last_passage": 10
+        }
+      },
+      {
+        "locator": 5,
+        "status": "recomputed",
+        "note": "The three wild-type entries in B4 through D4 of sheet 7f average 0.442. The green bar appears near 0.1. Its normalization is unclear.",
+        "issue": "Wild-type bar height and worksheet mean",
+        "article_locator": 8,
+        "additional_source": {
+          "format": "XLSX",
+          "version": "supplement",
+          "source_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-022-33366-x/MediaObjects/41467_2022_33366_MOESM14_ESM.xlsx",
+          "sha256": "6f951232ba07e7ee93e23e2f07141cc37a3c0599bdb96238dd8b304ee905ada2",
+          "last_passage": 10
+        }
+      },
+      {
+        "locator": 2,
+        "status": "recomputed",
+        "note": "Sheet 6d knockout shell weights in C17 and C19 equal 71 and 80 times about 0.00115053 g. A common calibration could yield this spacing.",
+        "issue": "A common factor in shell weights",
+        "article_locator": 7,
+        "additional_source": {
+          "format": "XLSX",
+          "version": "supplement",
+          "source_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-022-33366-x/MediaObjects/41467_2022_33366_MOESM14_ESM.xlsx",
+          "sha256": "6f951232ba07e7ee93e23e2f07141cc37a3c0599bdb96238dd8b304ee905ada2",
+          "last_passage": 10
+        }
+      },
+      {
+        "locator": 8,
+        "status": "reported",
+        "note": "Both panel 7g micrographs label the scale as 1 mm. The legend gives 5 mm. Original calibration is needed to choose between them.",
+        "issue": "Panel lettering and scale bars"
+      }
+    ]
+  },
+  "E807": {
+    "doi": "10.1371/journal.pone.0187505",
+    "source": {
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0187505&type=printable",
+      "path": "sources/E807.pdf",
+      "sha256": "1302db6dfc09cbb3b2836ad2bbf9719a974f9bb1365d051a3fc4420a954bd7d9",
+      "pages": 18,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 1,
+        "status": "recomputed",
+        "note": "Squaring SD divided by SE in S1 gives 24, 22, 23, 21, 24 and 23 in printed order. Four of six differ from the stated 24.",
+        "issue": "Reconciling counts and degrees of freedom",
+        "article_locator": 6,
+        "additional_source": {
+          "format": "PDF",
+          "version": "supplement",
+          "source_url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0187505.s001",
+          "sha256": "b6e62955716706311c21561191afd804cdbf57a0a51fafc6c6162a217eccae4d",
+          "pages": 1
+        }
+      },
+      {
+        "locator": 1,
+        "status": "unresolved",
+        "note": "Methods assign six cages to each group. S1 gives no cage identifiers to distinguish independent observations from repeated measurements.",
+        "issue": "Cages, wells and independent units",
+        "article_locator": 4,
+        "additional_source": {
+          "format": "PDF",
+          "version": "supplement",
+          "source_url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0187505.s001",
+          "sha256": "b6e62955716706311c21561191afd804cdbf57a0a51fafc6c6162a217eccae4d",
+          "pages": 1
+        }
+      },
+      {
+        "locator": 1,
+        "status": "reported",
+        "note": "S3 has one set of four group summaries per peptide without day labels. Its caption names three days, so day-specific contrasts cannot be traced.",
+        "issue": "Missing time points and treatment effects",
+        "article_locator": 14,
+        "additional_source": {
+          "format": "PDF",
+          "version": "supplement",
+          "source_url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0187505.s003",
+          "sha256": "47ec261ddb970c721e9a9aef6428cc1c8caf8749a3f26c1110839b193e4de0ee",
+          "pages": 3
+        }
+      }
+    ]
+  },
+  "E944": {
+    "doi": "10.1016/j.arabjc.2021.103004",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+      "source_url": "https://arabjchem.org/?article=5f3afe8f92136698988e31b201a01c47tRmUzQ9GPO4%3D&embedded=true&view-pdf=1",
+      "sha256": "e50780da3014c430897066abe391cb48c7fdf49f4c9e287ca46c6ec643eceae7",
+      "format": "PDF",
+      "version": "publishedVersion",
+      "pages": 12
+    },
+    "issues": [
+      {
+        "locator": 5,
+        "status": "recomputed",
+        "note": "Scoring all three candidate patterns and selecting the best per row matches 149 of 154 detected entries. The rule uses the same data for selection.",
+        "issue": "A retrospective fit to the dispersion values"
+      },
+      {
+        "locator": 5,
+        "status": "qualified",
+        "note": "The rendered Table 2 heading specifies micrograms per 100 g. The extracted milligram reading cannot support a thousandfold discrepancy.",
+        "issue": "Why the thousandfold objection fails"
+      },
+      {
+        "locator": 6,
+        "status": "reported",
+        "note": "The prose lists catechin in BP1, BP2 and BP5. Table 2 marks BP1 and BP2 as undetected and reports 76.73 for BP5.",
+        "issue": "Compound detections and sample labels"
+      }
+    ]
+  },
+  "E946": {
+    "doi": "10.1038/s41438-020-0275-7",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://www.nature.com/articles/s41438-020-0275-7.pdf",
+      "path": "sources/E946.pdf",
+      "sha256": "f5bdce566d1e40628120c59a2035c285249ef525025203a278b8958e2bc31625",
+      "pages": 15,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 4,
+        "status": "recomputed",
+        "note": "After a clockwise quarter-turn and 1.236-fold scaling, the held-out part of panel 5b gives green-channel r = 0.930. This cannot establish intent.",
+        "issue": "Proposed matches across photographs"
+      },
+      {
+        "locator": 6,
+        "status": "reported",
+        "note": "Figure 5d assigns 15 days to the activity assay versus 20 in Methods on page 13. The separate staining protocol also specifies 15 days.",
+        "issue": "Staining times and seedling ages"
+      }
+    ]
+  },
+  "E962": {
+    "doi": "10.1093/jisesa/ieaa014",
+    "source": {
+      "doi": "10.1093/jisesa/ieaa014",
+      "pmcid": "PMC7136006",
+      "pmid": 32219448,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7136006/",
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7136006/unicode",
+      "sha256": "96d410d2ff465fb7e089c8a2d4ea9529a5c9bcb24576f382d5cf83f5a70c724c",
+      "format": "BioC XML",
+      "license": "CC BY",
+      "passages": 99,
+      "version": "repositoryText",
+      "last_passage": 99
+    },
+    "issues": [
+      {
+        "locator": 68,
+        "status": "recomputed",
+        "note": "The triplicate SD label in passage 69 implies a maximum near 0.026 for three nonnegative values rounding to mean 0.01. An SD of 0.17 exceeds it.",
+        "issue": "A rounding bound for vitamin B12"
+      },
+      {
+        "locator": 28,
+        "status": "recomputed",
+        "note": "Using passage 9 weights and Table 1 dry matter fractions gives 21.16% protein for PPFP versus 17.5% reported, assuming no selective losses.",
+        "issue": "Dry weights in a composite diet"
+      },
+      {
+        "locator": 15,
+        "status": "unresolved",
+        "note": "The methods describe triplicate nutrient analyses. Independent samples per diet cannot be inferred from the number of analytical repeats.",
+        "issue": "Diet means and technical replicates"
+      },
+      {
+        "locator": 66,
+        "status": "reported",
+        "note": "The text ranks PPFP lowest for B12, but Table 4 gives PB 0.01 versus PPFP 0.26. PPDP ranks highest in both.",
+        "issue": "Nutrient rankings and percentage baselines"
+      }
+    ]
+  },
+  "E997": {
+    "doi": "10.1038/s41586-023-06197-z",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://www.nature.com/articles/s41586-023-06197-z.pdf",
+      "path": "sources/E997.pdf",
+      "sha256": "d2177bbe7b3f763eb6fdf4cce610b90ee63cbfaa7882b38c4a1d3fd3ad8b3b6f",
+      "pages": 33,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 2,
+        "status": "recomputed",
+        "note": "Figure 5e workbook cells D11 and F11 end in the same nine digits, 319856266. Selection after inspection precludes a frequency estimate.",
+        "issue": "A shared suffix in two cells",
+        "article_locator": 7,
+        "additional_source": {
+          "format": "XLSX",
+          "version": "supplement",
+          "source_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-023-06197-z/MediaObjects/41586_2023_6197_MOESM12_ESM.xlsx",
+          "sha256": "1db9903a62bae7656e8738162f7ca1556da60d79ca7f36c291c4ffdb5b7b11db",
+          "last_passage": 3
+        }
+      },
+      {
+        "locator": 14,
+        "status": "reported",
+        "note": "Methods explicitly disclose no randomization or blinding. That disclosure alone cannot resolve the separate expression comparison.",
+        "issue": "Design disclosures and the expression test"
+      }
+    ]
+  },
+  "M869": {
+    "doi": "10.1038/nature10653",
+    "source": {
+      "doi": "10.1038/nature10653",
+      "pmcid": "PMC3371761",
+      "pmid": 22101429,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3371761/",
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3371761/unicode",
+      "sha256": "63768cc62af72037b612f088e4fb06d904d5faa803b17e74b4957b7a61a9c7c6",
+      "format": "BioC XML",
+      "license": "NO-CC CODE",
+      "passages": 41,
+      "version": "repositoryText",
+      "last_passage": 66
+    },
+    "issues": [
+      {
+        "locator": 3,
+        "status": "recomputed",
+        "note": "In Supplementary Table 3, four of ten selected quadriceps pairs match exactly, five differ by at most 0.01 and one differs by 0.43 in its mean.",
+        "issue": "Agreement at the reported precision",
+        "article_locator": 8,
+        "additional_source": {
+          "format": "PDF",
+          "version": "supplement",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3371761.1/NIHMS332755-supplement-1.pdf",
+          "sha256": "a16597ec420a0276b85b7755e047756bb9d2a31d3bacec599992c14ac9aecae0",
+          "pages": 18
+        }
+      },
+      {
+        "locator": 1,
+        "status": "qualified",
+        "note": "Supplementary Table 1 explicitly labels its errors as SEM, consistent with Methods. The label alone cannot verify the underlying calculation.",
+        "issue": "Standard deviations or standard errors?",
+        "article_locator": 29,
+        "additional_source": {
+          "format": "PDF",
+          "version": "supplement",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3371761.1/NIHMS332755-supplement-1.pdf",
+          "sha256": "a16597ec420a0276b85b7755e047756bb9d2a31d3bacec599992c14ac9aecae0",
+          "pages": 18
+        }
+      }
+    ]
+  },
+  "E21": {
+    "doi": "10.1126/science.aaa1190",
+    "source": {
+      "format": "PDF",
+      "version": "acceptedVersion",
+      "source_url": "https://nora.nerc.ac.uk/id/eprint/518181/1/N518181PP.pdf",
+      "sha256": "4cdbe936da96c3d1dfd46a4420698a10225dd6b51f8053e373f9d587ed2841f0",
+      "pages": 12
+    },
+    "issues": [
+      {
+        "locator": 4,
+        "status": "recomputed",
+        "note": "The manuscript gives chi-square 1.47 with 6 df and p = 0.01. The upper-tail probability is 0.9615, so at least one printed value needs correction.",
+        "issue": "Overwintering and the chi-square test"
+      }
+    ]
+  },
+  "E43": {
+    "doi": "10.1007/s00114-011-0881-1",
+    "source": {
+      "doi": "10.1007/s00114-011-0881-1",
+      "pmcid": "PMC3264871",
+      "pmid": 22246149,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3264871/",
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3264871/unicode",
+      "sha256": "6d1980fc3c5dd503a9f63c01cb15a8167f130142f74f33171f251910229e99bd",
+      "format": "BioC XML",
+      "license": "CC BY-NC",
+      "passages": 29,
+      "version": "repositoryText",
+      "last_passage": 29
+    },
+    "issues": [
+      {
+        "locator": 16,
+        "status": "reported",
+        "note": "Trial ANOVAs report 70 and 357 residual degrees of freedom. Section 11 describes only three to four source colonies per treatment, raising a clustering concern.",
+        "issue": "Experimental units in the laboratory and field"
+      }
+    ]
+  },
+  "E92": {
+    "doi": "10.1038/s41598-019-46603-z",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://www.nature.com/articles/s41598-019-46603-z.pdf",
+      "path": "sources/E92.pdf",
+      "sha256": "abc9da197f72f769fed6bf36701443ef7b4d3ba452e19449db3351de6722aeff",
+      "pages": 13,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 3,
+        "status": "recomputed",
+        "note": "Table 2 gives 9.3% ash and 59.8% organic matter for manure-fed larvae. Their sum is 69.1%, leaving a 30.9-point gap. Both other columns total 100%.",
+        "issue": "Dry matter missing from the balance"
+      }
+    ]
+  },
+  "E97": {
+    "doi": "10.1155/2015/595393",
+    "source": {
+      "doi": "10.1155/2015/595393",
+      "pmcid": "PMC4553316",
+      "pmid": 26351514,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4553316/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4553316/",
+      "sha256": "2df615b23e3967dd0c5d8c53d6da9b2b24e65659afb9842ffdaef31dcf4eb4ef",
+      "format": "PMC HTML",
+      "license": null,
+      "passages": 91,
+      "version": "repositoryText",
+      "last_passage": 91
+    },
+    "issues": [
+      {
+        "locator": 68,
+        "status": "recomputed",
+        "note": "Table 4 gives 275954/400 = 689.9 for the extract-to-standard ratio. Its ORAC header says per 10 g while the footnote says per 100 g. Calibration remains unclear.",
+        "issue": "Concentration units for propolis and Trolox"
+      }
+    ]
+  },
+  "E170": {
+    "doi": "10.7852/ijie.2012.25.1.093",
+    "source": {
+      "format": "Web article",
+      "version": "repositoryText",
+      "source_url": "https://www.researchgate.net/publication/273554191_Nutritional_Value_of_Mealworm_Tenebrio_molitor_as_Food_Source",
+      "last_passage": 4,
+      "hash_unavailable": "Web reader, numbered tables. No retained binary."
+    },
+    "issues": [
+      {
+        "locator": 3,
+        "status": "recomputed",
+        "note": "Larval n-3 entries sum to 1.36. The n-7 and n-9 entries sum to 2.67 + 43.17 + 0.03 + 0.24 = 46.11, close to the text’s 46.1 for omega-3.",
+        "issue": "Classification of omega-3 fatty acids"
+      }
+    ]
+  },
+  "E174": {
+    "doi": "10.14411/eje.2013.061",
+    "source": {
+      "format": "PDF",
+      "version": "repositoryText",
+      "source_url": "https://www.eje.cz/doi/10.14411/eje.2013.061.pdf",
+      "sha256": "84be2627128f5b3d23c00e1be401a81621eb38d80c1e3f40a2163703e7133175",
+      "pages": 8
+    },
+    "issues": [
+      {
+        "locator": 3,
+        "status": "recomputed",
+        "note": "The ovarian length is 54.11 for meat-meal flies. In mm this would exceed the largest female mean of 9.79 mm by a factor of 5.53. The scale needs clarification.",
+        "issue": "Microscope calibration for ovaries and eggs"
+      }
+    ]
+  },
+  "E180": {
+    "doi": "10.1038/srep14621",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://www.nature.com/articles/srep14621.pdf",
+      "path": "sources/E180.pdf",
+      "sha256": "74e828a99c4fd5a62e9988ac3d52cd26d52638b714dca87d0c9f15812edbba86",
+      "pages": 8,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 5,
+        "status": "reported",
+        "note": "Treatment was assigned to six colonies. The 37 successful queens on page 4 are nested within those colonies. A queen random effect alone cannot model shared exposure.",
+        "issue": "Queens sampled within colonies"
+      }
+    ]
+  },
+  "E196": {
+    "doi": "10.1186/1472-6882-13-43",
+    "source": {
+      "doi": "10.1186/1472-6882-13-43",
+      "pmcid": "PMC3598513",
+      "pmid": 23433009,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3598513/",
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3598513/unicode",
+      "sha256": "87a87b071b38811617648143b975b97cfa04e95a80f4284af20acaec9a29f613",
+      "format": "BioC XML",
+      "license": "CC BY",
+      "passages": 143,
+      "version": "repositoryText",
+      "last_passage": 143
+    },
+    "issues": [
+      {
+        "locator": 125,
+        "status": "recomputed",
+        "note": "Table 5 pairs flavonoids and DPPH at 0.782 and 0.848 in opposite directions, a gap of 0.066. The table alone cannot establish which signs to restore.",
+        "issue": "Signs in the correlation matrix"
+      }
+    ]
+  },
+  "E208": {
+    "doi": "10.1371/journal.pone.0206097",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0206097&type=printable",
+      "path": "sources/E208.pdf",
+      "sha256": "c64c526ed723334c02013e185617decd368227e5f33cdf0e58e0ca41d7e1b041",
+      "pages": 26,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 20,
+        "status": "recomputed",
+        "note": "At 30 degrees, net divided by gross reproduction gives 186.93/242.76 = 0.770 and 196.26/261.68 = 0.750. These ratios alone cannot identify spreadsheet formulas.",
+        "issue": "Survival denominators and fecundity"
+      }
+    ]
+  },
+  "E215": {
+    "doi": "10.1007/s10526-009-9216-y",
+    "source": {
+      "format": "PDF",
+      "version": "repositoryText",
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s10526-009-9216-y.pdf",
+      "sha256": "236a21202a4790bbf72c94aa14205b86e3cd51802b2f09ca9a73527831592d1e",
+      "pages": 7
+    },
+    "issues": [
+      {
+        "locator": 5,
+        "status": "recomputed",
+        "note": "In sterile soil the leaf and control fresh shoot means differ by 0.8 g. With independent SEs of 0.1 g each, this is 5.66 combined SEs despite shared letters.",
+        "issue": "Growth contrasts in sterile soil"
+      }
+    ]
+  },
+  "E240": {
+    "doi": "10.1371/journal.pone.0118748",
+    "source": {
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0118748&type=printable",
+      "path": "sources/E240.pdf",
+      "sha256": "45ad3630e70391805b2143f23650118e2c63434e2e70ac05fd8a8b1d1cec2478",
+      "pages": 25,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 8,
+        "status": "recomputed",
+        "note": "At 100 micrograms/kg, even 12 weeks of four 80 g portions yield at most 384 micrograms. The printed 322.6 mg exceeds that bound by a factor of 840.",
+        "issue": "Corrected imidacloprid dose units"
+      }
+    ]
+  },
+  "E259": {
+    "doi": "10.1371/journal.pone.0036765",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0036765&type=printable",
+      "path": "sources/E259.pdf",
+      "sha256": "9430753eb6a5d969ef29bc57a29ffc14b1ddc4a3622ab2b9f52d4958989b35a3",
+      "pages": 7,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 3,
+        "status": "recomputed",
+        "note": "Taking 0.051 as the SEM, the male ratio gives (1.18 minus 1)/0.051 = 3.53 on 14 df, two-sided p about 0.0033, inconsistent with t = 0.229.",
+        "issue": "Testing the respiratory quotient against unity"
+      }
+    ]
+  },
+  "E267": {
+    "doi": "10.1371/journal.pone.0091686",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0091686&type=printable",
+      "path": "sources/E267.pdf",
+      "sha256": "8c3998ad7d3b76b465462a34c07998b475d06091cd8cae81e68f16c95308f090",
+      "pages": 12,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 10,
+        "status": "unresolved",
+        "note": "Table S2 is listed separately. The article identifies the expression data but cannot establish how many spreadsheet cells changed or what operation caused them.",
+        "issue": "Missing zeros in spreadsheet exports"
+      }
+    ]
+  },
+  "E275": {
+    "doi": "10.1111/j.1365-2664.2011.02008.x",
+    "source": {
+      "format": "PDF",
+      "version": "repositoryText",
+      "source_url": "https://repository.rothamsted.ac.uk/id/eprint/17963/1/Bohan_et_al-2011-Journal_of_Applied_Ecology.pdf",
+      "sha256": "e8f4a2802250abe8ad684bfa934a2c4a366d10f80e49952dbabf4ebdb6d4c3ea",
+      "pages": 12
+    },
+    "issues": [
+      {
+        "locator": 9,
+        "status": "recomputed",
+        "note": "For total carabids the slope gives (0.068/0.034) squared = 4.00 versus F = 0.60. Sequential and adjusted tests can differ when predictors are correlated.",
+        "issue": "Sequential tests and adjusted slopes"
+      }
+    ]
+  },
+  "E328": {
+    "doi": "10.1186/1754-6834-2-25",
+    "source": {
+      "doi": "10.1186/1754-6834-2-25",
+      "pmcid": "PMC2768689",
+      "pmid": 19832970,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2768689/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2768689/",
+      "sha256": "f76a31a17ad482648a4991e60848bfce876e133f02fabbe6a67d8fe0985c8191",
+      "format": "PMC HTML",
+      "license": "http://creativecommons.org/licenses/by/2.0",
+      "passages": 165,
+      "version": "repositoryText",
+      "last_passage": 165
+    },
+    "issues": [
+      {
+        "locator": 122,
+        "status": "reported",
+        "note": "The displayed expression multiplies rate by extinction coefficient and protein concentration. For an absorbance rate, specific activity requires division by both.",
+        "issue": "Units of enzyme-specific activity"
+      }
+    ]
+  },
+  "E407": {
+    "doi": "10.1371/journal.pone.0043607",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0043607&type=printable",
+      "path": "sources/E407.pdf",
+      "sha256": "21fb7085ca3b260cfcd512cbd6164c467e5f50dcfb471d300d5b8d35c640d965",
+      "pages": 13,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 5,
+        "status": "recomputed",
+        "note": "Three control entries give 2.2/11.56, 4.6/23.78 and 25.9/134.44, all near 19%. This checks the proportional pattern in a subset without identifying its cause.",
+        "issue": "Standard errors for volatile compounds"
+      }
+    ]
+  },
+  "E411": {
+    "doi": "10.1186/1741-7007-7-11",
+    "source": {
+      "doi": "10.1186/1741-7007-7-11",
+      "pmcid": "PMC2653032",
+      "pmid": 19261175,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2653032/",
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC2653032/unicode",
+      "sha256": "cdcc6a7dae7b08943096efa4f898b0b4a0e0c2f6310d8ac752da55520730fb4f",
+      "format": "BioC XML",
+      "license": "CC BY",
+      "passages": 50,
+      "version": "repositoryText",
+      "last_passage": 50
+    },
+    "issues": [
+      {
+        "locator": 20,
+        "status": "unresolved",
+        "note": "Figure 1 reports F = 280.37 and df = 4 for Pieris rapae. The caption lacks the residual variance needed to reconstruct that statistic or verify the plotted errors.",
+        "issue": "Butterfly treatment contrasts and error bars"
+      }
+    ]
+  },
+  "E425": {
+    "doi": "10.1111/eea.12940",
+    "source": {
+      "format": "PDF",
+      "version": "repositoryText",
+      "source_url": "https://edepot.wur.nl/528876",
+      "sha256": "ef744b752514f6d2d1215dee2118153f65a02a8721ed129b011ee66315e84e57",
+      "pages": 11
+    },
+    "issues": [
+      {
+        "locator": 4,
+        "status": "reported",
+        "note": "Mineral measurements used three subsamples from one biological replicate. Their variation estimates technical precision but cannot measure between-replicate variation.",
+        "issue": "Mineral assays of a single specimen"
+      }
+    ]
+  },
+  "E432": {
+    "doi": "10.1007/s13592-014-0307-0",
+    "source": {
+      "format": "PDF",
+      "version": "repositoryText",
+      "source_url": "https://hal.science/hal-01284427v1/file/13592_2014_Article_307.pdf",
+      "sha256": "701ee38a3bbd238c2b60d4534002ded1099918d8b47b5113264e876248b51691",
+      "pages": 16
+    },
+    "issues": [
+      {
+        "locator": 9,
+        "status": "recomputed",
+        "note": "Glucose and fructose sum to 0.54 mg/g, or 0.054% by mass. A 54% interpretation would require g/g. The intended scale needs independent confirmation.",
+        "issue": "Nectar concentration per unit mass"
+      }
+    ]
+  },
+  "E444": {
+    "doi": "10.3390/foods9050574",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.mdpi.com/2304-8158/9/5/574/pdf",
+      "path": "sources/E444.pdf",
+      "sha256": "e9bcc29e639e771771db97a638cbcbb148bfbb893edb91f3999123203c9047c6",
+      "pages": 16,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 8,
+        "status": "recomputed",
+        "note": "With 5 processing levels and 4 species, a full factorial interaction has 4 times 3 = 12 df. The 19 printed for the interaction match the whole model instead.",
+        "issue": "ANOVA tables and degrees of freedom"
+      }
+    ]
+  },
+  "E515": {
+    "doi": "10.3390/insects10040084",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.mdpi.com/2075-4450/10/4/84/pdf",
+      "path": "sources/E515.pdf",
+      "sha256": "cb4eb8a249519fb87613754cf1acc7a62e4b01aa55ff6e18e42b395b9bbaaaf5",
+      "pages": 13,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 9,
+        "status": "recomputed",
+        "note": "The discussion uses 100 mg, also printed on the page 8 zinc axis. That portion equals 0.1 g, a thousandth of a 100 g reference portion.",
+        "issue": "Zinc intake and axis units"
+      }
+    ]
+  },
+  "E536": {
+    "doi": "10.1186/s11671-016-1517-3",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/s11671-016-1517-3.pdf",
+      "path": "sources/E536.pdf",
+      "sha256": "d22bf8455cc6191fc57aa5093beca84f1ebcc6a808f49a3d984e41d255fb8eb3",
+      "pages": 16,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 5,
+        "status": "recomputed",
+        "note": "A mass of 0.0118 g in 0.100 L gives 0.118 g/L. At 394.32 g/mol that is 0.299 mM, about one tenth of the stated 3 mM.",
+        "issue": "Reagent molarity after dilution"
+      }
+    ]
+  },
+  "E550": {
+    "doi": "10.1038/s41396-019-0541-6",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.nature.com/articles/s41396-019-0541-6.pdf",
+      "path": "sources/E550.pdf",
+      "sha256": "17983ed3884f470e8259ec7f7abd3a50391d8f9b8c58bbefae62233c815bafd9",
+      "pages": 16,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 2,
+        "status": "reported",
+        "note": "Each of three groups had two hives. Page 3 describes samples from both hives. Repeated pools add within-hive measurements but leave two independent hives per group.",
+        "issue": "Subsamples within hives"
+      }
+    ]
+  },
+  "E561": {
+    "doi": "10.1186/1752-153x-7-138",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/1752-153X-7-138.pdf",
+      "path": "sources/E561.pdf",
+      "sha256": "0d6c62db92452cc8981a08aea41d440fcc3544038d0a5283d54728b6e0d009c2",
+      "pages": 12,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 10,
+        "status": "recomputed",
+        "note": "With five independent honeys, r = 0.542 yields t = 1.12 on 3 df and two-sided p about 0.35. The DPPH row marks it significant at 0.05.",
+        "issue": "Matrix symmetry and probability thresholds"
+      }
+    ]
+  },
+  "E562": {
+    "doi": "10.1371/journal.ppat.1003035",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plospathogens/article/file?id=10.1371/journal.ppat.1003035&type=printable",
+      "path": "sources/E562.pdf",
+      "sha256": "3ae4233887f72470ba9f26564e6662b4130c3c410e6cde73f3b99eb77ce09ce1",
+      "pages": 9,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 8,
+        "status": "recomputed",
+        "note": "Four enclosures per run across three runs give 12 enclosure observations. A one-way four-group model then has 8 residual df, compared with 29 on page 4.",
+        "issue": "Replication at the enclosure level"
+      }
+    ]
+  },
+  "E585": {
+    "doi": "10.1038/srep40568",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://www.nature.com/articles/srep40568.pdf",
+      "path": "sources/E585.pdf",
+      "sha256": "aa3b83d128bae5d100e07bda6a69e2541638032a1eb970f7274874d3cf98a4ca",
+      "pages": 10,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 3,
+        "status": "recomputed",
+        "note": "For the final brood association, a two-sided normal test at z = 2.32 gives p = 0.0203. The printed 0.98 approximates its complement and changes the decision at 0.05.",
+        "issue": "Probabilities on excluded survival paths"
+      }
+    ]
+  },
+  "E621": {
+    "doi": "10.1038/s41598-018-20367-4",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://www.nature.com/articles/s41598-018-20367-4.pdf",
+      "path": "sources/E621.pdf",
+      "sha256": "a46c302b8847f6abe17b06fe9d64e6ced8b0310d021248e9c09d9aef6b30f702",
+      "pages": 13,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 2,
+        "status": "reported",
+        "note": "The two pools contain 30 and 10 individuals. Each group supplies one pooled profile, so read depth cannot estimate between-pool biological variability.",
+        "issue": "Reads from pooled samples"
+      }
+    ]
+  },
+  "E681": {
+    "doi": "10.1186/1472-6882-12-177",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/1472-6882-12-177.pdf",
+      "path": "sources/E681.pdf",
+      "sha256": "db0697abb38d1694986738a82b5c81939640058091f44a7f83fa77519d3006c5",
+      "pages": 10,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 8,
+        "status": "recomputed",
+        "note": "For the eight honeys described on page 2, phenolics versus proline at r = 0.569 gives t = 1.69 on 6 df and two-sided p about 0.14, inconsistent with two stars.",
+        "issue": "Technical repeats within honey samples"
+      }
+    ]
+  },
+  "E683": {
+    "doi": "10.3896/ibra.1.53.1.03",
+    "source": {
+      "format": "PDF",
+      "version": "repositoryText",
+      "source_url": "https://repository.up.ac.za/bitstream/2263/42079/1/Pirk_Survey_2014.pdf",
+      "sha256": "672649b8bef7a1e5c4a3b98253a86514a6c8907199d6142215e20c30cec94823",
+      "pages": 8
+    },
+    "issues": [
+      {
+        "locator": 4,
+        "status": "recomputed",
+        "note": "Weighting by respondents gives 48.8% overall from the chalkbrood row versus 24.2% from the mite row. Each partitions 92 respondents, assuming the same sample.",
+        "issue": "Colony loss and survey denominators"
+      }
+    ]
+  },
+  "E719": {
+    "doi": "10.1007/s10526-008-9206-5",
+    "source": {
+      "format": "PDF",
+      "version": "repositoryText",
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s10526-008-9206-5.pdf",
+      "sha256": "f3b9cbc973eeef7c0bb13a203b24a2d6a27dde668476db154fba74aafd28d329",
+      "pages": 7
+    },
+    "issues": [
+      {
+        "locator": 5,
+        "status": "recomputed",
+        "note": "Across 40 plots of 25 by 25 cm, mean density 2.4 per square metre implies six earwigs. Even six singletons give a minimum pooled SEM of 0.915 versus 0.17.",
+        "issue": "Feasibility of the reported standard errors"
+      }
+    ]
+  },
+  "E745": {
+    "doi": "10.1016/j.aninu.2020.08.014",
+    "source": {
+      "doi": "10.1016/j.aninu.2020.08.014",
+      "pmcid": "PMC8379420",
+      "pmid": 34466674,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8379420/",
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC8379420/unicode",
+      "sha256": "c622d564db33fb4461a70a7c79ee0418e10656b88da27b05c3e43a4a16cbf5ba",
+      "format": "BioC XML",
+      "license": "CC BY-NC-ND",
+      "passages": 100,
+      "version": "repositoryText",
+      "last_passage": 100
+    },
+    "issues": [
+      {
+        "locator": 69,
+        "status": "reported",
+        "note": "The caption assigns phosphorus to A and B and calcium to C and D. The equations reverse those assignments. The underlying series would resolve which labels apply.",
+        "issue": "Signs of phosphorus digestibility estimates"
+      }
+    ]
+  },
+  "E750": {
+    "doi": "10.1002/ece3.1917",
+    "source": {
+      "doi": "10.1002/ece3.1917",
+      "pmcid": "PMC4725331",
+      "pmid": 26839684,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4725331/",
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4725331/unicode",
+      "sha256": "141426704356864e8f1d62cd244911c60e0189624891335bf8bbab9ea9b7b010",
+      "format": "BioC XML",
+      "license": "CC BY",
+      "passages": 50,
+      "version": "repositoryText",
+      "last_passage": 50
+    },
+    "issues": [
+      {
+        "locator": 23,
+        "status": "recomputed",
+        "note": "The 175 effect sizes average 5.47 per study across 32 studies. The GLM description specifies neither study-level clustering nor inverse-variance weights.",
+        "issue": "Multiple effects from a single study"
+      }
+    ]
+  },
+  "E821": {
+    "doi": "10.1038/s41598-017-08316-z",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://www.nature.com/articles/s41598-017-08316-z.pdf",
+      "path": "sources/E821.pdf",
+      "sha256": "5eda932a935a9ea5942ddede83d43f860cb5b2144d15ef8ef0628a18eb264f7b",
+      "pages": 8,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 6,
+        "status": "qualified",
+        "note": "Site ID enters the emergence models. The larval and parasitism models instead name sampling period as the random factor. The concern applies to that subset.",
+        "issue": "Clustering by field"
+      }
+    ]
+  },
+  "E846": {
+    "doi": "10.1371/journal.pone.0011339",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0011339&type=printable",
+      "path": "sources/E846.pdf",
+      "sha256": "a76fe21d4a96ecc24effa1af987b7f81f3bf5cb823cce3fb21d8840712be5d32",
+      "pages": 10,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 2,
+        "status": "reported",
+        "note": "The methods exclude probes above p = 0.5. This documents a permissive written cutoff. The actual selection rule needs verification against the analysis code.",
+        "issue": "Probe selection and multiple testing"
+      }
+    ]
+  },
+  "E851": {
+    "doi": "10.1186/s13071-014-0604-5",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/s13071-014-0604-5.pdf",
+      "path": "sources/E851.pdf",
+      "sha256": "a3257ca995439c979699086d9a105de832670c07e8b7599e87705e4fe9d9e788",
+      "pages": 13,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 12,
+        "status": "qualified",
+        "note": "This PDF names HK and DW as coordinators and credits country teams with their respective sections. Its contribution statement contradicts the registry allegation.",
+        "issue": "Attribution of surveillance funding"
+      }
+    ]
+  },
+  "E852": {
+    "doi": "10.1016/j.heliyon.2020.e05855",
+    "source": {
+      "doi": "10.1016/j.heliyon.2020.e05855",
+      "pmcid": "PMC7785954",
+      "pmid": 33426352,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7785954/",
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7785954/unicode",
+      "sha256": "a4ab31aaec6a09de6d821ed8113a1ae6ca95bbeee454dcba67265c6d25caba8e",
+      "format": "BioC XML",
+      "license": "CC BY",
+      "passages": 85,
+      "version": "repositoryText",
+      "last_passage": 105
+    },
+    "issues": [
+      {
+        "locator": 15,
+        "status": "recomputed",
+        "note": "Summing five dry weights gives 9.32 g for T100 and 9.56 g for T125. The printed 9.6 and 9.3 match the rounded totals in reverse order.",
+        "issue": "Treatment labels for dry weight"
+      }
+    ]
+  },
+  "E861": {
+    "doi": "10.3390/ijerph13050498",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.mdpi.com/1660-4601/13/5/498/pdf",
+      "path": "sources/E861.pdf",
+      "sha256": "11dcc3dd8f118c9e9f9040e48ab7a0ab413986e867e2862d01bf95f708d70f88",
+      "pages": 9,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 4,
+        "status": "recomputed",
+        "note": "The listed 19.7 g/L equals 19700 mg/L. The table establishes the printed unit, while the intended unit needs confirmation from assay records.",
+        "issue": "Concentration units for glutathione"
+      }
+    ]
+  },
+  "E889": {
+    "doi": "10.1371/journal.pone.0055993",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0055993&type=printable",
+      "path": "sources/E889.pdf",
+      "sha256": "075838563f06f9709230712e91dbd1e84f18eb1ab437cd44ada198b6f0643e53",
+      "pages": 14,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 9,
+        "status": "unresolved",
+        "note": "Both Manuka means are near 40 IU/L, while saline averages roughly 40 for ALT and 60 for AST. Overlapping points prevent a reliable test of individual duplication.",
+        "issue": "Comparison of ALT and AST panels"
+      }
+    ]
+  },
+  "E899": {
+    "doi": "10.1038/srep10989",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://www.nature.com/articles/srep10989.pdf",
+      "path": "sources/E899.pdf",
+      "sha256": "51e0ea368528c5f38b346b2b79bed5db06926638ff75cfeecfbc1bbb7ce54e8a",
+      "pages": 8,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 2,
+        "status": "recomputed",
+        "note": "At 300 per arm, rounded sealing rates imply 273 versus 257, Pearson chi-square 4.14. Emergence gives 270 versus 255 and 3.43. Both ignore clustering by colony.",
+        "issue": "Brood survival and the chi-square test"
+      }
+    ]
+  },
+  "E933": {
+    "doi": "10.3390/insects4020185",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://www.mdpi.com/2075-4450/4/2/185/pdf",
+      "path": "sources/E933.pdf",
+      "sha256": "8abf6d5818bcaf0651c1f7f01a014e05f97c818af1ebd7ba351893335f412b64",
+      "pages": 13,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 10,
+        "status": "recomputed",
+        "note": "Table 2 gives 16 larval days at 23 degrees. The stated 82 minutes divided by 23040 minutes is 0.356%, above the reported upper bound of 0.005%.",
+        "issue": "Fractions and percentages in larval exposure"
+      }
+    ]
+  },
+  "E937": {
+    "doi": "10.1016/j.aninu.2017.10.002",
+    "source": {
+      "doi": "10.1016/j.aninu.2017.10.002",
+      "pmcid": "PMC6112335",
+      "pmid": 30167487,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6112335/",
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6112335/unicode",
+      "sha256": "c9428a433e738684c949e5676ef4a0fc584a8d523cc89e9347c99def5c252e1c",
+      "format": "BioC XML",
+      "license": "CC BY-NC-ND",
+      "passages": 58,
+      "version": "repositoryText",
+      "last_passage": 58
+    },
+    "issues": [
+      {
+        "locator": 36,
+        "status": "recomputed",
+        "note": "If 53.37 g is the contrast SE, 77.03/53.37 = 1.44. Even a two-sided normal test gives p about 0.15. The contrast output would clarify the uncertainty measure.",
+        "issue": "Uncertainty in the weight gain contrast"
+      }
+    ]
+  },
+  "E939": {
+    "doi": "10.1002/fsn3.2006",
+    "source": {
+      "doi": "10.1002/fsn3.2006",
+      "pmcid": "PMC7802571",
+      "pmid": 33473303,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7802571/",
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7802571/unicode",
+      "sha256": "b069badde96fd22ec1f179343d2245e9d02439af1d98b2a3dddd93c333c21c1a",
+      "format": "BioC XML",
+      "license": "CC BY",
+      "passages": 114,
+      "version": "repositoryText",
+      "last_passage": 114
+    },
+    "issues": [
+      {
+        "locator": 55,
+        "status": "recomputed",
+        "note": "Gender has four listed categories including nonresponse in passage 32, giving at most 3 numerator df in a one-way test. The reported 4 df require clarification.",
+        "issue": "Outcome and predictor in the survey model"
+      }
+    ]
+  },
+  "E970": {
+    "doi": "10.3389/fmicb.2017.00526",
+    "source": {
+      "doi": "10.3389/fmicb.2017.00526",
+      "pmcid": "PMC5378795",
+      "pmid": 28421042,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5378795/",
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5378795/unicode",
+      "sha256": "44f513aa9951f56f0f16fa9264d6ab6df73db759ef02bc48232ba8c4b79f9f0e",
+      "format": "BioC XML",
+      "license": "CC BY",
+      "passages": 75,
+      "version": "repositoryText",
+      "last_passage": 75
+    },
+    "issues": [
+      {
+        "locator": 35,
+        "status": "unresolved",
+        "note": "The caption specifies phylogenetic order and the adjacent captions identify 11 species. Caption text cannot establish a twelfth tip or prove row misalignment.",
+        "issue": "Mapping species to tree tips"
+      }
+    ]
+  },
+  "E981": {
+    "doi": "10.1186/1756-3305-5-296",
+    "source": {
+      "doi": "10.1186/1756-3305-5-296",
+      "pmcid": "PMC3533966",
+      "pmid": 23244514,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3533966/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3533966/",
+      "sha256": "b5e6d38d27afe3f77a62eb92ae57a73e481994505e704b5016b3ee498dc4c5ff",
+      "format": "PMC HTML",
+      "license": "http://creativecommons.org/licenses/by/2.0",
+      "passages": 76,
+      "version": "repositoryText",
+      "last_passage": 76
+    },
+    "issues": [
+      {
+        "locator": 52,
+        "status": "recomputed",
+        "note": "At the full sample of 388, r = minus 0.025 gives t = minus 0.49 on 386 df and two-sided p about 0.62. Smaller samples cannot support the printed p below 0.001.",
+        "issue": "Host counts and correlation probabilities"
+      }
+    ]
+  },
+  "E987": {
+    "doi": "10.3390/ijerph192315756",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://www.mdpi.com/1660-4601/19/23/15756/pdf",
+      "path": "sources/E987.pdf",
+      "sha256": "cd55b614f0137a40c3ad0faac64bcbefc37e09229710e5d596d0ecb1c86af29c",
+      "pages": 13,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 6,
+        "status": "unresolved",
+        "note": "The text attributes lower consumption among respondents over 60 to Supplementary Table S2. The article alone lacks the cells needed to test all seven contrasts.",
+        "issue": "Age-group comparisons in the supplement"
+      }
+    ]
+  },
+  "E992": {
+    "doi": "10.1186/1756-3305-4-129",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://link.springer.com/content/pdf/10.1186/1756-3305-4-129.pdf",
+      "path": "sources/E992.pdf",
+      "sha256": "69056135fd08aecd1b57c9f2172971ad4c210bd74e02040c3988871606095b14",
+      "pages": 10,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 8,
+        "status": "reported",
+        "note": "The discussion gives knockdown times of 6.70 and 27.71 minutes. The abstract and page 5 give 11.29 and 19.34 for the same comparison.",
+        "issue": "Knockdown times and delayed mortality"
+      }
+    ]
+  },
+  "M12": {
+    "doi": "10.1038/s41586-020-2008-3",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://www.nature.com/articles/s41586-020-2008-3.pdf",
+      "path": "sources/M12.pdf",
+      "sha256": "c8e5c49eda0f71b649714355984c79fdb9371dfb87e2d611737c16b6ac362ba9",
+      "pages": 20,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 10,
+        "status": "recomputed",
+        "note": "Extended Data Figure 3 gives mean depth 604.21 versus 6.04 in the text on page 2. Their ratio is 100.03. The inconsistency alone cannot identify the correct value.",
+        "issue": "Sequencing coverage and read counts"
+      }
+    ]
+  },
+  "M253": {
+    "doi": "10.1038/nature15766",
+    "source": {
+      "format": "PDF",
+      "version": "acceptedVersion",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4681099.1/PMC4681099.1.pdf",
+      "sha256": "7cce32e645766787e9e27d9d48ca0deebc5bcdc1365865826d13c1f887369f4f",
+      "pages": 24
+    },
+    "issues": [
+      {
+        "locator": 17,
+        "status": "recomputed",
+        "note": "The 567001 residual df plus seven terms and an intercept give 567009, exactly 753 squared. Entries in a full distance matrix share samples and repeat pairs.",
+        "issue": "Independent units and residual degrees of freedom"
+      }
+    ]
+  },
+  "M311": {
+    "doi": "10.1038/nature10130",
+    "source": {
+      "doi": "10.1038/nature10130",
+      "pmcid": "PMC3172695",
+      "pmid": 21677641,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3172695/",
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3172695/unicode",
+      "sha256": "ffa4f74b13decc16c9cb640356d8cfb6593cba613cba3e2c9b2a0bb9eb0a5634",
+      "format": "BioC XML",
+      "license": "NO-CC CODE",
+      "passages": 67,
+      "version": "repositoryText",
+      "last_passage": 100
+    },
+    "issues": [
+      {
+        "locator": 6,
+        "status": "unresolved",
+        "note": "The text cites Supplementary Figure 8c and 8d for treatment effects and page 7 cites panel e. The ANOVA results need the separate supplement for verification.",
+        "issue": "Omnibus tests for protein comparisons"
+      }
+    ]
+  },
+  "M446": {
+    "doi": "10.1038/s41586-018-0063-9",
+    "source": {
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://www.nature.com/articles/s41586-018-0063-9.pdf",
+      "path": "sources/M446.pdf",
+      "sha256": "5de2b7a49f9ca99601eb0ed21d7c2ac843758c12ce67223a655545b67d76837b",
+      "pages": 24,
+      "format": "PDF",
+      "version": "publishedVersion"
+    },
+    "issues": [
+      {
+        "locator": 18,
+        "status": "recomputed",
+        "note": "Above-one ratios occur in 3144/13149 core and 800/4757 distributed genes, or 23.9% and 16.8%. These match the red bars labelled at most one, suggesting a reversed key.",
+        "issue": "Legend categories in rice selection"
+      }
+    ]
+  },
+  "M513": {
+    "doi": "10.1038/nature21365",
+    "source": {
+      "format": "PDF",
+      "version": "acceptedVersion",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5330251.1/PMC5330251.1.pdf",
+      "sha256": "3cb746d95fa850e647e33153690b8fa260d63e8221cc12e1660f0d42d2a245ea",
+      "pages": 31
+    },
+    "issues": [
+      {
+        "locator": 24,
+        "status": "recomputed",
+        "note": "Approximate WT readings of 150, 240, 280, 220 and 150 at 0, 15, 30, 60 and 90 minutes give trapezoidal area 19875. Unit spacing gives 890, close to the plotted 900 but without the stated minute scale.",
+        "issue": "Integration of the glucose tolerance curve"
+      }
+    ]
+  },
+  "M596": {
+    "doi": "10.1038/nature18296",
+    "source": {
+      "doi": "10.1038/nature18296",
+      "pmcid": "PMC4902174",
+      "pmid": 27279226,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4902174/",
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4902174/unicode",
+      "sha256": "3c467ff35ee76ce60266d3ce5e88da83b630c05733329163dbe64ae590020bb3",
+      "format": "BioC XML",
+      "license": "NO-CC CODE",
+      "passages": 59,
+      "version": "repositoryText",
+      "last_passage": 95
+    },
+    "issues": [
+      {
+        "locator": 40,
+        "status": "reported",
+        "note": "The caption labels two measurements as technical replicates from pooled material per group. They cannot estimate variability between independent biological pools.",
+        "issue": "Technical replicates of a pooled sample"
+      }
+    ]
+  },
+  "M716": {
+    "doi": "10.1038/nature04517",
+    "source": {
+      "format": "PDF",
+      "version": "repositoryText",
+      "source_url": "https://avesis.bogazici.edu.tr/publication/details/2313a87a-a368-4ff6-ace3-722a0b1f43cb/oai/document.pdf",
+      "sha256": "bb5f5e1669506028e4af0c18cf48818cc11791726f6a742d3eac1472a5182d20",
+      "pages": 4
+    },
+    "issues": [
+      {
+        "locator": 3,
+        "status": "unresolved",
+        "note": "Panel 3c shows two blocks of four lanes. The published crop alone cannot establish a splice or its cause. The original uncropped image and lane map are needed.",
+        "issue": "Lane boundaries and image assembly"
+      }
+    ]
+  },
+  "M816": {
+    "doi": "10.1038/nature16460",
+    "source": {
+      "doi": "10.1038/nature16460",
+      "pmcid": "PMC4720437",
+      "pmid": 26649819,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4720437/",
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4720437/unicode",
+      "sha256": "7c0cebf3f2f54be831b2d08267645de6cacf5d77616c3c41fd9c6732f3a3d7fa",
+      "format": "BioC XML",
+      "license": "NO-CC CODE",
+      "passages": 87,
+      "version": "repositoryText",
+      "last_passage": 128
+    },
+    "issues": [
+      {
+        "locator": 75,
+        "status": "recomputed",
+        "note": "The caption counts 11 and 14 sections from three mice each. At mouse level only 20 allocations exist, so an exact two-sided rank test has minimum p = 0.10.",
+        "issue": "Histological sections within mice"
+      }
+    ]
+  },
+  "M985": {
+    "doi": "10.1038/nature06992",
+    "source": {
+      "doi": "10.1038/nature06992",
+      "pmcid": "PMC2823488",
+      "pmid": 18509338,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2823488/",
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC2823488/unicode",
+      "sha256": "b3b570f8889028a390b8da859d87335217bccc6f19efb3e16b0e35ab1bba4376",
+      "format": "BioC XML",
+      "license": "NO-CC CODE",
+      "passages": 52,
+      "version": "repositoryText",
+      "last_passage": 82
+    },
+    "issues": [
+      {
+        "locator": 78,
+        "status": "unresolved",
+        "note": "The archived text describes five distinct Figure 3 panels. A mismatch between the draft artwork and caption requires comparison of the archived and published images.",
+        "issue": "Figure versions in the archived manuscript"
+      }
+    ]
+  }
+}

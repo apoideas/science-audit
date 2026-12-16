@@ -21,7 +21,34 @@ STATUSES = ("reported", "qualified", "recomputed", "unresolved")
 
 
 def locator(source, n):
-    return ("PDF p. " if source["format"] == "PDF" else "Passage ") + str(n)
+    return {"PDF": "PDF p. ", "XLSX": "Sheet ", "Web article": "Table "}.get(
+        source["format"], "Passage "
+    ) + str(n)
+
+
+def inspected(entry, issue):
+    return issue.get("additional_source", entry["source"])
+
+
+def referrals():
+    index = json.loads(Path("docs/finding-index.json").read_text())
+    entries = json.loads(Path("docs/referrals.json").read_text())
+    validate(
+        entries,
+        json.loads(Path("docs/publication/articles.json").read_text()),
+        {
+            r["rank"]: [[h] for h in r["findings"]]
+            for r in index["profiles"] + index["serious"]
+        },
+    )
+    return entries
+
+
+def reviews():
+    minor, other = ledger(), referrals()
+    if minor.keys() & other.keys():
+        raise ValueError("Duplicate screening")
+    return minor | other
 
 
 def ledger():
@@ -42,7 +69,7 @@ def validate(checks, articles, prompts):
         if (
             entry["doi"] != article["doi"]
             or source["version"] not in VERSIONS
-            or source["format"] not in ("PDF", "BioC XML", "PMC HTML")
+            or source["format"] not in ("PDF", "BioC XML", "PMC HTML", "Web article")
             or not source["source_url"].startswith("https://")
             or (
                 not re.fullmatch("[0-9a-f]{64}", digest)
@@ -59,10 +86,21 @@ def validate(checks, articles, prompts):
             raise ValueError(f"Issue order mismatch at {rank}")
         for finding in entry["issues"]:
             n = finding["locator"]
+            target = inspected(entry, finding)
+            if "additional_source" in finding and (
+                target["version"] not in ("supplement", "repositoryPDF")
+                or target["format"] not in ("PDF", "XLSX")
+                or not target["source_url"].startswith("https://")
+                or not re.fullmatch("[0-9a-f]{64}", target["sha256"])
+                or not 1
+                <= finding["article_locator"]
+                <= source.get("pages", source.get("last_passage", 0))
+            ):
+                raise ValueError(f"Invalid supplement at {rank}")
             if (
                 type(n) is not int
                 or n < 1
-                or n > source.get("pages", source.get("last_passage", 0))
+                or n > target.get("pages", target.get("last_passage", 0))
                 or finding["status"] not in STATUSES
                 or not finding["note"].strip()
             ):
@@ -131,6 +169,7 @@ def numeric_index(entries):
                 dict(
                     issue=issue["issue"],
                     locator=issue["locator"],
+                    source=inspected(entry, issue)["source_url"],
                     status=issue["status"],
                     literals=tokens,
                     values=[float(t) if "." in t else int(t) for t in values],

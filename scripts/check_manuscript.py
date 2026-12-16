@@ -33,6 +33,13 @@ PAPER_PAGES = {
 }
 
 
+ASSESSMENTS = {
+    rank: i
+    for i, chunk in enumerate(CHUNKS, FIRST_BODY + 1)
+    for rank in re.findall(r"^\*\*Evidence for ([EM]\d+)", chunk, re.M)
+}
+
+
 def page_title(chunk):
     line = chunk.splitlines()[0].removeprefix(r"\MinorBand{")
     return line.removeprefix("\\RegisterGroup{").removesuffix("}").lstrip("# ")
@@ -99,27 +106,35 @@ def check_navigation(doc):
     for level, name, page in toc[start + 1 :]:
         if level == 1:
             break
-        if level == 2 and name.startswith(("Serious L2", "Minor L2")):
+        if level == 2 and name.startswith(("Serious L2", "Minor L2", "L3 evidence")):
             continue
         actual.append((level, normalize(name), page))
     expected = []
     data = json.loads(Path("output/reports/atlas.json").read_text())
     links = {link.get("uri", "").lower() for page in doc for link in page.get_links()}
-    from ento_audit.fulltext import ledger
+    from ento_audit.fulltext import reviews, inspected
 
-    reviewed = ledger()
+    reviewed = reviews()
+    by_heading = {
+        r["paper_heading"]: r["rank"]
+        for group in json.loads(Path("docs/finding-index.json").read_text()).values()
+        for r in group
+    }
     for n, item in enumerate(data["navigation"], 1):
         page = PAPER_PAGES[item["paper"]]
-        rank = item["paper"].split()[0]
+        rank = by_heading[item["paper"]]
         if rank in reviewed:
             review = reviewed.pop(rank)
-            printed = doc[page - 1]
+            printed = doc[ASSESSMENTS.get(rank, page) - 1]
             urls = {unquote(link.get("uri", "")) for link in printed.get_links()}
             if unquote(review["source"]["source_url"]) not in urls:
                 raise ValueError(f"Source link missing at {rank}")
             page_text = normalize(printed.get_text())
             for issue in review["issues"]:
-                if normalize(issue["note"]) not in page_text:
+                if (
+                    unquote(inspected(review, issue)["source_url"]) not in urls
+                    or normalize(issue["note"]) not in page_text
+                ):
                     raise ValueError(f"Source assessment missing at {rank}")
         number = f"{major}.{n}"
         expected.append((2, normalize(number + " " + item["paper"]), page))

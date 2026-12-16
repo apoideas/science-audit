@@ -46,13 +46,13 @@ Link each expression dataset to its sampling schedule. Check whether differences
 
 [@m67] · [@fig:minor-m67] · Headline · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3049919/unicode)
 
-![M67 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-m67.png){#fig:minor-m67 width=97% fig-alt="M67 had 5415 citations. Median 1781.5. Stage 2A, level 2. Repository text. unresolved at Passage 4"}
+![M67 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-m67.png){#fig:minor-m67 width=97% fig-alt="M67 had 5415 citations. Median 1781.5. Stage 2A, level 2. Repository text. recomputed at PDF p. 2"}
 
 ### Column labels in a supplementary table
 
 Locate the value above unity and check whether its column represents a probability or an effect estimate. Verify neighboring rows before proposing a column swap.
 
-**Unresolved · Passage 4.** The prognosis analysis refers to supplementary Table 2. Its numeric columns are absent from this passage, so the proposed swap cannot be verified.
+**Recomputed · [Source · PDF p. 2](https://pmc-oa-opendata.s3.amazonaws.com/PMC3049919.1/NIHMS183311-supplement-2.pdf).** In the tumor diameter row the death hazard ratio reads 0.651 and its P value reads 1.184. This exceeds the upper bound by 0.184. A column swap is possible but unproven.
 
 \clearpage
 
@@ -130,13 +130,13 @@ Trace each supporting interval to its independent experiments and technical repe
 
 [@m132] · [@fig:minor-m132] · Headline · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC2829121/unicode)
 
-![M132 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-m132.png){#fig:minor-m132 width=97% fig-alt="M132 had 3353 citations. Median 1781.5. Stage 2A, level 2. Repository text. unresolved at Passage 96"}
+![M132 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-m132.png){#fig:minor-m132 width=97% fig-alt="M132 had 3353 citations. Median 1781.5. Stage 2A, level 2. Repository text. qualified at PDF p. 12"}
 
 ### Current amplitude and unit prefixes
 
 Compare the supplementary current labels with the axis scales and source measurements before interpreting the magnitude.
 
-**Unresolved · Passage 96.** The caption identifies inward sodium currents, but the text does not reproduce the disputed supplementary table scale. The proposed unit change remains unverified.
+**Qualified · [Source · PDF p. 12](https://pmc-oa-opendata.s3.amazonaws.com/PMC2829121.1/NIHMS169004-supplement-2.pdf).** Table 2 labels day 8 and day 12 sodium currents 700.2 and 532.7 nA. Other currents on this page use pA. The unit label is confirmed, but different currents need not match.
 
 \clearpage
 
@@ -230,13 +230,13 @@ Compare the upper critical field in the supplement with the corresponding graph 
 
 [@m254] · [@fig:minor-m254] · Summary only · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC2729443/unicode)
 
-![M254 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-m254.png){#fig:minor-m254 width=97% fig-alt="M254 had 2324 citations. Median 1698. Stage initial, level 2. Repository text. unresolved at Passage 49"}
+![M254 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-m254.png){#fig:minor-m254 width=97% fig-alt="M254 had 2324 citations. Median 1698. Stage initial, level 2. Repository text. reported at PDF p. 8"}
 
 ### Technical repeats in expression tests
 
 Trace the reported standard deviations and test denominators to their underlying specimens. Assess whether repeated reactions capture the biological variation relevant to the expression contrast.
 
-**Unresolved · Passage 49.** The caption reports replication for the panel shown, without an independent sample count. This cannot establish the denominators for the supplementary expression tests.
+**Reported · [Source · PDF p. 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC2729443.1/NIHMS103056-supplement-1.pdf).** The legend explicitly counts three PCR reactions for the error bars next to a significance claim. This identifies technical replication but leaves biological replication unclear.
 
 ## M261 — Kagey et al.
 
@@ -342,19 +342,19 @@ Cross-check the catalogue numbers and repeated labels against supplementary reco
 
 [@m333] · [@fig:minor-m333] · Summary only · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3492754/unicode)
 
-![M333 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-m333.png){#fig:minor-m333 width=97% fig-alt="M333 had 2042 citations. Median 1781.5. Stage initial, level 2. Repository text. unresolved at Passage 17 unresolved at Passage 3"}
+![M333 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-m333.png){#fig:minor-m333 width=97% fig-alt="M333 had 2042 citations. Median 1781.5. Stage initial, level 2. Repository text. recomputed at PDF p. 23 recomputed at PDF p. 22"}
 
 ### Vaccination totals across clinical cohorts
 
 Reconcile each test and validation group with its vaccination counts and missing observations before interpreting identical entries.
 
-**Unresolved · Passage 17.** Vaccination status enters the test definition, but this passage does not tabulate vaccinated and missing counts. Group totals cannot be reconstructed from the definition.
+**Recomputed · [Source · PDF p. 23](https://pmc-oa-opendata.s3.amazonaws.com/PMC3492754.1/NIHMS31044-supplement-2.pdf).** Yes, no and unknown BCG counts sum to 18 and 16 in both test and validation sets. The corresponding headers specify 21 and 21, then 31 and 20. Training totals reconcile.
 
 ### Country of origin percentages
 
 Recalculate each percentage using its own cohort denominator.
 
-**Unresolved · Passage 3.** The UK and South African sets have distinct latent groups of 21 and 31. These subgroup sizes cannot substitute for the denominators of the country-of-origin table.
+**Recomputed · [Source · PDF p. 22](https://pmc-oa-opendata.s3.amazonaws.com/PMC3492754.1/NIHMS31044-supplement-2.pdf).** Of 12 test controls, 3 UK-born and 9 non-UK-born participants imply 25% and 75%. The table instead gives 5% and 95%, matching the adjacent 1 and 20 of 21.
 
 ## M335 — Lappalainen et al.
 
@@ -432,19 +432,19 @@ Identify the independent biological observations behind the supplementary t test
 
 [@m366] · [@fig:minor-m366] · Summary only · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3331914/unicode)
 
-![M366 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-m366.png){#fig:minor-m366 width=97% fig-alt="M366 had 1950 citations. Median 1781. Stage initial, level 2. Repository text. unresolved at Passage 42 unresolved at Passage 83"}
+![M366 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-m366.png){#fig:minor-m366 width=97% fig-alt="M366 had 1950 citations. Median 1781. Stage initial, level 2. Repository text. recomputed at PDF p. 4 reported at PDF p. 5"}
 
 ### Significance marker for the behavioral comparison
 
 Derive the upper tail from the supplementary F statistic and both degrees of freedom. Check rounding against the threshold before interpreting the asterisk.
 
-**Unresolved · Passage 42.** The methods set alpha at 0.05 for repeated measures and Tukey comparisons. The supplementary statistic and both degrees of freedom are needed to check the marker.
+**Recomputed · [Source · PDF p. 4](https://pmc-oa-opendata.s3.amazonaws.com/PMC3331914.1/NIHMS364287-supplement-2.pdf).** Supplementary Figure 4 reports F(2,6) = 4.898 with a star for P < 0.05. Its upper-tail P is 0.0548. This concerns the CA3 expression comparison following recall.
 
 ### Supplementary panel references
 
 Match the construct labels and cited panel range to the figures.
 
-**Unresolved · Passage 83.** The caption cites supplementary Figure 5 panels a and g for the five-day averages. Confirming the intended panel range requires the supplementary artwork.
+**Reported · [Source · PDF p. 5](https://pmc-oa-opendata.s3.amazonaws.com/PMC3331914.1/NIHMS364287-supplement-2.pdf).** Supplementary Figure 5 defines testing as panels g through i, then names groups in j, k and l. The cited range omits three panels. The main-text references to a and g fit.
 
 ## M377 — Ge et al.
 
@@ -522,13 +522,13 @@ Identify the family of gene comparisons and recalculate adjusted probabilities. 
 
 [@m393] · [@fig:minor-m393] · Headline · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4078027/unicode)
 
-![M393 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-m393.png){#fig:minor-m393 width=97% fig-alt="M393 had 1867 citations. Median 1627. Stage 2A, level 2. Repository text. unresolved at Passage 131"}
+![M393 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-m393.png){#fig:minor-m393 width=97% fig-alt="M393 had 1867 citations. Median 1627. Stage 2A, level 2. Repository text. recomputed at PDF p. 33"}
 
 ### Figure placement in the archived manuscript
 
 Compare the PubMed Central author manuscript with the journal version. Determine whether the repeated figure appears in both and locate the panel intended for the earlier caption.
 
-**Unresolved · Passage 131.** The earlier caption describes selected density regions. Passage 133 describes domain interactions. Distinct captions cannot determine whether the images were repeated.
+**Recomputed · [Source · PDF p. 33](https://pmc-oa-opendata.s3.amazonaws.com/PMC4078027.1/PMC4078027.1.pdf).** The archived PDF embeds identical decoded 1875 × 2100 pixel arrays on pages 33 and 34 under distinct Extended Data 9 and 10 captions. This finding is version-specific.
 
 ## M397 — Commisso et al.
 
@@ -550,13 +550,13 @@ List the planned contrasts and reconstruct the family of pairwise t tests. Compa
 
 [@m403] · [@fig:minor-m403] · Headline · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3084370/unicode)
 
-![M403 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-m403.png){#fig:minor-m403 width=97% fig-alt="M403 had 1825 citations. Median 1696. Stage 2A, level 2. Repository text. unresolved at Passage 48"}
+![M403 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-m403.png){#fig:minor-m403 width=97% fig-alt="M403 had 1825 citations. Median 1696. Stage 2A, level 2. Repository text. recomputed at PDF p. 5"}
 
 ### Thresholds for supplementary F tests
 
 Recalculate both upper tails using the reported degrees of freedom and unrounded statistics where available. Check whether the significance labels follow the stated criterion.
 
-**Unresolved · Passage 48.** The manuscript identifies 21 supplementary figures. Their underlying test statistics are absent from this passage, leaving both threshold checks unresolved.
+**Recomputed · [Source · PDF p. 5](https://pmc-oa-opendata.s3.amazonaws.com/PMC3084370.1/NIHMS263528-supplement-6.pdf).** F(1,6) = 5.6 gives P = 0.0558. On page 18, F(4,56) = 2.4 gives P = 0.0607. Both exceed the printed 0.05 at the precision supplied.
 
 ## M417 — Sonnenburg et al.
 
@@ -618,13 +618,13 @@ Rebuild the supplementary contingency table from its component counts. Check the
 
 [@m459] · [@fig:minor-m459] · Headline · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3090611/unicode)
 
-![M459 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-m459.png){#fig:minor-m459 width=97% fig-alt="M459 had 1715 citations. Median 1696. Stage 2A, level 2. Repository text. unresolved at Passage 148"}
+![M459 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-m459.png){#fig:minor-m459 width=97% fig-alt="M459 had 1715 citations. Median 1696. Stage 2A, level 2. Repository text. qualified at PDF p. 8"}
 
 ### Adjusted contrasts after an omnibus test
 
 Determine whether the Bonferroni comparisons were planned independently or conditional on the overall repeated measures test. The two procedures can address different hypotheses.
 
-**Unresolved · Passage 148.** The caption pairs repeated measures ANOVA with Bonferroni follow-up for panel a. Whether supplementary Figure 11a used a prespecified gate remains unresolved.
+**Qualified · [Source · PDF p. 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC3090611.1/NIHMS275551-supplement-2.pdf).** The legend pairs omnibus P > 0.05 with Bonferroni follow-up for a and b. Contrasts can be significant under a nonsignificant omnibus test. The testing plan matters.
 
 \clearpage
 
@@ -652,13 +652,13 @@ Check the allocation record and assessor masking. Report uncertainty separately 
 
 [@m469] · [@fig:minor-m469] · Headline · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3162077/unicode)
 
-![M469 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-m469.png){#fig:minor-m469 width=97% fig-alt="M469 had 1696 citations. Median 1696. Stage 2A, level 2. Repository text. unresolved at Passage 18"}
+![M469 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-m469.png){#fig:minor-m469 width=97% fig-alt="M469 had 1696 citations. Median 1696. Stage 2A, level 2. Repository text. recomputed at PDF p. 5"}
 
 ### Supplementary probability transcription
 
 Match both questioned probabilities to the original test output. Determine whether correction would alter any inference, given the archive’s assessment that the conclusions remain unchanged.
 
-**Unresolved · Passage 18.** The methods set significance below 0.05 and list multiple test types. The disputed supplementary values cannot be reconstructed from that decision rule.
+**Recomputed · [Source · PDF p. 5](https://pmc-oa-opendata.s3.amazonaws.com/PMC3162077.1/NIHMS313013-supplement-5.pdf).** For the pretest sucrose preference genotype effect, F(1,20) = 0.2 gives P = 0.660 versus the stated 0.3. Neither value is significant at 0.05.
 
 \clearpage
 
@@ -780,19 +780,19 @@ Recover independent group sizes for the patient-derived and cell panels. Assess 
 
 [@m584] · [@fig:minor-m584] · Headline · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3600153/unicode) [Publisher notice](https://doi.org/10.1038/nature13880)
 
-![M584 was one of 19 minor L2 entries in this cohort ending at stage 2A with numerical level 1.](figures/minor-m584.png){#fig:minor-m584 width=97% fig-alt="M584 had 1482 citations. Median 1627. Stage 2A, level 1. Repository text. unresolved at Passage 99"}
+![M584 was one of 19 minor L2 entries in this cohort ending at stage 2A with numerical level 1.](figures/minor-m584.png){#fig:minor-m584 width=97% fig-alt="M584 had 1482 citations. Median 1627. Stage 2A, level 1. Repository text. reported at PDF p. 4"}
 
 ### Serial comparisons after transplantation
 
 Identify repeated observations of the same recipient and the planned time contrasts. Compare individual t tests with inference accounting for both dependence and multiplicity.
 
-**Unresolved · Passage 99.** The caption specifies two-tailed t tests and at least three independent experiments. It does not identify recipient-level dependence or a correction across times.
+**Reported · [Source · PDF p. 4](https://pmc-oa-opendata.s3.amazonaws.com/PMC3600153.1/NIHMS432923-supplement-1.pdf).** The supplement plots seven visits from week 4 through week 16 and describes two-tailed t tests. The legend does not establish control of multiplicity across these visits.
 
 ## M587 — Barkal et al.
 
 [@m587] · [@fig:minor-m587] · Headline · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6697206/unicode)
 
-![M587 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-m587.png){#fig:minor-m587 width=97% fig-alt="M587 had 1480 citations. Median 1407. Stage 2A, level 2. Repository text. reported at Passage 67 unresolved at Passage 131"}
+![M587 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-m587.png){#fig:minor-m587 width=97% fig-alt="M587 had 1480 citations. Median 1407. Stage 2A, level 2. Repository text. reported at Passage 67 recomputed at Passage 131"}
 
 ### Longitudinal tumor measurements
 
@@ -804,7 +804,7 @@ Match observations to individual mice and check whether the model accounts for r
 
 Reconcile the reported numerator and denominator labels with the corresponding model terms.
 
-**Unresolved · Passage 131.** The legend assigns F(3,33) to tumor genotype alongside four genotype and depletion combinations. The three numerator degrees could represent the combined groups.
+**Recomputed · Passage 131.** Four combined groups permit three numerator degrees of freedom, genotype alone one. In e, F(1,126) = 5.679 gives P = 0.0187. The four stars may refer to a separate contrast.
 
 \clearpage
 
@@ -814,13 +814,13 @@ Reconcile the reported numerator and denominator labels with the corresponding m
 
 [@m593] · [@fig:minor-m593] · Headline · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5805137/unicode) [Publisher notice](https://doi.org/10.1038/s41586-026-11472-w)
 
-![M593 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-m593.png){#fig:minor-m593 width=97% fig-alt="M593 had 1460 citations. Median 1460. Stage 2A, level 2. Repository text. unresolved at Passage 72"}
+![M593 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-m593.png){#fig:minor-m593 width=97% fig-alt="M593 had 1460 citations. Median 1460. Stage 2A, level 2. Repository text. recomputed at Passage 89"}
 
 ### Test statistics in figure legends
 
 Pair each flagged probability with its reported statistic, degrees of freedom and tail rule. Check the analysis output for any adjustments missing from the variance analysis captions.
 
-**Unresolved · Passage 72.** Methods list ANOVA with post hoc tests among several alternatives. This passage cannot identify which adjusted comparisons correspond to the caption probabilities.
+**Recomputed · Passage 89.** The interaction F(3,97) = 11.61 gives P = 0.00000144, and F(2,103) = 29.27 gives P below 0.000000001. Both are printed as P = 0.001. The threshold decision is unchanged.
 
 ## M601 — Allesina and Tang
 
@@ -832,7 +832,7 @@ Pair each flagged probability with its reported statistic, degrees of freedom an
 
 Match the analytical predictions and simulation results to the parameter headers outside the pure mutualism rows. Test whether exchanging columns reconciles the table with the derivations.
 
-**Unresolved · PDF p. 3.** The display distinguishes simulations using 1,000 matrices from parenthesized analytical predictions. These labels alone cannot establish a column exchange.
+**Unresolved · PDF p. 3.** The display distinguishes simulation results from predictions in parentheses. A header swap cannot be tested without the mapping of parameter values to the simulated columns.
 
 \clearpage
 
@@ -926,19 +926,19 @@ Count independent donors separately from cultures in each group. Compare uncerta
 
 [@m655] · [@fig:minor-m655] · Headline · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7095315/unicode)
 
-![M655 was one of 6 minor L2 entries in this cohort ending at stage 2B with numerical level 2.](figures/minor-m655.png){#fig:minor-m655 width=97% fig-alt="M655 had 1369 citations. Median 1781. Stage 2B, level 2. Repository text. unresolved at Passage 33 unresolved at Passage 15"}
+![M655 was one of 6 minor L2 entries in this cohort ending at stage 2B with numerical level 2.](figures/minor-m655.png){#fig:minor-m655 width=97% fig-alt="M655 had 1369 citations. Median 1781. Stage 2B, level 2. Repository text. qualified at Passage 33 unresolved at Passage 15"}
 
 ### Pairing in unequal mouse groups
 
 Compare the legends with the methods and identify any documented matching rule for unequal groups.
 
-**Unresolved · Passage 33.** The legend gives four to six mice per group and a paired t test. It gives no pairing map for determining which animals entered each contrast.
+**Qualified · Passage 33.** The legend uses a paired test with four to six mice per group. Equal numbers within each contrast remain possible. A range across groups alone cannot rule out valid pairs.
 
 ### Repeated time contrasts
 
 Check how the analysis handled serial observations and adjusted the family of comparisons.
 
-**Unresolved · Passage 15.** The figure covers weight loss and diarrhoea scores alongside histology. Its paired tests do not explain how error rates were controlled across outcomes and times.
+**Unresolved · Passage 15.** The legend describes paired tests for weight loss and diarrhoea scores. The schedule of tested contrasts and the multiplicity adjustment across times remain unspecified.
 
 ## M666 — Pang et al.
 
@@ -994,7 +994,7 @@ Match the Khichuri–Halwa maturity rows to the phase labels and source counts. 
 
 Check whether the publisher has corrected the disputed paired entries in the methods. Distinguish a discrepancy in published notation from an independently documented experimental difference.
 
-**Unresolved · Passage 12.** The archived methods list two distinct paired entries. They do not establish which materials were actually used or whether the publisher later revised the text.
+**Unresolved · Passage 12.** The archived methods report the disputed pair. The text cannot distinguish a transcription discrepancy from a difference in the materials actually used.
 
 ## M687 — Suga et al.
 
@@ -1062,7 +1062,7 @@ Reconcile the randomized and analyzed groups by treatment arm. Check whether exc
 
 Match each inset curve to the material labels and full strain plots. Check the publisher version for a replacement inset before interpreting the apparent repetition.
 
-**Unresolved · PDF p. 3.** The accessible inset describes stretch versus time for a single sample. This identifies a different display and cannot resolve the disputed strain inset.
+**Unresolved · PDF p. 3.** The accessible description specifies stretch against time for one sample. A duplication check requires both original small-strain insets at comparable resolution.
 
 \clearpage
 
@@ -1072,19 +1072,19 @@ Match each inset curve to the material labels and full strain plots. Check the p
 
 [@m724] · [@fig:minor-m724] · Headline · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3057962/unicode)
 
-![M724 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-m724.png){#fig:minor-m724 width=97% fig-alt="M724 had 1293 citations. Median 1781.5. Stage 2A, level 2. Repository text. unresolved at Passage 15 unresolved at Passage 15"}
+![M724 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-m724.png){#fig:minor-m724 width=97% fig-alt="M724 had 1293 citations. Median 1781.5. Stage 2A, level 2. Repository text. reported at PDF p. 2 recomputed at PDF p. 9"}
 
 ### Multiple tests across trials
 
 Identify the family of trial comparisons and assess the effect of adjusting the separate analyses of variance.
 
-**Unresolved · Passage 15.** A probe trial is described with p below 0.05. This comparison alone does not establish a family-wide threshold across trials.
+**Reported · [Source · PDF p. 2](https://pmc-oa-opendata.s3.amazonaws.com/PMC3057962.1/NIHMS245935-supplement-2.pdf).** Latency to fall has separate trial-specific one-way ANOVAs with Tukey follow-up. Adjustment within a trial need not control the combined error rate across trials.
 
 ### Supplementary probability transcription
 
 Recalculate the questioned probabilities and reconcile their placement across the supplementary tables.
 
-**Unresolved · Passage 15.** The probe result is a bound. Without the individual supplementary statistics the exact probabilities and their row assignments cannot be reconstructed.
+**Recomputed · [Source · PDF p. 9](https://pmc-oa-opendata.s3.amazonaws.com/PMC3057962.1/NIHMS245935-supplement-2.pdf).** The sniffing-time genotype row reports F(3,92) = 1.656 with P = 0.1990. The upper-tail probability is 0.1820. Both remain above 0.05.
 
 ## M726 — Tomašev et al.
 
@@ -1134,25 +1134,25 @@ Check residual variation in brood, worker and forager counts after accounting fo
 
 [@m743] · [@fig:minor-m743] · Headline · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3683364/unicode)
 
-![M743 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-m743.png){#fig:minor-m743 width=97% fig-alt="M743 had 1268 citations. Median 1627. Stage 2A, level 2. Repository text. unresolved at Passage 8"}
+![M743 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-m743.png){#fig:minor-m743 width=97% fig-alt="M743 had 1268 citations. Median 1627. Stage 2A, level 2. Repository text. reported at Passage 64"}
 
 ### Naming the dispersion statistic
 
 Check whether the plotted quantity divides the standard deviation or the variance by the mean. Compare the calculation with the caption’s distinction between coefficient of variation and Fano factor.
 
-**Unresolved · Passage 8.** The text explicitly applies a coefficient of variation threshold of 0.25 to 241 genes. That threshold alone cannot establish the quantity plotted in the caption.
+**Reported · Passage 64.** The caption explicitly labels σ/μ = 0.25 as the Fano factor. This ratio is the coefficient of variation. The Fano factor divides variance by the mean.
 
 ## M765 — Dickinson et al.
 
 [@m765] · [@fig:minor-m765] · Headline · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5295821/unicode) [Publisher notice](https://doi.org/10.1038/nature24643)
 
-![M765 was one of 19 minor L2 entries in this cohort ending at stage 2A with numerical level 1.](figures/minor-m765.png){#fig:minor-m765 width=97% fig-alt="M765 had 1246 citations. Median 1446. Stage 2A, level 1. Repository text. unresolved at Passage 15"}
+![M765 was one of 19 minor L2 entries in this cohort ending at stage 2A with numerical level 1.](figures/minor-m765.png){#fig:minor-m765 width=97% fig-alt="M765 had 1246 citations. Median 1446. Stage 2A, level 1. Repository text. reported at PDF p. 20"}
 
 ### Extended figure panel references
 
 Match panel letters to their legend descriptions and main text citations. Check whether the questioned labels change which result a reader would associate with each panel.
 
-**Unresolved · Passage 15.** The text links Tmem100 vascular phenotypes to Extended Data Figure 6 without specifying the panel. That citation cannot resolve a panel-letter discrepancy.
+**Reported · [Source · PDF p. 20](https://pmc-oa-opendata.s3.amazonaws.com/PMC5295821.1/PMC5295821.1.pdf).** Extended Data 6 labels the lower panels d, e, f and g, while the caption on page 21 refers to d through i. The image provides no h or i to follow.
 
 \clearpage
 
@@ -1162,13 +1162,13 @@ Match panel letters to their legend descriptions and main text citations. Check 
 
 [@m771] · [@fig:minor-m771] · Summary only · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3422863/unicode)
 
-![M771 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-m771.png){#fig:minor-m771 width=97% fig-alt="M771 had 1240 citations. Median 1781.5. Stage initial, level 2. Repository text. unresolved at Passage 74"}
+![M771 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-m771.png){#fig:minor-m771 width=97% fig-alt="M771 had 1240 citations. Median 1781.5. Stage initial, level 2. Repository text. qualified at PDF p. 13"}
 
 ### Technical repeats in a supplementary contrast
 
 Separate biological samples from repeated measurements before recalculating the supplementary probability. Assess the contribution of this contrast alongside the independent evidence supporting the conclusion.
 
-**Unresolved · Passage 74.** The primary expression panels report five observations. The legend does not establish the independent sample count for the separate supplementary comparison.
+**Qualified · [Source · PDF p. 13](https://pmc-oa-opendata.s3.amazonaws.com/PMC3422863.1/NIHMS171766-supplement-1.pdf).** The legend distinguishes two mice from experiments performed in triplicate. It does not specify which level supplies the test denominator, so pseudoreplication is unproven.
 
 ## M787 — Balachandran et al.
 
@@ -1180,7 +1180,7 @@ Separate biological samples from repeated measurements before recalculating the 
 
 Compare the left and right cohort labels with the plotted sample counts and source annotations. Determine whether exchanging the labels restores agreement with the text.
 
-**Unresolved · Passage 5.** The caption distinguishes matched tissue comparisons in c from unpaired survivor groups in e. It does not identify which cohort occupies each side of the plots.
+**Unresolved · Passage 5.** The caption defines matched tissue in c and survivor groups in e. The side assignment in b requires a legible panel image and cohort-specific data.
 
 \clearpage
 
@@ -1190,13 +1190,13 @@ Compare the left and right cohort labels with the plotted sample counts and sour
 
 [@m791] · [@fig:minor-m791] · Headline · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4104482/unicode) [Publisher notice](https://doi.org/10.1038/nature13675)
 
-![M791 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-m791.png){#fig:minor-m791 width=97% fig-alt="M791 had 1221 citations. Median 1433. Stage 2A, level 2. Repository text. unresolved at Passage 6"}
+![M791 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-m791.png){#fig:minor-m791 width=97% fig-alt="M791 had 1221 citations. Median 1433. Stage 2A, level 2. Repository text. recomputed at PDF p. 16"}
 
 ### Extended figure placement in the archive
 
 Compare the author manuscript with the journal PDF. Use panel labels and the adjacent caption to determine whether the repeated image is specific to assembly of the archived version.
 
-**Unresolved · Passage 6.** The main text associates Extended Figure 2a to 2c with a release assay. A textual cross-reference cannot establish whether the archived image was duplicated.
+**Recomputed · [Source · PDF p. 16](https://pmc-oa-opendata.s3.amazonaws.com/PMC4104482.1/PMC4104482.1.pdf).** Pages 15 and 16 repeat the same chart layout and values under distinct captions. Grayscale images resized to 360 × 240 have pixel correlation 0.987 in this archive copy.
 
 ## M809 — Gulen et al.
 
@@ -1336,13 +1336,13 @@ Calculate Pearson and Spearman coefficients from the same complete observation p
 
 [@m886] · [@fig:minor-m886] · Headline · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7223722/unicode)
 
-![M886 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-m886.png){#fig:minor-m886 width=97% fig-alt="M886 had 956 citations. Median 1415. Stage 2A, level 2. Repository text. unresolved at Passage 18"}
+![M886 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-m886.png){#fig:minor-m886 width=97% fig-alt="M886 had 956 citations. Median 1415. Stage 2A, level 2. Repository text. unresolved at PDF p. 3"}
 
 ### Error bars and significance markers
 
 Determine what the plotted bars represent before reconstructing uncertainty from the mouse counts. Verify the annotated probability and any missing comparison markers against the original statistical output.
 
-**Unresolved · Passage 18.** Panel A lists four mice per group. Panel B specifies an unpaired test and p below 0.001 without identifying the plotted uncertainty in this caption.
+**Unresolved · [Source · PDF p. 3](https://pmc-oa-opendata.s3.amazonaws.com/PMC7223722.1/PMC7223722.1.pdf).** Figure 3A gives four animals per group. Panel B marks P below 0.001 but does not define the bar uncertainty. A numerical bound needs the dispersion statistic and panel B counts.
 
 ## M888 — El-Brolosy et al.
 
@@ -1376,7 +1376,7 @@ Reconstruct the independent sample counts and assess how strongly the supplement
 
 Recover the small sample counts within each cohort and compare pooled estimates with estimates retaining cohort membership.
 
-**Unresolved · Passage 275.** The legend combines panels f and g across two independent cohorts. It does not supply the within-cohort histology counts required for a stratified comparison.
+**Unresolved · Passage 275.** Panels f and g pool two independent cohorts. A stratified analysis requires separate counts by outcome and treatment within each cohort, which the pooled legend does not give.
 
 ### Naming the contingency test
 
@@ -1404,7 +1404,7 @@ Identify which coverslips represent independent experiments. Compare the reporte
 
 [@m907] · [@fig:minor-m907] · Summary only · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6485472/unicode)
 
-![M907 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-m907.png){#fig:minor-m907 width=97% fig-alt="M907 had 872 citations. Median 1627. Stage initial, level 2. Repository text. reported at Passage 44 unresolved at Passage 5"}
+![M907 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-m907.png){#fig:minor-m907 width=97% fig-alt="M907 had 872 citations. Median 1627. Stage initial, level 2. Repository text. reported at Passage 44 qualified at PDF p. 3"}
 
 ### Directional comparisons of serum amino acids
 
@@ -1416,7 +1416,7 @@ Identify which directions were specified before analysis and check inference acr
 
 Reconcile the reported sample counts for the restricted diet with missing measurements and exclusions.
 
-**Unresolved · Passage 5.** The text identifies two serum changes and refers to Supplementary Figure 3b. It does not reconcile the per-analyte counts for the restricted diet.
+**Qualified · [Source · PDF p. 3](https://pmc-oa-opendata.s3.amazonaws.com/PMC6485472.1/NIHMS50351-supplement-1.pdf).** Supplementary Figure 3b specifies 10 control and 8 diet samples for the serum panel. It provides no per-analyte counts to establish changes in sample size.
 
 ## M909 — Ng et al.
 
@@ -1478,13 +1478,13 @@ Look for an advance justification of the direction in each questioned comparison
 
 [@m928] · [@fig:minor-m928] · Summary only · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3637879/unicode)
 
-![M928 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-m928.png){#fig:minor-m928 width=97% fig-alt="M928 had 845 citations. Median 1627. Stage initial, level 2. Repository text. unresolved at Passage 17"}
+![M928 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-m928.png){#fig:minor-m928 width=97% fig-alt="M928 had 845 citations. Median 1627. Stage initial, level 2. Repository text. unresolved at PDF p. 6"}
 
 ### Sample counts in supplementary comparisons
 
 Reconcile per-group counts with the number of independent experiments contributing to each mean. Check the reported t tests against those denominators and the full family of comparisons.
 
-**Unresolved · Passage 17.** Methods describe fold change and t tests for expression analysis. The passage gives no panel-specific independent sample counts for recalculating the supplementary tests.
+**Unresolved · [Source · PDF p. 6](https://pmc-oa-opendata.s3.amazonaws.com/PMC3637879.1/NIHMS443495-supplement-1.pdf).** Two supplementary comparisons explicitly report nine observations each. Adjacent individual panel sample counts and the independence of observations remain unclear.
 
 \clearpage
 
@@ -1574,13 +1574,13 @@ Check the number of independent observations and the effect of adjusting for mul
 
 [@m964] · [@fig:minor-m964] · Headline · [Repository text](https://pmc.ncbi.nlm.nih.gov/articles/PMC5490984/) [Publisher notice](https://doi.org/10.1038/nature24007)
 
-![M964 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-m964.png){#fig:minor-m964 width=97% fig-alt="M964 had 802 citations. Median 1460. Stage 2A, level 2. Repository text. unresolved at Passage 75"}
+![M964 was one of 64 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-m964.png){#fig:minor-m964 width=97% fig-alt="M964 had 802 citations. Median 1460. Stage 2A, level 2. Repository text. recomputed at PDF p. 16"}
 
 ### Representative image across treatment panels
 
 Trace the questioned olaparib image to its source field and compare the two panel captions. Determine whether a shared reference image was intended and how each reported percentage was calculated.
 
-**Unresolved · Passage 75.** The legend describes representative fields with at least 50 cells in triplicate and separate colocalization percentages. It does not document field identity across panels.
+**Recomputed · [Source · PDF p. 16](https://pmc-oa-opendata.s3.amazonaws.com/PMC5490984.1/PMC5490984.1.pdf).** Extended Data 4d and 4e show matching red fields beside 8% and 5%. Aligned 94 × 102 RGB crops at (934, 471) and (936, 1567) correlate at 0.998. Summaries need separate checks.
 
 \clearpage
 
@@ -1590,25 +1590,25 @@ Trace the questioned olaparib image to its source field and compare the two pane
 
 [@m979] · [@fig:minor-m979] · Summary only · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6239417/unicode)
 
-![M979 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-m979.png){#fig:minor-m979 width=97% fig-alt="M979 had 785 citations. Median 1555.5. Stage initial, level 2. Repository text. unresolved at Passage 5"}
+![M979 was one of 22 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-m979.png){#fig:minor-m979 width=97% fig-alt="M979 had 785 citations. Median 1555.5. Stage initial, level 2. Repository text. recomputed at PDF p. 2"}
 
 ### Diploid counting and conditional probability
 
 Check the combinatorial factor in the supplementary derivation. Specify the conditioning event and distinguish probabilities per allele from probabilities per cell before interpreting the homozygous estimate.
 
-**Unresolved · Passage 5.** The text distinguishes a detection limit per allele from a separate single-cell analysis. Neither statement supplies the conditioning rule for the supplementary derivation.
+**Recomputed · [Source · PDF p. 2](https://pmc-oa-opendata.s3.amazonaws.com/PMC6239417.1/NIHMS972895-supplement-2.pdf).** Counterexample to equation 7. For two independent draws with category probabilities ¼, ¼ and ½, D/B = (1/16)/(1/4) = 1/4. Conditioning on at least one second color gives 2/7.
 
 ## M980 — Ben-David et al.
 
 [@m980] · [@fig:minor-m980] · Headline · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6522222/unicode)
 
-![M980 was one of 19 minor L2 entries in this cohort ending at stage 2A with numerical level 1.](figures/minor-m980.png){#fig:minor-m980 width=97% fig-alt="M980 had 783 citations. Median 1555.5. Stage 2A, level 1. Repository text. unresolved at Passage 26"}
+![M980 was one of 19 minor L2 entries in this cohort ending at stage 2A with numerical level 1.](figures/minor-m980.png){#fig:minor-m980 width=97% fig-alt="M980 had 783 citations. Median 1555.5. Stage 2A, level 1. Repository text. reported at PDF p. 5"}
 
 ### Evidence for the reported visual observation
 
 Trace the discussion’s account of apoptosis to a figure, observation record or supporting dataset. Distinguish an unillustrated qualitative observation from a quantified comparison.
 
-**Unresolved · Passage 26.** Figure 4d is cited for concordant drug activity profiles across three inhibitors. This addresses response patterns but cannot substantiate a visual apoptosis observation.
+**Reported · [Source · PDF p. 5](https://pmc-oa-opendata.s3.amazonaws.com/PMC6522222.1/NIHMS977514-supplement-2.pdf).** The supplement explicitly marks the visual observation as data not shown. Its separate gene enrichment result bears on apoptosis but cannot verify that visual observation.
 
 \clearpage
 

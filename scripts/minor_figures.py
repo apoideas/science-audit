@@ -8,7 +8,7 @@ from matplotlib import get_data_path
 from PIL import Image, ImageDraw, ImageFont, PngImagePlugin
 from ento_audit.minor import census, fingerprint
 from ento_audit.analysis import ROUTES
-from ento_audit.fulltext import ledger, locator, VERSIONS, probabilities
+from ento_audit.fulltext import inspected, ledger, locator, VERSIONS, probabilities
 
 FIGURES = Path("docs/manuscript/figures")
 S = 3
@@ -95,7 +95,7 @@ def draw(key, r, entry, destination):
         label(
             x + 10,
             156,
-            f"{j + 1}  {status.capitalize()}   /   {locator(source, issue['locator'])}",
+            f"{j + 1}  {status.capitalize()}   /   {locator(inspected(entry, issue), issue['locator'])}",
             12,
             INK,
             True,

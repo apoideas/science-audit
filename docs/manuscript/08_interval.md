@@ -10,7 +10,7 @@ The scale in [@fig:interval] is linear. Subtraction alone establishes the gap of
 
 ### Observed variation in mortality
 
-**Tables 3–6.** Three equal counts can yield zero sample variation. The binomial population spread is not a lower bound on a sample SD. Mortality corrections also affect the attainable percentages.
+**Tables 3–6.** Table 6 reports SE. Three equal counts can yield zero sample variation. The binomial population spread is not a lower bound on a sample SD. Mortality corrections also affect the attainable percentages.
 
 ### Reconstructing the transformed analysis
 

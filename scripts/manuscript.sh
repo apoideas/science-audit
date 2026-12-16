@@ -11,6 +11,8 @@ uv run --no-sync --python 3.12 python scripts/abstracts.py --check
 uv run --no-sync --python 3.12 python scripts/minor_sections.py --check
 uv run --no-sync --python 3.12 python -m ento_audit.minor > output/reports/minor.json
 uv run --no-sync --python 3.12 python -m ento_audit.fulltext > output/reports/fulltext.json
+uv run --no-sync --python 3.12 python -m ento_audit.rechecks > output/reports/rechecks.json
+uv run --no-sync --python 3.12 python scripts/register.py docs/publication/sources/E946.pdf > output/reports/registration.json
 summary=output/reports/registry_summary.json
 uv run --no-sync --python 3.12 python -m ento_audit.release > "$summary"
 cmp docs/summary.json "$summary"

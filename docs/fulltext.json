@@ -78,7 +78,7 @@
     "issues": [
       {
         "status": "unresolved",
-        "note": "The introduction gives a US estimate above 14 million dollars and cites Morse and Calderone. The worldwide figure has a different scope and cannot establish the US unit.",
+        "note": "US and worldwide valuations have different scopes. The cited original US valuation is needed to distinguish an omitted scale factor from a lower bound.",
         "issue": "Currency scale in the introduction",
         "locator": 1
       },
@@ -184,7 +184,7 @@
     "issues": [
       {
         "status": "unresolved",
-        "note": "The authors describe repeated sampling of 20 colonies. This verifies the longitudinal design, but the truncated review does not identify a specific disputed estimate.",
+        "note": "The 20-colony longitudinal survey is identifiable. The truncated audit names no specific conflicting statistic. A survey design alone cannot identify a numerical error.",
         "issue": "Incomplete colony survey assessment",
         "locator": 2
       }
@@ -406,10 +406,18 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The authors report a 3 mV junction correction and cite simplified Goldman-Hodgkin-Katz equations. The displayed algebra is absent from this text representation.",
+        "status": "recomputed",
+        "note": "Setting Erev to zero in the printed divalent form gives a permeability ratio of 1/4 at equal concentrations. The zero-voltage current balance gives 1/2. The two differ twofold.",
         "issue": "Algebra of the reversal potential",
-        "locator": 58
+        "locator": 12,
+        "article_locator": 58,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6129982.1/PMC6129982.1.pdf",
+          "format": "PDF",
+          "sha256": "76171589e7e65ddbcf0f7fb32122eba2c4d23461bc9ef81ec0f077d9f2d65cc2",
+          "version": "repositoryPDF",
+          "pages": 30
+        }
       }
     ]
   },
@@ -644,10 +652,18 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "Table 2 refers to part C of the temporal supplement for the full equations. The coefficients alone cannot establish whether both specifications give identical predictions.",
+        "status": "recomputed",
+        "note": "Model 2 gives annual precipitation -40.47 and three-week precipitation 9.349. Dividing by Table 2 coefficients -1.57 and 0.35 gives 25.78 and 26.71. The scaling is unclear.",
         "issue": "Coefficient scales in supplementary equations",
-        "locator": 9
+        "locator": 7,
+        "article_locator": 9,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2856545.1/1756-3305-3-19-S2.PDF",
+          "format": "PDF",
+          "sha256": "fd996b5d04d3329d7da19cbdff5a9191cb1dd92b45398547569a3f49bd2488ea",
+          "version": "supplement",
+          "pages": 7
+        }
       }
     ]
   },
@@ -884,10 +900,18 @@
         "locator": 13
       },
       {
-        "status": "unresolved",
-        "note": "The results distinguish a one-count lower limit from a more restrictive counting rule. The extracted superscripts are flattened, so the printed exponent needs visual confirmation.",
+        "status": "recomputed",
+        "note": "The printed lower dilution has exponent -3. Multiplying the stated cutoff of 25 by 1,000 gives 25,000, ten times the 2,500 printed in Methods.",
         "issue": "Detection limit arithmetic",
-        "locator": 41
+        "locator": 3,
+        "article_locator": 41,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4285803.1/PMC4285803.1.pdf",
+          "format": "PDF",
+          "sha256": "ea621996f3a059639f97e0eef8b5fbcabb54572ded7339c83c68f45c109f0fca",
+          "version": "repositoryPDF",
+          "pages": 14
+        }
       }
     ]
   },
@@ -939,7 +963,7 @@
     "issues": [
       {
         "status": "unresolved",
-        "note": "Methods specify chi-square comparisons between categories. The aggregate comparisons do not establish how many distinct projects contribute independent records.",
+        "note": "The chi-square analyses use introduction records. Linking multiple introductions to a common project would require project identifiers and a rule for repeated introductions.",
         "issue": "Independence of introduction records",
         "locator": 3
       }
@@ -1401,7 +1425,7 @@
     "issues": [
       {
         "status": "unresolved",
-        "note": "The review shifts to first-person language in the smooth-muscle discussion. Authorship of those observations requires checking the cited study.",
+        "note": "First-person wording is present in the smooth-muscle discussion. Establishing textual reuse requires a direct comparison with the wording of references 73 and 74.",
         "issue": "Attribution in a narrative review",
         "locator": 5
       },
@@ -1832,10 +1856,10 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The abstract defines the hazard quotient as concentration divided by a toxicity endpoint. The truncated concern does not identify a disputed row for an independent check.",
+        "status": "recomputed",
+        "note": "Table 4 lists 23 chlorpyrifos contact exceedances among 14 detections. Thiamethoxam and dinotefuran each have four oral exceedances among three detections. Check denominators.",
         "issue": "Incomplete table discrepancy record",
-        "locator": 1
+        "locator": 8
       }
     ]
   },
@@ -1988,8 +2012,8 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The caption identifies a one-sample Student test with N of 10. The number of samples in a test does not establish its tail direction or prior specification.",
+        "status": "recomputed",
+        "note": "With N = 10, t = 1.85 gives a one-sided P of 0.0487 and two-sided P of 0.0974. Only the directional test reproduces the printed 0.049 and crosses 0.05.",
         "issue": "Directional tests of egg counts",
         "locator": 5
       }
@@ -2129,10 +2153,18 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The results confirm hatching in two later lamp cohorts. This passage supplies neither paired hatch percentages nor precision for the four-day abstract comparison.",
+        "status": "reported",
+        "note": "The abstract claims a four-day hatch time and similar rates. The only other hatch reference in the PDF, on page 4, gives neither paired rates nor time estimates.",
         "issue": "Hatch outcomes in the abstract",
-        "locator": 27
+        "locator": 1,
+        "article_locator": 27,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3029228.1/PMC3029228.1.pdf",
+          "format": "PDF",
+          "sha256": "48dd7b29382c351cb69ecefde5b3ed1c38ff00ede253316b0230fc1e7804fd29",
+          "version": "repositoryPDF",
+          "pages": 7
+        }
       }
     ]
   },
@@ -2147,8 +2179,8 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The methods describe targeted integration. Establishing equivalence requires a construct-by-construct match of insertion sites and controls.",
+        "status": "reported",
+        "note": "Methods explicitly assign the two deletion constructs to distinct sites and all others to a third. Each contrast therefore changes the integration site as well as the construct.",
         "issue": "Comparability of genetic controls",
         "locator": 10
       }
@@ -2297,7 +2329,7 @@
     "issues": [
       {
         "status": "unresolved",
-        "note": "The caption defines N as total mosquitoes released and gives standard errors. Trial counts are needed to compare pooled and between-trial uncertainty.",
+        "note": "Figure 4 gives pooled release counts and standard errors. Trial-specific numerator and denominator pairs are needed to reconstruct the variation across trials.",
         "issue": "Pooling across trials",
         "locator": 4
       },
@@ -2343,10 +2375,10 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The sampling description refers to colonies at both sites. A within-site treatment estimate requires separate allocation and outcome counts for each site.",
+        "status": "reported",
+        "note": "Ten hives stood near each of two plantings. Both supplement groups occupied a separate research center 13 km away. The forage comparison cannot separate diet from site.",
         "issue": "Forage treatment and apiary",
-        "locator": 3
+        "locator": 2
       },
       {
         "status": "qualified",
@@ -2661,10 +2693,10 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The discussion gives 2.6 percent after attack and explicitly marks that result as not shown. A direct check of the underlying group counts remains open.",
+        "status": "qualified",
+        "note": "Survival estimates 2.59% and 3.28% round to 2.6% and 3.3% on page 8. The adjacent data-not-shown statement concerns a different outcome in the other column.",
         "issue": "Numerical summary in the discussion",
-        "locator": 8
+        "locator": 3
       }
     ]
   },
@@ -2884,8 +2916,8 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "One duration is 11.28 with an error of 10.03. This example shows large relative uncertainty but does not itself violate the proposed bound.",
+        "status": "recomputed",
+        "note": "Tables 3 and 4 give SE/mean ratios of 8.52/4.81 = 1.77 and 7.69/3.44 = 2.24. For ordinary nonnegative samples the SE of the arithmetic mean cannot exceed the mean.",
         "issue": "Uncertainty in feeding durations",
         "locator": 5
       }
@@ -2902,10 +2934,18 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The figure identifies a paired test within apiaries. Group summaries do not identify the units paired or the treatment of unmatched observations.",
+        "status": "recomputed",
+        "note": "The Figure 2 worksheet contains 8 versus 14 eastern values and 12 versus 9 western values. Complete pairing would leave 6 and 3 observations unused. No pair IDs are given.",
         "issue": "Pairing across unequal groups",
-        "locator": 5
+        "locator": 2,
+        "article_locator": 5,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4749221.1/pone.0147220.s001.xlsx",
+          "format": "XLSX",
+          "sha256": "1380ad63795a465d2175b8ed0aabf5ffd65a5ad9a5005a964d428e6a242763d8",
+          "version": "supplement",
+          "last_passage": 6
+        }
       }
     ]
   },
@@ -3129,9 +3169,9 @@
     "issues": [
       {
         "status": "unresolved",
-        "note": "The authors describe four mixed models comparing the two flight categories. Estimating a between-bee difference requires the coefficient coding and covariance.",
+        "note": "The text attributes t = 80.06 for flight distance to the two bees. The model design matrix and coefficient table are needed to distinguish a bee contrast from an intercept.",
         "issue": "Baseline effects and bee contrasts",
-        "locator": 6
+        "locator": 12
       }
     ]
   },
@@ -3249,7 +3289,7 @@
     "issues": [
       {
         "status": "unresolved",
-        "note": "Figure S6 identifies C and I as peroxide measurements and B and H as expression measurements. The supplement distinguishes outcomes. The main-text pointers remain unchecked.",
+        "note": "S6 assigns peroxide to C and I, expression to B and H. The accessible supplement alone does not identify which panels the main article intended to cite.",
         "issue": "Supplementary panel references and labels",
         "locator": 11
       }
@@ -3450,7 +3490,7 @@
     "issues": [
       {
         "status": "unresolved",
-        "note": "The authors report permuted Fisher tests for response proportions. The description does not state whether assignment was permuted within or across the cages.",
+        "note": "Passage 15 describes cage grouping. The permutation test does not identify whether the shuffled unit was an individual or a cage. Recovering the permutation scheme requires code.",
         "issue": "Cage dependence in permutation tests",
         "locator": 25
       }
@@ -3574,7 +3614,7 @@
     "issues": [
       {
         "status": "unresolved",
-        "note": "The caption specifies a continuity-corrected chi-square test on group proportions. It does not provide the sample-level contingency tables needed to estimate heterogeneity.",
+        "note": "A continuity correction addresses discreteness. It does not establish independence across reads. Sample-level contingency tables are needed to quantify between-sample variation.",
         "issue": "Pooled read counts and independence",
         "locator": 14
       }
@@ -3628,7 +3668,7 @@
     "issues": [
       {
         "status": "unresolved",
-        "note": "The early-season analysis gives 28 observations while page 3 reports 20 overwintered colonies. Resolving the difference requires linking the sampling visits to colony identifiers.",
+        "note": "The early-season count of 28 exceeds the 20 winter colonies by eight. Colony identifiers linked to visits are needed to separate additions from repeated sampling.",
         "issue": "Sample inclusion and identification counts",
         "locator": 8
       }
@@ -3763,10 +3803,18 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The methods define temperature change, mass and correction terms, but the displayed equation is absent from the extraction. The signs cannot be verified here.",
+        "status": "reported",
+        "note": "The printed equation divides only the difference of correction terms by mass, leaving the temperature–water product unscaled. The calculation used for published results is unknown.",
         "issue": "Calorimetry equation and reported energy",
-        "locator": 16
+        "locator": 3,
+        "article_locator": 16,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4215604.1/PMC4215604.1.pdf",
+          "format": "PDF",
+          "sha256": "e7c38d9357a0288cc229df1c8fbb480243171a09d870b802e55597da979b079d",
+          "version": "repositoryPDF",
+          "pages": 10
+        }
       }
     ]
   },
@@ -3781,10 +3829,18 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The text reports control hatch above 80 percent and three incompatible-cross estimates of 0.3, 1.8 and 0 percent. These summaries cannot resolve individual spreadsheet rows.",
+        "status": "recomputed",
+        "note": "Fig 1B cells F4 and F44 contain 103.5714% and 101.9608%. Both exceed the hatch ceiling of 100%. Raw egg counts are needed to recover the intended percentages.",
         "issue": "Hatch percentages in supporting data",
-        "locator": 4
+        "locator": 2,
+        "article_locator": 4,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5736235.1/ppat.1006751.s003.xlsx",
+          "format": "XLSX",
+          "sha256": "ea8eae629a5566dcdd4ed076d6041de1b50b741e1cd366f09188f648f96b56f9",
+          "version": "supplement",
+          "last_passage": 8
+        }
       }
     ]
   },
@@ -3887,10 +3943,18 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The table gives 68 and 32 genes in the two families. Separate marginal counts cannot reconstruct overlap. The extracted figure caption omits the region counts.",
+        "status": "recomputed",
+        "note": "In Figure 8B the red set totals 4 + 3 + 1 = 8 downregulated genes. The corresponding Table 1 row gives 3 CYP and 2 UGT genes, totaling 5. Both appear on this page.",
         "issue": "Gene counts in overlapping sets",
-        "locator": 54
+        "locator": 12,
+        "article_locator": 54,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7379962.1/PMC7379962.1.pdf",
+          "format": "PDF",
+          "sha256": "6d18313426d5632c5b92988320ff9e9fe276d7d4f6000a549337a586f5c7edfa",
+          "version": "repositoryPDF",
+          "pages": 18
+        }
       }
     ]
   },
@@ -3971,16 +4035,32 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The supplement index identifies weekly monitoring of six orchards in Table S1. The index alone does not give the monthly observations needed to reconstruct seasonal totals.",
+        "status": "recomputed",
+        "note": "Table S1, ground vegetation, P. spumarius. The seven monthly means sum to 8.7. Their average is 1.24. The column labelled monthly average gives 8.7.",
         "issue": "Seasonal totals and monthly averages",
-        "locator": 10
+        "locator": 1,
+        "article_locator": 10,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6835679.1/insects-10-00324-s001.pdf",
+          "format": "PDF",
+          "sha256": "af3f48428b8956d46c31aa937e9629d1d5a01a99ce84f6cf30a7682501e65cc8",
+          "version": "supplement",
+          "pages": 6
+        }
       },
       {
-        "status": "unresolved",
-        "note": "The May ground vegetation means are 4.4 and 5.4 for 2016 and 2017. Their ordering alone cannot identify which adjusted contrasts share a grouping letter.",
+        "status": "qualified",
+        "note": "Table S2, May. Values 5.4 (cd) and 0.8 (d) share a letter while 2.6 (b) shares neither. The pattern warrants checking against adjusted contrasts and their standard errors.",
         "issue": "Post hoc grouping letters",
-        "locator": 7
+        "locator": 2,
+        "article_locator": 7,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6835679.1/insects-10-00324-s001.pdf",
+          "format": "PDF",
+          "sha256": "af3f48428b8956d46c31aa937e9629d1d5a01a99ce84f6cf30a7682501e65cc8",
+          "version": "supplement",
+          "pages": 6
+        }
       }
     ]
   },
@@ -3995,10 +4075,18 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The paper gives 1.86 to 5.33 percent across nutrient conditions. This confirms the lower endpoint but does not identify the included spreadsheet cells.",
+        "status": "recomputed",
+        "note": "Gene counts G, rows 50–53. Column C adds strain identifiers to counts. D50 gives 6/(183+6) = 3.17%. These formulas alone do not reproduce the published 1.86% minimum.",
         "issue": "Identifiers in a spreadsheet denominator",
-        "locator": 8
+        "locator": 10,
+        "article_locator": 8,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8456714.1/elife-68583-supp7.xlsx",
+          "format": "XLSX",
+          "sha256": "dbf27b0e3c9e72f90fe7fcba9af99ad5eaea832e4c774c5a6ea7a604ed3ed523",
+          "version": "supplement",
+          "last_passage": 10
+        }
       }
     ]
   },
@@ -4082,10 +4170,18 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The prognosis analysis refers to supplementary Table 2. Its numeric columns are absent from this passage, so the proposed swap cannot be verified.",
+        "status": "recomputed",
+        "note": "In the tumor diameter row the death hazard ratio reads 0.651 and its P value reads 1.184. This exceeds the upper bound by 0.184. A column swap is possible but unproven.",
         "issue": "Column labels in a supplementary table",
-        "locator": 4
+        "locator": 2,
+        "article_locator": 4,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3049919.1/NIHMS183311-supplement-2.pdf",
+          "format": "PDF",
+          "sha256": "0d82e24ce6d0d7abdf84540662227bf8ad262c8de59bca4f1f9072afd5f8ba07",
+          "version": "supplement",
+          "pages": 14
+        }
       }
     ]
   },
@@ -4215,10 +4311,18 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The caption identifies inward sodium currents, but the text does not reproduce the disputed supplementary table scale. The proposed unit change remains unverified.",
+        "status": "qualified",
+        "note": "Table 2 labels day 8 and day 12 sodium currents 700.2 and 532.7 nA. Other currents on this page use pA. The unit label is confirmed, but different currents need not match.",
         "issue": "Current amplitude and unit prefixes",
-        "locator": 96
+        "locator": 12,
+        "article_locator": 96,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2829121.1/NIHMS169004-supplement-2.pdf",
+          "format": "PDF",
+          "sha256": "78904114ee6c40a15228b551d2d7cff3e7515359eabcd9911dd2295a4280f322",
+          "version": "supplement",
+          "pages": 14
+        }
       }
     ]
   },
@@ -4376,10 +4480,18 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The caption reports replication for the panel shown, without an independent sample count. This cannot establish the denominators for the supplementary expression tests.",
+        "status": "reported",
+        "note": "The legend explicitly counts three PCR reactions for the error bars next to a significance claim. This identifies technical replication but leaves biological replication unclear.",
         "issue": "Technical repeats in expression tests",
-        "locator": 49
+        "locator": 8,
+        "article_locator": 49,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2729443.1/NIHMS103056-supplement-1.pdf",
+          "format": "PDF",
+          "sha256": "5987f5be6ad433ae4e8233ca4b8afc1591b924d48f79ebadb0a1ea781fceb283",
+          "version": "supplement",
+          "pages": 12
+        }
       }
     ]
   },
@@ -4545,16 +4657,32 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "Vaccination status enters the test definition, but this passage does not tabulate vaccinated and missing counts. Group totals cannot be reconstructed from the definition.",
+        "status": "recomputed",
+        "note": "Yes, no and unknown BCG counts sum to 18 and 16 in both test and validation sets. The corresponding headers specify 21 and 21, then 31 and 20. Training totals reconcile.",
         "issue": "Vaccination totals across clinical cohorts",
-        "locator": 17
+        "locator": 23,
+        "article_locator": 17,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3492754.1/NIHMS31044-supplement-2.pdf",
+          "format": "PDF",
+          "sha256": "5a8fdf3f05f854952ab94dd79a59cce798f7b2d8fdf9e49032f0b9b455cca13d",
+          "version": "supplement",
+          "pages": 29
+        }
       },
       {
-        "status": "unresolved",
-        "note": "The UK and South African sets have distinct latent groups of 21 and 31. These subgroup sizes cannot substitute for the denominators of the country-of-origin table.",
+        "status": "recomputed",
+        "note": "Of 12 test controls, 3 UK-born and 9 non-UK-born participants imply 25% and 75%. The table instead gives 5% and 95%, matching the adjacent 1 and 20 of 21.",
         "issue": "Country of origin percentages",
-        "locator": 3
+        "locator": 22,
+        "article_locator": 3,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3492754.1/NIHMS31044-supplement-2.pdf",
+          "format": "PDF",
+          "sha256": "5a8fdf3f05f854952ab94dd79a59cce798f7b2d8fdf9e49032f0b9b455cca13d",
+          "version": "supplement",
+          "pages": 29
+        }
       }
     ]
   },
@@ -4689,16 +4817,32 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The methods set alpha at 0.05 for repeated measures and Tukey comparisons. The supplementary statistic and both degrees of freedom are needed to check the marker.",
+        "status": "recomputed",
+        "note": "Supplementary Figure 4 reports F(2,6) = 4.898 with a star for P < 0.05. Its upper-tail P is 0.0548. This concerns the CA3 expression comparison following recall.",
         "issue": "Significance marker for the behavioral comparison",
-        "locator": 42
+        "locator": 4,
+        "article_locator": 42,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3331914.1/NIHMS364287-supplement-2.pdf",
+          "format": "PDF",
+          "sha256": "fc4a1aeed8a258a82513c9c951173a76c702d412c6968081b9d12ce957daf18a",
+          "version": "supplement",
+          "pages": 12
+        }
       },
       {
-        "status": "unresolved",
-        "note": "The caption cites supplementary Figure 5 panels a and g for the five-day averages. Confirming the intended panel range requires the supplementary artwork.",
+        "status": "reported",
+        "note": "Supplementary Figure 5 defines testing as panels g through i, then names groups in j, k and l. The cited range omits three panels. The main-text references to a and g fit.",
         "issue": "Supplementary panel references",
-        "locator": 83
+        "locator": 5,
+        "article_locator": 83,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3331914.1/NIHMS364287-supplement-2.pdf",
+          "format": "PDF",
+          "sha256": "fc4a1aeed8a258a82513c9c951173a76c702d412c6968081b9d12ce957daf18a",
+          "version": "supplement",
+          "pages": 12
+        }
       }
     ]
   },
@@ -4826,10 +4970,18 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The earlier caption describes selected density regions. Passage 133 describes domain interactions. Distinct captions cannot determine whether the images were repeated.",
+        "status": "recomputed",
+        "note": "The archived PDF embeds identical decoded 1875 × 2100 pixel arrays on pages 33 and 34 under distinct Extended Data 9 and 10 captions. This finding is version-specific.",
         "issue": "Figure placement in the archived manuscript",
-        "locator": 131
+        "locator": 33,
+        "article_locator": 131,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4078027.1/PMC4078027.1.pdf",
+          "format": "PDF",
+          "sha256": "425313c777d068c748a5a4fed154a3e8aa9e2236f52231b9467278e112ae8d22",
+          "version": "repositoryPDF",
+          "pages": 34
+        }
       }
     ]
   },
@@ -4872,10 +5024,18 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The manuscript identifies 21 supplementary figures. Their underlying test statistics are absent from this passage, leaving both threshold checks unresolved.",
+        "status": "recomputed",
+        "note": "F(1,6) = 5.6 gives P = 0.0558. On page 18, F(4,56) = 2.4 gives P = 0.0607. Both exceed the printed 0.05 at the precision supplied.",
         "issue": "Thresholds for supplementary F tests",
-        "locator": 48
+        "locator": 5,
+        "article_locator": 48,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3084370.1/NIHMS263528-supplement-6.pdf",
+          "format": "PDF",
+          "sha256": "9afc6578f382be0b55132ef7a99f4227431543f56565e1af6329c2553827083c",
+          "version": "supplement",
+          "pages": 29
+        }
       }
     ]
   },
@@ -4982,10 +5142,18 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The caption pairs repeated measures ANOVA with Bonferroni follow-up for panel a. Whether supplementary Figure 11a used a prespecified gate remains unresolved.",
+        "status": "qualified",
+        "note": "The legend pairs omnibus P > 0.05 with Bonferroni follow-up for a and b. Contrasts can be significant under a nonsignificant omnibus test. The testing plan matters.",
         "issue": "Adjusted contrasts after an omnibus test",
-        "locator": 148
+        "locator": 8,
+        "article_locator": 148,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3090611.1/NIHMS275551-supplement-2.pdf",
+          "format": "PDF",
+          "sha256": "22a70f1c10696804f26d0b2342248526e6a8f97969986968d5b14da07f75cf72",
+          "version": "supplement",
+          "pages": 16
+        }
       }
     ]
   },
@@ -5029,10 +5197,18 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The methods set significance below 0.05 and list multiple test types. The disputed supplementary values cannot be reconstructed from that decision rule.",
+        "status": "recomputed",
+        "note": "For the pretest sucrose preference genotype effect, F(1,20) = 0.2 gives P = 0.660 versus the stated 0.3. Neither value is significant at 0.05.",
         "issue": "Supplementary probability transcription",
-        "locator": 18
+        "locator": 5,
+        "article_locator": 18,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3162077.1/NIHMS313013-supplement-5.pdf",
+          "format": "PDF",
+          "sha256": "c80a6d5ff64eed676c82fa5cfa38450a318f29daf5fc13bf8bbb506d3a2ad3a0",
+          "version": "supplement",
+          "pages": 5
+        }
       }
     ]
   },
@@ -5226,10 +5402,18 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The caption specifies two-tailed t tests and at least three independent experiments. It does not identify recipient-level dependence or a correction across times.",
+        "status": "reported",
+        "note": "The supplement plots seven visits from week 4 through week 16 and describes two-tailed t tests. The legend does not establish control of multiplicity across these visits.",
         "issue": "Serial comparisons after transplantation",
-        "locator": 99
+        "locator": 4,
+        "article_locator": 99,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3600153.1/NIHMS432923-supplement-1.pdf",
+          "format": "PDF",
+          "sha256": "9165bf14cec04aa4e57f31879074248e2edf826d4143d2ca30c60078b4c299b6",
+          "version": "supplement",
+          "pages": 11
+        }
       }
     ]
   },
@@ -5255,8 +5439,8 @@
         "locator": 67
       },
       {
-        "status": "unresolved",
-        "note": "The legend assigns F(3,33) to tumor genotype alongside four genotype and depletion combinations. The three numerator degrees could represent the combined groups.",
+        "status": "recomputed",
+        "note": "Four combined groups permit three numerator degrees of freedom, genotype alone one. In e, F(1,126) = 5.679 gives P = 0.0187. The four stars may refer to a separate contrast.",
         "issue": "Degrees of freedom in legends",
         "locator": 131
       }
@@ -5278,10 +5462,10 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "Methods list ANOVA with post hoc tests among several alternatives. This passage cannot identify which adjusted comparisons correspond to the caption probabilities.",
+        "status": "recomputed",
+        "note": "The interaction F(3,97) = 11.61 gives P = 0.00000144, and F(2,103) = 29.27 gives P below 0.000000001. Both are printed as P = 0.001. The threshold decision is unchanged.",
         "issue": "Test statistics in figure legends",
-        "locator": 72
+        "locator": 89
       }
     ]
   },
@@ -5302,7 +5486,7 @@
     "issues": [
       {
         "status": "unresolved",
-        "note": "The display distinguishes simulations using 1,000 matrices from parenthesized analytical predictions. These labels alone cannot establish a column exchange.",
+        "note": "The display distinguishes simulation results from predictions in parentheses. A header swap cannot be tested without the mapping of parameter values to the simulated columns.",
         "issue": "Parameter headers and predicted outcomes",
         "locator": 3
       }
@@ -5457,14 +5641,14 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The legend gives four to six mice per group and a paired t test. It gives no pairing map for determining which animals entered each contrast.",
+        "status": "qualified",
+        "note": "The legend uses a paired test with four to six mice per group. Equal numbers within each contrast remain possible. A range across groups alone cannot rule out valid pairs.",
         "issue": "Pairing in unequal mouse groups",
         "locator": 33
       },
       {
         "status": "unresolved",
-        "note": "The figure covers weight loss and diarrhoea scores alongside histology. Its paired tests do not explain how error rates were controlled across outcomes and times.",
+        "note": "The legend describes paired tests for weight loss and diarrhoea scores. The schedule of tested contrasts and the multiplicity adjustment across times remain unspecified.",
         "issue": "Repeated time contrasts",
         "locator": 15
       }
@@ -5551,7 +5735,7 @@
     "issues": [
       {
         "status": "unresolved",
-        "note": "The archived methods list two distinct paired entries. They do not establish which materials were actually used or whether the publisher later revised the text.",
+        "note": "The archived methods report the disputed pair. The text cannot distinguish a transcription discrepancy from a difference in the materials actually used.",
         "issue": "Consistency of the methods transcription",
         "locator": 12
       }
@@ -5651,7 +5835,7 @@
     "issues": [
       {
         "status": "unresolved",
-        "note": "The accessible inset describes stretch versus time for a single sample. This identifies a different display and cannot resolve the disputed strain inset.",
+        "note": "The accessible description specifies stretch against time for one sample. A duplication check requires both original small-strain insets at comparable resolution.",
         "issue": "Small strain inset and source curves",
         "locator": 3
       }
@@ -5673,16 +5857,32 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "A probe trial is described with p below 0.05. This comparison alone does not establish a family-wide threshold across trials.",
+        "status": "reported",
+        "note": "Latency to fall has separate trial-specific one-way ANOVAs with Tukey follow-up. Adjustment within a trial need not control the combined error rate across trials.",
         "issue": "Multiple tests across trials",
-        "locator": 15
+        "locator": 2,
+        "article_locator": 15,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3057962.1/NIHMS245935-supplement-2.pdf",
+          "format": "PDF",
+          "sha256": "48802907e6783eacc65f060bac3744e81cd2ffa7faff3b6b295c562150eca8eb",
+          "version": "supplement",
+          "pages": 9
+        }
       },
       {
-        "status": "unresolved",
-        "note": "The probe result is a bound. Without the individual supplementary statistics the exact probabilities and their row assignments cannot be reconstructed.",
+        "status": "recomputed",
+        "note": "The sniffing-time genotype row reports F(3,92) = 1.656 with P = 0.1990. The upper-tail probability is 0.1820. Both remain above 0.05.",
         "issue": "Supplementary probability transcription",
-        "locator": 15
+        "locator": 9,
+        "article_locator": 15,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3057962.1/NIHMS245935-supplement-2.pdf",
+          "format": "PDF",
+          "sha256": "48802907e6783eacc65f060bac3744e81cd2ffa7faff3b6b295c562150eca8eb",
+          "version": "supplement",
+          "pages": 9
+        }
       }
     ]
   },
@@ -5771,10 +5971,10 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The text explicitly applies a coefficient of variation threshold of 0.25 to 241 genes. That threshold alone cannot establish the quantity plotted in the caption.",
+        "status": "reported",
+        "note": "The caption explicitly labels σ/μ = 0.25 as the Fano factor. This ratio is the coefficient of variation. The Fano factor divides variance by the mean.",
         "issue": "Naming the dispersion statistic",
-        "locator": 8
+        "locator": 64
       }
     ]
   },
@@ -5794,10 +5994,18 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The text links Tmem100 vascular phenotypes to Extended Data Figure 6 without specifying the panel. That citation cannot resolve a panel-letter discrepancy.",
+        "status": "reported",
+        "note": "Extended Data 6 labels the lower panels d, e, f and g, while the caption on page 21 refers to d through i. The image provides no h or i to follow.",
         "issue": "Extended figure panel references",
-        "locator": 15
+        "locator": 20,
+        "article_locator": 15,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5295821.1/PMC5295821.1.pdf",
+          "format": "PDF",
+          "sha256": "9759b90e7162151ff42d7361f235c7cf3a4a9abdcce92a8e089f87cbdd2b4cd3",
+          "version": "repositoryPDF",
+          "pages": 38
+        }
       }
     ]
   },
@@ -5817,10 +6025,18 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The primary expression panels report five observations. The legend does not establish the independent sample count for the separate supplementary comparison.",
+        "status": "qualified",
+        "note": "The legend distinguishes two mice from experiments performed in triplicate. It does not specify which level supplies the test denominator, so pseudoreplication is unproven.",
         "issue": "Technical repeats in a supplementary contrast",
-        "locator": 74
+        "locator": 13,
+        "article_locator": 74,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3422863.1/NIHMS171766-supplement-1.pdf",
+          "format": "PDF",
+          "sha256": "978a3cb1da91c1f19a078164093a19ca907b995d56eb7ba675d0c67f8a84908d",
+          "version": "supplement",
+          "pages": 37
+        }
       }
     ]
   },
@@ -5841,7 +6057,7 @@
     "issues": [
       {
         "status": "unresolved",
-        "note": "The caption distinguishes matched tissue comparisons in c from unpaired survivor groups in e. It does not identify which cohort occupies each side of the plots.",
+        "note": "The caption defines matched tissue in c and survivor groups in e. The side assignment in b requires a legible panel image and cohort-specific data.",
         "issue": "Cohort orientation in the paired plots",
         "locator": 5
       }
@@ -5863,10 +6079,18 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The main text associates Extended Figure 2a to 2c with a release assay. A textual cross-reference cannot establish whether the archived image was duplicated.",
+        "status": "recomputed",
+        "note": "Pages 15 and 16 repeat the same chart layout and values under distinct captions. Grayscale images resized to 360 × 240 have pixel correlation 0.987 in this archive copy.",
         "issue": "Extended figure placement in the archive",
-        "locator": 6
+        "locator": 16,
+        "article_locator": 6,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4104482.1/PMC4104482.1.pdf",
+          "format": "PDF",
+          "sha256": "a92966c9eed1ee4e5b9f1b4b40d5e2c6887eefbb0db97657026b4c430774b185",
+          "version": "repositoryPDF",
+          "pages": 32
+        }
       }
     ]
   },
@@ -6090,9 +6314,17 @@
     "issues": [
       {
         "status": "unresolved",
-        "note": "Panel A lists four mice per group. Panel B specifies an unpaired test and p below 0.001 without identifying the plotted uncertainty in this caption.",
+        "note": "Figure 3A gives four animals per group. Panel B marks P below 0.001 but does not define the bar uncertainty. A numerical bound needs the dispersion statistic and panel B counts.",
         "issue": "Error bars and significance markers",
-        "locator": 18
+        "locator": 3,
+        "article_locator": 18,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7223722.1/PMC7223722.1.pdf",
+          "format": "PDF",
+          "sha256": "5d5f38d2cfd95f216a3f76528b218a09686066510e66cc9b54e5872e24636cc0",
+          "version": "repositoryPDF",
+          "pages": 5
+        }
       }
     ]
   },
@@ -6142,7 +6374,7 @@
     "issues": [
       {
         "status": "unresolved",
-        "note": "The legend combines panels f and g across two independent cohorts. It does not supply the within-cohort histology counts required for a stratified comparison.",
+        "note": "Panels f and g pool two independent cohorts. A stratified analysis requires separate counts by outcome and treatment within each cohort, which the pooled legend does not give.",
         "issue": "Cohort effects in histology",
         "locator": 275
       },
@@ -6199,10 +6431,18 @@
         "locator": 44
       },
       {
-        "status": "unresolved",
-        "note": "The text identifies two serum changes and refers to Supplementary Figure 3b. It does not reconcile the per-analyte counts for the restricted diet.",
+        "status": "qualified",
+        "note": "Supplementary Figure 3b specifies 10 control and 8 diet samples for the serum panel. It provides no per-analyte counts to establish changes in sample size.",
         "issue": "Changing serum sample counts",
-        "locator": 5
+        "locator": 3,
+        "article_locator": 5,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6485472.1/NIHMS50351-supplement-1.pdf",
+          "format": "PDF",
+          "sha256": "1fe96adad8fde3afecacf3316415d0a1e0f46b1a598224d55cf5c57b9cf39f52",
+          "version": "supplement",
+          "pages": 9
+        }
       }
     ]
   },
@@ -6315,9 +6555,17 @@
     "issues": [
       {
         "status": "unresolved",
-        "note": "Methods describe fold change and t tests for expression analysis. The passage gives no panel-specific independent sample counts for recalculating the supplementary tests.",
+        "note": "Two supplementary comparisons explicitly report nine observations each. Adjacent individual panel sample counts and the independence of observations remain unclear.",
         "issue": "Sample counts in supplementary comparisons",
-        "locator": 17
+        "locator": 6,
+        "article_locator": 17,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3637879.1/NIHMS443495-supplement-1.pdf",
+          "format": "PDF",
+          "sha256": "c519847f0e1b6b792319c210eab47777b62c67da79104e923e315165447d734a",
+          "version": "supplement",
+          "pages": 32
+        }
       }
     ]
   },
@@ -6464,10 +6712,18 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The legend describes representative fields with at least 50 cells in triplicate and separate colocalization percentages. It does not document field identity across panels.",
+        "status": "recomputed",
+        "note": "Extended Data 4d and 4e show matching red fields beside 8% and 5%. Aligned 94 × 102 RGB crops at (934, 471) and (936, 1567) correlate at 0.998. Summaries need separate checks.",
         "issue": "Representative image across treatment panels",
-        "locator": 75
+        "locator": 16,
+        "article_locator": 75,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5490984.1/PMC5490984.1.pdf",
+          "format": "PDF",
+          "sha256": "8c3516da0628de36d84a82797404ad6c4cacfba59fc72f6544207326ac30f15a",
+          "version": "repositoryPDF",
+          "pages": 32
+        }
       }
     ]
   },
@@ -6487,10 +6743,18 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "The text distinguishes a detection limit per allele from a separate single-cell analysis. Neither statement supplies the conditioning rule for the supplementary derivation.",
+        "status": "recomputed",
+        "note": "Counterexample to equation 7. For two independent draws with category probabilities ¼, ¼ and ½, D/B = (1/16)/(1/4) = 1/4. Conditioning on at least one second color gives 2/7.",
         "issue": "Diploid counting and conditional probability",
-        "locator": 5
+        "locator": 2,
+        "article_locator": 5,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6239417.1/NIHMS972895-supplement-2.pdf",
+          "format": "PDF",
+          "sha256": "4e0c5f3a186523422c6a10b97be2218d37a28e6441d15542ed67d939ed1da324",
+          "version": "supplement",
+          "pages": 11
+        }
       }
     ]
   },
@@ -6510,10 +6774,18 @@
     },
     "issues": [
       {
-        "status": "unresolved",
-        "note": "Figure 4d is cited for concordant drug activity profiles across three inhibitors. This addresses response patterns but cannot substantiate a visual apoptosis observation.",
+        "status": "reported",
+        "note": "The supplement explicitly marks the visual observation as data not shown. Its separate gene enrichment result bears on apoptosis but cannot verify that visual observation.",
         "issue": "Evidence for the reported visual observation",
-        "locator": 26
+        "locator": 5,
+        "article_locator": 26,
+        "additional_source": {
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6522222.1/NIHMS977514-supplement-2.pdf",
+          "format": "PDF",
+          "sha256": "0343ac0882bf273d6322f0328ec10dc9cd1bdf11019066e247ce91cde1a58dcd",
+          "version": "supplement",
+          "pages": 11
+        }
       }
     ]
   },

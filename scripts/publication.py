@@ -13,7 +13,7 @@ from pathlib import Path
 import pymupdf
 from ento_audit.explore import write_analysis
 from ento_audit.minor import census
-from ento_audit.fulltext import ledger, report as fulltext_report, locator
+from ento_audit.fulltext import reviews, inspected, report as fulltext_report, locator
 from scripts import minor_sections, atlas, check_manuscript, supplement
 
 ROOT = Path("docs/publication")
@@ -72,7 +72,7 @@ def check_articles():
 
 
 def issues(target, articles, report):
-    checks = ledger()
+    checks = reviews()
     questions = atlas.read(Path("docs/minor-issues.json"))
     groups = atlas.read(Path("docs/finding-index.json"))
     by_heading = {
@@ -113,6 +113,8 @@ def issues(target, articles, report):
                 "Locator",
                 "Inspected source",
                 "SHA256",
+                "Assessment page",
+                "Article source",
             ]
         )
         for i, item in enumerate(report["navigation"], 1):
@@ -130,19 +132,19 @@ def issues(target, articles, report):
                 tier = {"profiles": "L3", "serious": "Serious L2", "minor": "Minor L2"}[
                     group
                 ]
-                fields = [""] * 7
-                if group == "minor":
-                    source = checks[rank]["source"]
-                    observation = checks[rank]["issues"][j - 1]
-                    fields = [
-                        observation["status"],
-                        observation["note"],
-                        source["version"],
-                        source["format"],
-                        locator(source, observation["locator"]),
-                        source["source_url"],
-                        source.get("sha256", ""),
-                    ]
+                observation = checks[rank]["issues"][j - 1]
+                source = inspected(checks[rank], observation)
+                fields = [
+                    observation["status"],
+                    observation["note"],
+                    source["version"],
+                    source["format"],
+                    locator(source, observation["locator"]),
+                    source["source_url"],
+                    source.get("sha256", ""),
+                    check_manuscript.ASSESSMENTS.get(rank, page),
+                    checks[rank]["source"]["source_url"],
+                ]
                 writer.writerow(
                     [
                         number,
@@ -198,6 +200,8 @@ def source_files():
         Path("docs/finding-index.json"),
         Path("docs/minor-issues.json"),
         Path("docs/fulltext.json"),
+        Path("docs/referrals.json"),
+        Path("src/ento_audit/rechecks.py"),
         Path("src/ento_audit/fulltext.py"),
         Path("src/ento_audit/minor.py"),
         ROOT / "articles.json",
@@ -294,7 +298,13 @@ def assemble(refresh=False):
         for profile in PROFILES:
             write_analysis(Path("configs") / (profile + ".toml"), folder / profile)
         write(folder / "minor" / "contexts.json", census())
+        from ento_audit.rechecks import report as rechecks
+
         write(folder / "minor" / "verification.json", fulltext_report())
+        write(folder / "rechecks.json", rechecks())
+        from scripts.register import register
+
+        write(folder / "registration.json", register(ROOT / "sources/E946.pdf"))
         issues(folder / "issues.csv", articles, report)
         for file in folder.rglob("*"):
             if not file.is_file():

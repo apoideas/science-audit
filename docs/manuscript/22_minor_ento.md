@@ -52,7 +52,7 @@ Recover the degrees of freedom from the contingency table and compare the upper 
 
 Verify the monetary unit against the cited economic estimate.
 
-**Unresolved · PDF p. 1.** The introduction gives a US estimate above 14 million dollars and cites Morse and Calderone. The worldwide figure has a different scope and cannot establish the US unit.
+**Unresolved · PDF p. 1.** US and worldwide valuations have different scopes. The cited original US valuation is needed to distinguish an omitted scale factor from a lower bound.
 
 ### Survey percentages and confidence limits
 
@@ -130,7 +130,7 @@ Compare foragers with other species using a model that accounts for shared ances
 
 The available summary identifies a longitudinal survey but truncates its limitations. Retrieve the complete assessment before assigning a specific issue.
 
-**Unresolved · PDF p. 2.** The authors describe repeated sampling of 20 colonies. This verifies the longitudinal design, but the truncated review does not identify a specific disputed estimate.
+**Unresolved · PDF p. 2.** The 20-colony longitudinal survey is identifiable. The truncated audit names no specific conflicting statistic. A survey design alone cannot identify a numerical error.
 
 ## E82 — Bergland et al.
 
@@ -288,13 +288,13 @@ Match the endpoint labels in the abstract and discussion to the corresponding ta
 
 [@e136] · [@fig:minor-e136] · Headline · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6129982/unicode)
 
-![E136 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-e136.png){#fig:minor-e136 width=97% fig-alt="E136 had 374 citations. Median 191.5. Stage 2A, level 2. Repository text. unresolved at Passage 58"}
+![E136 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-e136.png){#fig:minor-e136 width=97% fig-alt="E136 had 374 citations. Median 191.5. Stage 2A, level 2. Repository text. recomputed at PDF p. 12"}
 
 ### Algebra of the reversal potential
 
 Compare the displayed permeability relation with its derivation under the stated ion valences. Check which expression the analysis used.
 
-**Unresolved · Passage 58.** The authors report a 3 mV junction correction and cite simplified Goldman-Hodgkin-Katz equations. The displayed algebra is absent from this text representation.
+**Recomputed · [Source · PDF p. 12](https://pmc-oa-opendata.s3.amazonaws.com/PMC6129982.1/PMC6129982.1.pdf).** Setting Erev to zero in the printed divalent form gives a permeability ratio of 1/4 at equal concentrations. The zero-voltage current balance gives 1/2. The two differ twofold.
 
 \clearpage
 
@@ -456,13 +456,13 @@ Recalculate the interaction probability for survival under the second feeding re
 
 [@e202] · [@fig:minor-e202] · Headline · [Published article](https://link.springer.com/content/pdf/10.1186/1756-3305-3-19.pdf)
 
-![E202 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-e202.png){#fig:minor-e202 width=97% fig-alt="E202 had 316 citations. Median 276.5. Stage 2A, level 2. Published article. unresolved at PDF p. 9"}
+![E202 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-e202.png){#fig:minor-e202 width=97% fig-alt="E202 had 316 citations. Median 276.5. Stage 2A, level 2. Published article. recomputed at PDF p. 7"}
 
 ### Coefficient scales in supplementary equations
 
 Express the tabulated coefficients and supplementary equations in common units. Compare predictions at identical inputs to distinguish a change of scale from a difference in fitted values.
 
-**Unresolved · PDF p. 9.** Table 2 refers to part C of the temporal supplement for the full equations. The coefficients alone cannot establish whether both specifications give identical predictions.
+**Recomputed · [Source · PDF p. 7](https://pmc-oa-opendata.s3.amazonaws.com/PMC2856545.1/1756-3305-3-19-S2.PDF).** Model 2 gives annual precipitation -40.47 and three-week precipitation 9.349. Dividing by Table 2 coefficients -1.57 and 0.35 gives 25.78 and 26.71. The scaling is unclear.
 
 \clearpage
 
@@ -624,7 +624,7 @@ The moth study describes one-way analysis of variance followed by Fisher’s lea
 
 [@e247] · [@fig:minor-e247] · Summary only · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4285803/unicode) [Publisher notice](https://doi.org/10.1111/mec.13059)
 
-![E247 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-e247.png){#fig:minor-e247 width=97% fig-alt="E247 had 290 citations. Median 212.5. Stage initial, level 2. Repository text. reported at Passage 13 unresolved at Passage 41"}
+![E247 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-e247.png){#fig:minor-e247 width=97% fig-alt="E247 had 290 citations. Median 212.5. Stage initial, level 2. Repository text. reported at Passage 13 recomputed at PDF p. 3"}
 
 ### Colony days as repeated measurements
 
@@ -636,7 +636,7 @@ Compare the pooled proportion test with uncertainty estimated across independent
 
 Check the exponent in the printed conversion against the preceding expression.
 
-**Unresolved · Passage 41.** The results distinguish a one-count lower limit from a more restrictive counting rule. The extracted superscripts are flattened, so the printed exponent needs visual confirmation.
+**Recomputed · [Source · PDF p. 3](https://pmc-oa-opendata.s3.amazonaws.com/PMC4285803.1/PMC4285803.1.pdf).** The printed lower dilution has exponent -3. Multiplying the stated cutoff of 25 by 1,000 gives 25,000, ten times the 2,500 printed in Methods.
 
 \clearpage
 
@@ -680,7 +680,7 @@ Inspect the response variable supplied to the fitted model. Determine whether th
 
 Determine whether database entries share projects or target species. Reassess the pairwise contingency tests with clustering and multiplicity in view.
 
-**Unresolved · PDF p. 3.** Methods specify chi-square comparisons between categories. The aggregate comparisons do not establish how many distinct projects contribute independent records.
+**Unresolved · PDF p. 3.** The chi-square analyses use introduction records. Linking multiple introductions to a common project would require project identifiers and a rule for repeated introductions.
 
 ## E271 — Bromenshenk et al.
 
@@ -1028,7 +1028,7 @@ Separate independent observations from repeated readings. Check the caption coun
 
 Check whether first person statements about earlier findings identify the original investigators clearly.
 
-**Unresolved · PDF p. 5.** The review shifts to first-person language in the smooth-muscle discussion. Authorship of those observations requires checking the cited study.
+**Unresolved · PDF p. 5.** First-person wording is present in the smooth-muscle discussion. Establishing textual reuse requires a direct comparison with the wording of references 73 and 74.
 
 ### Chemical abbreviations and units
 
@@ -1348,13 +1348,13 @@ Distinguish observations within each pooled library from independent samples at 
 
 [@e482] · [@fig:minor-e482] · Summary only · [Published article](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0077550&type=printable) [Publisher notice](https://doi.org/10.1371/journal.pone.0159696)
 
-![E482 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-e482.png){#fig:minor-e482 width=97% fig-alt="E482 had 211 citations. Median 211.5. Stage initial, level 2. Published article. unresolved at PDF p. 1"}
+![E482 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-e482.png){#fig:minor-e482 width=97% fig-alt="E482 had 211 citations. Median 211.5. Stage initial, level 2. Published article. recomputed at PDF p. 8"}
 
 ### Incomplete table discrepancy record
 
 The archive supports the hazard calculations but truncates a separate table concern. Retrieve the complete record to identify the affected values before recalculation.
 
-**Unresolved · PDF p. 1.** The abstract defines the hazard quotient as concentration divided by a toxicity endpoint. The truncated concern does not identify a disputed row for an independent check.
+**Recomputed · PDF p. 8.** Table 4 lists 23 chlorpyrifos contact exceedances among 14 detections. Thiamethoxam and dinotefuran each have four oral exceedances among three detections. Check denominators.
 
 \clearpage
 
@@ -1460,13 +1460,13 @@ Reconstruct the yield from the material flow diagram. Check whether the discussi
 
 [@e527] · [@fig:minor-e527] · Headline · [Published article](https://link.springer.com/content/pdf/10.1007/s10886-008-9434-2.pdf)
 
-![E527 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-e527.png){#fig:minor-e527 width=97% fig-alt="E527 had 203 citations. Median 236.5. Stage 2A, level 2. Published article. unresolved at PDF p. 5"}
+![E527 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-e527.png){#fig:minor-e527 width=97% fig-alt="E527 had 203 citations. Median 236.5. Stage 2A, level 2. Published article. recomputed at PDF p. 5"}
 
 ### Directional tests of egg counts
 
 Check whether a directional hypothesis was specified before analysis. Compare the reported conclusion with a two-sided test that accommodates the count distribution.
 
-**Unresolved · PDF p. 5.** The caption identifies a one-sample Student test with N of 10. The number of samples in a test does not establish its tail direction or prior specification.
+**Recomputed · PDF p. 5.** With N = 10, t = 1.85 gives a one-sided P of 0.0487 and two-sided P of 0.0974. Only the directional test reproduces the printed 0.049 and crosses 0.05.
 
 \clearpage
 
@@ -1560,25 +1560,25 @@ Identify which host strain comparisons also differ in colony origin or time in l
 
 [@e564] · [@fig:minor-e564] · Summary only · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3029228/unicode)
 
-![E564 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-e564.png){#fig:minor-e564 width=97% fig-alt="E564 had 197 citations. Median 276.5. Stage initial, level 2. Repository text. unresolved at Passage 27"}
+![E564 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-e564.png){#fig:minor-e564 width=97% fig-alt="E564 had 197 citations. Median 276.5. Stage initial, level 2. Repository text. reported at PDF p. 1"}
 
 ### Hatch outcomes in the abstract
 
 Locate the observations supporting hatch time and hatch rate under each lamp. Distinguish outcomes documented in the results from statements confined to the abstract.
 
-**Unresolved · Passage 27.** The results confirm hatching in two later lamp cohorts. This passage supplies neither paired hatch percentages nor precision for the four-day abstract comparison.
+**Reported · [Source · PDF p. 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC3029228.1/PMC3029228.1.pdf).** The abstract claims a four-day hatch time and similar rates. The only other hatch reference in the PDF, on page 4, gives neither paired rates nor time estimates.
 
 ## E570 — Bothma et al.
 
 [@e570] · [@fig:minor-e570] · Headline · [Published article](https://cdn.elifesciences.org/articles/07956/elife-07956-v1.pdf)
 
-![E570 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-e570.png){#fig:minor-e570 width=97% fig-alt="E570 had 196 citations. Median 202. Stage 2A, level 2. Published article. unresolved at PDF p. 10"}
+![E570 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-e570.png){#fig:minor-e570 width=97% fig-alt="E570 had 196 citations. Median 202. Stage 2A, level 2. Published article. reported at PDF p. 10"}
 
 ### Comparability of genetic controls
 
 Check whether the reported comparisons distinguish the effect of the deletion from differences in genomic position between experimental and control lines.
 
-**Unresolved · PDF p. 10.** The methods describe targeted integration. Establishing equivalence requires a construct-by-construct match of insertion sites and controls.
+**Reported · PDF p. 10.** Methods explicitly assign the two deletion constructs to distinct sites and all others to a third. Each contrast therefore changes the integration site as well as the construct.
 
 \clearpage
 
@@ -1690,7 +1690,7 @@ Compare the ordering in the graphical summary with the numerical uptake results.
 
 Retain individual trial counts and compare between-trial dispersion with the variation assumed by the pooled contingency test.
 
-**Unresolved · PDF p. 4.** The caption defines N as total mosquitoes released and gives standard errors. Trial counts are needed to compare pooled and between-trial uncertainty.
+**Unresolved · PDF p. 4.** Figure 4 gives pooled release counts and standard errors. Trial-specific numerator and denominator pairs are needed to reconstruct the variation across trials.
 
 ### Multiplicity across contrasts
 
@@ -1718,13 +1718,13 @@ Assess how closely related ant species contribute to the binding-site comparison
 
 [@e610] · [@fig:minor-e610] · Summary only · [Published article](https://link.springer.com/content/pdf/10.1007/s13592-015-0386-6.pdf)
 
-![E610 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-e610.png){#fig:minor-e610 width=97% fig-alt="E610 had 188 citations. Median 202. Stage initial, level 2. Published article. unresolved at PDF p. 3 qualified at PDF p. 5"}
+![E610 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-e610.png){#fig:minor-e610 width=97% fig-alt="E610 had 188 citations. Median 202. Stage initial, level 2. Published article. reported at PDF p. 2 qualified at PDF p. 5"}
 
 ### Forage treatment and apiary
 
 Check whether forage treatments varied within sites. Separate site differences from the estimated treatment contrast where the design permits.
 
-**Unresolved · PDF p. 3.** The sampling description refers to colonies at both sites. A within-site treatment estimate requires separate allocation and outcome counts for each site.
+**Reported · PDF p. 2.** Ten hives stood near each of two plantings. Both supplement groups occupied a separate research center 13 km away. The forage comparison cannot separate diet from site.
 
 ### Overwinter survival claims
 
@@ -1954,13 +1954,13 @@ Identify independent sampling zones and repeated trap observations. Assess wheth
 
 [@e707] · [@fig:minor-e707] · Headline · [Published article](https://www.nature.com/articles/hdy2013118.pdf)
 
-![E707 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-e707.png){#fig:minor-e707 width=97% fig-alt="E707 had 175 citations. Median 211.5. Stage 2A, level 2. Published article. unresolved at PDF p. 8"}
+![E707 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-e707.png){#fig:minor-e707 width=97% fig-alt="E707 had 175 citations. Median 211.5. Stage 2A, level 2. Published article. qualified at PDF p. 3"}
 
 ### Numerical summary in the discussion
 
 Trace the discussion values to the treatment summaries. The archive distinguishes the similarly formatted bar charts and reports no change to the conclusions.
 
-**Unresolved · PDF p. 8.** The discussion gives 2.6 percent after attack and explicitly marks that result as not shown. A direct check of the underlying group counts remains open.
+**Qualified · PDF p. 3.** Survival estimates 2.59% and 3.28% round to 2.6% and 3.3% on page 8. The adjacent data-not-shown statement concerns a different outcome in the other column.
 
 \clearpage
 
@@ -2112,13 +2112,13 @@ Cross-tabulate caste and age against collection year and storage history. Identi
 
 [@e744] · [@fig:minor-e744] · Summary only · [Published article](https://link.springer.com/content/pdf/10.1007/s10340-013-0535-5.pdf)
 
-![E744 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-e744.png){#fig:minor-e744 width=97% fig-alt="E744 had 169 citations. Median 211.5. Stage initial, level 2. Published article. unresolved at PDF p. 5"}
+![E744 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-e744.png){#fig:minor-e744 width=97% fig-alt="E744 had 169 citations. Median 211.5. Stage initial, level 2. Published article. recomputed at PDF p. 5"}
 
 ### Uncertainty in feeding durations
 
 Check whether the reported errors exceed the means for nonnegative durations. Verify the error definition and whether the values are simple sample means.
 
-**Unresolved · PDF p. 5.** One duration is 11.28 with an error of 10.03. This example shows large relative uncertainty but does not itself violate the proposed bound.
+**Recomputed · PDF p. 5.** Tables 3 and 4 give SE/mean ratios of 8.52/4.81 = 1.77 and 7.69/3.44 = 2.24. For ordinary nonnegative samples the SE of the arithmetic mean cannot exceed the mean.
 
 \clearpage
 
@@ -2128,13 +2128,13 @@ Check whether the reported errors exceed the means for nonnegative durations. Ve
 
 [@e746] · [@fig:minor-e746] · Summary only · [Published article](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0147220&type=printable) [Publisher notice](https://doi.org/10.1371/journal.pone.0155833)
 
-![E746 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-e746.png){#fig:minor-e746 width=97% fig-alt="E746 had 168 citations. Median 189. Stage initial, level 2. Published article. unresolved at PDF p. 5"}
+![E746 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-e746.png){#fig:minor-e746 width=97% fig-alt="E746 had 168 citations. Median 189. Stage initial, level 2. Published article. recomputed at Sheet 2"}
 
 ### Pairing across unequal groups
 
 Identify matched observations, exclusions and independent shipping batches. Compare the stated paired analysis with an analysis respecting the documented sampling structure.
 
-**Unresolved · PDF p. 5.** The figure identifies a paired test within apiaries. Group summaries do not identify the units paired or the treatment of unmatched observations.
+**Recomputed · [Source · Sheet 2](https://pmc-oa-opendata.s3.amazonaws.com/PMC4749221.1/pone.0147220.s001.xlsx).** The Figure 2 worksheet contains 8 versus 14 eastern values and 12 versus 9 western values. Complete pairing would leave 6 and 3 observations unused. No pair IDs are given.
 
 ## E758 — Zhu et al.
 
@@ -2296,13 +2296,13 @@ Express larval nutrient quantities and fresh body weights in common units. Check
 
 [@e795] · [@fig:minor-e795] · Headline · [Published article](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0160333&type=printable)
 
-![E795 was one of 13 minor L2 entries in this cohort ending at stage 2B with numerical level 2.](figures/minor-e795.png){#fig:minor-e795 width=97% fig-alt="E795 had 161 citations. Median 189. Stage 2B, level 2. Published article. unresolved at PDF p. 6"}
+![E795 was one of 13 minor L2 entries in this cohort ending at stage 2B with numerical level 2.](figures/minor-e795.png){#fig:minor-e795 width=97% fig-alt="E795 had 161 citations. Median 189. Stage 2B, level 2. Published article. unresolved at PDF p. 12"}
 
 ### Baseline effects and bee contrasts
 
 Identify the reference category and reconstruct each between-bee contrast from the fitted model. Separate tests of baseline coefficients from tests of group differences.
 
-**Unresolved · PDF p. 6.** The authors describe four mixed models comparing the two flight categories. Estimating a between-bee difference requires the coefficient coding and covariance.
+**Unresolved · PDF p. 12.** The text attributes t = 80.06 for flight distance to the two bees. The model design matrix and coefficient table are needed to distinguish a bee contrast from an intercept.
 
 ## E808 — Ngugi et al.
 
@@ -2398,7 +2398,7 @@ Identify the null proportions used for the pooled likelihood ratio test and comp
 
 Match each cited supplementary panel to its outcome and legend. The archive distinguishes the transcript and peroxide plots despite their shared layout.
 
-**Unresolved · PDF p. 11.** Figure S6 identifies C and I as peroxide measurements and B and H as expression measurements. The supplement distinguishes outcomes. The main-text pointers remain unchecked.
+**Unresolved · PDF p. 11.** S6 assigns peroxide to C and I, expression to B and H. The accessible supplement alone does not identify which panels the main article intended to cite.
 
 ## E860 — Yadouleton et al.
 
@@ -2544,7 +2544,7 @@ Map each dietary condition to its rearing container and sampling dates. Assess t
 
 Identify which bees shared exposure cages and whether the permutation procedure preserved that grouping. Compare uncertainty under cage-level and individual-level exchangeability.
 
-**Unresolved · Passage 25.** The authors report permuted Fisher tests for response proportions. The description does not state whether assignment was permuted within or across the cages.
+**Unresolved · Passage 25.** Passage 15 describes cage grouping. The permutation test does not identify whether the shuffled unit was an individual or a cage. Recovering the permutation scheme requires code.
 
 ## E896 — Sharma et al.
 
@@ -2634,7 +2634,7 @@ Retain cage identifiers across weekly production and egg quality measurements. C
 
 Reconstruct the contingency table and distinguish total reads from independently sampled units. Assess whether the test captures variation among samples.
 
-**Unresolved · Passage 14.** The caption specifies a continuity-corrected chi-square test on group proportions. It does not provide the sample-level contingency tables needed to estimate heterogeneity.
+**Unresolved · Passage 14.** A continuity correction addresses discreteness. It does not establish independence across reads. Sample-level contingency tables are needed to quantify between-sample variation.
 
 ## E920 — Han et al.
 
@@ -2674,7 +2674,7 @@ Compare the median estimates in the text, plot and table after matching units an
 
 Reconcile identified and analyzed samples using a record of exclusions and missing labels. Check whether the total counts refer to the same stage.
 
-**Unresolved · PDF p. 8.** The early-season analysis gives 28 observations while page 3 reports 20 overwintered colonies. Resolving the difference requires linking the sampling visits to colony identifiers.
+**Unresolved · PDF p. 8.** The early-season count of 28 exceeds the 20 winter colonies by eight. Colony identifiers linked to visits are needed to separate additions from repeated sampling.
 
 \clearpage
 
@@ -2758,13 +2758,13 @@ Match each disputed cross-reference to the actual measurement and correct destin
 
 [@e956] · [@fig:minor-e956] · Summary only · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4215604/unicode)
 
-![E956 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-e956.png){#fig:minor-e956 width=97% fig-alt="E956 had 139 citations. Median 212.5. Stage initial, level 2. Repository text. unresolved at Passage 16"}
+![E956 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-e956.png){#fig:minor-e956 width=97% fig-alt="E956 had 139 citations. Median 212.5. Stage initial, level 2. Repository text. reported at PDF p. 3"}
 
 ### Calorimetry equation and reported energy
 
 Check the grouping of terms and signs in the printed equation against the calculation records. The reported energy estimates appear plausible despite the notation concern.
 
-**Unresolved · Passage 16.** The methods define temperature change, mass and correction terms, but the displayed equation is absent from the extraction. The signs cannot be verified here.
+**Reported · [Source · PDF p. 3](https://pmc-oa-opendata.s3.amazonaws.com/PMC4215604.1/PMC4215604.1.pdf).** The printed equation divides only the difference of correction terms by mass, leaving the temperature–water product unscaled. The calculation used for published results is unknown.
 
 \clearpage
 
@@ -2774,13 +2774,13 @@ Check the grouping of terms and signs in the printed equation against the calcul
 
 [@e961] · [@fig:minor-e961] · Headline · [Published article](https://journals.plos.org/plospathogens/article/file?id=10.1371/journal.ppat.1006751&type=printable) [Publisher notice](https://doi.org/10.1371/journal.ppat.1006751)
 
-![E961 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-e961.png){#fig:minor-e961 width=97% fig-alt="E961 had 138 citations. Median 182. Stage 2A, level 2. Published article. unresolved at PDF p. 4"}
+![E961 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-e961.png){#fig:minor-e961 width=97% fig-alt="E961 had 138 citations. Median 182. Stage 2A, level 2. Published article. recomputed at Sheet 2"}
 
 ### Hatch percentages in supporting data
 
 Reconstruct the hatch percentages from aligned counts and verify labels for entries exceeding the percentage scale. The archive identifies the separate survival-sheet zero as a valid starting value.
 
-**Unresolved · PDF p. 4.** The text reports control hatch above 80 percent and three incompatible-cross estimates of 0.3, 1.8 and 0 percent. These summaries cannot resolve individual spreadsheet rows.
+**Recomputed · [Source · Sheet 2](https://pmc-oa-opendata.s3.amazonaws.com/PMC5736235.1/ppat.1006751.s003.xlsx).** Fig 1B cells F4 and F44 contain 103.5714% and 101.9608%. Both exceed the hatch ceiling of 100%. Raw egg counts are needed to recover the intended percentages.
 
 ## E964 — Li et al.
 
@@ -2848,13 +2848,13 @@ Check the disputed decimal placement against the original study record. Match th
 
 [@e978] · [@fig:minor-e978] · Headline · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7379962/unicode)
 
-![E978 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-e978.png){#fig:minor-e978 width=97% fig-alt="E978 had 136 citations. Median 182. Stage 2A, level 2. Repository text. unresolved at Passage 54"}
+![E978 was one of 97 minor L2 entries in this cohort ending at stage 2A with numerical level 2.](figures/minor-e978.png){#fig:minor-e978 width=97% fig-alt="E978 had 136 citations. Median 182. Stage 2A, level 2. Repository text. recomputed at PDF p. 12"}
 
 ### Gene counts in overlapping sets
 
 Recalculate unique and shared gene counts from the set memberships. Compare inclusive totals and exclusive regions with the table and results text.
 
-**Unresolved · Passage 54.** The table gives 68 and 32 genes in the two families. Separate marginal counts cannot reconstruct overlap. The extracted figure caption omits the region counts.
+**Recomputed · [Source · PDF p. 12](https://pmc-oa-opendata.s3.amazonaws.com/PMC7379962.1/PMC7379962.1.pdf).** In Figure 8B the red set totals 4 + 3 + 1 = 8 downregulated genes. The corresponding Table 1 row gives 3 CYP and 2 UGT genes, totaling 5. Both appear on this page.
 
 \clearpage
 
@@ -2920,28 +2920,28 @@ Divide the error count by the number of eligible Incisitermes records. Compare t
 
 [@e991] · [@fig:minor-e991] · Summary only · [Published article](https://www.mdpi.com/2075-4450/10/10/324/pdf)
 
-![E991 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-e991.png){#fig:minor-e991 width=97% fig-alt="E991 had 132 citations. Median 198. Stage initial, level 2. Published article. unresolved at PDF p. 10 unresolved at PDF p. 7"}
+![E991 was one of 71 minor L2 entries in this cohort ending at initial screening with numerical level 2.](figures/minor-e991.png){#fig:minor-e991 width=97% fig-alt="E991 had 132 citations. Median 198. Stage initial, level 2. Published article. recomputed at PDF p. 1 qualified at PDF p. 2"}
 
 ### Seasonal totals and monthly averages
 
 Sum the monthly observations and compare both the total and its monthly average with the supplementary column.
 
-**Unresolved · PDF p. 10.** The supplement index identifies weekly monitoring of six orchards in Table S1. The index alone does not give the monthly observations needed to reconstruct seasonal totals.
+**Recomputed · [Source · PDF p. 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC6835679.1/insects-10-00324-s001.pdf).** Table S1, ground vegetation, P. spumarius. The seven monthly means sum to 8.7. Their average is 1.24. The column labelled monthly average gives 8.7.
 
 ### Post hoc grouping letters
 
 Check the May labels against the adjusted pairwise contrasts before interpreting their order.
 
-**Unresolved · PDF p. 7.** The May ground vegetation means are 4.4 and 5.4 for 2016 and 2017. Their ordering alone cannot identify which adjusted contrasts share a grouping letter.
+**Qualified · [Source · PDF p. 2](https://pmc-oa-opendata.s3.amazonaws.com/PMC6835679.1/insects-10-00324-s001.pdf).** Table S2, May. Values 5.4 (cd) and 0.8 (d) share a letter while 2.6 (b) shares neither. The pattern warrants checking against adjusted contrasts and their standard errors.
 
 ## E1000 — Brochet et al.
 
 [@e1000] · [@fig:minor-e1000] · Headline · [Published article](https://cdn.elifesciences.org/articles/68583/elife-68583-v4.pdf) [Publisher notice](https://doi.org/10.7554/elife.78825)
 
-![E1000 was one of 13 minor L2 entries in this cohort ending at stage 2B with numerical level 2.](figures/minor-e1000.png){#fig:minor-e1000 width=97% fig-alt="E1000 had 130 citations. Median 156. Stage 2B, level 2. Published article. unresolved at PDF p. 8"}
+![E1000 was one of 13 minor L2 entries in this cohort ending at stage 2B with numerical level 2.](figures/minor-e1000.png){#fig:minor-e1000 width=97% fig-alt="E1000 had 130 citations. Median 156. Stage 2B, level 2. Published article. recomputed at Sheet 10"}
 
 ### Identifiers in a spreadsheet denominator
 
 Trace the percentage formula to the count cells. Exclude numeric strain identifiers and compare the result with the text. Distinguish this question from the dismissed digit pattern alert.
 
-**Unresolved · PDF p. 8.** The paper gives 1.86 to 5.33 percent across nutrient conditions. This confirms the lower endpoint but does not identify the included spreadsheet cells.
+**Recomputed · [Source · Sheet 10](https://pmc-oa-opendata.s3.amazonaws.com/PMC8456714.1/elife-68583-supp7.xlsx).** Gene counts G, rows 50–53. Column C adds strain identifiers to counts. D50 gives 6/(183+6) = 3.17%. These formulas alone do not reproduce the published 1.86% minimum.

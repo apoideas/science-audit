@@ -10,10 +10,10 @@ The two captions describe wild-type plants alongside different transgenic lines.
 
 ### Proposed matches across photographs
 
-**Panels 3a and 5b.** The archive proposes a quarter-turn rotation, cropping and a scale change. The claimed mapping in [@fig:plants] includes more than the wild-type label. We checked the captions but did not independently reproduce the pixel alignment. Similar backgrounds and repeated plant shapes can mislead feature matching.
+**Panels 3a and 5b.** The archive proposes a quarter-turn rotation, cropping and a scale change. The claimed mapping in [@fig:plants] includes more than the wild-type label. We fitted the transform on the left crop and assessed the right crop separately. The evidence register reports the correlations. Similar backgrounds and repeated plant shapes can mislead feature matching.
 
 ### Staining times and seedling ages
 
-**Methods and panel 5.** The text and caption give different staining times. The stated seedling ages also vary between the legend and methods. Distinguish the staining and quantitative assays before concluding that their time points conflict. The software attribution is a separate editorial check.
+**Methods and panel 5.** The staining ages agree. The quantitative activity assay has different seedling ages in the caption and Methods. The software attribution is a separate editorial check.
 
 **Next check.** Obtain the uncropped image files, acquisition dates and genotype map. Estimate the transform using background landmarks, then assess leaf outlines on held-out regions and compare unrelated panels. Report both matching and nonmatching features. The diagram states the comparison to make, without deciding its result.
