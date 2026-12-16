@@ -21,6 +21,41 @@ class AtlasTests(unittest.TestCase):
             dict(eq=7, tbl=6, fig=12, prop=1, **{"def": 1}),
         )
 
+    def test_results_hierarchy(self):
+        items = atlas.validate_sources()["navigation"]
+        self.assertEqual(len(items), 65)
+        self.assertEqual(sum(len(r["issues"]) for r in items), 87)
+        self.assertEqual(len({r["doi"] for r in items}), 65)
+
+    def test_reject_misplaced_sections_and_citations(self):
+        original = Path.read_text
+        for before, after, message in [
+            ("## Mao et al.", "# Mao et al.", "hierarchy"),
+            (
+                "### Proportional standard deviations",
+                "**Proportional standard deviations**",
+                "Incomplete case review",
+            ),
+            ("[@e21]", "[@e43]", "E21 missing"),
+        ]:
+            with self.subTest(before=before):
+
+                def modify(path, *args, **kwargs):
+                    text = original(path, *args, **kwargs)
+                    if path.name in ("06_mao.md", "16_register.md"):
+                        return (
+                            text.replace(before, after).replace(
+                                "[@e259]", "[@e259] [@e21]"
+                            )
+                            if before == "[@e21]"
+                            else text.replace(before, after)
+                        )
+                    return text
+
+                with patch.object(Path, "read_text", modify):
+                    with self.assertRaisesRegex(ValueError, message):
+                        atlas.validate_sources()
+
     def test_omitted_finding_and_doi_drift(self):
         original = atlas.read
         for field, message in (

@@ -1,4 +1,4 @@
-# A unit error introduced by text extraction
+## Bayram et al. — A unit error in extracted text
 
 **E944** · [Publisher article](https://doi.org/10.1016/j.arabjc.2021.103004) · [Archived findings](https://github.com/apoideas/science-audit/blob/aff9f9d5899d762e793c4ad3a94af0bce1fc9370/audits/entomology_top1000_2006/l3_cases/06_rank944_arabian_journal_of_che_2021_j_arabjc_2021_103004/evidence.json)
 
@@ -12,14 +12,16 @@ $$
 c_{\mathrm{mg}/100\,\mathrm{g}}=10^{-3}c_{\mu\mathrm{g}/100\,\mathrm{g}}.
 $$ {#eq:units}
 
-## Findings and qualifications
+### A retrospective fit to the dispersion values
 
-**Dispersion patterns · Table 2.** Applying the dossier’s three percentage patterns retrospectively matches 149 of 154 detected entries. The reconstruction selects the best pattern by row and treats the first pollen column differently for rounding. This is a fitted description, not a prespecified test of how the measurements arose. The dossier separately questions the Tukey grouping letters. Check them against the original comparison family and residual variance.
+**Table 2.** Applying the dossier’s three percentage patterns retrospectively matches 149 of 154 detected entries. The reconstruction selects the best pattern by row and treats the first pollen column differently for rounding. This is a fitted description, not a prespecified test of how the measurements arose. The dossier separately questions the Tukey grouping letters. Check them against the original comparison family and residual variance.
 
-**Unit claim contradicted · Table 2 and Results.** The rendered journal page reads micrograms per 100 grams. The text layer instead gives milligrams. The BB3 rutin entry converts to 12.61349 mg per 100 g. The archived thousandfold objection based on the extracted unit should be withdrawn.
+### Why the thousandfold objection fails
 
-**Detection labels · Sections 3.1 and 3.3.** Catechin is recorded in BP5 alone in the table, while the prose also names other samples. Reconcile sample codes, nondetection thresholds and the stated maxima for the other compounds.
+**Table 2 and Results.** The rendered journal page reads micrograms per 100 grams. The text layer instead gives milligrams. The BB3 rutin entry converts to 12.61349 mg per 100 g. The archived thousandfold objection based on the extracted unit should be withdrawn.
 
-## What would resolve the question?
+### Compound detections and sample labels
 
-Inspect the page image whenever a unit drives an extreme result. Correcting the prefix resolves that particular objection and leaves the dispersion and sample-label questions open.
+**Sections 3.1 and 3.3.** Catechin is recorded in BP5 alone in the table, while the prose also names other samples. Reconcile sample codes, nondetection thresholds and the stated maxima for the other compounds.
+
+**Next check.** Inspect the page image whenever a unit drives an extreme result. Correcting the prefix resolves that particular objection and leaves the dispersion and sample-label questions open.

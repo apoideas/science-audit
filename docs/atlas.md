@@ -1,8 +1,8 @@
 # Evidence behind the illustrated case review
 
-[Reading guide](manuscript/05_atlas.md) · [Finding index](finding-index.json) · [Figure inputs](case-data.json) · [Bibliography](manuscript/references.bib)
+[Results](manuscript/05_atlas.md) · [Discussion](manuscript/21_discussion.md) · [Finding index](finding-index.json) · [Figure inputs](case-data.json) · [Bibliography](manuscript/references.bib)
 
-Each profile follows one historical L3 referral. Its finding headings follow the order of the archived evidence array. A matching value confirms a transcription or calculation only within the stated assumptions. The final paragraph specifies the records needed to resolve the question. The [source snapshot](https://github.com/apoideas/science-audit/tree/aff9f9d5899d762e793c4ad3a94af0bce1fc9370) preserves the original judgments.
+Results contains a subsection for each of 65 papers. The ten illustrated profiles follow historical L3 referrals. The 55 shorter reviews each identify the principal concern recorded at serious L2. Its finding headings follow the order of the archived evidence array. A matching value confirms a transcription or calculation only within the stated assumptions. The final paragraph specifies the records needed to resolve the question. The [source snapshot](https://github.com/apoideas/science-audit/tree/aff9f9d5899d762e793c4ad3a94af0bce1fc9370) preserves the original judgments.
 
 ## What was checked
 

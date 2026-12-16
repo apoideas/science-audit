@@ -7,11 +7,12 @@
       "figure": "mao",
       "rank": "E307",
       "findings": [
-        "Dispersion pattern · Supplementary Tables 1–6.",
-        "Shared values · Supplementary Tables 2 and 5.",
-        "Treatment contrast · Supplementary Table 6."
+        "Proportional standard deviations",
+        "Five matching pairs across samples",
+        "Leaf removal and the choice of contrast"
       ],
-      "evidence": "audits/entomology_top1000_2006/l3_cases/01_rank307_nature_communications_2017_ncomms13925/evidence.json"
+      "evidence": "audits/entomology_top1000_2006/l3_cases/01_rank307_nature_communications_2017_ncomms13925/evidence.json",
+      "paper_heading": "Mao et al. — Repeated values in leaf chemistry"
     },
     {
       "citation": "resistance",
@@ -20,12 +21,13 @@
       "figure": "resistance",
       "rank": "E441",
       "findings": [
-        "Joint consistency · Table 4.",
-        "Repeated row · Table 3.",
-        "Interval shape · Tables 1–3.",
-        "Sample accounting · Methods."
+        "Compatibility of the reported correlations",
+        "Repeated estimates and resistance ratios",
+        "Symmetry of the reported limits",
+        "Counting treated and control larvae"
       ],
-      "evidence": "audits/entomology_top1000_2006/l3_cases/02_rank441_journal_of_pest_scienc_2013_s10340_013_0505_y/evidence.json"
+      "evidence": "audits/entomology_top1000_2006/l3_cases/02_rank441_journal_of_pest_scienc_2013_s10340_013_0505_y/evidence.json",
+      "paper_heading": "Tong et al. — A correlation matrix under a common sample"
     },
     {
       "citation": "interval",
@@ -34,13 +36,14 @@
       "figure": "interval",
       "rank": "E523",
       "findings": [
-        "Variation · Tables 3–6.",
-        "Test reconstruction · Table 6.",
-        "Spectra · Results.",
-        "Interval · Table 3.",
-        "Reporting details · Methods and captions."
+        "Observed variation in mortality",
+        "Reconstructing the transformed analysis",
+        "Differences between spectral peak lists",
+        "The palmitic acid concentration estimate",
+        "Instrument and compound descriptions"
       ],
-      "evidence": "audits/entomology_top1000_2006/l3_cases/03_rank523_parasites_vectors_2015_s13071_015_0848_8/evidence.json"
+      "evidence": "audits/entomology_top1000_2006/l3_cases/03_rank523_parasites_vectors_2015_s13071_015_0848_8/evidence.json",
+      "paper_heading": "Perumalsamy et al. — An estimate outside its interval"
     },
     {
       "citation": "silkworm",
@@ -49,12 +52,13 @@
       "figure": "silkworm",
       "rank": "E701",
       "findings": [
-        "Replicate status · Sheet 7b.",
-        "Plotted mean · Panel 7f.",
-        "Weight scale · Sheet 6d.",
-        "Panel labels · Supplement and panel 7g."
+        "Which cells contain independent measurements?",
+        "Wild-type bar height and worksheet mean",
+        "A common factor in shell weights",
+        "Panel lettering and scale bars"
       ],
-      "evidence": "audits/entomology_top1000_2006/l3_cases/04_rank701_nature_communications_2022_s41467_022_33366_x/evidence.json"
+      "evidence": "audits/entomology_top1000_2006/l3_cases/04_rank701_nature_communications_2022_s41467_022_33366_x/evidence.json",
+      "paper_heading": "Tong et al. — Calculated means in sample columns"
     },
     {
       "citation": "bee",
@@ -63,11 +67,12 @@
       "figure": "bee",
       "rank": "E807",
       "findings": [
-        "Internal arithmetic · S1, S3 and S4.",
-        "Independence · Methods.",
-        "Time coverage · S3 and Results."
+        "Reconciling counts and degrees of freedom",
+        "Cages, wells and independent units",
+        "Missing time points and treatment effects"
       ],
-      "evidence": "audits/entomology_top1000_2006/l3_cases/05_rank807_plos_one_2017_journal_pone_0187505/evidence.json"
+      "evidence": "audits/entomology_top1000_2006/l3_cases/05_rank807_plos_one_2017_journal_pone_0187505/evidence.json",
+      "paper_heading": "Li et al. — Group sizes implied by standard errors"
     },
     {
       "citation": "pollen",
@@ -76,11 +81,12 @@
       "figure": "pollen",
       "rank": "E944",
       "findings": [
-        "Dispersion patterns · Table 2.",
-        "Unit claim contradicted · Table 2 and Results.",
-        "Detection labels · Sections 3.1 and 3.3."
+        "A retrospective fit to the dispersion values",
+        "Why the thousandfold objection fails",
+        "Compound detections and sample labels"
       ],
-      "evidence": "audits/entomology_top1000_2006/l3_cases/06_rank944_arabian_journal_of_che_2021_j_arabjc_2021_103004/evidence.json"
+      "evidence": "audits/entomology_top1000_2006/l3_cases/06_rank944_arabian_journal_of_che_2021_j_arabjc_2021_103004/evidence.json",
+      "paper_heading": "Bayram et al. — A unit error in extracted text"
     },
     {
       "citation": "plants",
@@ -89,10 +95,11 @@
       "figure": "plants",
       "rank": "E946",
       "findings": [
-        "Image correspondence · Panels 3a and 5b.",
-        "Protocol labels · Methods and panel 5."
+        "Proposed matches across photographs",
+        "Staining times and seedling ages"
       ],
-      "evidence": "audits/entomology_top1000_2006/l3_cases/07_rank946_horticulture_research_2020_s41438_020_0275_7/evidence.json"
+      "evidence": "audits/entomology_top1000_2006/l3_cases/07_rank946_horticulture_research_2020_s41438_020_0275_7/evidence.json",
+      "paper_heading": "Chen et al. — Comparing plant photographs"
     },
     {
       "citation": "cricket",
@@ -101,12 +108,13 @@
       "figure": "cricket",
       "rank": "E962",
       "findings": [
-        "Spread and tests · Table 4.",
-        "Diet composition · Table 1.",
-        "Correlations · Tables 3 and 5.",
-        "Rankings · Results."
+        "A rounding bound for vitamin B12",
+        "Dry weights in a composite diet",
+        "Diet means and technical replicates",
+        "Nutrient rankings and percentage baselines"
       ],
-      "evidence": "audits/entomology_top1000_2006/l3_cases/08_rank962_journal_of_insect_scie_2020_ieaa014/evidence.json"
+      "evidence": "audits/entomology_top1000_2006/l3_cases/08_rank962_journal_of_insect_scie_2020_ieaa014/evidence.json",
+      "paper_heading": "Bawa et al. — Bounding the spread of nutrient values"
     },
     {
       "citation": "rice",
@@ -115,10 +123,11 @@
       "figure": "rice",
       "rank": "E997",
       "findings": [
-        "Repeated strings · Source data.",
-        "Design and inference · Methods and extended data."
+        "A shared suffix in two cells",
+        "Design disclosures and the expression test"
       ],
-      "evidence": "audits/entomology_top1000_2006/l3_cases/09_rank997_nature_2023_s41586_023_06197_z/evidence.json"
+      "evidence": "audits/entomology_top1000_2006/l3_cases/09_rank997_nature_2023_s41586_023_06197_z/evidence.json",
+      "paper_heading": "Guo et al. — Matching digits in a rice workbook"
     },
     {
       "citation": "cold",
@@ -127,10 +136,11 @@
       "figure": "cold",
       "rank": "M869",
       "findings": [
-        "Similarity · Supplementary Table 3.",
-        "Error bars · Supplementary Table 1."
+        "Agreement at the reported precision",
+        "Standard deviations or standard errors?"
       ],
-      "evidence": "audits/nature_science_top1000_2006/l3_cases/01_rank869_nature_2011_nature10653/evidence.json"
+      "evidence": "audits/nature_science_top1000_2006/l3_cases/01_rank869_nature_2011_nature10653/evidence.json",
+      "paper_heading": "Nguyen et al. — Similarities across catecholamine measurements"
     }
   ],
   "serious": [
@@ -140,7 +150,11 @@
       "doi": "10.1126/science.aaa1190",
       "topic": "Overwintering",
       "section": "16_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E21 — Woodcock et al.",
+      "findings": [
+        "Overwintering and the chi-square test"
+      ]
     },
     {
       "rank": "E43",
@@ -148,7 +162,11 @@
       "doi": "10.1007/s00114-011-0881-1",
       "topic": "Replication",
       "section": "16_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E43 — Pettis et al.",
+      "findings": [
+        "Experimental units in the laboratory and field"
+      ]
     },
     {
       "rank": "E92",
@@ -156,7 +174,11 @@
       "doi": "10.1038/s41598-019-46603-z",
       "topic": "Mass balance",
       "section": "16_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E92 — Shumo et al.",
+      "findings": [
+        "Dry matter missing from the balance"
+      ]
     },
     {
       "rank": "E97",
@@ -164,7 +186,11 @@
       "doi": "10.1155/2015/595393",
       "topic": "Antioxidant potency",
       "section": "16_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E97 — Sun et al.",
+      "findings": [
+        "Concentration units for propolis and Trolox"
+      ]
     },
     {
       "rank": "E170",
@@ -172,7 +198,11 @@
       "doi": "10.7852/ijie.2012.25.1.093",
       "topic": "Fatty acid classes",
       "section": "16_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E170 — Ravzanaadii et al.",
+      "findings": [
+        "Classification of omega-3 fatty acids"
+      ]
     },
     {
       "rank": "E174",
@@ -180,7 +210,11 @@
       "doi": "10.14411/eje.2013.061",
       "topic": "Microscopy",
       "section": "16_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E174 — Gobbi et al.",
+      "findings": [
+        "Microscope calibration for ovaries and eggs"
+      ]
     },
     {
       "rank": "E180",
@@ -188,7 +222,11 @@
       "doi": "10.1038/srep14621",
       "topic": "Queen outcomes",
       "section": "16_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E180 — Williams et al.",
+      "findings": [
+        "Queens sampled within colonies"
+      ]
     },
     {
       "rank": "E196",
@@ -196,7 +234,11 @@
       "doi": "10.1186/1472-6882-13-43",
       "topic": "Correlation signs",
       "section": "16_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E196 — Moniruzzaman et al.",
+      "findings": [
+        "Signs in the correlation matrix"
+      ]
     },
     {
       "rank": "E208",
@@ -204,7 +246,11 @@
       "doi": "10.1371/journal.pone.0206097",
       "topic": "Life tables",
       "section": "16_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E208 — Chia et al.",
+      "findings": [
+        "Survival denominators and fecundity"
+      ]
     },
     {
       "rank": "E215",
@@ -212,7 +258,11 @@
       "doi": "10.1007/s10526-009-9216-y",
       "topic": "Plant growth",
       "section": "16_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E215 — Tefera and Vidal",
+      "findings": [
+        "Growth contrasts in sterile soil"
+      ]
     },
     {
       "rank": "E240",
@@ -223,6 +273,10 @@
       "updates": [
         "10.1371/journal.pone.0181297",
         "10.1371/journal.pone.0126043"
+      ],
+      "paper_heading": "E240 — Dively et al.",
+      "findings": [
+        "Corrected imidacloprid dose units"
       ]
     },
     {
@@ -231,7 +285,11 @@
       "doi": "10.1371/journal.pone.0036765",
       "topic": "Respiratory quotient",
       "section": "16_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E259 — Ridley et al.",
+      "findings": [
+        "Testing the respiratory quotient against unity"
+      ]
     },
     {
       "rank": "E267",
@@ -239,7 +297,11 @@
       "doi": "10.1371/journal.pone.0091686",
       "topic": "Spreadsheet integrity",
       "section": "17_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E267 — Aufauvre et al.",
+      "findings": [
+        "Missing zeros in spreadsheet exports"
+      ]
     },
     {
       "rank": "E275",
@@ -247,7 +309,11 @@
       "doi": "10.1111/j.1365-2664.2011.02008.x",
       "topic": "Regression model",
       "section": "17_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E275 — Bohan et al.",
+      "findings": [
+        "Sequential tests and adjusted slopes"
+      ]
     },
     {
       "rank": "E328",
@@ -255,7 +321,11 @@
       "doi": "10.1186/1754-6834-2-25",
       "topic": "Enzyme activity",
       "section": "17_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E328 — Tartar et al.",
+      "findings": [
+        "Units of enzyme-specific activity"
+      ]
     },
     {
       "rank": "E407",
@@ -263,7 +333,11 @@
       "doi": "10.1371/journal.pone.0043607",
       "topic": "Volatile compounds",
       "section": "17_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E407 — Fatouros et al.",
+      "findings": [
+        "Standard errors for volatile compounds"
+      ]
     },
     {
       "rank": "E411",
@@ -271,7 +345,11 @@
       "doi": "10.1186/1741-7007-7-11",
       "topic": "Butterfly assay",
       "section": "17_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E411 — Broderick et al.",
+      "findings": [
+        "Butterfly treatment contrasts and error bars"
+      ]
     },
     {
       "rank": "E425",
@@ -279,7 +357,11 @@
       "doi": "10.1111/eea.12940",
       "topic": "Mineral composition",
       "section": "17_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E425 — Chia et al.",
+      "findings": [
+        "Mineral assays of a single specimen"
+      ]
     },
     {
       "rank": "E432",
@@ -287,7 +369,11 @@
       "doi": "10.1007/s13592-014-0307-0",
       "topic": "Nectar concentration",
       "section": "17_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E432 — Somme et al.",
+      "findings": [
+        "Nectar concentration per unit mass"
+      ]
     },
     {
       "rank": "E444",
@@ -295,7 +381,11 @@
       "doi": "10.3390/foods9050574",
       "topic": "ANOVA records",
       "section": "17_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E444 — Nyangena et al.",
+      "findings": [
+        "ANOVA tables and degrees of freedom"
+      ]
     },
     {
       "rank": "E515",
@@ -303,7 +393,11 @@
       "doi": "10.3390/insects10040084",
       "topic": "Dietary zinc",
       "section": "17_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E515 — Kröncke et al.",
+      "findings": [
+        "Zinc intake and axis units"
+      ]
     },
     {
       "rank": "E536",
@@ -311,7 +405,11 @@
       "doi": "10.1186/s11671-016-1517-3",
       "topic": "Reagent concentration",
       "section": "17_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E536 — do Nascimento et al.",
+      "findings": [
+        "Reagent molarity after dilution"
+      ]
     },
     {
       "rank": "E550",
@@ -319,7 +417,11 @@
       "doi": "10.1038/s41396-019-0541-6",
       "topic": "Hive experiments",
       "section": "17_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E550 — Daisley et al.",
+      "findings": [
+        "Subsamples within hives"
+      ]
     },
     {
       "rank": "E561",
@@ -327,7 +429,11 @@
       "doi": "10.1186/1752-153x-7-138",
       "topic": "Correlation table",
       "section": "17_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E561 — Moniruzzaman et al.",
+      "findings": [
+        "Matrix symmetry and probability thresholds"
+      ]
     },
     {
       "rank": "E562",
@@ -335,7 +441,11 @@
       "doi": "10.1371/journal.ppat.1003035",
       "topic": "Enclosure effects",
       "section": "18_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E562 — Garbian et al.",
+      "findings": [
+        "Replication at the enclosure level"
+      ]
     },
     {
       "rank": "E585",
@@ -343,7 +453,11 @@
       "doi": "10.1038/srep40568",
       "topic": "Survival paths",
       "section": "18_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E585 — Alaux et al.",
+      "findings": [
+        "Probabilities on excluded survival paths"
+      ]
     },
     {
       "rank": "E621",
@@ -351,7 +465,11 @@
       "doi": "10.1038/s41598-018-20367-4",
       "topic": "Pooled sequencing",
       "section": "18_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E621 — Dada et al.",
+      "findings": [
+        "Reads from pooled samples"
+      ]
     },
     {
       "rank": "E681",
@@ -359,7 +477,11 @@
       "doi": "10.1186/1472-6882-12-177",
       "topic": "Honey samples",
       "section": "18_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E681 — Islam et al.",
+      "findings": [
+        "Technical repeats within honey samples"
+      ]
     },
     {
       "rank": "E683",
@@ -367,7 +489,11 @@
       "doi": "10.3896/ibra.1.53.1.03",
       "topic": "Colony loss",
       "section": "18_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E683 — Pirk et al.",
+      "findings": [
+        "Colony loss and survey denominators"
+      ]
     },
     {
       "rank": "E719",
@@ -375,7 +501,11 @@
       "doi": "10.1007/s10526-008-9206-5",
       "topic": "Standard errors",
       "section": "18_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E719 — Geiger et al.",
+      "findings": [
+        "Feasibility of the reported standard errors"
+      ]
     },
     {
       "rank": "E745",
@@ -383,7 +513,11 @@
       "doi": "10.1016/j.aninu.2020.08.014",
       "topic": "Digestibility",
       "section": "18_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E745 — de Souza Vilela et al.",
+      "findings": [
+        "Signs of phosphorus digestibility estimates"
+      ]
     },
     {
       "rank": "E750",
@@ -391,7 +525,11 @@
       "doi": "10.1002/ece3.1917",
       "topic": "Dependent effects",
       "section": "18_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E750 — Dassou and Tixier",
+      "findings": [
+        "Multiple effects from a single study"
+      ]
     },
     {
       "rank": "E821",
@@ -399,7 +537,11 @@
       "doi": "10.1038/s41598-017-08316-z",
       "topic": "Field identity",
       "section": "18_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E821 — Dainese et al.",
+      "findings": [
+        "Clustering by field"
+      ]
     },
     {
       "rank": "E846",
@@ -407,7 +549,11 @@
       "doi": "10.1371/journal.pone.0011339",
       "topic": "Screening threshold",
       "section": "18_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E846 — Barr et al.",
+      "findings": [
+        "Probe selection and multiple testing"
+      ]
     },
     {
       "rank": "E851",
@@ -415,7 +561,11 @@
       "doi": "10.1186/s13071-014-0604-5",
       "topic": "Attribution",
       "section": "18_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E851 — Kampen et al.",
+      "findings": [
+        "Attribution of surveillance funding"
+      ]
     },
     {
       "rank": "E852",
@@ -423,7 +573,11 @@
       "doi": "10.1016/j.heliyon.2020.e05855",
       "topic": "Dry weight",
       "section": "19_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E852 — Menino et al.",
+      "findings": [
+        "Treatment labels for dry weight"
+      ]
     },
     {
       "rank": "E861",
@@ -431,7 +585,11 @@
       "doi": "10.3390/ijerph13050498",
       "topic": "Glutathione",
       "section": "19_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E861 — Zhao et al.",
+      "findings": [
+        "Concentration units for glutathione"
+      ]
     },
     {
       "rank": "E889",
@@ -439,7 +597,11 @@
       "doi": "10.1371/journal.pone.0055993",
       "topic": "Liver enzymes",
       "section": "19_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E889 — Fernandez-Cabezudo et al.",
+      "findings": [
+        "Comparison of ALT and AST panels"
+      ]
     },
     {
       "rank": "E899",
@@ -447,7 +609,11 @@
       "doi": "10.1038/srep10989",
       "topic": "Brood survival",
       "section": "19_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E899 — Tan et al.",
+      "findings": [
+        "Brood survival and the chi-square test"
+      ]
     },
     {
       "rank": "E933",
@@ -455,7 +621,11 @@
       "doi": "10.3390/insects4020185",
       "topic": "Larval exposure",
       "section": "19_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E933 — Cuthbertson et al.",
+      "findings": [
+        "Fractions and percentages in larval exposure"
+      ]
     },
     {
       "rank": "E937",
@@ -463,7 +633,11 @@
       "doi": "10.1016/j.aninu.2017.10.002",
       "topic": "Weight gain",
       "section": "19_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E937 — Moula et al.",
+      "findings": [
+        "Uncertainty in the weight gain contrast"
+      ]
     },
     {
       "rank": "E939",
@@ -471,7 +645,11 @@
       "doi": "10.1002/fsn3.2006",
       "topic": "Survey model",
       "section": "19_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E939 — Naranjo‐Guevara et al.",
+      "findings": [
+        "Outcome and predictor in the survey model"
+      ]
     },
     {
       "rank": "E970",
@@ -479,7 +657,11 @@
       "doi": "10.3389/fmicb.2017.00526",
       "topic": "Species alignment",
       "section": "19_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E970 — Novakova et al.",
+      "findings": [
+        "Mapping species to tree tips"
+      ]
     },
     {
       "rank": "E981",
@@ -487,7 +669,11 @@
       "doi": "10.1186/1756-3305-5-296",
       "topic": "Parasite burden",
       "section": "19_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E981 — Getachew et al.",
+      "findings": [
+        "Host counts and correlation probabilities"
+      ]
     },
     {
       "rank": "E987",
@@ -495,7 +681,11 @@
       "doi": "10.3390/ijerph192315756",
       "topic": "Age comparisons",
       "section": "19_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E987 — Ros-Baró et al.",
+      "findings": [
+        "Age-group comparisons in the supplement"
+      ]
     },
     {
       "rank": "E992",
@@ -503,7 +693,11 @@
       "doi": "10.1186/1756-3305-4-129",
       "topic": "Knockdown assay",
       "section": "19_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "E992 — Kweka et al.",
+      "findings": [
+        "Knockdown times and delayed mortality"
+      ]
     },
     {
       "rank": "M12",
@@ -513,6 +707,10 @@
       "section": "20_register.md",
       "updates": [
         "10.1038/s41586-020-2202-3"
+      ],
+      "paper_heading": "M12 — Wu et al.",
+      "findings": [
+        "Sequencing coverage and read counts"
       ]
     },
     {
@@ -523,6 +721,10 @@
       "section": "20_register.md",
       "updates": [
         "10.1038/nature22318"
+      ],
+      "paper_heading": "M253 — Forslund et al.",
+      "findings": [
+        "Independent units and residual degrees of freedom"
       ]
     },
     {
@@ -531,7 +733,11 @@
       "doi": "10.1038/nature10130",
       "topic": "Protein comparisons",
       "section": "20_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "M311 — Autry et al.",
+      "findings": [
+        "Omnibus tests for protein comparisons"
+      ]
     },
     {
       "rank": "M446",
@@ -539,7 +745,11 @@
       "doi": "10.1038/s41586-018-0063-9",
       "topic": "Rice selection",
       "section": "20_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "M446 — Wang et al.",
+      "findings": [
+        "Legend categories in rice selection"
+      ]
     },
     {
       "rank": "M513",
@@ -549,6 +759,10 @@
       "section": "20_register.md",
       "updates": [
         "10.1038/nature22319"
+      ],
+      "paper_heading": "M513 — Thomou et al.",
+      "findings": [
+        "Integration of the glucose tolerance curve"
       ]
     },
     {
@@ -557,7 +771,11 @@
       "doi": "10.1038/nature18296",
       "topic": "Pooled samples",
       "section": "20_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "M596 — Cugola et al.",
+      "findings": [
+        "Technical replicates of a pooled sample"
+      ]
     },
     {
       "rank": "M716",
@@ -565,7 +783,11 @@
       "doi": "10.1038/nature04517",
       "topic": "Image assembly",
       "section": "20_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "M716 — Kanneganti et al.",
+      "findings": [
+        "Lane boundaries and image assembly"
+      ]
     },
     {
       "rank": "M816",
@@ -573,7 +795,11 @@
       "doi": "10.1038/nature16460",
       "topic": "Histological sections",
       "section": "20_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "M816 — Lindemans et al.",
+      "findings": [
+        "Histological sections within mice"
+      ]
     },
     {
       "rank": "M985",
@@ -581,7 +807,11 @@
       "doi": "10.1038/nature06992",
       "topic": "Archived figure",
       "section": "20_register.md",
-      "updates": []
+      "updates": [],
+      "paper_heading": "M985 — Wang et al.",
+      "findings": [
+        "Figure versions in the archived manuscript"
+      ]
     }
   ]
 }

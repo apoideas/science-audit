@@ -1,4 +1,4 @@
-# When a mean occupies a sample column
+## Tong et al. — Calculated means in sample columns
 
 **E701** · [Publisher article](https://doi.org/10.1038/s41467-022-33366-x) · [Archived findings](https://github.com/apoideas/science-audit/blob/aff9f9d5899d762e793c4ad3a94af0bce1fc9370/audits/entomology_top1000_2006/l3_cases/04_rank701_nature_communications_2022_s41467_022_33366_x/evidence.json)
 
@@ -12,16 +12,20 @@ $$
 s^2(x_1,x_2,\bar x)=\tfrac{1}{2}s^2(x_1,x_2).
 $$ {#eq:average}
 
-## Findings and qualifications
+### Which cells contain independent measurements?
 
-**Replicate status · Sheet 7b.** The publisher workbook contains averages in E4 through E6 and H4 through H6. Using just the two inputs per group yields a two-sided pooled test probability of 0.05748. Including their means yields 0.00230 under a false independence assumption, as [@fig:silkworm] illustrates.
+**Sheet 7b.** The publisher workbook contains averages in E4 through E6 and H4 through H6. Using just the two inputs per group yields a two-sided pooled test probability of 0.05748. Including their means yields 0.00230 under a false independence assumption, as [@fig:silkworm] illustrates.
 
-**Plotted mean · Panel 7f.** The archive reports a discrepancy between the green bar and the wild-type worksheet mean. Rebuild the graph with the original normalization, baseline and axis limits.
+### Wild-type bar height and worksheet mean
 
-**Weight scale · Sheet 6d.** Several knockout measurements appear to follow a common scaling factor. A calibration or unit conversion could explain this. Compare with original balance records.
+**Panel 7f.** The archive reports a discrepancy between the green bar and the wild-type worksheet mean. Rebuild the graph with the original normalization, baseline and axis limits.
 
-**Panel labels · Supplement and panel 7g.** Check panel lettering and the micrograph scale against the legend before interpreting tissue size or expression.
+### A common factor in shell weights
 
-## What would resolve the question?
+**Sheet 6d.** Several knockout measurements appear to follow a common scaling factor. A calibration or unit conversion could explain this. Compare with original balance records.
 
-Formula presence is observable. Whether those cells entered the published test remains unresolved without the statistical input file.
+### Panel lettering and scale bars
+
+**Supplement and panel 7g.** Check panel lettering and the micrograph scale against the legend before interpreting tissue size or expression.
+
+**Next check.** Formula presence is observable. Whether those cells entered the published test remains unresolved without the statistical input file.

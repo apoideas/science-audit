@@ -1,4 +1,4 @@
-# What can a reader reproduce?
+# Study scope and reproducibility
 
 **Abstract.** Science Audit uses L2 for analytical concerns and L3 for indicators that warrant case review. Neither category establishes intent. We asked whether a numerical score could recover the case list for two cohorts of highly cited research, one in entomology and one drawn from *Nature* and *Science*. Of 37 empirical entries assigned numerical evidence level three, ten received final L3 triage. The other 27 received L2 decisions. A query on the numerical field alone would therefore return a substantially different case series.
 

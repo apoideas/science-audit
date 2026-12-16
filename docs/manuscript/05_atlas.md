@@ -1,8 +1,10 @@
-# How to read the case atlas
+# Results
 
-The following ten profiles cover every finding listed in the two public L3 case manifests [@release]. Each illustration tests one question. The surrounding text distinguishes observations that can be checked directly from interpretations requiring original records. The paper citation identifies the object of review. The archived dossier supplies the screening claim.
+The numerical screen and the final decision select different sets of papers. We traced all ten L3 referrals to 32 individual findings. The 55 serious L2 decisions add a second group of papers, each represented by its principal review question.
 
-## Where to start
+The first ten subsections follow the public case manifests [@release]. Each illustration tests one question. The surrounding text distinguishes observations that can be checked directly from interpretations requiring original records. The paper citation identifies the object of review. The archived dossier supplies the screening claim.
+
+**Guide to the illustrated papers**
 
 | Cohort rank | Diagnostic question | Evidence |
 |:---|:---|:---|
@@ -18,9 +20,9 @@ The following ten profiles cover every finding listed in the two public L3 case 
 | M869 | Similarity of paired estimates | [@fig:cold] |
 : E denotes entomology and M denotes the multidisciplinary cohort. Ranks follow the original exports. {#tbl:atlas}
 
-## What the symbols mean
+**Interpreting the evidence**
 
-In [@tbl:atlas] a rank locates a record within a cohort. It does not measure the severity of the reported problem. An L3 decision put an entry into the case index. A serious L2 decision put it into the separate register that follows the profiles. Both are historical classifications.
+In [@tbl:atlas] a rank locates a record within a cohort. It does not measure the severity of the reported problem. Each numbered subsection identifies a paper. Its third-level headings distinguish separate issues within that paper. The serious L2 register continues the same numbering. Both tiers are historical classifications.
 
 ::: {.definition #def:check title="Conditional check"}
 A conditional check asks whether reported quantities can coexist under explicit assumptions about sampling, units, calculation and rounding. A failed check identifies a conflict among those inputs.
@@ -28,6 +30,8 @@ A conditional check asks whether reported quantities can coexist under explicit 
 
 Under [@def:check], the first step after detecting a conflict is to verify the transcription. The pollen case shows why. A missing microgram symbol can change the result by three orders of magnitude before any model is fitted.
 
-## Evidence needed for an independent decision
+**Evidence needed for an independent decision**
 
 Read the article and its correction history, identify the exact version of the supplement and write down the relevant cells or labels. Recalculate the quantity without consulting the screening verdict. Where a choice of denominator or model matters, report both calculations. Preserve a clear unresolved outcome if the source data are insufficient. No profile establishes intent.
+
+\StartProfiles

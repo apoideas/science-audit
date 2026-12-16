@@ -1,4 +1,4 @@
-# How the two cohorts differ
+# Cohort composition and citation rank
 
 Each registry contains 1,000 empirical entries. The entomology cohort spans publication years 2006–2024 in the released data. The multidisciplinary cohort spans 2006–2026. The citation medians are 207.5 and 1,627, respectively. For the latter, the two central entries have 1,629 and 1,625 citations. Taking only the higher one would reproduce the historical headline but would miss the midpoint.
 

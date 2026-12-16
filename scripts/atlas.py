@@ -63,22 +63,50 @@ def validate_sources():
                     r["doi"],
                     r["final_triage_tier"],
                 )
+    results = body.split("\n# Results\n", 1)
+    require(len(results) == 2, "Missing Results section")
+    papers = re.split(
+        r"^## (.+)$",
+        re.split(r"^# ", results[1], maxsplit=1, flags=re.M)[0],
+        flags=re.M,
+    )
+    records = index["profiles"] + index["serious"]
+    require(
+        papers[1::2] == [r["paper_heading"] for r in records],
+        "Results paper order or hierarchy mismatch",
+    )
     actual = {}
+    navigation = []
     for group, tier in (("profiles", "L3_misconduct"), ("serious", "L2_serious")):
         for record in index[group]:
             rank = record["rank"]
-            doc = sections[record["section"]]
             key = record["citation"]
-            paragraphs = [
-                para
-                for para in doc.split("\n\n")
-                if re.match(r"\*\*" + rank + r"(?=\*| )", para)
-            ]
+            heading = record["paper_heading"]
+            doc = papers[2 + 2 * len(actual)]
             require(
-                rank not in actual
-                and len(paragraphs) == 1
-                and f"[@{key}]" in (paragraphs[0] if group == "serious" else doc),
+                "## " + heading + "\n" in sections[record["section"]]
+                and rank not in actual
+                and f"[@{key}]" in doc
+                and (heading.startswith(rank + " ") or f"**{rank}**" in doc),
                 f"{rank} missing or duplicate",
+            )
+            issues = re.findall(r"^### (.+)$", doc, re.M)
+            require(
+                issues
+                and issues == record["findings"]
+                and len(issues) == len(set(issues)),
+                f"Incomplete case review for {rank}",
+            )
+            require(
+                group != "serious" or len(issues) == 1, "Expected one principal concern"
+            )
+            navigation.append(
+                {
+                    "paper": heading,
+                    "issues": issues,
+                    "section": record["section"],
+                    "doi": record["doi"],
+                }
             )
             actual[rank] = (record["doi"], tier)
             require(
@@ -107,10 +135,6 @@ def validate_sources():
                 "Incomplete case review",
             )
             require(
-                all(doc.count(f"**{item}**") == 1 for item in record["findings"]),
-                f"Missing finding in {rank}",
-            )
-            require(
                 record["figure"] == key
                 and f"{{#fig:{key} " in doc
                 and f"[@fig:{key}]" in doc,
@@ -118,6 +142,7 @@ def validate_sources():
             )
     require(actual == expected, "Empirical referral and register coverage differ")
     return {
+        "navigation": navigation,
         "ranks": sorted(int(rank[1:]) for rank in actual),
         "profiles": len(index["profiles"]),
         "serious": len(index["serious"]),

@@ -1,4 +1,4 @@
-# A point estimate outside its interval
+## Perumalsamy et al. — An estimate outside its interval
 
 **E523** · [Publisher article](https://doi.org/10.1186/s13071-015-0848-8) · [Archived findings](https://github.com/apoideas/science-audit/blob/aff9f9d5899d762e793c4ad3a94af0bce1fc9370/audits/entomology_top1000_2006/l3_cases/03_rank523_parasites_vectors_2015_s13071_015_0848_8/evidence.json)
 
@@ -8,18 +8,24 @@ The mosquito study [@interval] illustrates why a directly readable table discrep
 
 The scale in [@fig:interval] is linear. Subtraction alone establishes the gap of 1.86 mg/L. Neither the figure nor this difference identifies which printed field should change.
 
-## Findings and qualifications
+### Observed variation in mortality
 
-**Variation · Tables 3–6.** Three equal counts can yield zero sample variation. The binomial population spread is not a lower bound on a sample SD. Mortality corrections also affect the attainable percentages.
+**Tables 3–6.** Three equal counts can yield zero sample variation. The binomial population spread is not a lower bound on a sample SD. Mortality corrections also affect the attainable percentages.
 
-**Test reconstruction · Table 6.** The article describes mortality correction and an arcsine square-root transformation. A one-way analysis on rounded, untransformed means cannot reproduce the original test without the group selection and transformed observations. Recheck the Bonferroni group letters against the same contrasts.
+### Reconstructing the transformed analysis
 
-**Spectra · Results.** The fatty acid peak lists overlap, but they differ at several positions. Compare the original spectra, assignments and compound labels before attributing the overlap to reuse.
+**Table 6.** The article describes mortality correction and an arcsine square-root transformation. A one-way analysis on rounded, untransformed means cannot reproduce the original test without the group selection and transformed observations. Recheck the Bonferroni group letters against the same contrasts.
 
-**Interval · Table 3.** The published estimate of 34.50 is below the printed range of 36.36 to 40.72. The fitted concentration and its confidence limits should be checked together against the model output.
+### Differences between spectral peak lists
 
-**Reporting details · Methods and captions.** Reconcile instrument frequencies, fatty acid classifications, Table 2 constituent markers and the reported molar mass of pongarotene separately. They do not all affect the concentration estimate.
+**Results.** The fatty acid peak lists overlap, but they differ at several positions. Compare the original spectra, assignments and compound labels before attributing the overlap to reuse.
 
-## What would resolve the question?
+### The palmitic acid concentration estimate
 
-Prioritize the fitted output and the raw group counts. A corrected table cannot by itself settle the variance or spectroscopy questions.
+**Table 3.** The published estimate of 34.50 is below the printed range of 36.36 to 40.72. The fitted concentration and its confidence limits should be checked together against the model output.
+
+### Instrument and compound descriptions
+
+**Methods and captions.** Reconcile instrument frequencies, fatty acid classifications, Table 2 constituent markers and the reported molar mass of pongarotene separately. They do not all affect the concentration estimate.
+
+**Next check.** Prioritize the fitted output and the raw group counts. A corrected table cannot by itself settle the variance or spectroscopy questions.

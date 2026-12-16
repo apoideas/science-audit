@@ -1,4 +1,4 @@
-# From a registry entry to a review
+# Software and verification workflow
 
 The package supports two kinds of review. A maintainer can test whether the files describe a coherent release. A reviewer can use the same files to locate a claim and examine its origin. The second task begins where a successful software check ends.
 

@@ -1,4 +1,4 @@
-# What the controls actually test
+# Calibration with synthetic controls
 
 We decoded the synthetic identifiers, matched each challenge to the expected level in the original injection function and compared that target separately with the final triage and the numerical evidence field [@release]. We treated a final L2 decision as level two for this comparison. Each observed L2 control was in the serious category.
 

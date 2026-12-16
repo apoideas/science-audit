@@ -12,11 +12,71 @@ import yaml
 from PIL import Image
 
 SOURCE = Path("docs/manuscript")
+SECTIONS = [
+    p for p in sorted(SOURCE.glob("[0-9][0-9]_*.md")) if not p.name.startswith("99_")
+]
+
+
+def page_title(path):
+    line = path.read_text().splitlines()[0]
+    return line.removeprefix("\\RegisterGroup{").removesuffix("}").lstrip("# ")
+
+
 PAGES = [
-    p.read_text().splitlines()[0].removeprefix("# ")
-    for p in sorted(SOURCE.glob("[0-9][0-9]_*.md"))
-    if not p.name.startswith("99_")
-] + ["References and source notes"]
+    "Table of contents",
+    *[page_title(p) for p in SECTIONS],
+    "References and source notes",
+]
+
+
+def check_navigation(doc):
+    """Match every printed contents link and Results bookmark to its source page."""
+    toc = doc.get_toc()
+    contents = doc[1]
+    targets = {link.get("page") for link in contents.get_links()}
+    for number, heading in enumerate(PAGES[1:], 2):
+        if number not in targets or normalize(heading) not in normalize(
+            contents.get_text()
+        ):
+            raise ValueError(f"Contents link or title missing for {heading}")
+    start = next(
+        (
+            i
+            for i, (level, name, _) in enumerate(toc)
+            if level == 1 and name.endswith(" Results")
+        ),
+        None,
+    )
+    if start is None:
+        raise ValueError("Missing Results bookmark")
+    major = toc[start][1].split()[0]
+    actual = []
+    for level, name, page in toc[start + 1 :]:
+        if level == 1:
+            break
+        if level == 2 and name.startswith("Serious L2"):
+            continue
+        actual.append((level, normalize(name), page))
+    expected = []
+    data = json.loads(Path("output/reports/atlas.json").read_text())
+    links = {link.get("uri", "").lower() for page in doc for link in page.get_links()}
+    for n, item in enumerate(data["navigation"], 1):
+        page = SECTIONS.index(SOURCE / item["section"]) + 3
+        number = f"{major}.{n}"
+        expected.append((2, normalize(number + " " + item["paper"]), page))
+        if "https://doi.org/" + item["doi"].lower() not in links:
+            raise ValueError(f"Missing DOI link for {item['paper']}")
+        for j, issue in enumerate(item["issues"], 1):
+            expected.append((3, normalize(f"{number}.{j} {issue}"), page))
+    if actual != expected:
+        raise ValueError(
+            f"Results bookmarks differ from sources: {next((pair for pair in zip(actual, expected) if pair[0] != pair[1]), (len(actual), len(expected)))}"
+        )
+    return {
+        "contents_destinations": len(targets),
+        "papers": len(data["navigation"]),
+        "issues": len(expected) - len(data["navigation"]),
+    }
 
 
 def normalize(text):
@@ -81,6 +141,7 @@ def inspect_pdf(path):
             raise ValueError(
                 f"Expected cover, summary, atlas, register and references, found {len(doc)} pages"
             )
+        navigation = check_navigation(doc)
         authors = [a["name"] for a in config["authors"]]
         if doc.metadata["title"] != config["paper"]["title"] or any(
             a not in doc.metadata["author"] for a in authors
@@ -96,6 +157,10 @@ def inspect_pdf(path):
             if (
                 any(normalize(term) not in normalize(text) for term in terms)
                 or "not-provided" in text
+                or any(
+                    cmd in text
+                    for cmd in ("EndRegister", "StartProfiles", "RegisterGroup")
+                )
                 or any(mark in text for mark in ("[?]", "??", "(?)", "�"))
             ):
                 raise ValueError(
@@ -105,12 +170,12 @@ def inspect_pdf(path):
             if any(not page.rect.contains(pymupdf.Rect(*word[:4])) for word in words):
                 raise ValueError(f"Text falls outside page {i + 1}")
             body = [w for w in words if w[1] > 48 and w[3] < page.rect.height - 48]
-            if 1 <= i <= 5 and (
+            if 2 <= i <= 6 and (
                 len(body) < 300 or max(w[3] for w in body) < 0.82 * page.rect.height
             ):
                 raise ValueError(f"Underfilled section on page {i + 1}")
             images = page.get_image_info()
-            if (i in (0, 2, 3) or 7 <= i <= 16) and len(images) != 1:
+            if (i in (0, 3, 4) or 8 <= i <= 17) and len(images) != 1:
                 raise ValueError(f"Expected graphic missing on page {i + 1}")
             pages.append(
                 {
@@ -121,6 +186,7 @@ def inspect_pdf(path):
                 }
             )
     return {
+        "navigation": navigation,
         "numbered": check_numbers(path.parent),
         "pdf_sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
         "pages": pages,

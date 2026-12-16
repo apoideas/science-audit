@@ -1,4 +1,4 @@
-# Why 37 signals yielded ten cases
+# Screening signals and final decisions
 
 The registry stores a numerical evidence level and a categorical decision. The latter distinguishes minor from serious analytical concerns at L2. Only final L3 decisions enter the public case index. These fields describe different aspects of a review, and the software produces them differently depending on where review stops.
 

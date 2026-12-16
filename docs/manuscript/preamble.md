@@ -20,7 +20,50 @@
 \definecolor{Sea}{HTML}{007771}
 \definecolor{Rust}{HTML}{AC4320}
 \geometry{top=0.88in,bottom=0.85in,left=0.87in,right=0.87in,headheight=15pt,headsep=17pt,footskip=28pt}
-\renewcommand{\tableofcontents}{\setcounter{page}{2}\thispagestyle{fancy}}
+\makeatletter
+\setcounter{tocdepth}{1}
+\hypersetup{bookmarksdepth=3,bookmarksnumbered=true}
+\renewcommand{\tableofcontents}{%
+  \setcounter{page}{2}\thispagestyle{fancy}
+  \hypertarget{tocstart}{}\pdfbookmark[1]{Table of contents}{contents}
+  {\sffamily\bfseries\fontsize{24}{27}\selectfont Table of contents\par}
+  \vspace{4pt}{\color{Sea}\hrule height 1pt}\vspace{7pt}
+  \begingroup\sffamily\fontsize{11}{15}\selectfont\setlength{\parskip}{1.5pt}
+  \@starttoc{toc}\endgroup
+  \vfill
+  {\color{Sea}\hrule height 0.6pt}\vspace{7pt}
+  {\sffamily\bfseries\color{Sea}Principal findings\par}
+  Of 37 empirical entries at numerical level three, ten received final L3 decisions. The other 27 received L2 decisions. The field used to retrieve papers therefore changes the review population.\par
+  All 15 synthetic controls matched their intended broad tier. Those controls repeated five challenges, leaving the rate of missed natural errors unknown.\par
+  \vspace{5pt}
+  {\sffamily\bfseries\color{Sea}How to follow a finding\par}
+  Each paper has a numbered subsection in Results. Open its PDF bookmark to jump to an individual issue. The first ten papers include a diagnostic figure and a link to the archived evidence. The remaining papers are grouped by cohort and citation rank.\par
+}
+\renewcommand*\l@subsection{\@dottedtocline{2}{1.5em}{3em}}
+\makeatother
+\newcommand{\StartProfiles}{%
+  \addtocontents{toc}{\protect\setcounter{tocdepth}{2}}%
+  \titleformat{\subsection}{\sffamily\bfseries\color{Ink}\fontsize{15}{18}\selectfont}{\textcolor{Sea}{\thesubsection}}{0.55em}{}%
+  \titlespacing*{\subsection}{0pt}{0pt}{6pt}%
+  \titleformat{\subsubsection}{\sffamily\bfseries\color{Sea}\fontsize{11}{13}\selectfont}{\thesubsubsection}{0.65em}{}%
+  \titlespacing*{\subsubsection}{0pt}{5pt}{1pt}%
+}
+\newcommand{\RegisterGroup}[1]{%
+  \addtocontents{toc}{\protect\setcounter{tocdepth}{2}}\phantomsection\addcontentsline{toc}{subsection}{#1}%
+  \addtocontents{toc}{\protect\setcounter{tocdepth}{1}}%
+  {\sffamily\bfseries\fontsize{16}{19}\selectfont #1\par}
+  \fontsize{10}{12}\selectfont\setlength{\parskip}{2pt}%
+  \titleformat{\subsection}{\sffamily\bfseries\color{Ink}\fontsize{11}{13}\selectfont}{\textcolor{Sea}{\thesubsection}}{0.6em}{}%
+  \titlespacing*{\subsection}{0pt}{4pt}{0pt}%
+  \titleformat{\subsubsection}[runin]{\sffamily\bfseries\color{Sea}\fontsize{10}{12}\selectfont}{\thesubsubsection}{0.55em}{}[.]%
+  \titlespacing*{\subsubsection}{0pt}{0pt}{0.5em}%
+}
+\newcommand{\EndRegister}{%
+  \fontsize{10.5}{13.5}\selectfont\setlength{\parskip}{5pt}%
+  \titleformat{\subsection}{\sffamily\bfseries\color{Sea}\fontsize{12}{14}\selectfont}{\thesubsection}{0.55em}{}%
+  \titlespacing*{\subsection}{0pt}{8pt}{2pt}%
+}
+\AtBeginEnvironment{thebibliography}{\phantomsection\addcontentsline{toc}{section}{References and source notes}}
 % Keep the template's title metadata and the project artwork without empty ID fields.
 \makeatletter
 \RenewEnviron{titlepage}{%
@@ -37,20 +80,20 @@
   \noindent\includegraphics[width=\linewidth,alt={Of 37 level-three signals, 10 received final L3, 23 serious L2 and 4 minor L2.}]{../../docs/manuscript/assets/graphical-abstract.png}\par
   \vfill
   {\sffamily\bfseries\color{Sea}Reading guide\par}
-  {\sffamily\small Study design and results\hfill Illustrated case atlas\hfill Serious L2 register\hfill Sources\par}
+  {\sffamily\small Design and methods\hfill Results by paper\hfill Discussion\hfill Sources\par}
   \clearpage
 }
 \makeatother
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{\sffamily\bfseries\small\color{Sea}SCIENCE AUDIT}
+\fancyhead[L]{\sffamily\bfseries\small\color{Sea}\hyperlink{tocstart}{SCIENCE AUDIT\quad /\quad Contents}}
 \fancyhead[R]{\sffamily\small\color{Ink}Computational reproducibility\quad /\quad December 2026}
 \fancyfoot[L]{\sffamily\small\color{Ink}Tucker Chambers\quad /\quad Daniel Ari Friedman}
 \fancyfoot[R]{\sffamily\bfseries\color{Sea}\thepage}
 \renewcommand{\headrulewidth}{0.55pt}
 \renewcommand{\footrulewidth}{0.35pt}
 \titleformat{\section}{\sffamily\bfseries\color{Ink}\fontsize{20}{23}\selectfont}{\textcolor{Sea}{\thesection}}{0.55em}{}
-\titleformat{\subsection}{\sffamily\bfseries\color{Sea}\fontsize{12}{14}\selectfont}{}{0pt}{}
+\titleformat{\subsection}{\sffamily\bfseries\color{Sea}\fontsize{12}{14}\selectfont}{\thesubsection}{0.55em}{}
 \titlespacing*{\section}{0pt}{0pt}{8pt}
 \titlespacing*{\subsection}{0pt}{8pt}{2pt}
 \renewcommand{\arraystretch}{1.12}
