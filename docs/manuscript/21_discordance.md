@@ -2,6 +2,10 @@
 
 Four of the 37 numerical level-three signals ended at minor L2. All four stopped at stage 2A. These are the remaining records needed to account for the entire bottom row of [@fig:levels]. The questions below test whether the archived wording survives comparison with the reported methods [@release].
 
+![Final decisions for the numerical level-three entries in each cohort. Counts at right give row totals. The orange squares identify the four records reviewed below.](figures/signals.png){#fig:signals width=95% fig-alt="Of 33 entomology signals, three ended at minor L2. One of four multidisciplinary signals ended at minor L2."}
+
+The two rows in [@fig:signals] use the same count scale. The smaller cohort subtotal gives an individual decision more influence on the observed share.
+
 ## E246 — Xia et al.
 
 ### Overall tests and individual contrasts

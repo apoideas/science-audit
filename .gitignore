@@ -22,3 +22,7 @@ paper_ids.txt
 
 
 /output/
+
+# Curated publications and attributable article copies belong to the release.
+!docs/publication/**/*.pdf
+!docs/publication/*.pdf

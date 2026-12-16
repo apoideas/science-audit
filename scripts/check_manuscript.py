@@ -116,7 +116,12 @@ def check_numbers(directory):
 def check_graphics():
     expected = hashlib.sha256(Path("docs/summary.json").read_bytes()).hexdigest()
     data = json.loads(Path("docs/case-data.json").read_text())
-    paths = ["assets/graphical-abstract.png", "figures/levels.png", "figures/ranks.png"]
+    paths = [
+        "assets/graphical-abstract.png",
+        "figures/levels.png",
+        "figures/ranks.png",
+        "figures/signals.png",
+    ]
     for path in paths + [f"figures/{key}.png" for key in data]:
         with Image.open(SOURCE / path) as graphic:
             if graphic.info.get("SummarySHA256") != expected:
@@ -175,7 +180,16 @@ def inspect_pdf(path):
             ):
                 raise ValueError(f"Underfilled section on page {i + 1}")
             images = page.get_image_info()
-            if (i in (0, 3, 4) or 8 <= i <= 17) and len(images) != 1:
+            expected_images = (
+                1
+                if i == 0
+                else (
+                    SECTIONS[i - 2].read_text().count("](figures/")
+                    if 2 <= i < len(SECTIONS) + 2
+                    else 0
+                )
+            )
+            if len(images) != expected_images:
                 raise ValueError(f"Expected graphic missing on page {i + 1}")
             pages.append(
                 {

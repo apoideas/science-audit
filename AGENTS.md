@@ -25,7 +25,7 @@ Each listed folder contains:
 ### Step C — Independent Primary-Source Replication (Zero Trust in Our Prose)
 To independently evaluate any claim:
 1. Read `evidence.json` to get the paper's `doi`, `location`, and `verbatim_quote`.
-2. Independently fetch the open-access full-text PDF and supplementary files directly from the publisher, PubMed Central (PMC), or Europe PMC using the DOI. *(Raw PDFs/Excel files are intentionally excluded from this repo to respect publisher copyrights.)*
+2. Independently fetch the open-access full-text PDF and supplementary files directly from the publisher, PubMed Central (PMC), or Europe PMC using the DOI. The [publication archive](docs/publication/README.md) tracks selected attributable open PDFs. Compare their digests with the source records. Other articles and spreadsheets require a separate version check.
 3. Confirm the `verbatim_quote` matches the published primary document verbatim.
 4. Recompute every reported discrepancy (e.g., `(SD/SE)^2` sample sizes, `SS_within / MS_within` degrees of freedom, correlation matrix eigenvalues, ANOVA F-ratios, Excel formulas, or visual image crops) independently in your own code.
 5. Cross-check all grant IDs in `funding_and_grants` against CrossRef, OpenAlex, Europe PMC, and the PDF Acknowledgments/Funding section.

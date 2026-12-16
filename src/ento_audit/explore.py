@@ -37,6 +37,7 @@ class StrictModel(BaseModel):
 class Filters(StrictModel):
     tiers: list[str] | None = Field(default=None, min_length=1)
     levels: list[Level] | None = Field(default=None, min_length=1)
+    require_headline: bool = False
     rank_min: Positive = 1
     rank_max: Positive | None = None
     year_min: Positive = 1
@@ -57,6 +58,7 @@ class Filters(StrictModel):
         return (
             (self.tiers is None or row["final_triage_tier"] in self.tiers)
             and (self.levels is None or row["final_evidence_level"] in self.levels)
+            and (not self.require_headline or row.get("has_headline", False))
             and self.rank_min <= rank
             and (self.rank_max is None or rank <= self.rank_max)
             and self.year_min <= year
@@ -67,6 +69,7 @@ class Filters(StrictModel):
 class Plan(StrictModel):
     cohorts: dict[str, str] = Field(min_length=1)
     block_width: Positive = 100
+    limit_per_cohort: Positive | None = None
     group_by: list[Group] = Field(
         default_factory=lambda: ["cohort", "final_triage_tier"], min_length=1
     )
@@ -130,9 +133,11 @@ def load_registry(path: Path, alias: str, width: int):
         ranks.add(rank)
         dois.add(doi)
         start = (rank - 1) // width * width + 1
+        headline = row.get("top_finding_headline")
         papers.append(
             {
                 **paper.model_dump(),
+                "has_headline": isinstance(headline, str) and bool(headline.strip()),
                 "source_cohort": paper.cohort,
                 "cohort": alias,
                 "doi": doi,
@@ -188,6 +193,7 @@ def analyze(config: Path):
     plan = Plan.model_validate(tomllib.loads(raw.decode("utf-8")))
     inputs = {}
     papers = []
+    selected = []
     seen = set()
     for alias, relative in plan.cohorts.items():
         rows, metadata = load_registry(
@@ -198,11 +204,20 @@ def analyze(config: Path):
         seen.add(metadata["sha256"])
         inputs[alias] = metadata
         papers.extend(rows)
-    selected = [p for p in papers if plan.filters.matches(p)]
+        eligible = [p for p in rows if plan.filters.matches(p)]
+        selected.extend(eligible[: plan.limit_per_cohort])
+        for row in rows:
+            del row["has_headline"]
+    # Keep older profile receipts byte-stable when neither extension is active.
+    settings = plan.model_dump()
+    if plan.limit_per_cohort is None:
+        settings.pop("limit_per_cohort")
+    if not plan.filters.require_headline:
+        settings["filters"].pop("require_headline")
     return {
         "schema_version": 1,
         "config_sha256": sha256(raw).hexdigest(),
-        "plan": plan.model_dump(),
+        "plan": settings,
         "inputs": inputs,
         "totals": counts(len(papers), len(selected)),
         "groups": {key: breakdown(papers, selected, key) for key in plan.group_by},

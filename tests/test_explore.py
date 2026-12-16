@@ -38,12 +38,27 @@ class AnalysisProfiles(unittest.TestCase):
             self.assertEqual(sum(r["selected"] for r in group), 4)
             self.assertEqual(sum(r["empirical"] for r in group), 2000)
 
+    def test_comparison_index(self):
+        _, high = analyze(ROOT / "configs/level3-minor.toml")
+        report, comparisons = analyze(ROOT / "configs/comparisons.toml")
+        self.assertEqual(report["totals"]["selected"], 20)
+        self.assertEqual([r["selected"] for r in report["groups"]["cohort"]], [10, 10])
+        excluded = {p["doi"] for p in high}
+        index = json.loads((ROOT / "docs/finding-index.json").read_text())["minor"]
+        self.assertEqual(
+            [(p["cohort"] + str(p["citation_rank"]), p["doi"]) for p in comparisons],
+            [(r["rank"], r["doi"]) for r in index if r["doi"] not in excluded],
+        )
+
     def test_invalid_settings(self):
         for opts in [
             {"group_by": ["journal", "journal"]},
             {"group_by": ["typo"]},
             {"block_width": False},
             {"block_width": 0},
+            {"limit_per_cohort": 0},
+            {"limit_per_cohort": True},
+            {"filters": {"require_headline": "false"}},
             {"filters": {"level": [3]}},
             {"filters": {"tiers": ["L3"]}},
             {"filters": {"levels": [True]}},
@@ -87,6 +102,29 @@ class RegistryFixtures(unittest.TestCase):
         )
         self.source.write_text(json.dumps([self.base]))
         self.plan.write_text('[cohorts]\nA="source.json"\n')
+
+    def test_limit_after_headline_filter_and_sort(self):
+        self.source.write_text(
+            json.dumps(
+                [
+                    dict(
+                        self.base,
+                        citation_rank=i,
+                        doi=f"10.1234/{i}",
+                        top_finding_headline=title,
+                    )
+                    for i, title in [(8, "last"), (1, "  "), (2, None), (5, "first")]
+                ]
+            )
+        )
+        self.plan.write_text(
+            "limit_per_cohort=1\n"
+            + self.plan.read_text()
+            + "[filters]\nrequire_headline=true\n"
+        )
+        report, selected = analyze(self.plan)
+        self.assertEqual([p["citation_rank"] for p in selected], [5])
+        self.assertEqual(report["totals"], dict(empirical=4, selected=1, fraction=0.25))
 
     def test_ranges_blocks_and_overlap(self):
         other = self.root / "other.json"

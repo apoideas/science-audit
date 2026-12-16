@@ -2,16 +2,19 @@
 
 Use the offline explorer to ask which screened entries satisfy a documented selection rule. Use the [release checks](verification.md) separately to reconcile the original exports and case digests. The explorer does not retrieve papers, invoke models or reassess historical classifications.
 
-## Reproduce both profiles
+## Reproduce the three profiles
 
 From the repository root with the locked Python environment installed, run
 
 ```sh
 uv run --no-sync python -m ento_audit.explore configs/all.toml --output output/analysis/all
 uv run --no-sync python -m ento_audit.explore configs/level3-minor.toml --output output/analysis/level3-minor
+uv run --no-sync python -m ento_audit.explore configs/comparisons.toml --output output/analysis/comparisons
 ```
 
 The [full profile](../configs/all.toml) retains 2,000 empirical entries representing 1,996 distinct normalized DOIs. Four DOIs occur in both cohorts. The [minor L2 profile](../configs/level3-minor.toml) selects the four empirical entries at numerical level three with final minor L2 triage. E246, E632 and E876 come from entomology and M955 from the multidisciplinary cohort. The selected fraction is 4/2,000 across both cohorts and 4/37 within numerical level three. These are proportions of screening decisions. They cannot estimate an underlying prevalence of error.
+
+The [comparison profile](../configs/comparisons.toml) selects minor L2 entries at numerical levels zero through two. Setting `require_headline = true` under `[filters]` requires text in `top_finding_headline` after trimming whitespace. The top-level `limit_per_cohort = 10` keeps up to ten qualifying entries per cohort in ascending citation rank, after all filters. Omit the limit for all matches. Both settings leave the empirical denominator unchanged. These 20 entries plus the four level-three entries reproduce the minor L2 selection in the [finding index](finding-index.json). Availability of a headline and citation rank shape this descriptive comparison.
 
 Each output directory contains two files. Running again replaces the same two names, so give each saved profile a separate directory.
 

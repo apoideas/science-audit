@@ -2,6 +2,8 @@
 
 | Goal | Start here |
 |---|---|
+| Read the current PDFs and check their source records | [Publication files](publication/README.md) and [supplement](supplement.md) |
+| Change the cohorts, filters, grouping or rank windows | [Configurable analysis](explore.md) |
 | Understand the release, corrections and remaining risks | [Review findings](review.md) |
 | Reconcile the two exports or evaluate one allegation | [Verification protocol and field guide](verification.md) |
 | Inspect counts, DOI overlap, control outcomes and hashes | [Machine-readable summary](summary.json) |

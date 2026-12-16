@@ -108,6 +108,15 @@
       "metadata": {
         "alt_text": "Largest absolute difference within each mean and error pair, in the table’s units."
       }
+    },
+    {
+      "label": "fig:signals",
+      "filename": "signals.png",
+      "generated_by": "scripts/figures.py",
+      "caption": "Final decisions for the numerical level-three entries in each cohort. Counts at right give row totals. The orange squares identify the four records reviewed below.",
+      "metadata": {
+        "alt_text": "Of 33 entomology signals, three ended at minor L2. One of four multidisciplinary signals ended at minor L2."
+      }
     }
   ]
 }

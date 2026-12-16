@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 
 from ento_audit.release import COHORTS
+from ento_audit.explore import analyze
 
 DOCS = Path("docs")
 SOURCE = DOCS / "manuscript"
@@ -53,25 +54,25 @@ def validate_sources():
             "Incorrect figure link",
         )
     expected = {}
+    for profile, section in (
+        ("level3-minor", "21_discordance.md"),
+        ("comparisons", None),
+    ):
+        _, selected = analyze(Path("configs") / (profile + ".toml"))
+        ranks = [r["cohort"] + str(r["citation_rank"]) for r in selected]
+        require(
+            ranks
+            == [
+                r["rank"]
+                for r in index["minor"]
+                if (r["section"] == "21_discordance.md") == bool(section)
+            ],
+            f"Selection drift for {profile}",
+        )
+        for rank, row in zip(ranks, selected, strict=True):
+            expected[rank] = (row["doi"], "L2_minor")
     for tag, folder in zip(("E", "M"), COHORTS, strict=True):
-        rows = read(Path("audits") / folder / "registry.json")
-        comparisons = [
-            r["citation_rank"]
-            for r in rows
-            if r["citation_rank"]
-            and r["final_triage_tier"] == "L2_minor"
-            and r["final_evidence_level"] != 3
-            and r["top_finding_headline"].strip()
-        ][:10]
-        for r in rows:
-            if (
-                r["citation_rank"]
-                and r["final_triage_tier"] == "L2_minor"
-                and (
-                    r["final_evidence_level"] == 3 or r["citation_rank"] in comparisons
-                )
-            ):
-                expected[tag + str(r["citation_rank"])] = (r["doi"], "L2_minor")
+        for r in read(Path("audits") / folder / "registry.json"):
             if r["citation_rank"] and r["final_triage_tier"] in (
                 "L2_serious",
                 "L3_misconduct",

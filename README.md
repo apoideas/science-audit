@@ -4,6 +4,12 @@ Science Audit publishes screening decisions for two cohorts of highly cited empi
 
 [Documentation](docs/README.md) · [Methods manuscript](docs/manuscript/README.md) · [Recomputed results](docs/summary.json) · [Review findings](docs/review.md)
 
+## Publication and analysis
+
+[Read the manuscript](docs/publication/Science-Audit.pdf) · [Browse the complete paper register](docs/publication/paper-register.pdf) · [Explore the 2,000 records](docs/publication/all/papers.csv) · [Inspect PDF provenance](docs/publication/README.md)
+
+The Results section contains 89 cited papers and 111 issue headings. The [configurable explorer](docs/explore.md) reproduces the full registry, the four minor L2 records at numerical level three and the additional twenty comparison records. The [issue index](docs/publication/issues.csv) links each paper to a numbered issue and a page in this edition. The supplement retains all 313 minor L2 entries.
+
 ## From screening signals to case review
 
 The [methods paper by Tucker Chambers and Daniel Ari Friedman](docs/manuscript/README.md) examines why queries on numerical evidence and final triage produce different case lists. Its [illustrated atlas](docs/atlas.md) follows all ten L3 dossiers and gives each serious L2 entry a cited review question. See the [unit correction](docs/manuscript/11_pollen.md) before using the archived pollen case.

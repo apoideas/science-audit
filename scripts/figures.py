@@ -188,6 +188,44 @@ def rank(data):
     save(fig, ROOT / "figures/ranks.png")
 
 
+def signals(data):
+    """One square per numerical level-three entry, grouped by final tier."""
+    fig, ax = canvas(207)
+    rect(ax, 0, 0, 720, 46, INK)
+    label(ax, 14, 23, "Where did the level-three signals go?", 13, WHITE, "bold")
+    label(ax, 706, 23, "One square per entry", 10, MINT, "bold", "right")
+    groups = [
+        ("L3_misconduct", "L3", TEAL),
+        ("L2_serious", "Serious L2", MUTED),
+        ("L2_minor", "Minor L2", ORANGE),
+    ]
+    for i, (cohort, name) in enumerate(zip(COHORTS, NAMES, strict=True)):
+        counts = data["cohorts"][cohort]["by_level"]["3"]
+        y = 71 + i * 43
+        label(ax, 9, y, name, 9.5, INK, "bold")
+        x = 171
+        for tier, _, color in groups:
+            for _ in range(counts[tier]):
+                rect(ax, x, y - 7, 13, 15, color)
+                x += 15
+            x += 4
+        label(ax, 706, y, str(sum(counts.values())), 11, INK, "bold", "right")
+    rect(ax, 0, 143, 720, 63, "#EEF3F5")
+    for j, (tier, name, color) in enumerate(groups):
+        x = 20 + j * 237
+        rect(ax, x, 166, 15, 15, color)
+        label(
+            ax,
+            x + 25,
+            173,
+            f"{name}   {data['pooled']['by_level']['3'][tier]}",
+            11,
+            color,
+            "bold",
+        )
+    save(fig, ROOT / "figures/signals.png")
+
+
 if __name__ == "__main__":
     report = summary(Path("audits"))
     if report != json.loads(Path("docs/summary.json").read_text()):
@@ -195,3 +233,4 @@ if __name__ == "__main__":
     cover(report)
     matrix(report)
     rank(report)
+    signals(report)

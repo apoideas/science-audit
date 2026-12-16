@@ -18,7 +18,7 @@ class AtlasTests(unittest.TestCase):
         )
         self.assertEqual(
             Counter(k.split(":")[0] for k in report["labels"]),
-            dict(eq=7, tbl=6, fig=12, prop=1, **{"def": 1}),
+            dict(eq=7, tbl=6, fig=13, prop=1, **{"def": 1}),
         )
 
     def test_results_hierarchy(self):
