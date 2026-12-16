@@ -10,7 +10,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import math
 import os
 import random
 import subprocess
@@ -48,7 +47,7 @@ from ento_audit.phase1_run_tier0 import (
     load_paper_text,
 )
 from ento_audit.v2.gate_and_lock import verify_empirical_or_meta_pdf
-from ento_audit.v3.integrity import index, require_ids, route
+from ento_audit.v3.integrity import calibration, index, require_ids, route
 from ento_audit.v3.tier0_v4 import build_trimmed_tier1_text, run_tier0_v4_checks
 
 from ento_audit.paths import PROCESS_SCRIPT
@@ -475,10 +474,9 @@ def prepare_split_tier2_queues(cohort_dir: Path, out_dir: Path) -> None:
         else:
             unrouted.append(entry)
 
-    rng = random.Random(20261215)
-    rng.shuffle(unrouted)
-    n_cal = min(len(unrouted), max(4, math.ceil(0.08 * len(unrouted)))) if unrouted else 0
-    for x in unrouted[:n_cal]:
+    selected = calibration(unrouted)
+    n_cal = len(selected)
+    for x in selected:
         x["routing_group"] = "clean_calibration_flash"
         q_flash.append(x)
 

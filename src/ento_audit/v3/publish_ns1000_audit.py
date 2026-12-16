@@ -9,7 +9,6 @@ including:
 from __future__ import annotations
 
 import json
-from ento_audit.v3.integrity import require_locked
 import subprocess
 import sys
 from collections import Counter
@@ -31,6 +30,7 @@ from ento_audit.v3.build_github_audit_pack import (
     make_fig2_ns_journal_and_domain,
     write_registry_files,
 )
+from ento_audit.v3.integrity import empirical_by_doi, require_locked
 from ento_audit.v3.build_l3_dossiers import build_case_dossiers
 
 OUT_DIR = Path("audits/nature_science_top1000_2006")
@@ -141,12 +141,7 @@ def main() -> None:
     prestige = json.loads(Path("reports/v3/journal_prestige_cache.json").read_text(encoding="utf-8"))
     grants_map = json.loads(Path("reports/v3/nature_science_top1000_2006/l3_grants_enriched.json").read_text(encoding="utf-8"))
 
-    aud_by_doi = {
-        (r.get("doi") or "").lower().strip(): r
-        for r in raw_audit
-        if r.get("cohort") not in {"retracted_control", "synthetic_control"} and not (r.get("doi") or "").lower().startswith("synth/")
-    }
-
+    aud_by_doi = empirical_by_doi(raw_audit)
     main_rows: list[dict[str, Any]] = []
     require_locked(locked, aud_by_doi)
     for rk, lr in enumerate(locked, 1):

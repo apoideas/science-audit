@@ -100,19 +100,54 @@ class PipelineTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             integrity.require_locked(rows * 2, {"abc", "def"}, 4)
 
+    def test_replaced_paper(self):
+        rows = [{"doi": "a", "citation_rank": 1}, {"doi": "b", "citation_rank": 2}]
+        integrity.check_ranked_release(rows, rows, 2)
+        with self.assertRaises(ValueError):
+            integrity.check_ranked_release(rows[::-1], rows, 2)
+        with self.assertRaises(ValueError):
+            integrity.empirical_by_doi(rows + [{"doi": " A "}])
+
+    def test_missing_sample(self):
+        queue = {"total_papers": 1, "queue_2a_flash": [], "queue_2b_pro": []}
+        with self.assertRaisesRegex(ValueError, "calibration"):
+            integrity.validate_queues(
+                queue, {"X": {"triage_tier": "clean"}}, {}, {}, {"X": {}}
+            )
+
     def test_escalations(self):
         queue = {
             "total_papers": 1,
-            "queue_2a_flash": [{"opaque_id": "X", "tier1_triage": "clean"}],
+            "queue_2a_flash_count": 1,
+            "queue_2b_pro_count": 0,
+            "skipped_minor_clean": 0,
+            "queue_2a_flash": [
+                {
+                    "opaque_id": "X",
+                    "tier1_triage": "clean",
+                    "packet_path": "p",
+                    "text_path": "t",
+                }
+            ],
             "queue_2b_pro": [],
         }
         first = {"X": {"triage_tier": "clean"}}
         flash = {"X": {"final_triage_tier": "L3_misconduct"}}
         with self.assertRaises(ValueError):
-            integrity.validate_queues(queue, first, {}, {}, {"X": {}})
+            integrity.validate_queues(
+                queue, first, {}, {}, {"X": {"packet_path": "p", "text_path": "t"}}
+            )
         with self.assertRaises(ValueError):
-            integrity.validate_queues(queue, first, flash, {}, {"X": {}})
-        integrity.validate_queues(queue, first, flash, {"X": {}}, {"X": {}})
+            integrity.validate_queues(
+                queue, first, flash, {}, {"X": {"packet_path": "p", "text_path": "t"}}
+            )
+        integrity.validate_queues(
+            queue,
+            first,
+            flash,
+            {"X": {}},
+            {"X": {"packet_path": "p", "text_path": "t"}},
+        )
 
     def test_omitted_mandatory_review(self):
         queue = {"total_papers": 1, "queue_2a_flash": [], "queue_2b_pro": []}

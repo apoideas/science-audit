@@ -7,12 +7,12 @@ attach OpenAlex journal prestige metrics (`2yr_mean_citedness`, `h_index`), and 
 from __future__ import annotations
 
 import json
-from ento_audit.v3.integrity import require_locked
 import re
 from collections import Counter
 from pathlib import Path
 from typing import Any
 
+from ento_audit.v3.integrity import empirical_by_doi, require_locked
 from ento_audit.v3.enrich_grants_and_prestige import enrich_l3_grants
 
 # Canonicalize Medline abbreviations from EuropePMC to exact OpenAlex journal display names
@@ -106,17 +106,10 @@ def main() -> None:
             if dn not in prestige_by_name or v.get("h_index", 0) > prestige_by_name[dn].get("h_index", 0):
                 prestige_by_name[dn] = v
 
-    audit_by_doi: dict[str, dict[str, Any]] = {}
-    for rec in prev_500:
-        d = (rec.get("doi") or "").lower().strip()
-        if rec.get("cohort") not in {"retracted_control", "synthetic_control"} and not d.startswith("synth/"):
-            rec["v3_batch"] = "top500_2006"
-            audit_by_doi[d] = rec
-    for rec in new_508:
-        d = (rec.get("doi") or "").lower().strip()
-        if rec.get("cohort") not in {"retracted_control", "synthetic_control"} and not d.startswith("synth/"):
-            rec["v3_batch"] = "ento_top1000_expansion"
-            audit_by_doi[d] = rec
+    audit_by_doi = empirical_by_doi(
+        [dict(r, v3_batch="top500_2006") for r in prev_500]
+        + [dict(r, v3_batch="ento_top1000_expansion") for r in new_508]
+    )
 
     unified_main: list[dict[str, Any]] = []
     require_locked(locked, audit_by_doi)

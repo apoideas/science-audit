@@ -2,6 +2,8 @@
 
 import hashlib
 import json
+import math
+import random
 from pathlib import Path
 from ento_audit.release import TIERS
 
@@ -43,6 +45,12 @@ def route(tier, paper):
     return "sample"
 
 
+def calibration(items):
+    shuffled = list(items)
+    random.Random(20261215).shuffle(shuffled)
+    return shuffled[: max(4, math.ceil(0.08 * len(shuffled)))]
+
+
 def validate_queues(queue, first, flash, pro, screening):
     qa = index(queue["queue_2a_flash"], "2A queue")
     qb = index(queue["queue_2b_pro"], "2B queue")
@@ -52,11 +60,28 @@ def validate_queues(queue, first, flash, pro, screening):
         or (qa.keys() | qb.keys()) - first.keys()
     ):
         raise ValueError("Tier 2 queue inconsistent with Tier 1")
-    for oid, decision in first.items():
-        target = route(decision["triage_tier"], screening[oid])
-        if (target == "pro" and oid not in qb) or (target == "flash" and oid not in qa):
-            raise ValueError(f"Missing mandatory {target} review for {oid}")
+    routes = {
+        oid: route(decision["triage_tier"], screening[oid])
+        for oid, decision in first.items()
+    }
+    sampled = calibration(oid for oid, target in routes.items() if target == "sample")
+    require_ids(
+        qa,
+        {oid for oid, target in routes.items() if target == "flash"} | set(sampled),
+        "mandatory Flash and calibration",
+    )
+    require_ids(
+        qb, {oid for oid, target in routes.items() if target == "pro"}, "mandatory Pro"
+    )
+    if (
+        queue["queue_2a_flash_count"],
+        queue["queue_2b_pro_count"],
+        queue["skipped_minor_clean"],
+    ) != (len(qa), len(qb), len(first) - len(qa) - len(qb)):
+        raise ValueError("Stale queue counts")
     for oid, row in {**qa, **qb}.items():
+        if any(row[key] != screening[oid][key] for key in ("text_path", "packet_path")):
+            raise ValueError(f"Stale Tier 2 inputs for {oid}")
         if row["tier1_triage"] != first[oid]["triage_tier"]:
             raise ValueError(f"Stale Tier 2 queue for {oid}")
     require_ids(flash, qa, "Tier 2A")
@@ -66,6 +91,31 @@ def validate_queues(queue, first, flash, pro, screening):
         if r.get("escalate_to_pro_l3") or r["final_triage_tier"] == "L3_misconduct"
     }
     require_ids(pro, qb.keys() | escalated, "Tier 2B")
+
+
+def empirical_by_doi(rows):
+    result = {}
+    for row in rows:
+        doi = (row.get("doi") or "").strip().lower()
+        if row.get("cohort") in {
+            "synthetic_control",
+            "retracted_control",
+        } or doi.startswith("synth/"):
+            continue
+        if not doi or doi in result:
+            raise ValueError(f"Empty or duplicate empirical DOI {doi!r}")
+        result[doi] = row
+    return result
+
+
+def check_ranked_release(locked, rows, size=1000):
+    require_locked(locked, empirical_by_doi(rows), size)
+    for rank, (original, row) in enumerate(zip(locked, rows, strict=True), 1):
+        if (
+            row["citation_rank"] != rank
+            or row["doi"].strip().lower() != original["doi"].strip().lower()
+        ):
+            raise ValueError(f"Locked DOI mismatch at rank {rank}")
 
 
 def require_locked(locked, audited, size=1000):

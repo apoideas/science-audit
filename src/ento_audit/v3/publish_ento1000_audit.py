@@ -21,7 +21,7 @@ from ento_audit.v3.build_github_audit_pack import (
     make_fig3_l3_overview,
     write_registry_files,
 )
-from ento_audit.v3.integrity import require_locked
+from ento_audit.v3.integrity import check_ranked_release
 from ento_audit.v3.build_l3_dossiers import build_case_dossiers
 
 OUT_DIR = Path("audits/entomology_top1000_2006")
@@ -164,7 +164,8 @@ def main() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     doc = json.loads(Path("reports/v3/ento_top1000_2006/unified_1000_audit.json").read_text(encoding="utf-8"))
     main_rows = doc["main"]
-    require_locked(main_rows, {r["doi"].strip().lower() for r in main_rows})
+    locked = Path("data/v3/ento_top1000_2006/LOCKED_FULL_COHORT.json")
+    check_ranked_release(json.loads(locked.read_text(encoding="utf-8")), main_rows)
     controls = doc["controls"]
     l3_rows = [r for r in main_rows if r["final_triage_tier"] == "L3_misconduct"]
 
