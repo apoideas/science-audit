@@ -1,5 +1,5 @@
 {
-  "config_sha256": "c965a56ed2ad05380bb17a3b930d2b0b44e8f036d9f104c2384c71d2bd697d97",
+  "config_sha256": "a7e8acc7141dba18a7f5cd1f419b65a022e0a004f6cacb8acb27863af57297aa",
   "groups": {
     "adjudicated_by": [
       {
@@ -10,28 +10,28 @@
       },
       {
         "empirical": 833,
-        "fraction": 0.021608643457382955,
-        "selected": 18,
+        "fraction": 0.06602641056422569,
+        "selected": 55,
         "value": "Tier2A_Flash"
       },
       {
         "empirical": 113,
-        "fraction": 0.017699115044247787,
-        "selected": 2,
+        "fraction": 0.04424778761061947,
+        "selected": 5,
         "value": "Tier2B_Pro"
       }
     ],
     "cohort": [
       {
         "empirical": 1000,
-        "fraction": 0.01,
-        "selected": 10,
+        "fraction": 0.03,
+        "selected": 30,
         "value": "E"
       },
       {
         "empirical": 1000,
-        "fraction": 0.01,
-        "selected": 10,
+        "fraction": 0.03,
+        "selected": 30,
         "value": "M"
       }
     ],
@@ -44,14 +44,14 @@
       },
       {
         "empirical": 803,
-        "fraction": 0.0049813200498132005,
-        "selected": 4,
+        "fraction": 0.0112079701120797,
+        "selected": 9,
         "value": 1
       },
       {
         "empirical": 311,
-        "fraction": 0.05144694533762058,
-        "selected": 16,
+        "fraction": 0.1639871382636656,
+        "selected": 51,
         "value": 2
       },
       {
@@ -64,8 +64,8 @@
     "final_triage_tier": [
       {
         "empirical": 313,
-        "fraction": 0.06389776357827476,
-        "selected": 20,
+        "fraction": 0.19169329073482427,
+        "selected": 60,
         "value": "L2_minor"
       },
       {
@@ -114,80 +114,80 @@
       },
       {
         "empirical": 104,
-        "fraction": 0.0,
-        "selected": 0,
+        "fraction": 0.019230769230769232,
+        "selected": 2,
         "value": 2009
+      },
+      {
+        "empirical": 148,
+        "fraction": 0.06756756756756757,
+        "selected": 10,
+        "value": 2010
       },
       {
         "empirical": 148,
         "fraction": 0.02027027027027027,
         "selected": 3,
-        "value": 2010
-      },
-      {
-        "empirical": 148,
-        "fraction": 0.006756756756756757,
-        "selected": 1,
         "value": 2011
       },
       {
         "empirical": 188,
-        "fraction": 0.010638297872340425,
-        "selected": 2,
+        "fraction": 0.02127659574468085,
+        "selected": 4,
         "value": 2012
       },
       {
         "empirical": 152,
-        "fraction": 0.0,
-        "selected": 0,
+        "fraction": 0.03289473684210526,
+        "selected": 5,
         "value": 2013
       },
       {
         "empirical": 151,
-        "fraction": 0.006622516556291391,
-        "selected": 1,
+        "fraction": 0.019867549668874173,
+        "selected": 3,
         "value": 2014
       },
       {
         "empirical": 146,
-        "fraction": 0.0136986301369863,
-        "selected": 2,
+        "fraction": 0.04794520547945205,
+        "selected": 7,
         "value": 2015
       },
       {
         "empirical": 124,
-        "fraction": 0.024193548387096774,
-        "selected": 3,
+        "fraction": 0.04838709677419355,
+        "selected": 6,
         "value": 2016
       },
       {
         "empirical": 151,
-        "fraction": 0.006622516556291391,
-        "selected": 1,
+        "fraction": 0.019867549668874173,
+        "selected": 3,
         "value": 2017
       },
       {
         "empirical": 100,
-        "fraction": 0.01,
-        "selected": 1,
+        "fraction": 0.03,
+        "selected": 3,
         "value": 2018
       },
       {
         "empirical": 114,
-        "fraction": 0.017543859649122806,
-        "selected": 2,
+        "fraction": 0.05263157894736842,
+        "selected": 6,
         "value": 2019
       },
       {
         "empirical": 161,
-        "fraction": 0.0,
-        "selected": 0,
+        "fraction": 0.012422360248447204,
+        "selected": 2,
         "value": 2020
       },
       {
         "empirical": 60,
-        "fraction": 0.0,
-        "selected": 0,
+        "fraction": 0.016666666666666666,
+        "selected": 1,
         "value": 2021
       },
       {
@@ -204,8 +204,8 @@
       },
       {
         "empirical": 17,
-        "fraction": 0.0,
-        "selected": 0,
+        "fraction": 0.058823529411764705,
+        "selected": 1,
         "value": 2024
       },
       {
@@ -230,20 +230,20 @@
       },
       {
         "empirical": 200,
-        "fraction": 0.04,
-        "selected": 8,
+        "fraction": 0.085,
+        "selected": 17,
         "value": 101
       },
       {
         "empirical": 200,
-        "fraction": 0.0,
-        "selected": 0,
+        "fraction": 0.105,
+        "selected": 21,
         "value": 201
       },
       {
         "empirical": 200,
-        "fraction": 0.0,
-        "selected": 0,
+        "fraction": 0.05,
+        "selected": 10,
         "value": 301
       },
       {
@@ -302,7 +302,7 @@
       "sha256": "2d053b881d94294578b48c3dc1e448d30dbecd3712810d51163362385007efa6"
     }
   },
-  "papers_csv_sha256": "6d99aefc188ab0b4d579f25e81548a8f40b5d1364bda2682a209172f32bb9bb7",
+  "papers_csv_sha256": "18f9d828576864d288e22a2bc1d57efe93af90b3287c6f62f33a357e0096a501",
   "plan": {
     "block_width": 100,
     "cohorts": {
@@ -332,14 +332,27 @@
       "publication_year",
       "rank_block"
     ],
-    "limit_per_cohort": 10
+    "limit_per_cohort": 30
   },
   "schema_version": 1,
-  "shared_dois": {},
+  "shared_dois": {
+    "10.1126/science.1215039": [
+      {
+        "cohort": "E",
+        "rank": 2,
+        "tier": "L2_minor"
+      },
+      {
+        "cohort": "M",
+        "rank": 386,
+        "tier": "L2_minor"
+      }
+    ]
+  },
   "totals": {
     "empirical": 2000,
-    "fraction": 0.01,
-    "selected": 20
+    "fraction": 0.03,
+    "selected": 60
   },
-  "unique_dois": 20
+  "unique_dois": 59
 }

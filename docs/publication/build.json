@@ -3,16 +3,17 @@
     "audits/entomology_top1000_2006/registry.json": "25526c334a813e6061ebe7a2a3bf6c4bbda8fe5d0b54dbaf6f00b75f370721f6",
     "audits/nature_science_top1000_2006/registry.json": "2d053b881d94294578b48c3dc1e448d30dbecd3712810d51163362385007efa6",
     "configs/all.toml": "eb4b2801c0d817a8a87f5fe65ac38ef4aa64efe99f5e086b72ec88f59fea6212",
-    "configs/comparisons.toml": "c965a56ed2ad05380bb17a3b930d2b0b44e8f036d9f104c2384c71d2bd697d97",
+    "configs/comparisons.toml": "a7e8acc7141dba18a7f5cd1f419b65a022e0a004f6cacb8acb27863af57297aa",
     "configs/level3-minor.toml": "aef4c8259e845c1d3c2dcbd1aee16c8a6334c531a30a5e08115884d159bdb1fa",
     "docs/case-data.json": "3154ec4ccab88a9f24fa103a59617a0b0ef89de1fa42c7d8f5115434e6b34a79",
-    "docs/finding-index.json": "f8fe05cc27c19a752ea04052e0187edbd4797241901d90c5ec85dd29ca33cb9b",
+    "docs/finding-index.json": "6151af19448e1b84d43c7dd9b803772fe266cda6f4146a8abc0a8bad0d669f30",
     "docs/manuscript/00_abstract.md": "2734db5a0c7cfb99a3dda4a14f9b9f97f278ed00b66347e7176348fc2e72b4e4",
     "docs/manuscript/01_decisions.md": "8c5ef6f0b6ad464e3d191c6a607da1ec87d6401921f3d4ae8e934a691c58e4fe",
     "docs/manuscript/02_cohorts.md": "b600b995f7e2802fbbf285feddd1fc87651a50c018dd5f86ddb465d61822e4d5",
     "docs/manuscript/03_controls.md": "141d94e6caefb5da5d77b1be73cef1fd6963d702bcf76346ecc606e7d7a077af",
     "docs/manuscript/04_reuse.md": "1e225cd834488cfd480a50a12cbf7e08c48f04d203519a2207966f01fb58c857",
-    "docs/manuscript/05_atlas.md": "251c09f0e1efddda5d2530abf7eeaafa4bc1f69cb34212ac553f02f38048df36",
+    "docs/manuscript/04_years.md": "a34171cded676fb184e83fa85c635505e250eb41a2836ae5a21e70dd271bd18c",
+    "docs/manuscript/05_atlas.md": "c2a09dcda304a922157bb85fe48aa4f9f8facc219c5c8800112da7bb0082a1ce",
     "docs/manuscript/06_mao.md": "f0d6dbb17eac79dd2ce1d7a92a14407f5476cbf9df440885a18886e810519543",
     "docs/manuscript/07_resistance.md": "3548cabc9451c1053a6d7c41686fbaf64cc449fa160d45bd40daec5b242ee493",
     "docs/manuscript/08_interval.md": "056ef577e2e6f213aee9a8a897687bec8c0876ddce13a9c5d63536450197fc7c",
@@ -29,18 +30,22 @@
     "docs/manuscript/19_register.md": "e8f0c10ebad05f596d85ef576c20772073f5b6acd0978bdc328ebf9c2b9f8fb0",
     "docs/manuscript/20_register.md": "eb7ed199a85946638a6f44f6050caab5af1852d838d6fb68a42b179c9a012069",
     "docs/manuscript/21_discordance.md": "c9f77de59fb636d7a63b0da6e48df6a3cf218f4743ecc4f1eac772d0cfc8b084",
-    "docs/manuscript/22_minor_ento.md": "dab1da43219c837c96cc5d03084a340fb44d691d3b9cd6407f6bc97c8ede45f4",
+    "docs/manuscript/22_minor_ento.md": "bf0dedf4caeda0509be29c76fad4dae802f4e86168ddf26f9b62aa55431b5a48",
+    "docs/manuscript/22_more_0.md": "460a758fa9cb527d3253890177be1f016d0e17b5408e4188f2b2f8734255c2ab",
+    "docs/manuscript/22_more_1.md": "d4971050d3123e7566ebf09c1c195ad80bfbb162f3f8c012dd4a0fde7ceefa27",
     "docs/manuscript/23_minor_multi.md": "bf6709ed38feef60a1e0c3b6f5466fe06cc35cf17c6e522577caec0c376bdbb0",
+    "docs/manuscript/23_more_0.md": "292be0e24361bcd02c42e284420b3717788d4b8893d24f5134ea1c32380f1aba",
+    "docs/manuscript/23_more_1.md": "69eee1683f0edd5986308d2af1c49627aad8b56b514255be4318d6a7ac180ab5",
     "docs/manuscript/24_discussion.md": "9ccccc9c09988b264c29b53a960772f2507e4820bcf6f0ee42573fc9965b4675",
     "docs/manuscript/99_references.md": "bdaf0cb7e6e5178804448b09006f2ae23550d1bf5561025472d7bbf93924f913",
     "docs/manuscript/AGENTS.md": "dc333e2f03e83800eed6ce7480dca8ab4e2aa184caa19ad7a9f66e3ed3f51621",
-    "docs/manuscript/README.md": "17a08bba4e57a9fb9aca33c66647150bfdf11cdf4e316bae7dbd29eea5322c28",
+    "docs/manuscript/README.md": "50a17b4b029f8aa5cbbd334b218a9d51b543deee53270fa0dfa0c1c8bb4223da",
     "docs/manuscript/assets/graphical-abstract.png": "9f6a6b9b3b7ee942afa0e997f3255cd43a29eca22fabffbeadc340b1ee3aa264",
     "docs/manuscript/config.yaml": "64500c4137fe9ed5202e8f6fa4efa7d98f93fd85f8cc774ba7116a3cf5b35477",
     "docs/manuscript/figures/bee.png": "259111b27e64d9f028496fda36c106d705af0102811f589553def75dffb79961",
     "docs/manuscript/figures/cold.png": "3572729dd44073a338f043fb9ec0da98d496a65242309cb46a439b38b5267754",
     "docs/manuscript/figures/cricket.png": "465ad3c288addbcdc10601b067822cf1e8c2222d31acab64541704b86ed486bc",
-    "docs/manuscript/figures/figure_registry.json": "506f5fff99407681eb7935bed5b6b54c025f4202a274c33b6ef6941e70e8c7c0",
+    "docs/manuscript/figures/figure_registry.json": "c4133192f6de35c6c767dcb421aa8842d4a96cdbe6ac00e7ef5c71ac624d18a0",
     "docs/manuscript/figures/interval.png": "6d409cbe4c5e259433748cefc1f337c8a1faa34b7967631c4affaa2b07ed70c2",
     "docs/manuscript/figures/levels.png": "21d011ba5fb1baa58d02e632777f7c3cd0ce7fb3a7a4b84812482ea7dd2c1fb4",
     "docs/manuscript/figures/mao.png": "916dfa169055eab22fc86153e62e50319ee94b91517744e8b8fd77c38af59ff0",
@@ -51,35 +56,39 @@
     "docs/manuscript/figures/rice.png": "088772043b2398f8c581260cbd408d1cd716f0778be28a6c96761053068fdaae",
     "docs/manuscript/figures/signals.png": "d1af847933d12fa25e41f9be8127453428940d7ce78137e715b2c81ba615521b",
     "docs/manuscript/figures/silkworm.png": "48050e947556207e88df77a04a5c78c0df566ac8ae931bf15f5969d45f38a8b0",
-    "docs/manuscript/preamble.md": "93dc0e4687b313dde55a47b846021154957b0acffd5ffc692c1ee77d3f558e71",
-    "docs/manuscript/references.bib": "8f88476ee3004c5629143098896d3d0b0fa49633b97b822b98d8ccbaf27a6d02",
+    "docs/manuscript/figures/yearmix.png": "49a6b7456ba6aa7597a055c8eabf1bd243cd93105d5b61dc916f8b83eefa0e8b",
+    "docs/manuscript/preamble.md": "cb9ed0d521906287396bc7a825e53e4d24f923edc7512e117a616b00a1b90fe9",
+    "docs/manuscript/references.bib": "2d5d8542a0849ea1423ab7ccee88b0fe11d26d99d18b6b8e04086f627f3c8fa7",
     "docs/pollen-check.json": "0b1c44af9220e3b94b526e32a6427bfb775b28638d320bfcf6eded19f3a8f70b",
+    "docs/standardized.json": "0758a290bda70eec5e7ace2296a0030c0335a8f243aacf92fa29932b7f9b55b8",
     "docs/summary.json": "953ce14db857d0656b7744ca3bd4d9600f6888de2d1a25bcc9bbd546f2d561cc",
     "docs/worked-example.json": "45cb0fdea423792ca00d0c26c015109e6cd3e647cf33806cc94a5056a44dbbf7",
     "scripts/atlas.py": "84f22f5c19212fc05c84e8442bf3ab51666269089cf53bd6067e8a62b52ef15b",
     "scripts/case_figures.py": "e1f439d5f2f214516b5fc9196b74216ebfaba222c1d5c1a1b4bdcadc53b928ec",
-    "scripts/check_manuscript.py": "f499a9e06e20576001c65ee14d47be8945a0543e738d082b865e3aabd0510e26",
-    "scripts/figures.py": "b33ee344f86fb715396fb7d47ed77c427eb43f8ae06918346e243b855aa979af",
-    "scripts/manuscript.sh": "a42a71bd666f1c90742cef741353606f117f03deaca889e3fffc5089282f2594",
+    "scripts/check_manuscript.py": "ef3f1bc5bad474c5bfec43fb1dd3c8a902298f7e9bcd8369a40dd2db5fd9ac67",
+    "scripts/figures.py": "c5f3932ea33a9c2284e099bf4c687bee94979f06dcfb5ab74c7f16bd00be13b6",
+    "scripts/manuscript.sh": "e2a5184c70ef794675cd0169fd2fc6059dbd5fdf56fedeb847add2e35bbdf6d2",
     "scripts/pollen.py": "27713ee9350fc3fe091cd6fb9632a0d143ded168a2c0da69151cb3561fcd1cb8",
-    "scripts/publication.py": "0d1969f36a9a5fd102479d735443fdcdd3b3ddf2a609e658ec8be335f62b27ac",
+    "scripts/publication.py": "74b85734f5592e564e89af0553ed6f07e726ffaa6abbad1611fb5f1078a41669",
     "scripts/supplement.py": "45042f3ba1edd7fece5ad3a3e271de411282e4459e86dcfe34cc28a2f44acc5c",
     "scripts/worked_example.py": "03c5d90a72b26d7b987f7e82a99b695b76c473bf7b519e624f3f9fc4115564d6",
     "src/ento_audit/analysis.py": "32e530a5cdf54c95f7119f3d40e2b45f026ad847a985602a259c4f4a9ce891ea",
     "src/ento_audit/explore.py": "ed445cce8bba5d1bb003b6f784bc827cbb7392a1e76d11a6d0227c2079df8ac5",
     "src/ento_audit/release.py": "111999bb04064341168a4f4947ae8576e0e9c9c50d9f38e3eb2b84fb8d12a2f4",
+    "src/ento_audit/standardize.py": "8491b5502c57bffaa46db2a642e9c4e59307aa21b860189ea8ec4fa90a833d5c",
     "uv.lock": "4f5ef7ebc9dbf454fb70b994764f8a1a31816217ea6aa45095bdbf7a2e12fa5b"
   },
   "page_checks": {
     "navigation": {
-      "contents_destinations": 27,
-      "issues": 111,
-      "papers": 89
+      "contents_destinations": 32,
+      "entries": 129,
+      "issues": 151,
+      "papers": 128
     },
     "numbered": {
       "def": 1,
-      "eq": 7,
-      "fig": 13,
+      "eq": 8,
+      "fig": 14,
       "prop": 1,
       "tbl": 6
     },
@@ -94,7 +103,7 @@
         "graphics": 0,
         "heading": "Table of contents",
         "page": 2,
-        "words": 718
+        "words": 912
       },
       {
         "graphics": 0,
@@ -127,170 +136,212 @@
         "words": 447
       },
       {
+        "graphics": 1,
+        "heading": "Sensitivity to publication year",
+        "page": 8,
+        "words": 388
+      },
+      {
         "graphics": 0,
         "heading": "Results",
-        "page": 8,
-        "words": 385
+        "page": 9,
+        "words": 398
       },
       {
         "graphics": 1,
         "heading": "Mao et al. — Repeated values in leaf chemistry",
-        "page": 9,
+        "page": 10,
         "words": 279
       },
       {
         "graphics": 1,
         "heading": "Tong et al. — A correlation matrix under a common sample",
-        "page": 10,
+        "page": 11,
         "words": 261
       },
       {
         "graphics": 1,
         "heading": "Perumalsamy et al. — An estimate outside its interval",
-        "page": 11,
+        "page": 12,
         "words": 300
       },
       {
         "graphics": 1,
         "heading": "Tong et al. — Calculated means in sample columns",
-        "page": 12,
+        "page": 13,
         "words": 265
       },
       {
         "graphics": 1,
         "heading": "Li et al. — Group sizes implied by standard errors",
-        "page": 13,
+        "page": 14,
         "words": 299
       },
       {
         "graphics": 1,
         "heading": "Bayram et al. — A unit error in extracted text",
-        "page": 14,
+        "page": 15,
         "words": 288
       },
       {
         "graphics": 1,
         "heading": "Chen et al. — Comparing plant photographs",
-        "page": 15,
+        "page": 16,
         "words": 258
       },
       {
         "graphics": 1,
         "heading": "Bawa et al. — Bounding the spread of nutrient values",
-        "page": 16,
+        "page": 17,
         "words": 274
       },
       {
         "graphics": 1,
         "heading": "Guo et al. — Matching digits in a rice workbook",
-        "page": 17,
+        "page": 18,
         "words": 288
       },
       {
         "graphics": 1,
         "heading": "Nguyen et al. — Similarities across catecholamine measurements",
-        "page": 18,
+        "page": 19,
         "words": 245
       },
       {
         "graphics": 0,
         "heading": "Serious L2 · entomology ranks 21–259",
-        "page": 19,
+        "page": 20,
         "words": 424
       },
       {
         "graphics": 0,
         "heading": "Serious L2 · entomology ranks 267–561",
-        "page": 20,
+        "page": 21,
         "words": 423
       },
       {
         "graphics": 0,
         "heading": "Serious L2 · entomology ranks 562–851",
-        "page": 21,
+        "page": 22,
         "words": 387
       },
       {
         "graphics": 0,
         "heading": "Serious L2 · entomology ranks 852–992",
-        "page": 22,
+        "page": 23,
         "words": 395
       },
       {
         "graphics": 0,
         "heading": "Serious L2 · Nature and Science",
-        "page": 23,
+        "page": 24,
         "words": 349
       },
       {
         "graphics": 1,
         "heading": "Minor L2 — All level-three signals outside the serious tiers",
-        "page": 24,
+        "page": 25,
         "words": 470
       },
       {
         "graphics": 0,
         "heading": "Minor L2 — Entomology comparison papers",
-        "page": 25,
+        "page": 26,
         "words": 427
       },
       {
         "graphics": 0,
+        "heading": "Minor L2 — Entomology ranks 140–209",
+        "page": 27,
+        "words": 465
+      },
+      {
+        "graphics": 0,
+        "heading": "Minor L2 — Entomology ranks 213–278",
+        "page": 28,
+        "words": 451
+      },
+      {
+        "graphics": 0,
         "heading": "Minor L2 — Nature and Science comparison papers",
-        "page": 26,
-        "words": 443
+        "page": 29,
+        "words": 444
+      },
+      {
+        "graphics": 0,
+        "heading": "Minor L2 — Nature and Science ranks 156–295",
+        "page": 30,
+        "words": 440
+      },
+      {
+        "graphics": 0,
+        "heading": "Minor L2 — Nature and Science ranks 309–393",
+        "page": 31,
+        "words": 451
       },
       {
         "graphics": 0,
         "heading": "Discussion",
-        "page": 27,
+        "page": 32,
         "words": 523
       },
       {
         "graphics": 0,
         "heading": "References and source notes",
-        "page": 28,
-        "words": 534
+        "page": 33,
+        "words": 510
       },
       {
         "graphics": 0,
         "heading": "References continued",
-        "page": 29,
-        "words": 523
+        "page": 34,
+        "words": 548
       },
       {
         "graphics": 0,
         "heading": "References continued",
-        "page": 30,
+        "page": 35,
+        "words": 540
+      },
+      {
+        "graphics": 0,
+        "heading": "References continued",
+        "page": 36,
+        "words": 496
+      },
+      {
+        "graphics": 0,
+        "heading": "References continued",
+        "page": 37,
         "words": 536
       },
       {
         "graphics": 0,
         "heading": "References continued",
-        "page": 31,
-        "words": 543
+        "page": 38,
+        "words": 557
       },
       {
         "graphics": 0,
         "heading": "References continued",
-        "page": 32,
-        "words": 530
+        "page": 39,
+        "words": 527
       },
       {
         "graphics": 0,
         "heading": "References continued",
-        "page": 33,
-        "words": 158
+        "page": 40,
+        "words": 96
       }
     ],
-    "pdf_sha256": "8a6e416cd1092be24ed19f793f225d53f8b4de63599c198696c25acddcec5997"
+    "pdf_sha256": "a19edb7bd4934b1b23cfda854da6069c13eed21900b2b8d4257aa2b782a89764"
   },
   "register": {
     "minor_index": 313,
     "pages": 183,
     "papers": 2000
   },
-  "source_revision": "cbd4088e71b2025fa7d777ceed575a2623d4aed1",
+  "source_revision": "8786846f8c4d3349f07c1774cb402dc9a73eef52",
   "template_revision": "3eb31fe774097a36a3cef9d9e3ad386e1509669f",
   "validation": {
     "Artifact manifest": true,

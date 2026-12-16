@@ -1,13 +1,13 @@
 {
   "README.md": {
-    "bytes": 3799,
-    "sha256": "d1fe04efed2a0ffa9165528440968f029c93b49506d15a124e833897d6d7f98f"
+    "bytes": 3847,
+    "sha256": "d6b360d4a6bd1d8d0ca2d283385d314c1076c3a525327a2c43c7725b7b4096e7"
   },
   "Science-Audit.pdf": {
     "author": "Tucker Chambers; Daniel Ari Friedman",
-    "bytes": 1782885,
-    "pages": 33,
-    "sha256": "8a6e416cd1092be24ed19f793f225d53f8b4de63599c198696c25acddcec5997",
+    "bytes": 1909646,
+    "pages": 40,
+    "sha256": "a19edb7bd4934b1b23cfda854da6069c13eed21900b2b8d4257aa2b782a89764",
     "title": "From screening signals to case review"
   },
   "all/analysis.json": {
@@ -19,26 +19,33 @@
     "sha256": "dda5602c317d6e689fce651ffc9e1549c8e3a5ff2312527db6b4189d20516e1d"
   },
   "articles.json": {
-    "bytes": 72862,
-    "sha256": "686b86d68b5f5a954cfef116521eb94c672b23340a6edba3998bc93c41baa16e"
+    "bytes": 105189,
+    "sha256": "3102cbae938cd206a480f987f13bbc2ae0c973dc38c4ba42c0725f9d8975454b"
   },
   "build.json": {
-    "bytes": 12748,
-    "sha256": "1f6e25c4231bcc109b422df4fa63fea172b12cb9c7d96d1b5755e944bcc8dd03"
+    "bytes": 14574,
+    "sha256": "aeef18196097ce25a0acd7815f26da5dde06c4ed4a247d545996eb0f3a1816bc"
   },
   "comparisons/analysis.json": {
-    "bytes": 7021,
-    "sha256": "a788507237ef86254c303570b11e939084ac64b2efe2171549dc6c3e940cb9d1"
+    "bytes": 7319,
+    "sha256": "eb3ceec5ea4d42984b5d11029fd83b2cecf88b8158d7e25c8d6e1a4e1baae3a4"
   },
   "comparisons/papers.csv": {
-    "bytes": 3876,
-    "sha256": "6d99aefc188ab0b4d579f25e81548a8f40b5d1364bda2682a209172f32bb9bb7"
+    "bytes": 11517,
+    "sha256": "18f9d828576864d288e22a2bc1d57efe93af90b3287c6f62f33a357e0096a501"
   },
   "history/case-atlas.pdf": {
     "author": "Tucker Chambers; Daniel Ari Friedman",
     "bytes": 1676693,
     "pages": 27,
     "sha256": "b205aa1e2db0eaa829b96a68a20fea8150f9bfc4468582ca1da1ff6178ea3521",
+    "title": "From screening signals to case review"
+  },
+  "history/expanded.pdf": {
+    "author": "Tucker Chambers; Daniel Ari Friedman",
+    "bytes": 1782885,
+    "pages": 33,
+    "sha256": "8a6e416cd1092be24ed19f793f225d53f8b4de63599c198696c25acddcec5997",
     "title": "From screening signals to case review"
   },
   "history/illustrated.pdf": {
@@ -63,8 +70,8 @@
     "title": "From screening signals to case review"
   },
   "issues.csv": {
-    "bytes": 25430,
-    "sha256": "1b3472e98950817962c07b087ed28b9fe917f6b3036b545c9c46e959e3eb5c02"
+    "bytes": 33979,
+    "sha256": "452294d8d1d59ea3f124fe5061ad1a6403a7f344b74842149ebe25c23b3afc3e"
   },
   "level3-minor/analysis.json": {
     "bytes": 6774,
@@ -88,6 +95,20 @@
     "sha256": "70a40b7ec2b552f37b53bfa90e0615894521868ae9703f157931e32a895d039b",
     "title": "Yellow Mealworm Protein for Food Purposes - Extraction and Functional Properties"
   },
+  "sources/E142.pdf": {
+    "author": "",
+    "bytes": 533739,
+    "pages": 11,
+    "sha256": "01c5c6b32e18364660f0cabad5f9ae9bb6d2df8586d926e8a3614a97dec501dd",
+    "title": "pone.0076548 1..11"
+  },
+  "sources/E177.pdf": {
+    "author": "",
+    "bytes": 4458844,
+    "pages": 19,
+    "sha256": "2f3a86b72dd8e5e7008089f5d4b2c29a898f41d893e6d88d890b31a4a516b4c5",
+    "title": ""
+  },
   "sources/E180.pdf": {
     "author": "Geoffrey R. Williams",
     "bytes": 1227377,
@@ -95,12 +116,54 @@
     "sha256": "74e828a99c4fd5a62e9988ac3d52cd26d52638b714dca87d0c9f15812edbba86",
     "title": "Neonicotinoid pesticides severely affect honey bee queens"
   },
+  "sources/E181.pdf": {
+    "author": "",
+    "bytes": 730116,
+    "pages": 12,
+    "sha256": "b0989146b99924983ce471285f4a59a6a2cdc56ae09263b37fe5356f4643e2e6",
+    "title": "pone.0009607 1..12"
+  },
+  "sources/E183.pdf": {
+    "author": "",
+    "bytes": 403191,
+    "pages": 8,
+    "sha256": "f6ceddaab15847d84b31f611731d8c18942b242434597c5c78c970ece78b93e0",
+    "title": "pone.0103891 1..8"
+  },
+  "sources/E204.pdf": {
+    "author": "Rodolfo Jaffé, Nathaniel Pope, Airton Torres Carvalho, Ulysses Madureira Maia, Betina Blochtein, Carlos Alfredo Lopes de Carvalho, Gislene Almeida Carvalho-Zilse, Breno Magalhães Freitas, Cristiano Menezes, Márcia de Fátima Ribeiro, Giorgio Cristino Venturieri, Vera Lucia Imperatriz-Fonseca",
+    "bytes": 3134112,
+    "pages": 21,
+    "sha256": "538c9219dac4078ed3c47e101856990506d5042f48f87289ebd2ab9353acf3c9",
+    "title": "Bees for Development: Brazilian Survey Reveals How to Optimize Stingless Beekeeping"
+  },
   "sources/E208.pdf": {
     "author": "Shaphan Yong Chia, Chrysantus Mbi Tanga, Fathiya M. Khamis, Samira A. Mohamed, Daisy Salifu, Subramanian Sevgan, Komi K. M. Fiaboe, Saliou Niassy, Joop J. A. van Loon, Marcel Dicke, Sunday Ekesi",
     "bytes": 3592543,
     "pages": 26,
     "sha256": "c64c526ed723334c02013e185617decd368227e5f33cdf0e58e0ca41d7e1b041",
     "title": "Threshold temperatures and thermal requirements of black soldier fly Hermetia illucens: Implications for mass production"
+  },
+  "sources/E209.pdf": {
+    "author": "Elizabeth Y. Long",
+    "bytes": 502355,
+    "pages": 12,
+    "sha256": "d6b490e73a38ab94a1252c2214c50d7e045599781e70c4efba910074e5c2fb03",
+    "title": "Non-cultivated plants present a season-long route of pesticide exposure for honey bees"
+  },
+  "sources/E217.pdf": {
+    "author": "",
+    "bytes": 3866887,
+    "pages": 15,
+    "sha256": "6f11c9f7a6aa8c4a22b5f10be7e94799696caef152a9539af38e82ffe11d7b6f",
+    "title": "pgen.1001159 1..15"
+  },
+  "sources/E236.pdf": {
+    "author": "Simone Tosi",
+    "bytes": 1581039,
+    "pages": 8,
+    "sha256": "2beee9d3e0d933462602f2c2ec51a037cc91fd27cb670516fb0fbf1045a37e52",
+    "title": "A common neonicotinoid pesticide, thiamethoxam, impairs honey bee flight ability"
   },
   "sources/E240.pdf": {
     "author": "Galen P. Dively, Michael S. Embrey, Alaa Kamel, David J. Hawthorne, Jeffery S. Pettis",
@@ -116,6 +179,20 @@
     "sha256": "fbbc74d60dc0cafa6dac02ac877dc54f4126248ea0170f717b609ed6286eefe7",
     "title": "Gut Microbiota Mediate Insecticide Resistance in the Diamondback Moth, Plutella xylostella (L.)"
   },
+  "sources/E252.pdf": {
+    "author": "Judy Wu-Smart",
+    "bytes": 1977481,
+    "pages": 11,
+    "sha256": "5cb0cdc446879ff4e66bf9573a2c637c9b667aedeb4bf491494ab92f825fcfe7",
+    "title": "Sub-lethal effects of dietary neonicotinoid insecticide exposure on honey bee queen fecundity and colony development"
+  },
+  "sources/E255.pdf": {
+    "author": "Kirsten M. Ellegaard",
+    "bytes": 1314912,
+    "pages": 13,
+    "sha256": "41681678955edee782878c66ffa74732a76e42ea186e8e480597bb2a3fd1e879",
+    "title": "Genomic diversity landscape of the honey bee gut microbiota"
+  },
   "sources/E259.pdf": {
     "author": "",
     "bytes": 1074148,
@@ -129,6 +206,27 @@
     "pages": 12,
     "sha256": "8c3998ad7d3b76b465462a34c07998b475d06091cd8cae81e68f16c95308f090",
     "title": "pone.0091686 1..12"
+  },
+  "sources/E271.pdf": {
+    "author": "",
+    "bytes": 510939,
+    "pages": 11,
+    "sha256": "ac6e0ed37e0f31dd5b2844041ad9a79dae7e0758541557024b18c2f86aa9cdbb",
+    "title": "pone.0013181 1..11"
+  },
+  "sources/E272.pdf": {
+    "author": "Nikolay P. Kandul",
+    "bytes": 2227076,
+    "pages": 12,
+    "sha256": "f2e396f9ec5e7184d011cb457af2583350dc90623941f610929590d9dd9d3a88",
+    "title": "Transforming insect population control with precision guided sterile males with demonstration in flies"
+  },
+  "sources/E278.pdf": {
+    "author": "",
+    "bytes": 929551,
+    "pages": 10,
+    "sha256": "d0b9a740f1a8e59dce9c1acdc5fdac1befa655a3b339f18c1845b6b024524f95",
+    "title": ""
   },
   "sources/E307.pdf": {
     "author": "Ying-Bo Mao",
@@ -360,6 +458,13 @@
     "pages": 20,
     "sha256": "c8e5c49eda0f71b649714355984c79fdb9371dfb87e2d611737c16b6ac362ba9",
     "title": "A new coronavirus associated with human respiratory disease in China"
+  },
+  "sources/M295.pdf": {
+    "author": "Christopher J. Stewart",
+    "bytes": 5649081,
+    "pages": 20,
+    "sha256": "9a1a8546c0cd0fe8c3777cb1610fe3c815fdedbdd4ebf13ae13acfd5d0b5a6a9",
+    "title": "Temporal development of the gut microbiome in early childhood from the TEDDY study"
   },
   "sources/M446.pdf": {
     "author": "",
