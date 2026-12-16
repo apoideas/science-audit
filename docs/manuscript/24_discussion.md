@@ -14,6 +14,10 @@ The cases separate checks that require different kinds of evidence. The point es
 
 An assumption about the experimental unit can matter as much as a transcription. In [@fig:silkworm], a spreadsheet formula determines a value exactly from two other cells. The numerical effect of counting it again is reproducible. Establishing which cells entered the published analysis requires a separate record of the test. Similarly, the bound in [@eq:spread] depends on nonnegative observations and a specific definition of dispersion.
 
+## How the choice of comparison papers matters
+
+The four minor L2 entries at level three exhaust a defined cell in the cross-tabulation. The additional comparison papers answer a different question. Requiring a written headline makes it possible to formulate a check, but also selects on the completeness of the screening record. Changing the citation cutoff or the headline rule could change the mix of issues. The supplementary register and configurable filters allow these selections to be examined separately.
+
 ## What an independent evaluation should report
 
 A review of selected referrals cannot estimate how many discrepancies went undetected. The synthetic challenges test a narrow set of programmed examples. Future work should draw a probability sample across the full registry and retain cases where primary files are unavailable. Excluding unresolved papers could bias the result if access differs by venue, year or type of evidence [@begg].

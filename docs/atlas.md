@@ -1,8 +1,8 @@
 # Evidence behind the illustrated case review
 
-[Results](manuscript/05_atlas.md) · [Discussion](manuscript/21_discussion.md) · [Finding index](finding-index.json) · [Figure inputs](case-data.json) · [Bibliography](manuscript/references.bib)
+[Results](manuscript/05_atlas.md) · [Discussion](manuscript/24_discussion.md) · [Finding index](finding-index.json) · [Figure inputs](case-data.json) · [Bibliography](manuscript/references.bib)
 
-Results contains a subsection for each of 65 papers. The ten illustrated profiles follow historical L3 referrals. The 55 shorter reviews each identify the principal concern recorded at serious L2. Its finding headings follow the order of the archived evidence array. A matching value confirms a transcription or calculation only within the stated assumptions. The final paragraph specifies the records needed to resolve the question. The [source snapshot](https://github.com/apoideas/science-audit/tree/aff9f9d5899d762e793c4ad3a94af0bce1fc9370) preserves the original judgments.
+Results contains a subsection for each of 89 papers. The ten illustrated profiles follow historical L3 referrals. The illustrated findings follow their archived evidence arrays. The shorter reviews include all 55 serious L2 records and a defined group of 24 minor L2 records. A matching value confirms a transcription or calculation only within the stated assumptions. The final paragraph specifies the records needed to resolve the question. The [source snapshot](https://github.com/apoideas/science-audit/tree/aff9f9d5899d762e793c4ad3a94af0bce1fc9370) preserves the original judgments.
 
 ## What was checked
 
@@ -21,7 +21,7 @@ Results contains a subsection for each of 65 papers. The ten illustrated profile
 
 ## Coverage and publication updates
 
-The [entomology](manuscript/16_register.md) and [multidisciplinary](manuscript/20_register.md) registers give a verification question for the principal recorded concern in each of 55 serious L2 entries. The registers exclude minor L2 entries. The project retains all tiers in the [release analysis](summary.json). The paper also cites the Gill study when comparing cohorts.
+The [entomology](manuscript/16_register.md) and [multidisciplinary](manuscript/20_register.md) registers give a verification question for the principal recorded concern in each of 55 serious L2 entries. The [minor L2 extension](manuscript/21_discordance.md) covers all four remaining level-three entries, followed by the first ten other minor L2 entries with nonblank finding headlines in each cohort. The [entomology](manuscript/22_minor_ento.md) and [multidisciplinary](manuscript/23_minor_multi.md) comparisons are purposive samples. The project retains all tiers in the [release analysis](summary.json). The paper also cites the Gill study when comparing cohorts.
 
 The bibliography uses DOI metadata checked against [Crossref](https://api.crossref.org/works) in December 2026. To revisit a record, append its DOI to the works endpoint and inspect the title, date and update relations. The register links five notices across E240, M12, M253 and M513. For E240, the [publisher correction](https://doi.org/10.1371/journal.pone.0126043) changes the reported units. An update link alone does not resolve a screening question.
 

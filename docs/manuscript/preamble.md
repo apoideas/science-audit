@@ -28,16 +28,16 @@
   \hypertarget{tocstart}{}\pdfbookmark[1]{Table of contents}{contents}
   {\sffamily\bfseries\fontsize{24}{27}\selectfont Table of contents\par}
   \vspace{4pt}{\color{Sea}\hrule height 1pt}\vspace{7pt}
-  \begingroup\sffamily\fontsize{11}{15}\selectfont\setlength{\parskip}{1.5pt}
+  \begingroup\sffamily\fontsize{11}{14}\selectfont\setlength{\parskip}{1.5pt}
   \@starttoc{toc}\endgroup
   \vfill
   {\color{Sea}\hrule height 0.6pt}\vspace{7pt}
   {\sffamily\bfseries\color{Sea}Principal findings\par}
   Of 37 empirical entries at numerical level three, ten received final L3 decisions. The other 27 received L2 decisions. The field used to retrieve papers therefore changes the review population.\par
-  All 15 synthetic controls matched their intended broad tier. Those controls repeated five challenges, leaving the rate of missed natural errors unknown.\par
+  All 15 synthetic controls matched their intended broad tier. Five repeated challenges cannot measure missed natural errors.\par
   \vspace{5pt}
   {\sffamily\bfseries\color{Sea}How to follow a finding\par}
-  Each paper has a numbered subsection in Results. Open its PDF bookmark to jump to an individual issue. The first ten papers include a diagnostic figure and a link to the archived evidence. The remaining papers are grouped by cohort and citation rank.\par
+  Each paper has a numbered subsection in Results. Open its PDF bookmark to jump to an individual issue. The first ten papers include a diagnostic figure and a link to the archived evidence. The shorter reviews follow by tier and cohort.\par
 }
 \renewcommand*\l@subsection{\@dottedtocline{2}{1.5em}{3em}}
 \makeatother

@@ -2,13 +2,13 @@
 
 **Tucker Chambers and Daniel Ari Friedman** · Unreleased methods manuscript
 
-[Study scope](00_abstract.md) · [Decision fields](01_decisions.md) · [Cohorts and rank](02_cohorts.md) · [Controls](03_controls.md) · [Independent review](04_reuse.md) · [Results](05_atlas.md) · [Discussion](21_discussion.md) · [Case evidence](../atlas.md) · [Serious L2 register](16_register.md) · [References](references.bib)
+[Study scope](00_abstract.md) · [Decision fields](01_decisions.md) · [Cohorts and rank](02_cohorts.md) · [Controls](03_controls.md) · [Independent review](04_reuse.md) · [Results](05_atlas.md) · [Discussion](24_discussion.md) · [Case evidence](../atlas.md) · [Serious L2 register](16_register.md) · [References](references.bib)
 
 ![Graphical abstract showing how 37 level-three signals split into 10 L3, 23 serious L2 and 4 minor L2 entries](assets/graphical-abstract.png)
 
 ## Reading and extending Results
 
-The automatic table of contents links to each opening section, the illustrated papers, five groups of shorter reviews, the Discussion and the bibliography. The PDF outline includes each individual issue. The printed contents stays on one page by grouping the shorter reviews by citation rank.
+The automatic table of contents links to each opening section, the illustrated papers, eight groups of shorter reviews, the Discussion and the bibliography. The PDF outline includes each individual issue. The printed contents stays on one page by grouping the shorter reviews by citation rank.
 
 Each paper starts with a second-level Markdown heading. Every identified issue has its own third-level heading and a separate account of the observation or proposed check. Keep the headings in the [finding index](../finding-index.json) in reading order. Add the citation inside the corresponding paper section. The renderer generates the section numbers. The layout check verifies all contents destinations, the full paper and issue bookmark hierarchy, and DOI links.
 

@@ -54,7 +54,24 @@ def validate_sources():
         )
     expected = {}
     for tag, folder in zip(("E", "M"), COHORTS, strict=True):
-        for r in read(Path("audits") / folder / "registry.json"):
+        rows = read(Path("audits") / folder / "registry.json")
+        comparisons = [
+            r["citation_rank"]
+            for r in rows
+            if r["citation_rank"]
+            and r["final_triage_tier"] == "L2_minor"
+            and r["final_evidence_level"] != 3
+            and r["top_finding_headline"].strip()
+        ][:10]
+        for r in rows:
+            if (
+                r["citation_rank"]
+                and r["final_triage_tier"] == "L2_minor"
+                and (
+                    r["final_evidence_level"] == 3 or r["citation_rank"] in comparisons
+                )
+            ):
+                expected[tag + str(r["citation_rank"])] = (r["doi"], "L2_minor")
             if r["citation_rank"] and r["final_triage_tier"] in (
                 "L2_serious",
                 "L3_misconduct",
@@ -70,14 +87,18 @@ def validate_sources():
         re.split(r"^# ", results[1], maxsplit=1, flags=re.M)[0],
         flags=re.M,
     )
-    records = index["profiles"] + index["serious"]
+    records = index["profiles"] + index["serious"] + index["minor"]
     require(
         papers[1::2] == [r["paper_heading"] for r in records],
         "Results paper order or hierarchy mismatch",
     )
     actual = {}
     navigation = []
-    for group, tier in (("profiles", "L3_misconduct"), ("serious", "L2_serious")):
+    for group, tier in (
+        ("profiles", "L3_misconduct"),
+        ("serious", "L2_serious"),
+        ("minor", "L2_minor"),
+    ):
         for record in index[group]:
             rank = record["rank"]
             key = record["citation"]
@@ -98,7 +119,8 @@ def validate_sources():
                 f"Incomplete case review for {rank}",
             )
             require(
-                group != "serious" or len(issues) == 1, "Expected one principal concern"
+                group == "profiles" or len(issues) == 1,
+                "Expected one principal concern",
             )
             navigation.append(
                 {
@@ -112,7 +134,7 @@ def validate_sources():
             require(
                 "doi = {" + record["doi"] + "}" in bib[key], f"DOI mismatch for {rank}"
             )
-            if group == "serious":
+            if group != "profiles":
                 require(
                     all("https://doi.org/" + u in doc for u in record["updates"]),
                     f"Update missing for {rank}",
@@ -146,6 +168,9 @@ def validate_sources():
         "ranks": sorted(int(rank[1:]) for rank in actual),
         "profiles": len(index["profiles"]),
         "serious": len(index["serious"]),
+        "minor": len(index["minor"]),
+        "paper_count": len(records),
+        "issue_count": sum(len(r["findings"]) for r in records),
         "findings": sum(len(x["findings"]) for x in index["profiles"]),
         "bibliography": len(bib),
         "labels": labels,

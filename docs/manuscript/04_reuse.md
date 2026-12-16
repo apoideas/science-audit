@@ -1,6 +1,6 @@
 # Software and verification workflow
 
-The package supports two kinds of review. A maintainer can test whether the files describe a coherent release. A reviewer can use the same files to locate a claim and examine its origin. The second task begins where a successful software check ends.
+The release checker verifies the original exports. A separate configurable analysis reads the cohort paths and filters from a TOML file. It preserves the original ranks and reports both eligible and selected counts. A reader can therefore trace a selected paper back to the complete registry.
 
 ## A reproducible path through the package
 
@@ -9,7 +9,7 @@ The package supports two kinds of review. A maintainer can test whether the file
 | Rebuild the counts | `ento_audit.release` | Counts, ranks, paired fields and donor overlap |
 | Trace a decision | `registry.json` | DOI, cohort, final tier and last review stage |
 | Locate the source claim | `l3_cases/INDEX.json` | Case folder and evidence file |
-| Check the calculation | `verify.py` where present | Inputs, assumptions and alternative models |
+| Filter the records | `ento_audit.explore` | Selected rows, denominators and input hashes |
 | Rebuild the paper | `scripts/manuscript.sh` | Evidence checks and provenance receipt |
 : The release checker runs without a model or a network connection. The renderer uses the separately versioned Research Project Template [@template]. {#tbl:package}
 

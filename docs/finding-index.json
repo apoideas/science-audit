@@ -813,5 +813,271 @@
         "Figure versions in the archived manuscript"
       ]
     }
+  ],
+  "minor": [
+    {
+      "rank": "E246",
+      "doi": "10.3389/fmicb.2018.00025",
+      "citation": "e246",
+      "paper_heading": "E246 — Xia et al.",
+      "section": "21_discordance.md",
+      "findings": [
+        "Overall tests and individual contrasts"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E632",
+      "doi": "10.3390/insects8010012",
+      "citation": "e632",
+      "paper_heading": "E632 — Caparros Megido et al.",
+      "section": "21_discordance.md",
+      "findings": [
+        "Sample counts and residual degrees of freedom"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E876",
+      "doi": "10.1038/s41598-017-15308-6",
+      "citation": "e876",
+      "paper_heading": "E876 — Tosi and Nieh",
+      "section": "21_discordance.md",
+      "findings": [
+        "Which comparisons received a correction?"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M955",
+      "doi": "10.1038/nature11270",
+      "citation": "m955",
+      "paper_heading": "M955 — Atasoy et al.",
+      "section": "21_discordance.md",
+      "findings": [
+        "Repeated observations and error terms"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E2",
+      "doi": "10.1126/science.1215039",
+      "citation": "e2",
+      "paper_heading": "E2 — Henry et al.",
+      "section": "22_minor_ento.md",
+      "findings": [
+        "Bees clustered within colonies"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E9",
+      "doi": "10.1105/tpc.110.080788",
+      "citation": "e9",
+      "paper_heading": "E9 — Fernández-Calvo et al.",
+      "section": "22_minor_ento.md",
+      "findings": [
+        "Technical repeats and biological variation"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E23",
+      "doi": "10.1073/pnas.1818371116",
+      "citation": "e23",
+      "paper_heading": "E23 — Ramsey et al.",
+      "section": "22_minor_ento.md",
+      "findings": [
+        "Chi-square values and reported probabilities"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E32",
+      "doi": "10.1186/1741-7007-6-27",
+      "citation": "e32",
+      "paper_heading": "E32 — Duron et al.",
+      "section": "22_minor_ento.md",
+      "findings": [
+        "Species totals and infection counts"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E38",
+      "doi": "10.1038/ncomms12459",
+      "citation": "e38",
+      "paper_heading": "E38 — Woodcock et al.",
+      "section": "22_minor_ento.md",
+      "findings": [
+        "Relatedness among foraging species"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E82",
+      "doi": "10.1371/journal.pgen.1004775",
+      "citation": "e82",
+      "paper_heading": "E82 — Bergland et al.",
+      "section": "22_minor_ento.md",
+      "findings": [
+        "Variant prevalence and axis scaling"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E108",
+      "doi": "10.1186/s40168-017-0236-z",
+      "citation": "e108",
+      "paper_heading": "E108 — Cheng et al.",
+      "section": "22_minor_ento.md",
+      "findings": [
+        "Concentration units across sections"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E125",
+      "doi": "10.1371/journal.pone.0147791",
+      "citation": "e125",
+      "paper_heading": "E125 — Zhao et al.",
+      "section": "22_minor_ento.md",
+      "findings": [
+        "Extraction yield comparisons"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E126",
+      "doi": "10.1051/apido:2008015",
+      "citation": "e126",
+      "paper_heading": "E126 — Lourenço et al.",
+      "section": "22_minor_ento.md",
+      "findings": [
+        "Relative variation in expression measures"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "E136",
+      "doi": "10.1038/s41586-018-0420-8",
+      "citation": "e136",
+      "paper_heading": "E136 — Butterwick et al.",
+      "section": "22_minor_ento.md",
+      "findings": [
+        "Algebra of the reversal potential"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M18",
+      "doi": "10.1038/nature06536",
+      "citation": "m18",
+      "paper_heading": "M18 — Jones et al.",
+      "section": "23_minor_multi.md",
+      "findings": [
+        "Locations and event counts"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M52",
+      "doi": "10.1038/nature17946",
+      "citation": "m52",
+      "paper_heading": "M52 — Komor et al.",
+      "section": "23_minor_multi.md",
+      "findings": [
+        "Boundary values in the analysis script"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M61",
+      "doi": "10.1038/nature10777",
+      "citation": "m61",
+      "paper_heading": "M61 — Boström et al.",
+      "section": "23_minor_multi.md",
+      "findings": [
+        "Duration labels across experiments"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M67",
+      "doi": "10.1038/nature08975",
+      "citation": "m67",
+      "paper_heading": "M67 — Gupta et al.",
+      "section": "23_minor_multi.md",
+      "findings": [
+        "Column labels in a supplementary table"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M70",
+      "doi": "10.1038/s41586-022-05473-8",
+      "citation": "m70",
+      "paper_heading": "M70 — Kurki et al.",
+      "section": "23_minor_multi.md",
+      "findings": [
+        "Panel assignments for genetic associations"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M75",
+      "doi": "10.1038/nature14432",
+      "citation": "m75",
+      "paper_heading": "M75 — Louveau et al.",
+      "section": "23_minor_multi.md",
+      "findings": [
+        "Fields nested within specimens"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M106",
+      "doi": "10.1038/nature08780",
+      "citation": "m106",
+      "paper_heading": "M106 — Zhang et al.",
+      "section": "23_minor_multi.md",
+      "findings": [
+        "Purity measurements and eligibility"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M109",
+      "doi": "10.1038/s41586-019-1705-2",
+      "citation": "m109",
+      "paper_heading": "M109 — Bersuker et al.",
+      "section": "23_minor_multi.md",
+      "findings": [
+        "Replication behind confidence intervals"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M132",
+      "doi": "10.1038/nature08797",
+      "citation": "m132",
+      "paper_heading": "M132 — Vierbuchen et al.",
+      "section": "23_minor_multi.md",
+      "findings": [
+        "Current amplitude and unit prefixes"
+      ],
+      "updates": []
+    },
+    {
+      "rank": "M142",
+      "doi": "10.1038/nature14441",
+      "citation": "m142",
+      "paper_heading": "M142 — Prezioso et al.",
+      "section": "23_minor_multi.md",
+      "findings": [
+        "Training and evaluation patterns"
+      ],
+      "updates": []
+    }
   ]
 }

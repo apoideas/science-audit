@@ -14,7 +14,7 @@ class AtlasTests(unittest.TestCase):
         report = atlas.validate_sources()
         self.assertEqual(
             [report[k] for k in ("profiles", "findings", "serious", "bibliography")],
-            [10, 32, 55, 73],
+            [10, 32, 55, 97],
         )
         self.assertEqual(
             Counter(k.split(":")[0] for k in report["labels"]),
@@ -23,9 +23,9 @@ class AtlasTests(unittest.TestCase):
 
     def test_results_hierarchy(self):
         items = atlas.validate_sources()["navigation"]
-        self.assertEqual(len(items), 65)
-        self.assertEqual(sum(len(r["issues"]) for r in items), 87)
-        self.assertEqual(len({r["doi"] for r in items}), 65)
+        self.assertEqual(len(items), 89)
+        self.assertEqual(sum(len(r["issues"]) for r in items), 111)
+        self.assertEqual(len({r["doi"] for r in items}), 89)
 
     def test_reject_misplaced_sections_and_citations(self):
         original = Path.read_text

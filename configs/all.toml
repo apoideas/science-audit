@@ -1,0 +1,6 @@
+block_width = 100
+group_by = ["cohort", "final_triage_tier", "final_evidence_level", "adjudicated_by", "publication_year", "rank_block"]
+
+[cohorts]
+E = "../audits/entomology_top1000_2006/registry.json"
+M = "../audits/nature_science_top1000_2006/registry.json"

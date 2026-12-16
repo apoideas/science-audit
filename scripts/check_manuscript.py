@@ -54,7 +54,7 @@ def check_navigation(doc):
     for level, name, page in toc[start + 1 :]:
         if level == 1:
             break
-        if level == 2 and name.startswith("Serious L2"):
+        if level == 2 and name.startswith(("Serious L2", "Minor L2")):
             continue
         actual.append((level, normalize(name), page))
     expected = []

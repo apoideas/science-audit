@@ -1,6 +1,6 @@
 # Results
 
-The numerical screen and the final decision select different sets of papers. We traced all ten L3 referrals to 32 individual findings. The 55 serious L2 decisions add a second group of papers, each represented by its principal review question.
+The numerical screen and the final decision select different sets of papers. We traced all ten L3 referrals to 32 individual findings. The 55 serious L2 decisions add a second group of papers, each represented by its principal review question. We also examine 24 minor L2 decisions, including all four with numerical level three.
 
 The first ten subsections follow the public case manifests [@release]. Each illustration tests one question. The surrounding text distinguishes observations that can be checked directly from interpretations requiring original records. The paper citation identifies the object of review. The archived dossier supplies the screening claim.
 
@@ -22,7 +22,7 @@ The first ten subsections follow the public case manifests [@release]. Each illu
 
 **Interpreting the evidence**
 
-In [@tbl:atlas] a rank locates a record within a cohort. It does not measure the severity of the reported problem. Each numbered subsection identifies a paper. Its third-level headings distinguish separate issues within that paper. The serious L2 register continues the same numbering. Both tiers are historical classifications.
+In [@tbl:atlas] a rank locates a record within a cohort. It does not measure the severity of the reported problem. Each numbered subsection identifies a paper. Its third-level headings distinguish separate issues within that paper. The remaining papers follow in the same sequence of subsection numbers. All tiers are historical classifications.
 
 ::: {.definition #def:check title="Conditional check"}
 A conditional check asks whether reported quantities can coexist under explicit assumptions about sampling, units, calculation and rounding. A failed check identifies a conflict among those inputs.
