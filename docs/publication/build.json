@@ -7,9 +7,10 @@
     "configs/level3-minor.toml": "aef4c8259e845c1d3c2dcbd1aee16c8a6334c531a30a5e08115884d159bdb1fa",
     "configs/minor.toml": "7e70ec2fd70719b0531c37715a3e9da39318eed03910624ce21245f77dfc246d",
     "configs/probabilities.toml": "6b69cdabb71c3dd47e985ea5bd449007a33fa5ceffd38350e3bdcbd837d2d52c",
+    "configs/rechecks.toml": "d4259b53f5379a1cc7412228a5556318688bb97b146c2c2f3e841c8030009a60",
     "docs/case-data.json": "3154ec4ccab88a9f24fa103a59617a0b0ef89de1fa42c7d8f5115434e6b34a79",
     "docs/finding-index.json": "29c2d3a3b96cabbb3edacfeb02b35297335ad29fa31b3f9c52e96022d9b32f09",
-    "docs/fulltext.json": "d967a50a4e1783f4548592df32571447e6f45d440513c6110f174299b2f9aa1f",
+    "docs/fulltext.json": "5aa05da900670e5dff6f1d80b17382d7a80b6f460020e162105cd48b0335428a",
     "docs/manuscript/00_abstract.md": "2734db5a0c7cfb99a3dda4a14f9b9f97f278ed00b66347e7176348fc2e72b4e4",
     "docs/manuscript/01_decisions.md": "8c5ef6f0b6ad464e3d191c6a607da1ec87d6401921f3d4ae8e934a691c58e4fe",
     "docs/manuscript/02_cohorts.md": "b600b995f7e2802fbbf285feddd1fc87651a50c018dd5f86ddb465d61822e4d5",
@@ -19,38 +20,39 @@
     "docs/manuscript/05_atlas.md": "ad413125031404d71b374af5d49354bad2da01d6d9734a654fb84ee3279715a7",
     "docs/manuscript/06_mao.md": "f0d6dbb17eac79dd2ce1d7a92a14407f5476cbf9df440885a18886e810519543",
     "docs/manuscript/07_resistance.md": "3548cabc9451c1053a6d7c41686fbaf64cc449fa160d45bd40daec5b242ee493",
-    "docs/manuscript/08_interval.md": "056ef577e2e6f213aee9a8a897687bec8c0876ddce13a9c5d63536450197fc7c",
+    "docs/manuscript/08_interval.md": "cd24627e49bf7ea2894cbc6d003592ef6e32bbe1aa1c544757832a20585b1321",
     "docs/manuscript/09_silkworm.md": "cfe3f60edc559bfabc3e48125578201bb107f1b33e6a610c1280beaeec0afbec",
-    "docs/manuscript/10_bee.md": "919186091562b1e433a2d2c8e6cf7d47e74c73b648dd7587c47a1862b0e9dd09",
+    "docs/manuscript/10_bee.md": "6cdaeb508ebf1f6ec366b825c3ff9df3d927c891d50e84443ceca567fe4a9b83",
     "docs/manuscript/11_pollen.md": "5ecb800a6dbfc5fa1dd3b45c5e6aebbb66f0be3f7b0960d1fd95d98c825beaa0",
-    "docs/manuscript/12_plants.md": "88b94ed26ec05cf506da83b0080ef0b49e806a1da3aaad50d4ed6b73bf1f64c6",
+    "docs/manuscript/12_plants.md": "206a888fa96ac5c4c50875e26355542db50bd46ad540a1f04b001f29167e6070",
     "docs/manuscript/13_cricket.md": "7effaac6ea9893ee261a179483b198df0d7169c427d7c8680b3d301c5b1301cb",
     "docs/manuscript/14_rice.md": "1404caeff00424f612674d17ed7d0194650c2303ad5f69111443f2e9bddc41d1",
-    "docs/manuscript/15_cold.md": "71d32c62d2022a6024e83cad23f45d183db8e6da9e9a73394763df543988155b",
-    "docs/manuscript/16_register.md": "e87f8b9b37d503267bbf08489e49030cdc82927e794ae9fa30885d1d90686a0a",
-    "docs/manuscript/17_register.md": "402e69208bbc91ee30600969e9b3daec55287707c23f015a58675bf09333227e",
-    "docs/manuscript/18_register.md": "4986329f3b8919535bf0b66b6d86499d51f31d63ce6fe07f7a3bf42b0724631f",
-    "docs/manuscript/19_register.md": "e8f0c10ebad05f596d85ef576c20772073f5b6acd0978bdc328ebf9c2b9f8fb0",
-    "docs/manuscript/20_register.md": "eb7ed199a85946638a6f44f6050caab5af1852d838d6fb68a42b179c9a012069",
-    "docs/manuscript/21_discordance.md": "5732c8b2103f7a6702308cb68f516889f1957ddbddb39b54d722071f0ecdd101",
+    "docs/manuscript/15_cold.md": "8a898ed3aec9ddf908e70c539c7ae37c38646889908de6069a650fb4cfe02ae6",
+    "docs/manuscript/15_verification.md": "c83efdf6848d5474417748d0adcf5830b787bb1a8eb26d3d1dda27edc68f9506",
+    "docs/manuscript/16_register.md": "99debb1733ae7a2d08e2152471f9c6642cece2b9f5c58363503299af91913298",
+    "docs/manuscript/17_register.md": "b32d46c6478bb46f0db1cf0b5257e0859906e74a9e5d2597f2ee5d8358bb4c48",
+    "docs/manuscript/18_register.md": "822c44fd355d31e0c794fb4fe071e18e8d6a3836d1d545e3c224c562bd820357",
+    "docs/manuscript/19_register.md": "6e914f0abf4a6f54d242ce30333b0d1a5ec88170ab1c4bc562adbcc689037c5e",
+    "docs/manuscript/20_register.md": "f7ff6a3ff8c76eeebbccc7a3e90e07f025a72ad0ed67bb279fe9e75006d9700b",
+    "docs/manuscript/21_discordance.md": "b4bb8eef816384758753c826306c451cf6cdeb35aa2778825a73d1d849b5d1a4",
     "docs/manuscript/21_tests.md": "0b9b1c6bac19750f9b3a1b9dc6a0ea065619598f9cf62dee43e48587ff86576b",
-    "docs/manuscript/22_minor_ento.md": "b1c72c981c2264087a13b22bb17319a153b91ae80c30d0a23c29d7584f672510",
-    "docs/manuscript/23_minor_multi.md": "533caef3409976a2746b99340d8ac070a1b075b8fcf0f03e71e6f1f1a52909ee",
+    "docs/manuscript/22_minor_ento.md": "e70afc1d59904f0e74e9870d78a673ad779fb06f5fef23013e3fb0545281d0ac",
+    "docs/manuscript/23_minor_multi.md": "de001be4f74eae658b91187e21812afec63be84b71b9c83fa0b4b7daadcf8086",
     "docs/manuscript/24_discussion.md": "fc8413f60c4f00e5adf167e0732a9d891f0d08c7b38a665a5e02b07a5a5a16af",
     "docs/manuscript/99_references.md": "bdaf0cb7e6e5178804448b09006f2ae23550d1bf5561025472d7bbf93924f913",
     "docs/manuscript/AGENTS.md": "dc333e2f03e83800eed6ce7480dca8ab4e2aa184caa19ad7a9f66e3ed3f51621",
     "docs/manuscript/README.md": "9c3e7169a836866cba297735f86a392b55c3244bcb1ac9f0ed61d98e6e5e5d6b",
-    "docs/manuscript/assets/graphical-abstract.png": "39861b3715b4443f11404c04c6f31c1744e1eb68f6f7cdb9bd0e0a3e7f9207e8",
-    "docs/manuscript/assets/visual-abstracts.pdf": "350927823e6b0be74826f3f3b92012a5439fa87484262a6ac9f9f01b64fb6876",
+    "docs/manuscript/assets/graphical-abstract.png": "4f77c2ad58220c13a20ce8b6694fd6f1081846f383633fd60e8fa644fcc8f4d1",
+    "docs/manuscript/assets/visual-abstracts.pdf": "2a4c02d7842f4a85287511a84f8fd01cbaf607fcaa3fbd06090e6bbb229d03e7",
     "docs/manuscript/config.yaml": "2c390e80f138f63f21c57518024f32536fc7afab96740401ed7ec65a28f84f82",
     "docs/manuscript/figures/bee.png": "259111b27e64d9f028496fda36c106d705af0102811f589553def75dffb79961",
     "docs/manuscript/figures/cold.png": "3572729dd44073a338f043fb9ec0da98d496a65242309cb46a439b38b5267754",
     "docs/manuscript/figures/cricket.png": "465ad3c288addbcdc10601b067822cf1e8c2222d31acab64541704b86ed486bc",
-    "docs/manuscript/figures/figure_registry.json": "2b98a564d9bd67589a1a9cd6a8c8f2a66765e04e6251672558234a7aa0dbb146",
+    "docs/manuscript/figures/figure_registry.json": "64efbd766c86926fa3dffcf296e0088511cc14b4886e64905f1aaa6c8d2ca15b",
     "docs/manuscript/figures/interval.png": "6d409cbe4c5e259433748cefc1f337c8a1faa34b7967631c4affaa2b07ed70c2",
     "docs/manuscript/figures/levels.png": "21d011ba5fb1baa58d02e632777f7c3cd0ce7fb3a7a4b84812482ea7dd2c1fb4",
     "docs/manuscript/figures/mao.png": "916dfa169055eab22fc86153e62e50319ee94b91517744e8b8fd77c38af59ff0",
-    "docs/manuscript/figures/minor-e1000.png": "597ce114217fd8a0c99712f84c5dce5711da43c31f88c038c12f0ffa6143eb95",
+    "docs/manuscript/figures/minor-e1000.png": "c53cde6130b0551484d090d77ba2089caa3ef8116a55495e32cfb6549094305b",
     "docs/manuscript/figures/minor-e104.png": "e161ed9cb9060049c468f6002c874425be8adfa5000c9df9b6c514888a26a275",
     "docs/manuscript/figures/minor-e108.png": "6f0d53bd95335255b2a1a69884b8d3819531c16b2a626531ac4a8a27fbe07a51",
     "docs/manuscript/figures/minor-e114.png": "17360a263a5e52da27fa5e736a2293ec681ec7bb8cfe519249cd131c12ac1d00",
@@ -58,7 +60,7 @@
     "docs/manuscript/figures/minor-e125.png": "c35c97a57bd36460ab475020d10c065a033ee40241eed1181b9bcc1bb215f5f1",
     "docs/manuscript/figures/minor-e126.png": "eae522b11314f066611a0541ab6219aea48c273e35ade45fd01829709159b100",
     "docs/manuscript/figures/minor-e131.png": "a59de7436e7d44666d0e1a53aaa0c4487ba72c0ea62d89ae58c75fed15f8dea1",
-    "docs/manuscript/figures/minor-e136.png": "20490587dc5f18826c4a4e00402629e2ece9da2c1efefd2d535732b4ff53bd73",
+    "docs/manuscript/figures/minor-e136.png": "ce93328cad011d205c309180b01360a0d42c68b5f14394b4cf5f14153be552a1",
     "docs/manuscript/figures/minor-e137.png": "f8605cb9e06995638c6eaadf8d2c027150729c6973e00c130384399b7621a03c",
     "docs/manuscript/figures/minor-e140.png": "4eeb3ab8a5c8624ddf9d7418f1a60e86ecbde8a7a4deabd303eefa4503e2c8d1",
     "docs/manuscript/figures/minor-e142.png": "1e6a5116ee636d38c660ec3ac272757b28f22a34d5dcfc8560d935b02d292c75",
@@ -71,7 +73,7 @@
     "docs/manuscript/figures/minor-e192.png": "5559be1305036793548528540c2bb9c73ddbaf6e07db91e1e75ac9bd800d31b8",
     "docs/manuscript/figures/minor-e193.png": "9736ace756ad960dd016368ee3589b3cd7a9a1a0dbe62fffcd624b1a362bd6f7",
     "docs/manuscript/figures/minor-e2.png": "af16ec0b48af21b6e47f6f1e87ae84c9ac247e87f9ff1288cb1510c5412d7617",
-    "docs/manuscript/figures/minor-e202.png": "5dc04623072e10c5aeccdf5e308d589f47ec7e2f68c4701ea8fdc95eceaaca62",
+    "docs/manuscript/figures/minor-e202.png": "ef0d14ff7ef8470c5d2ceae254e727d1dd267298167b14f50b8b689b2009946b",
     "docs/manuscript/figures/minor-e204.png": "5bef9fdf1c09dc4731bcc2db5aeb3fb7022c59a2f9080097f344e24b0e9944ca",
     "docs/manuscript/figures/minor-e209.png": "6de106835cd966bbf5e620f17c184892e8d4dbbe6306b61b9f2ee7812e97d3fe",
     "docs/manuscript/figures/minor-e213.png": "fa969fa2f522b31f070c943907438c5e6ad9fda2ec80799fc4a15e3336f2f0cc",
@@ -84,10 +86,10 @@
     "docs/manuscript/figures/minor-e231.png": "0f1e4d8c21a3b89bb14cfb7f07ea296dd002c2e3e1d1ec39502d6d108c5cf59c",
     "docs/manuscript/figures/minor-e236.png": "05babd0d67102ff8f7d7664d1fca4dd84a7f9f0214688dd3523aa34893d3ebf4",
     "docs/manuscript/figures/minor-e246.png": "1f6a6de9c6079a9520cccaf653bb8412dc0a055ee6fb272c1cfa87a01e2d5625",
-    "docs/manuscript/figures/minor-e247.png": "71960cee0d2f3f5f8bf721df96d6d91f060c1fe0304e4673516ca133b8aa2388",
+    "docs/manuscript/figures/minor-e247.png": "1f1164a26c709ffae4acaf43c1cd9ea3566f32099ff65219cfeccd3016210c7a",
     "docs/manuscript/figures/minor-e252.png": "c2467d51e81897ef0cf33168d26fb04898bf47d90fbd1a914ca18cd94b10f758",
     "docs/manuscript/figures/minor-e255.png": "5da66c4689c253c71e6152a83e194824f033beb5b91da98e2274ad064947f529",
-    "docs/manuscript/figures/minor-e262.png": "2f693ffb6fb4e54cdf63e9f075e929fb073484af1c6a00d3cac8dbc04248d228",
+    "docs/manuscript/figures/minor-e262.png": "213a7ab23c727e8f74f58a4955256bc5b567e7281906fbdb8a9de31029c5fe49",
     "docs/manuscript/figures/minor-e271.png": "c1997d86873d84a412b15d24dc77e09dedcd273eeff1f042aab9c241a85a1b21",
     "docs/manuscript/figures/minor-e272.png": "5fc91b00cbff4869260ec992ec4a4080b3efd1cffe0118e52a53499f3c25a943",
     "docs/manuscript/figures/minor-e278.png": "026cd5dc56480fcac7e4d12b2c2bf7d40f93416c39129b93b55acde81ce18e46",
@@ -98,7 +100,7 @@
     "docs/manuscript/figures/minor-e291.png": "0644bb51ac7e48db8b62787d316b8652a8fcce9362ca42641169c7ef9fd3a0db",
     "docs/manuscript/figures/minor-e302.png": "f0ee83cfb479202e56ede1b749ea84a7cd9fe244393f42e17c0af5c1f8e06800",
     "docs/manuscript/figures/minor-e309.png": "c98dd6830f2cc6d51489cbdad2d85ee42d80d160cb45818a0fef1c6e04dcf3d8",
-    "docs/manuscript/figures/minor-e31.png": "6ce701129d6fa72430d9ddec87bcf6537787601ddffd169d997cad23f5db5add",
+    "docs/manuscript/figures/minor-e31.png": "d07f8e76581c456584e6d7d70f42f3f655b76fc0865effbd3b580f36fdaf7cc1",
     "docs/manuscript/figures/minor-e313.png": "a6830403d1d7191f29493f1ded3548dab6f7a03742cd0c2417ccab26055b8479",
     "docs/manuscript/figures/minor-e32.png": "92df485a1028db2e1f114a91554d111743b26c86a515e6f68268d387429db0bc",
     "docs/manuscript/figures/minor-e331.png": "5f3a4bad2c09ed9a91236032a13c74614799a5d2253f35f463ce2433ba5e73f3",
@@ -115,7 +117,7 @@
     "docs/manuscript/figures/minor-e354.png": "6210f5b439f35568065266edb9026c7d1eb7d8a5e769706cea7cf4fb39866fd1",
     "docs/manuscript/figures/minor-e358.png": "ccd05c825f8e5d917e3794bb0e1b0efe36aeeaed3e3761994fde3b50e205fb8a",
     "docs/manuscript/figures/minor-e368.png": "97784587026b22b2a6e56d6033b6700747dd2e3575435279aafde2173b0d5d44",
-    "docs/manuscript/figures/minor-e369.png": "d430b1f930cb55fc3215ffdb21d6c4c08ce7b6bc7bde20d3e61924b7cc74fe76",
+    "docs/manuscript/figures/minor-e369.png": "cae173b3388011d3beb5d112aece03d66c652b73cd2e7674d6d3a269d3c5abc8",
     "docs/manuscript/figures/minor-e37.png": "52d68c1808fa5b999677ae0cfcadcb72c53e4bf61be731e3873056e0ca8545eb",
     "docs/manuscript/figures/minor-e373.png": "fe1ee2aa7e2df5865317e0baa88da3e27d002fd29a65ad5677cfc23b5691a2ee",
     "docs/manuscript/figures/minor-e375.png": "5c838b59d1c7618c71dab401bb2f6c018082999165db0274c33f5bd0c912f4db",
@@ -139,7 +141,7 @@
     "docs/manuscript/figures/minor-e468.png": "29f3655df483492e2cca62c80fc585361f98565d1e17d16be0de9a11f8ae3b87",
     "docs/manuscript/figures/minor-e474.png": "8cfc5f71c539273c208124e5e34470568a2bd66cd0e4d27c15f7b554731a2ae8",
     "docs/manuscript/figures/minor-e481.png": "885d32684823922ade4d9ed901ef9ea78ee2f93b58457d6e733b568a5a0a2a08",
-    "docs/manuscript/figures/minor-e482.png": "3b50e8216c23e9150e7c9352faf503eedd77994b4d57b25b0720a282da4ac441",
+    "docs/manuscript/figures/minor-e482.png": "43fbb73f33560369c3cda63a3d1c62c7ecfc6d83f9f95be0a4b9b484dc4b845d",
     "docs/manuscript/figures/minor-e486.png": "48ce36da6abeec38d268cc1b29a67d1ab72e9b86f4d5b4c66912386a92ac64af",
     "docs/manuscript/figures/minor-e495.png": "0ba7bbf01e47a85ab802b5db55297ec749568ec58b36a4cab77cddf57f2b89f5",
     "docs/manuscript/figures/minor-e496.png": "23272e54bb240ac8f1609f566bb88504d33bbe9b3a0f06000c7e4538fc168967",
@@ -147,15 +149,15 @@
     "docs/manuscript/figures/minor-e503.png": "01ba7bdf72cea4f4012871f3cd282fb6440875b5d3b5025d84c901b0d95fae9b",
     "docs/manuscript/figures/minor-e507.png": "716c5caab5dcfa0b0b5cec2f17ae267ed16c43206874b899da724070dace9240",
     "docs/manuscript/figures/minor-e514.png": "8e688d68531bed760a9f506679ecf9ee86c5cc6e358043e8edb2d17e73ec5b45",
-    "docs/manuscript/figures/minor-e527.png": "ea316c6a3c3c72db0da647667554fab49771adf8809d2b9ccd4135d3ad129acb",
+    "docs/manuscript/figures/minor-e527.png": "4e1a8dd7b01d76882d87cf5e162d9da90fadca8c2be8eeacf295e61a39698409",
     "docs/manuscript/figures/minor-e540.png": "b8c8d6aef42f6c5657738083ad7e609b87f9c05daff79b5a4ce590ad18ce0e8b",
     "docs/manuscript/figures/minor-e542.png": "ec2ac4d4e6bf803271b8de8aaeb7da801e53165ca9b0e0e3a810437570844d02",
     "docs/manuscript/figures/minor-e552.png": "8f6eebea11b5a4d481f1a9ddca5312deba363269cb68bb2d675065a491b7c191",
     "docs/manuscript/figures/minor-e556.png": "dfa6a3e0e86d042a889f2e19ab8790eb634d6fb75289a1ee839c19d6122acf8e",
     "docs/manuscript/figures/minor-e560.png": "1220488927d64557d910e6b1f2ff122ff74b549c5d4c61f47034cf4b3ad20dbc",
     "docs/manuscript/figures/minor-e563.png": "b5e73e293a3561bd34df1dfa4ee49f052d118f7d1bb32f9d6f600063e68adef0",
-    "docs/manuscript/figures/minor-e564.png": "ca9ee9060b86bce5abd08043535fe962a5c03dec3ec0f82de78dc2a97b6224de",
-    "docs/manuscript/figures/minor-e570.png": "a66230be0f2ef1495c4a8bad8626e84961dc3c10b8b3d62318f2275fe94a4fe7",
+    "docs/manuscript/figures/minor-e564.png": "a2c509399ba7e608423df003d50483ccfa99055401ff31120a246502973c1758",
+    "docs/manuscript/figures/minor-e570.png": "8f5a279f161bbab4756119b6587713e9531a649bdca0b2651c91bd49bf16e406",
     "docs/manuscript/figures/minor-e571.png": "69f349875c3da6a23a664a8ea43fbc810822436bd63199499f985cf8171fe7ec",
     "docs/manuscript/figures/minor-e572.png": "4e041b687e2cf5f92513bccef150a3fa70afae42dceafb04d9772432c9446bc9",
     "docs/manuscript/figures/minor-e574.png": "24bb406d735f5bd0ee470f230d67d1f031ac49ef2453f21709a80618f49da7b2",
@@ -163,9 +165,9 @@
     "docs/manuscript/figures/minor-e596.png": "36d189d63ef3d2726ffff2e145d62c655ccec5b6776a4305da6e4402aa04f08c",
     "docs/manuscript/figures/minor-e599.png": "ddf36d59c54a4db773d519dfa03bf38da8ef3f0a1b34e0178bef76479d3ca0f9",
     "docs/manuscript/figures/minor-e600.png": "5f43446d4d16a81c4bd18ff5c631197d80e71c7750bf50168d62465f1f1fe39e",
-    "docs/manuscript/figures/minor-e601.png": "65d3980e29450dbe2d14e2f4fa0614ef2f7229fcd4a6b47ae8f5a530ed4e48d0",
+    "docs/manuscript/figures/minor-e601.png": "ef620b804e3c6f1c5bed5abb2b15a390d2a9ca3f466c83b9720d871883b002b6",
     "docs/manuscript/figures/minor-e603.png": "1311e25100085a30ccb2cfb35f6d249778fd52bb299d483b48a8f8f07ebedf84",
-    "docs/manuscript/figures/minor-e610.png": "232344042b1bc44606f540fb26418eb4005ead9f6bd9c6b3df010584241faa63",
+    "docs/manuscript/figures/minor-e610.png": "fa1b4935dc7b49f93cb9958a9cffba7bddba5a883fa50036ee34632f2998e5f7",
     "docs/manuscript/figures/minor-e632.png": "9c4ec29dd164d1141b621bc64975a9948714fd9468a7e97e191356d6bbcb4908",
     "docs/manuscript/figures/minor-e636.png": "6fad8fbda687b94cd65e94137eacc663f6d6ef1ed82f9986a2aea3e6549c6613",
     "docs/manuscript/figures/minor-e649.png": "f41fba888abf455b9943b6aea4e06cb2891219bece50f765441eec6a04695f92",
@@ -181,7 +183,7 @@
     "docs/manuscript/figures/minor-e697.png": "c50f377c08cbc0cf5c2eff4abd669a66fa4ec1a1d48f2591e4b222a7d9c3208d",
     "docs/manuscript/figures/minor-e700.png": "0f368865e85dd233c4a7734e7b33f9cbfc43f6902c4914a1ec1a28a488a57ba4",
     "docs/manuscript/figures/minor-e704.png": "f133fdde3e5406d054b32d7c3ee3db7431bb1e87bc90855f0b2e450592932c41",
-    "docs/manuscript/figures/minor-e707.png": "25ec2314939484d3f570a26bf7d26e4181634f7a88409e4439829fa39feb6378",
+    "docs/manuscript/figures/minor-e707.png": "aa2e38e9a706240e3a5cf2abbb111b293e1c707695ddf869a1710ab69bdadc62",
     "docs/manuscript/figures/minor-e708.png": "9bb8f67c69f05fd738077f39a8b217322f0bbc61f3c8d4b23b60d41378f75bdd",
     "docs/manuscript/figures/minor-e712.png": "d4fef2dfaf151705d6cb01fd615b7a468c6ef730a90302d1d81b5633a45963e8",
     "docs/manuscript/figures/minor-e714.png": "e0443bfe48873ac76553a5bbe27e471383ca704502887a27c8b26c079c29267f",
@@ -190,10 +192,10 @@
     "docs/manuscript/figures/minor-e723.png": "3e6c1909d56c958244d2326d2b2af639d514f674f7fc9c434bda8105dc77f3a9",
     "docs/manuscript/figures/minor-e724.png": "6b46b4c33de6c653e84ea843990a9b96327e650e5ce0544cb43ff0af11b7b1be",
     "docs/manuscript/figures/minor-e734.png": "3adb9968bc6e87bde7ffc128b2a0aeaaca7085e6c08f2cc35987376a9674004e",
-    "docs/manuscript/figures/minor-e74.png": "b992a206c5fcec4fa9067a9af43bd260b56118907a5e02b6b235ed15128a6201",
+    "docs/manuscript/figures/minor-e74.png": "6fb8c271623973ba217892da9fc125aa77a41fbbd1c75b85c02400b59346c196",
     "docs/manuscript/figures/minor-e742.png": "5b2b98c6fe44d93c5187f3d5a585a1b9f6e7d3972e1c75acd90cba1081acc68b",
-    "docs/manuscript/figures/minor-e744.png": "eb91dbdda3971050e7302e108783b4da70f1eb3abab8341e0ffded6fbe51cd10",
-    "docs/manuscript/figures/minor-e746.png": "db52472bf341871f3ecbe79d311354f23bcf5eebcd2373ac184774fc3dd7f5dd",
+    "docs/manuscript/figures/minor-e744.png": "b09097c7d26607b3c3415b55dbe64a8132a2d970d92577838e0e847ac52c9d7a",
+    "docs/manuscript/figures/minor-e746.png": "4e0eb61926b8c49c1f4c8f237ae00a8d46b2b49fc4befb2e4b90c5b1e8d9a581",
     "docs/manuscript/figures/minor-e758.png": "992ba27c88d8a7e5ef3228dfdee67160ecb481bf47308afe13b194364311300a",
     "docs/manuscript/figures/minor-e760.png": "09096e2d59ac4d8782ebf0ecd0f468b68f477b4b04508b4ab739f492f48e657e",
     "docs/manuscript/figures/minor-e762.png": "ac696365b72bb4dd4d5d29413044a7ca58064de8e499c0d102a314ea9bf91c88",
@@ -205,14 +207,14 @@
     "docs/manuscript/figures/minor-e779.png": "deb6caf0cfd74dcc14690a771f457a9e5433f88453428048d0dc4e59a2fe60ff",
     "docs/manuscript/figures/minor-e791.png": "847f43bd22ef49d9fc74ec31234813f69ee1c6ae09de03a29f0fb87b5c59d860",
     "docs/manuscript/figures/minor-e794.png": "0898874c41c5d1816e9a6211dbe3cfe865981a3b7ed2b65ad4e1c4640b5c8cb5",
-    "docs/manuscript/figures/minor-e795.png": "9bc401ba1740d258b81c9547c6cbf3fd2fc1e7466160b5c7bb460ff3594a921a",
+    "docs/manuscript/figures/minor-e795.png": "2953797270738c9b9ff9e022474608b8b75aa2b0ef2675daa962bccf9dab6192",
     "docs/manuscript/figures/minor-e808.png": "4ff36e1bddf1d15e25d26ee72286cf48e78b9f891917cfc089ad08c1420725e1",
     "docs/manuscript/figures/minor-e815.png": "9ffa2b2ea3f00aca42fc1651b9d976eae1febddac529f58e5bc8cfdbb9e26fab",
     "docs/manuscript/figures/minor-e816.png": "9edceac2c1e6c90be563185f4e1ed7f147dfc3244ac727abd13d8a79db7ca642",
     "docs/manuscript/figures/minor-e82.png": "f23055cace1dd4f0b5f45180e783a70c53c90feba35dea4fdf9d1e15d7b95b50",
     "docs/manuscript/figures/minor-e820.png": "630757e1b3049a8425a4accd17f8e3bf586b3f77c5a1aad9d027c3ca6a5551b6",
     "docs/manuscript/figures/minor-e822.png": "12aaacedac6c1937a56377c16634857c0564da77342320b710577323f9999ed4",
-    "docs/manuscript/figures/minor-e834.png": "871ad4a634068a4fde780e4324a34aee03285543a444756819c6a1d47b898777",
+    "docs/manuscript/figures/minor-e834.png": "27ef145139863803437d97da9a4796c3b98cf02cb7ab6a9b70328c0e7cd86718",
     "docs/manuscript/figures/minor-e860.png": "3dd347ca88490013d9b6c47f168e9cafd59963445f1d18048693557cb11bbbd3",
     "docs/manuscript/figures/minor-e863.png": "2117a400e177589856e269d2b38400f85c0a58b1575b25539b0fcbe53bf43833",
     "docs/manuscript/figures/minor-e869.png": "96a6eb61a2b39725cc4654f4fddebac50df97420a7eb225c3f1859ce17c45e1f",
@@ -222,7 +224,7 @@
     "docs/manuscript/figures/minor-e880.png": "71b07c06e9287604f632c5c315f4ef748823feffc37760f3e74581660209351b",
     "docs/manuscript/figures/minor-e884.png": "64768d2480bb8d212dae18fdbb36d5b1707f1c6e8ca679d2eea445494936e75b",
     "docs/manuscript/figures/minor-e888.png": "4d0e918f8397ec0068bff33d464ca187d5c2249404cad0804899ce511282bcd8",
-    "docs/manuscript/figures/minor-e890.png": "f58fa672ebf848f25d861aebcf3cbbbf9ba4856dfdd1f01b28ec87ce5401ea72",
+    "docs/manuscript/figures/minor-e890.png": "8483e390a2470897f90c73f825bdc3646934387824c21a923e9272fe9b4cb1b4",
     "docs/manuscript/figures/minor-e896.png": "b8c29ffee14c9d7bde888e6da001e9264ace7c7c1d60d880d8bf921f4f54826f",
     "docs/manuscript/figures/minor-e897.png": "9af11014af308148f556635ef65ce21c6d0dd3cacf2e35a3406d13678ad172a2",
     "docs/manuscript/figures/minor-e9.png": "d70285c7e789bdc96274fd166a38fb8e6b1c26c28ba5cc58a59f14bae8dd05ac",
@@ -230,30 +232,30 @@
     "docs/manuscript/figures/minor-e905.png": "cdb12e9d6b879fe6d05e8451f163b5ff674fe91687b592c6dc02ac3f370512bd",
     "docs/manuscript/figures/minor-e906.png": "c7db0d69ba008d34bcae3cf70630a46d6a88c73c1906b2ec60211a45ffbbd024",
     "docs/manuscript/figures/minor-e915.png": "cb8f90bec5c0e0240b8f554bde785d9a4ae5d6dc14bb671df7b7755c0228b879",
-    "docs/manuscript/figures/minor-e919.png": "79425ae366b92037467d6b02d88cb2853867a77314f0db0f49d3438702c7e25e",
+    "docs/manuscript/figures/minor-e919.png": "4dda3fab883ec524d3dc41b38bfb8f94e65c9594fe14fb9a3a946973e5fe6f50",
     "docs/manuscript/figures/minor-e920.png": "f40d7c428df8354d43796f0578fcdc8d05a098cfb7b1d7b1f19f8cffbab98eb6",
     "docs/manuscript/figures/minor-e925.png": "97502462207f742f2b689365ee9769e6bc5c2adf48b1823ae6b972414ae5820a",
-    "docs/manuscript/figures/minor-e928.png": "95525dea53a676ce5ba97d91b9dcb4b6b129a6f5f69b652506224811e7b5168e",
+    "docs/manuscript/figures/minor-e928.png": "792e5eeed1114a872daaaf528aad37e68e0f5bb2891a6bd75fd4fac0aa842722",
     "docs/manuscript/figures/minor-e934.png": "d620f8fe646ebc8b217c076f7f6746a4ecce0864c5f1924dadee7a5daa891434",
     "docs/manuscript/figures/minor-e935.png": "a1dbd3838c13f47001c5f34c92fcf2d08d93132c9ebff3646cc3582811607d8c",
     "docs/manuscript/figures/minor-e94.png": "e40844ed1357af69f3b0386d836929c3b69c3fbefac90c9bf323c0bac5fafaaa",
     "docs/manuscript/figures/minor-e940.png": "0813a1183ae501682e609a9cafe11e715669b7cc22f85f1ad50abb13a01f9c36",
     "docs/manuscript/figures/minor-e952.png": "d7c45881be77ee41a2e1048dfba14370d0500e1cd474349a2f16fd7e284c26a3",
     "docs/manuscript/figures/minor-e955.png": "b54a5e730bf4cb25ddcf904e45f20d116d99fedfa5ef9a49b538c61476a0ecc4",
-    "docs/manuscript/figures/minor-e956.png": "67663ecda17bb2e28457222a8c07c2f84288656c641111ce46acfa1b89406422",
-    "docs/manuscript/figures/minor-e961.png": "b461e1987e51765441c124f9214ef369cbae10f5acdc7242d7aedfa4cd48386f",
+    "docs/manuscript/figures/minor-e956.png": "379a5de04714221f31e491d16e14a747d7704adb330ffb8a8de8ea82029f1800",
+    "docs/manuscript/figures/minor-e961.png": "c6c9af55048ccb86ce3f07084e401371265069f86073b6be4200e78453d4840c",
     "docs/manuscript/figures/minor-e964.png": "13e6503e54153dc2fface7d1d04a250b9d7845d163521501ca4302862b0a0639",
     "docs/manuscript/figures/minor-e967.png": "fe59c3e8570985a9fd3666e2c2652c77105ccef610f149a659240815ca832544",
     "docs/manuscript/figures/minor-e968.png": "d96d55a53b968f04716fa5a5e1755afb71d7c330a9e71e45e38eb2604a368056",
     "docs/manuscript/figures/minor-e974.png": "60a6db7d9ca7584e99e4e71abd4633379687f24b4894cc2dafd24884cc110f07",
-    "docs/manuscript/figures/minor-e978.png": "8d25bd50c649ad431e1fd2d20a2ac5cebac3a2eafe71bd7ac0c2261249eec01d",
+    "docs/manuscript/figures/minor-e978.png": "ed6c796cfd24748f4e82be5b7ca27ae0fed0f623534ac1e29709c02cc0460dba",
     "docs/manuscript/figures/minor-e982.png": "00b6f8ffcd628e950ef97966d38fa6c08862f839d52a3eb1bc15e66d272473b9",
     "docs/manuscript/figures/minor-e985.png": "03680b0623ff33f261a1deeced5880e5274dce6afc16e8564db08617e077a175",
     "docs/manuscript/figures/minor-e990.png": "372f5fda74a7fada41466ab40a802931187716104f03d3463dd5ea61166d4227",
-    "docs/manuscript/figures/minor-e991.png": "ea9ca01fe04381d5a037a302f8a5a580b76a25b37430dad7cca2c5394167195c",
+    "docs/manuscript/figures/minor-e991.png": "fe6c13b3f6db1a7ce400a58caceacffc59556d02b5185bf71c0706cef888d3f2",
     "docs/manuscript/figures/minor-m106.png": "158ed8f862df9586be2f2aed08412544278e053c2d0fc8799278478727be490b",
     "docs/manuscript/figures/minor-m109.png": "57f19638b45b8d7f15dea467cea55e35e813b26a2e2942b1312cf30c51409c11",
-    "docs/manuscript/figures/minor-m132.png": "376ad4d87baf2d83c6e94b9c33470add96f252f975076896f084cb260ee3dff7",
+    "docs/manuscript/figures/minor-m132.png": "7c5ae18a2d9128ed58fbdcceb7be2b980bcaa665a66e06dda1e37a2352b6b613",
     "docs/manuscript/figures/minor-m142.png": "a7175afedc1f0b62ca0d439fbdd439815efbfac2c97540033f47330f98667c4b",
     "docs/manuscript/figures/minor-m156.png": "a992bfcc9d5d78ffb05d986e531fee291b2b12b2ffb13f70dd751fd76468b4ce",
     "docs/manuscript/figures/minor-m178.png": "ab9f7c30dda125d8b19d746fd4d61314c7e33c7bcffadb39d218f32ab0ecae14",
@@ -261,7 +263,7 @@
     "docs/manuscript/figures/minor-m204.png": "d95fa32bc4ee79c025882f30dfb386413cdfa16b8462399299772be929b89924",
     "docs/manuscript/figures/minor-m205.png": "666f1da5ca4a9a4449cd9b865cfb61c33cd22781165fb90ddac7a9ec5169c715",
     "docs/manuscript/figures/minor-m208.png": "02f988656930e00442e1ca0d554321e02ebd996e02b18995cf52a30936986cc6",
-    "docs/manuscript/figures/minor-m254.png": "872e87d06e3be4f78a9ac2c1c4c2d7b41e49e290dff8a4ea4a8764cc0b505bb0",
+    "docs/manuscript/figures/minor-m254.png": "1b28752aa92a3efcc40291431314759cbf05e3f2371c12e652f03a4c5fa5065f",
     "docs/manuscript/figures/minor-m261.png": "3a548da420615dc1361ec8e4e0ceb61c2d799a17be836bb0298c305927d97299",
     "docs/manuscript/figures/minor-m262.png": "9173619064ea541e3fdf3310e31a7444778b8d2fbf2678f2ccb61c9e095589f7",
     "docs/manuscript/figures/minor-m284.png": "5222d7fbf73315ab9e1d59911d365243265b7f181e7fa7a4820f5d9e09a65132",
@@ -269,28 +271,28 @@
     "docs/manuscript/figures/minor-m295.png": "bf66dd52914717b376dc64523465db2ca6459b03ccf6bb3e03ef82f06e6cfc3a",
     "docs/manuscript/figures/minor-m309.png": "89a18e1fdaf9c70875771665b31d49be6447bf9e89aa2af24ab89164a8f8acad",
     "docs/manuscript/figures/minor-m319.png": "13e7debb52848e4b6fa7e775f239992a57080a9a4861745f23164023abebff3f",
-    "docs/manuscript/figures/minor-m333.png": "fe3f4c14b7af52d79662a592751413167e25ad3298b1a18c119115bbc52b8206",
+    "docs/manuscript/figures/minor-m333.png": "46c30685dd85a6465046e0a6f9e868708e680aa43461b4eeba1ed5ab9adb5477",
     "docs/manuscript/figures/minor-m335.png": "86dbaa4bfa103bacd1c8fa6db309373526191c1727e5f9a2f9a00bd7a5aea0b0",
     "docs/manuscript/figures/minor-m346.png": "7dfeca4cb203ea35282bdd87fffe8a48bdc730a6d5edf81cc06b07577ae57049",
     "docs/manuscript/figures/minor-m347.png": "32bf7c8ac4c2708e9aaddf2291c990c62ad5d8c151e48e57163ed49861bf0bbc",
     "docs/manuscript/figures/minor-m357.png": "4c145566eb1ec697fcd99bd22d232f660e0f257e242b7121ab0cc5ecadd940ad",
     "docs/manuscript/figures/minor-m362.png": "0816d980efaed496737e888d6a44e8bf67ec2a4ae9a12ebf55e27954986d6db1",
-    "docs/manuscript/figures/minor-m366.png": "dd5b2b4a2af072c772aefa47943cd3b8c992afc38bfb393eb270ca4d63499a40",
+    "docs/manuscript/figures/minor-m366.png": "b3ef9a90ba25111c1a10d7ea6b2c2d17fe726e4f99e4901b7432e2b0f9f0cef9",
     "docs/manuscript/figures/minor-m377.png": "227e7f71922c7bbf822a5195352e9159a86243d0ce064d3dd9f0d2d12b19717b",
     "docs/manuscript/figures/minor-m384.png": "0b909b52fa63d36aaee67fa5fe5ded4d1e8df0237fbd0262e9ff59637c5a4ea1",
     "docs/manuscript/figures/minor-m385.png": "d9916767180c981cc6909c63c500a959b34bce2b2e43e49c4b58412ee5766b85",
     "docs/manuscript/figures/minor-m386.png": "acb28ca2714ec37abe7f905f4e1e13df5cfa93a321c2d72d5ddfe877c93e6087",
     "docs/manuscript/figures/minor-m391.png": "c6cdf6673ea7b7d2b34271b8d7c83b28e522980a3bee835b9d021fb3dcbd3572",
-    "docs/manuscript/figures/minor-m393.png": "8f35d4c19014c754c8118888563a1643d1a62691cf031aecd7ca5bcfa30c31de",
+    "docs/manuscript/figures/minor-m393.png": "bbd5afa873049f4cbbe0c6ab4289d58a4bdaff63e16195fa1be210a3c834889d",
     "docs/manuscript/figures/minor-m397.png": "60917cc56db4981c9fda87b0ca206f69cbc5d8dd8b5aa9a0fe6f943d8efda830",
-    "docs/manuscript/figures/minor-m403.png": "6557e39304b6c0b1785a6a5a7874797cc9a3c33dce12ad92df212a93c6f1b276",
+    "docs/manuscript/figures/minor-m403.png": "c983f21e02c43d86bc207adc2f4047d64f19819f9d93d4931a8ba997d107d532",
     "docs/manuscript/figures/minor-m417.png": "d676c248580ccc11c786727de034f3e8f4d195ff1806dc91faae0b915e03de67",
     "docs/manuscript/figures/minor-m430.png": "1f71ea4637107f90b2e5a6670fade3f2b43620d506415561310c969fbf1a55aa",
     "docs/manuscript/figures/minor-m437.png": "d4fe02e440d403a0da6798e08851ab7a12efe17950e14d16968e7fa3e43b5a8f",
     "docs/manuscript/figures/minor-m449.png": "c0e35dfb262f6ce74d771c11e633c81e82056b1da476fb92d5cac7f073c8c3c7",
-    "docs/manuscript/figures/minor-m459.png": "2044072e7763a1d888f8a3bf5f631f1942d953905bc0994bd4f45a78ed82b2d4",
+    "docs/manuscript/figures/minor-m459.png": "d1921936045462fa705b25172b5b132e869c01d778b3d42aef8168cdd2374a1d",
     "docs/manuscript/figures/minor-m465.png": "95bb73345571f616fbf8070fb84c88537a8ab1cfc79b96444fc4a6431696e819",
-    "docs/manuscript/figures/minor-m469.png": "c0c53948f472723c9b7d45a73fb8a32d55dc0a7a47784d5c0c3b338ab6987d5c",
+    "docs/manuscript/figures/minor-m469.png": "f714b178f18271b8fadbf3ea61886b823bc81e2c70d5aa8eb6dfb759b5b15317",
     "docs/manuscript/figures/minor-m471.png": "b2c00bb5cd854459883425b9b0917e74a5ca0f0183546e1eb49f7a85dfeb4b6f",
     "docs/manuscript/figures/minor-m52.png": "0531427b1fe1780078bd88d1e51b8a4f7712c6a1469dbd793a5ba15f0c551fd2",
     "docs/manuscript/figures/minor-m523.png": "cfda52d0aa85f1b83ccba17b07f5ee8adcb2911ee7fe1224d1320fbbf6726644",
@@ -300,10 +302,10 @@
     "docs/manuscript/figures/minor-m542.png": "3352fb397f46a69acd4a44dce3dfa510eaef6437423c1587c79cd2343daa5371",
     "docs/manuscript/figures/minor-m563.png": "1b8e97240bd6bb755aa4f3c701db88a4c6c35338a95f9bed3aa424b94b475b30",
     "docs/manuscript/figures/minor-m566.png": "b7443a6443b283bf72dc1ba5404adfa9c7ab705d6a898a197477d4cb79063fa2",
-    "docs/manuscript/figures/minor-m584.png": "4f8da81f638733f8ddf9f12b4abb33bbc25a710f775adb5d9fbd83a54b0841c5",
-    "docs/manuscript/figures/minor-m587.png": "2ce5a3840520e7c023862246ef6d9bb5311469468fab6e0956d4461743e9c611",
-    "docs/manuscript/figures/minor-m593.png": "1dfd5355ffbdd12209ba21b145539d8211b17b7d1b35c0ab3f9f79b6487e6658",
-    "docs/manuscript/figures/minor-m601.png": "92b6b19de6883e5196bf953007dbea2f3caccb86e59708d1f277cdf6c378e9de",
+    "docs/manuscript/figures/minor-m584.png": "b4415fa1f0e742c9cd73d9d266ba4597ae26f67193f399842f173cafca96dd25",
+    "docs/manuscript/figures/minor-m587.png": "0a8b96b98280d1b3d176d33899b482334921928d03140791a69c6285c0cd41f6",
+    "docs/manuscript/figures/minor-m593.png": "c1b9227aa4a4161e67b62fa1663ee285675b942386edcf5953c1a88206690608",
+    "docs/manuscript/figures/minor-m601.png": "c83a9abb59e81e06e42294f517f636b970519523be36f42c5861f2ee271feb2d",
     "docs/manuscript/figures/minor-m608.png": "104d4f7fe043a3ea90836003a6bdc2d32f33dff6b2db34b049891fe76a0b7ea8",
     "docs/manuscript/figures/minor-m61.png": "39a791db55148d067525bec834ac48de54ebd0b3d00d6f21354e835edc6dcb7d",
     "docs/manuscript/figures/minor-m618.png": "7731bb57e0e31690984bfa3b0505d7c0ad685fabc41063ca45cefdce973b3451",
@@ -311,28 +313,28 @@
     "docs/manuscript/figures/minor-m649.png": "700f896a797705a484a505397e4f87a2f1910a74e9d356c76db01aea287d7609",
     "docs/manuscript/figures/minor-m652.png": "f93ec86fc53566c9fe387eabd3a8f423c0de05072c7f00f0af50684311ab9de2",
     "docs/manuscript/figures/minor-m653.png": "d1b3dd618b0771bdeed54cbaffeaf7c51e8907a8f8a804ff3947678000e29bef",
-    "docs/manuscript/figures/minor-m655.png": "d9cd8a5b9c385d3f3a02ec90dde4cfc3b2fd5758e438a29202c429bbfee699c7",
+    "docs/manuscript/figures/minor-m655.png": "04110098bf3149b9c30a6ed0fb185c71d26436751d080a492758748f95be2306",
     "docs/manuscript/figures/minor-m666.png": "9666b1b4b523eb533faa8ef84ad29888c14cb814b3ea5518b593a8499c0ac6d3",
     "docs/manuscript/figures/minor-m668.png": "3f0f955cfeb346962a09528e2c5f6e9d35b28d1d5ffb4306726a2f5130e90534",
-    "docs/manuscript/figures/minor-m67.png": "74d906de85c50bc85a0e50f091ea0132045fd7eb73f77deec1fb61a714dc5aba",
+    "docs/manuscript/figures/minor-m67.png": "8eb2fb77d3279a4360ab287dd40df77262064b3949067ad3fca039d7a9918b0b",
     "docs/manuscript/figures/minor-m674.png": "8c318b84fdefd3bde94dd5d6c814af3808a121d9389dd48eedf5a8ec4ffdcbd8",
-    "docs/manuscript/figures/minor-m677.png": "9bdddb8f8670bc9931fdd5321e2abd820b9842f13efcab779109339c43acb251",
+    "docs/manuscript/figures/minor-m677.png": "d617580f39bff5aa42a75b3977a61217759a4ff09c8c1bfb6667745d15f01390",
     "docs/manuscript/figures/minor-m687.png": "55f30768e90d979e9bbd5024b484c485c657045ce175536a32e4fef7c6398ce5",
     "docs/manuscript/figures/minor-m696.png": "625d10f1954b86918c95c9652fcaf996e1a0c477af0e97c0bbc01143bca2a701",
     "docs/manuscript/figures/minor-m70.png": "5ff7e4ef85b1cdb9e1b11a8af0ca9e036702679f0728261c14060ce566ef03f4",
     "docs/manuscript/figures/minor-m707.png": "1300c67b789c250393f03236cb463866d1e62df836ce154874a3a6febbdf637b",
     "docs/manuscript/figures/minor-m712.png": "ca3947a956cf1ece0d3d99b3451f382b702e793c1d5b3976acada948624b1963",
-    "docs/manuscript/figures/minor-m713.png": "5a2021d43e804b760834e73cda30f655070a660e0929a922ab8a35a69e87e8e0",
-    "docs/manuscript/figures/minor-m724.png": "ae80136e03547a7aff4ae97c48952a1e92ec16f4984355c7f6b6b10c0262e601",
+    "docs/manuscript/figures/minor-m713.png": "5aba022e80772c71b8b5620237e7d36819cdbea48010f3cb80daf5137296ea1c",
+    "docs/manuscript/figures/minor-m724.png": "cb8c19646d707d3d3c853180a800f69684eaf8e1451eaf6f0fde4c19768c1bbd",
     "docs/manuscript/figures/minor-m726.png": "54601f3bd4ea92352bc7611aaea12524efada31ad9b452ba236de646b955c985",
     "docs/manuscript/figures/minor-m735.png": "48c8f303855969295f1d0089d62d830a7888ba9b777e9b13b3e89aa3f9981053",
     "docs/manuscript/figures/minor-m737.png": "20b251af6b821853d052604aeefea11d4d8c3f1dad5c703b030ecb453dd34a7e",
-    "docs/manuscript/figures/minor-m743.png": "5384857951736a0ee561006dc837c7076874f047c7e79cb200f4af07b13b873f",
+    "docs/manuscript/figures/minor-m743.png": "f4b44763b3fdcf280da55481b576318372d84fefa5eea72910325b691438702d",
     "docs/manuscript/figures/minor-m75.png": "3678438f2c28c16c401f0b59a9cb9842176a0caeae96a28b4418144e1d6424bf",
-    "docs/manuscript/figures/minor-m765.png": "5b3c06a548fb481c990a356d3cdb9866517163efa3e7a0d2e6671ae4f4f4c6a4",
-    "docs/manuscript/figures/minor-m771.png": "87faaf81d4af618de9feb9b756a7faf50461e59f3a3b936c98dd62bc054dd9dd",
-    "docs/manuscript/figures/minor-m787.png": "86c9922608f7c1dd3f1d41548e04b6c08624787b28481d55ebe2dc287911d30f",
-    "docs/manuscript/figures/minor-m791.png": "fa3e8a1c2b418ae5571a86b891b827202f03558f9d9f405bed6920ffe7e1bc69",
+    "docs/manuscript/figures/minor-m765.png": "67901eaf0432ab4d129edc7261990a390bee1dfffe9e058a835b8e346b930b98",
+    "docs/manuscript/figures/minor-m771.png": "e1a3777fbb69351ef95e812c6653a56e535c9d600343dd2da4f1e44451dd3c09",
+    "docs/manuscript/figures/minor-m787.png": "058d848e0e96b1f686c89012315e1204a0cdd127c49242a32a0c7e2579c1f8ea",
+    "docs/manuscript/figures/minor-m791.png": "01b9cef5d765e988a921d2a81ae152aacec13e27e3f84069dc27e5cc3996698e",
     "docs/manuscript/figures/minor-m809.png": "ce0796e3697d4a627e0542ffb1d92069e181661b89dc805ced23138f228db894",
     "docs/manuscript/figures/minor-m812.png": "ce9901a3ea2154d9bce4453d7ee3a5921d299867729a71d5034efbbd342b7aec",
     "docs/manuscript/figures/minor-m813.png": "0cbe40ed80de01faaf64915bfcb44c7484ef4e0cb87ef865ff6827fa3728b160",
@@ -343,28 +345,30 @@
     "docs/manuscript/figures/minor-m87.png": "2a01ac586faf8bacec2fa50a62c8cc027efd392ec0a77fac4127d0340ff24988",
     "docs/manuscript/figures/minor-m873.png": "3a5662f8c35135873c145a692cab0c707c4d3561ecd869f8896b79bb31890e6f",
     "docs/manuscript/figures/minor-m877.png": "bf6730906294828aa1bcc7385e36d1cb080000c573faa11a456905734e5c4609",
-    "docs/manuscript/figures/minor-m886.png": "2a5a48137f90ff6e481192390ed68a13d52e1b4381732585d883a0ac23d4cc55",
+    "docs/manuscript/figures/minor-m886.png": "2061b280ae9268eba0c1f629135faa728fd88e45b32f6b8a264cb314520c31b8",
     "docs/manuscript/figures/minor-m888.png": "eb89b789bb698a7ee379c53517849ae92697567eba48aacbbbaa8475e147830f",
-    "docs/manuscript/figures/minor-m898.png": "7f9d800bfb5e30ef2c06caded59d1c51598ed20bad32f915d0b5a8a93cf73994",
+    "docs/manuscript/figures/minor-m898.png": "1d1833fc7b8243c4f832082328f1aeb79e50e6ee5916ef0938a894af64c27573",
     "docs/manuscript/figures/minor-m900.png": "eacf4115465e7f68108f2b3c1eea129fa5908d68bd62a0d1aaebcd8ff60e69b1",
-    "docs/manuscript/figures/minor-m907.png": "7e6a542ce922cb7ca22655df815cfe686a69f306b262afd13d93f30bb36598d4",
+    "docs/manuscript/figures/minor-m907.png": "825ccb62f547fe35330d2b57b2845437ebe62b840c1c9ef4e138b42a510352d2",
     "docs/manuscript/figures/minor-m909.png": "a5ed873a8e356466f6236087f90e57b759acd71e6128f722c3771e3e543011e5",
     "docs/manuscript/figures/minor-m912.png": "ae388ad3bdef825f6e91d38e2bcbb915dec49390abab5e444d33b46e1e5f129a",
     "docs/manuscript/figures/minor-m920.png": "cf6a9fd5f804f839f1c3046fdc6a36a708bfd28d1e213093daa146c33959a645",
     "docs/manuscript/figures/minor-m923.png": "af2db1e10b13059fa8f2510b3d8a90c139170562a954824e9605581afb72f0bb",
-    "docs/manuscript/figures/minor-m928.png": "8e3765a8bd3fea8d37fffee5bfa5726d6eb33145f33bea5c1e61ee4a833252ba",
+    "docs/manuscript/figures/minor-m928.png": "4c888783650558f8eee406c69d8bcaa43e7a75e1fe421d6be5de834764eba2c4",
     "docs/manuscript/figures/minor-m929.png": "989bece0cf214bafc7f9cb345993595c0f4701f92d658f8c59bf5fd168679ffa",
     "docs/manuscript/figures/minor-m934.png": "67d156419e397af31c9576dbc9c02fdae405002f943466d778b0eed4179e1c02",
     "docs/manuscript/figures/minor-m942.png": "8fa5c10090c840667ee0e087d283ec39680f3b95362340d89f2b5d06ba7337cc",
     "docs/manuscript/figures/minor-m955.png": "7ff02fb534e65c49ba664dd3805fa4b8958e5eec33960b56b2c56533c18034c0",
     "docs/manuscript/figures/minor-m958.png": "e4b938a85adad36d6d6d9f6e2fd339ca6b94546f1acbcea0304ce150151d722b",
-    "docs/manuscript/figures/minor-m964.png": "e0b059ef1f2b98bd06162427a402bfd0b72e8f3756a1a42cda37aee183d0e3c2",
-    "docs/manuscript/figures/minor-m979.png": "859921d362ec42417ff78ebfc48f783205d428528a46091b0b8e8ba279488483",
-    "docs/manuscript/figures/minor-m980.png": "7641e97c858a732e360f2026c6e886886b1b095740759365566e777d39e2b601",
+    "docs/manuscript/figures/minor-m964.png": "3d091cd8cafe2a321c5246a37511d35fe00975d8d2e515842ac5ccd535470a5e",
+    "docs/manuscript/figures/minor-m979.png": "37562e111eb4ef0fd92d3eb057c129bf3e38cb4ef93da115fc671ab4f0237a52",
+    "docs/manuscript/figures/minor-m980.png": "47d6f71e717b56560c1f1b38e576c9d01b0a40ec9f9f7dd414c228f53a329631",
     "docs/manuscript/figures/minor-m995.png": "9f8a79d69523da976b109f5f6ecf95b4ec692a4099f3c8c3fe3ca94a29f96da0",
     "docs/manuscript/figures/minor-m998.png": "e81ad01075acdfe99e4bfdad037ebc32ba553060143643567defdffa812ca576",
+    "docs/manuscript/figures/panel-checks.png": "1fae52e9b5a8f70bd98761c80256bef8fc9cba5db6c6e1a4c7268c38f8dcc6ac",
     "docs/manuscript/figures/plants.png": "266f344e532400d81ace25587e74572c1f9c16f2eea0721cbbca2875f8b72214",
     "docs/manuscript/figures/pollen.png": "6667fed428ab5fd88c61040122c783b50d58835cf93d3478a865c83651f9bcde",
+    "docs/manuscript/figures/probability-checks.png": "158953403a9e4dbeecd14ece98fe797ac2146363aeabf247e170cb99bf3db1a8",
     "docs/manuscript/figures/ranks.png": "507625917e408c5e0dd33cf8e6b57d60223069ed7092d0e4cf942de4f0ff28f2",
     "docs/manuscript/figures/resistance.png": "66e426d626d79fff872053cba941acfd3a2718d6af358804761ed07f97867254",
     "docs/manuscript/figures/rice.png": "088772043b2398f8c581260cbd408d1cd716f0778be28a6c96761053068fdaae",
@@ -377,32 +381,37 @@
     "docs/minor-issues.json": "be45e2e2055120756b2db6f225f056d973013a546d16fdaa38e1f7fdd53fee60",
     "docs/pollen-check.json": "0b1c44af9220e3b94b526e32a6427bfb775b28638d320bfcf6eded19f3a8f70b",
     "docs/publication/articles.json": "448e19ac0f8a3cdec696ae9b88c8ea1d06dc25fe329f8f292716713d43b19700",
+    "docs/referrals.json": "751140ba3f6c014732fcf6e2a3a364da4a994f7073d42269546def9838d465d8",
     "docs/standardized.json": "0758a290bda70eec5e7ace2296a0030c0335a8f243aacf92fa29932b7f9b55b8",
     "docs/summary.json": "953ce14db857d0656b7744ca3bd4d9600f6888de2d1a25bcc9bbd546f2d561cc",
     "docs/worked-example.json": "45cb0fdea423792ca00d0c26c015109e6cd3e647cf33806cc94a5056a44dbbf7",
-    "scripts/abstracts.py": "db43843b341d6fbd9477b6242b760cd092bf887c2e5d5a1293e99fbac3ca049f",
+    "scripts/abstracts.py": "a8769dade73c7ebdfb50d671e581db57f5452ef2162cc2ab61017dbe70d85a0f",
     "scripts/atlas.py": "b8714e19fc8fb5042f6ff8a26be331d7cdad6c81591fbdeed1c6cf455c06f26f",
     "scripts/case_figures.py": "e1f439d5f2f214516b5fc9196b74216ebfaba222c1d5c1a1b4bdcadc53b928ec",
-    "scripts/check_manuscript.py": "5b3f701421da2d93d25dd8d52f5cef180df43abc51da6fe0e5a25a95d890244f",
+    "scripts/check_manuscript.py": "23a513c74505b4b3bd7abf9612c36e87a9590f6fb17ac51d6d9b5808bb43cab9",
     "scripts/figures.py": "4a3d57f810e4dfe6a065ff5d098db64f1510c15673841ef464988117d2fa354b",
-    "scripts/manuscript.sh": "34436cf0790e935c70fa9fbe414993bcbf3c85caaabadb0f7e124d631ef9bfa0",
-    "scripts/minor_figures.py": "ed137fa80dfb6303cdcc7ddbec64d34d705f6cc74b778c13e6bcf2ef5834c5bc",
-    "scripts/minor_sections.py": "e12345a8159a09ecefe18d45fbdce5e60b3f85e922cab81adaed51bdd855ffa4",
+    "scripts/manuscript.sh": "22bf1e238f72e3affc19276b3c6dfd4534325742ecfdf8981ce6dd66e5f795d7",
+    "scripts/minor_figures.py": "d6b378547f9cbb11fde0f73e4b4caf625d8994e319e49f5ef573c3d8545f122a",
+    "scripts/minor_sections.py": "a81fa6731b1704ba9c71025b6bfe9b277bd63439e4176f6dd699e572b888abc7",
     "scripts/pollen.py": "27713ee9350fc3fe091cd6fb9632a0d143ded168a2c0da69151cb3561fcd1cb8",
-    "scripts/publication.py": "e818eee3bce024d97168ac412076fd8e190d008ecf750f2cbeb81804a98aa71a",
+    "scripts/publication.py": "844b094c1e319f4c20899a3f930f5ed21f8e046b2866e0392529c3789068f5bf",
+    "scripts/recheck_figures.py": "b261a7a6d661b52272ec9db2a83e03633800ced4d9974335a477031355dcfd72",
+    "scripts/register.py": "b39290921741492f115cea8230ee34abc2cb52c5fb814c70d1bff5938493c2e7",
     "scripts/supplement.py": "45042f3ba1edd7fece5ad3a3e271de411282e4459e86dcfe34cc28a2f44acc5c",
+    "scripts/workbook_check.py": "56081c407407df8d8b79f1efe4bd6b6ee8f2e1d7a671d6c80b0aadf5e49f4b38",
     "scripts/worked_example.py": "03c5d90a72b26d7b987f7e82a99b695b76c473bf7b519e624f3f9fc4115564d6",
     "src/ento_audit/analysis.py": "32e530a5cdf54c95f7119f3d40e2b45f026ad847a985602a259c4f4a9ce891ea",
     "src/ento_audit/explore.py": "ed445cce8bba5d1bb003b6f784bc827cbb7392a1e76d11a6d0227c2079df8ac5",
-    "src/ento_audit/fulltext.py": "e3aa8a8db96d69d1d51d50bd28592fa22e0d56f02fb6a0b0452b8e5afb095915",
+    "src/ento_audit/fulltext.py": "b9be59dd024c176f135b5d9f2b26cc6bfaad9d3e11f888afb93221e06a257430",
     "src/ento_audit/minor.py": "61137c0ca108b8977ccd2124da0b25af42e43a80bb6b27d2a01e63a4b8dabe67",
+    "src/ento_audit/rechecks.py": "8df5f3c2686c59487a830727733e8bed0359d1f25ebab677b55ae9b62b419400",
     "src/ento_audit/release.py": "111999bb04064341168a4f4947ae8576e0e9c9c50d9f38e3eb2b84fb8d12a2f4",
     "src/ento_audit/standardize.py": "8491b5502c57bffaa46db2a642e9c4e59307aa21b860189ea8ec4fa90a833d5c",
     "uv.lock": "4f5ef7ebc9dbf454fb70b994764f8a1a31816217ea6aa45095bdbf7a2e12fa5b"
   },
   "page_checks": {
     "navigation": {
-      "contents_destinations": 35,
+      "contents_destinations": 36,
       "entries": 378,
       "issues": 434,
       "papers": 377
@@ -410,7 +419,7 @@
     "numbered": {
       "def": 1,
       "eq": 8,
-      "fig": 328,
+      "fig": 330,
       "prop": 1,
       "tbl": 6
     },
@@ -419,7 +428,7 @@
         "graphics": 1,
         "heading": "From screening signals to case review",
         "page": 1,
-        "words": 88
+        "words": 87
       },
       {
         "graphics": 1,
@@ -437,7 +446,7 @@
         "graphics": 1,
         "heading": "What the source checks established",
         "page": 4,
-        "words": 172
+        "words": 176
       },
       {
         "graphics": 1,
@@ -455,7 +464,7 @@
         "graphics": 0,
         "heading": "Table of contents",
         "page": 7,
-        "words": 798
+        "words": 836
       },
       {
         "graphics": 0,
@@ -515,7 +524,7 @@
         "graphics": 1,
         "heading": "Perumalsamy et al. — An estimate outside its interval",
         "page": 17,
-        "words": 300
+        "words": 304
       },
       {
         "graphics": 1,
@@ -527,7 +536,7 @@
         "graphics": 1,
         "heading": "Li et al. — Group sizes implied by standard errors",
         "page": 19,
-        "words": 299
+        "words": 296
       },
       {
         "graphics": 1,
@@ -539,7 +548,7 @@
         "graphics": 1,
         "heading": "Chen et al. — Comparing plant photographs",
         "page": 21,
-        "words": 258
+        "words": 250
       },
       {
         "graphics": 1,
@@ -557,1127 +566,1193 @@
         "graphics": 1,
         "heading": "Nguyen et al. — Similarities across catecholamine measurements",
         "page": 24,
-        "words": 245
+        "words": 242
+      },
+      {
+        "graphics": 2,
+        "heading": "L3 evidence and serious L2 recalculations",
+        "page": 25,
+        "words": 283
+      },
+      {
+        "graphics": 0,
+        "heading": "L3 evidence · E307 and E441",
+        "page": 26,
+        "words": 234
+      },
+      {
+        "graphics": 0,
+        "heading": "L3 evidence · E523 and E701",
+        "page": 27,
+        "words": 311
+      },
+      {
+        "graphics": 0,
+        "heading": "L3 evidence · E807 and E944",
+        "page": 28,
+        "words": 220
+      },
+      {
+        "graphics": 0,
+        "heading": "L3 evidence · E946 and E962",
+        "page": 29,
+        "words": 208
+      },
+      {
+        "graphics": 0,
+        "heading": "L3 evidence · E997 and M869",
+        "page": 30,
+        "words": 146
       },
       {
         "graphics": 0,
         "heading": "Serious L2 · entomology ranks 21–259",
-        "page": 25,
-        "words": 424
+        "page": 31,
+        "words": 383
+      },
+      {
+        "graphics": 0,
+        "heading": "Serious L2 · E180 to E259",
+        "page": 32,
+        "words": 434
       },
       {
         "graphics": 0,
         "heading": "Serious L2 · entomology ranks 267–561",
-        "page": 26,
-        "words": 423
+        "page": 33,
+        "words": 379
+      },
+      {
+        "graphics": 0,
+        "heading": "Serious L2 · E432 to E561",
+        "page": 34,
+        "words": 428
       },
       {
         "graphics": 0,
         "heading": "Serious L2 · entomology ranks 562–851",
-        "page": 27,
-        "words": 387
+        "page": 35,
+        "words": 379
+      },
+      {
+        "graphics": 0,
+        "heading": "Serious L2 · E745 to E851",
+        "page": 36,
+        "words": 360
       },
       {
         "graphics": 0,
         "heading": "Serious L2 · entomology ranks 852–992",
-        "page": 28,
-        "words": 395
+        "page": 37,
+        "words": 378
+      },
+      {
+        "graphics": 0,
+        "heading": "Serious L2 · E939 to E992",
+        "page": 38,
+        "words": 392
       },
       {
         "graphics": 0,
         "heading": "Serious L2 · Nature and Science",
-        "page": 29,
-        "words": 349
+        "page": 39,
+        "words": 362
+      },
+      {
+        "graphics": 0,
+        "heading": "Serious L2 · M596 to M985",
+        "page": 40,
+        "words": 319
       },
       {
         "graphics": 1,
         "heading": "Minor L2 — Coverage and interpretation",
-        "page": 30,
+        "page": 41,
         "words": 453
       },
       {
         "graphics": 1,
         "heading": "Minor L2 — Recomputing reported probabilities",
-        "page": 31,
+        "page": 42,
         "words": 276
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology",
-        "page": 32,
+        "page": 43,
         "words": 168
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E23 to E31",
-        "page": 33,
-        "words": 236
+        "page": 44,
+        "words": 232
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E32 to E34",
-        "page": 34,
+        "page": 45,
         "words": 189
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E37 to E38",
-        "page": 35,
+        "page": 46,
         "words": 188
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E74 to E82",
-        "page": 36,
-        "words": 188
+        "page": 47,
+        "words": 187
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E90 to E94",
-        "page": 37,
+        "page": 48,
         "words": 267
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E104 to E108",
-        "page": 38,
+        "page": 49,
         "words": 189
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E114 to E120",
-        "page": 39,
+        "page": 50,
         "words": 192
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E125 to E126",
-        "page": 40,
+        "page": 51,
         "words": 188
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E131 to E136",
-        "page": 41,
-        "words": 185
+        "page": 52,
+        "words": 192
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E137 to E140",
-        "page": 42,
+        "page": 53,
         "words": 206
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E142 to E145",
-        "page": 43,
+        "page": 54,
         "words": 206
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E160 to E165",
-        "page": 44,
+        "page": 55,
         "words": 187
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E177 to E181",
-        "page": 45,
+        "page": 56,
         "words": 209
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E183 to E192",
-        "page": 46,
+        "page": 57,
         "words": 211
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E193 to E202",
-        "page": 47,
-        "words": 203
+        "page": 58,
+        "words": 205
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E204 to E209",
-        "page": 48,
+        "page": 59,
         "words": 209
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E213 to E217",
-        "page": 49,
+        "page": 60,
         "words": 206
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E226 to E227",
-        "page": 50,
+        "page": 61,
         "words": 188
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E228 to E230",
-        "page": 51,
+        "page": 62,
         "words": 185
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E231 to E236",
-        "page": 52,
+        "page": 63,
         "words": 204
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E246 to E247",
-        "page": 53,
-        "words": 267
+        "page": 64,
+        "words": 268
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E252 to E255",
-        "page": 54,
+        "page": 65,
         "words": 208
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E262 to E271",
-        "page": 55,
-        "words": 196
+        "page": 66,
+        "words": 200
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E272 to E278",
-        "page": 56,
+        "page": 67,
         "words": 208
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E281 to E283",
-        "page": 57,
+        "page": 68,
         "words": 186
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E285 to E289",
-        "page": 58,
+        "page": 69,
         "words": 187
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E291 to E302",
-        "page": 59,
+        "page": 70,
         "words": 199
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E309 to E313",
-        "page": 60,
+        "page": 71,
         "words": 195
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E331 to E338",
-        "page": 61,
+        "page": 72,
         "words": 200
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E339 to E341",
-        "page": 62,
+        "page": 73,
         "words": 198
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E346 to E347",
-        "page": 63,
+        "page": 74,
         "words": 190
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E348 to E349",
-        "page": 64,
+        "page": 75,
         "words": 186
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E351 to E353",
-        "page": 65,
+        "page": 76,
         "words": 181
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E354 to E358",
-        "page": 66,
+        "page": 77,
         "words": 188
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E368 to E369",
-        "page": 67,
-        "words": 220
+        "page": 78,
+        "words": 224
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E373 to E375",
-        "page": 68,
+        "page": 79,
         "words": 227
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E376 to E383",
-        "page": 69,
+        "page": 80,
         "words": 198
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E384 to E386",
-        "page": 70,
+        "page": 81,
         "words": 184
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E391 to E393",
-        "page": 71,
+        "page": 82,
         "words": 196
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E413 to E420",
-        "page": 72,
+        "page": 83,
         "words": 194
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E421 to E423",
-        "page": 73,
-        "words": 196
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E437 to E442",
-        "page": 74,
-        "words": 219
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E445 to E447",
-        "page": 75,
-        "words": 190
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E448 to E461",
-        "page": 76,
-        "words": 178
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E468 to E474",
-        "page": 77,
-        "words": 196
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E481 to E482",
-        "page": 78,
-        "words": 191
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E486 to E495",
-        "page": 79,
-        "words": 178
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E496 to E498",
-        "page": 80,
-        "words": 197
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E503 to E507",
-        "page": 81,
-        "words": 189
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E514 to E527",
-        "page": 82,
-        "words": 197
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E540 to E542",
-        "page": 83,
-        "words": 182
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E552 to E556",
         "page": 84,
         "words": 196
       },
       {
         "graphics": 2,
-        "heading": "Minor L2 — Entomology — E560 to E563",
+        "heading": "Minor L2 — Entomology — E437 to E442",
         "page": 85,
+        "words": 219
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E445 to E447",
+        "page": 86,
+        "words": 190
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E448 to E461",
+        "page": 87,
+        "words": 178
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E468 to E474",
+        "page": 88,
+        "words": 196
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E481 to E482",
+        "page": 89,
+        "words": 188
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E486 to E495",
+        "page": 90,
+        "words": 178
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E496 to E498",
+        "page": 91,
+        "words": 197
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E503 to E507",
+        "page": 92,
+        "words": 189
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E514 to E527",
+        "page": 93,
+        "words": 199
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E540 to E542",
+        "page": 94,
+        "words": 182
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E552 to E556",
+        "page": 95,
+        "words": 196
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E560 to E563",
+        "page": 96,
         "words": 189
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E564 to E570",
-        "page": 86,
-        "words": 183
+        "page": 97,
+        "words": 202
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E571 to E572",
-        "page": 87,
+        "page": 98,
         "words": 201
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E574 to E582",
-        "page": 88,
+        "page": 99,
         "words": 191
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E596 to E599",
-        "page": 89,
+        "page": 100,
         "words": 185
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E600 to E601",
-        "page": 90,
+        "page": 101,
         "words": 226
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E603 to E610",
-        "page": 91,
-        "words": 236
+        "page": 102,
+        "words": 241
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E632 to E636",
-        "page": 92,
+        "page": 103,
         "words": 242
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E649 to E650",
-        "page": 93,
+        "page": 104,
         "words": 193
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E652 to E654",
-        "page": 94,
+        "page": 105,
         "words": 193
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E656 to E662",
-        "page": 95,
+        "page": 106,
         "words": 199
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E663 to E667",
-        "page": 96,
+        "page": 107,
         "words": 236
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E682 to E692",
-        "page": 97,
+        "page": 108,
         "words": 196
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E697 to E700",
-        "page": 98,
+        "page": 109,
         "words": 192
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E704 to E707",
-        "page": 99,
+        "page": 110,
         "words": 188
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E708 to E712",
-        "page": 100,
+        "page": 111,
         "words": 227
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E714 to E715",
-        "page": 101,
+        "page": 112,
         "words": 228
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E718 to E723",
-        "page": 102,
+        "page": 113,
         "words": 207
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E724 to E734",
-        "page": 103,
+        "page": 114,
         "words": 227
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E742 to E744",
-        "page": 104,
-        "words": 188
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E746 to E758",
-        "page": 105,
-        "words": 181
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E760 to E762",
-        "page": 106,
-        "words": 197
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E767 to E769",
-        "page": 107,
-        "words": 186
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E770 to E771",
-        "page": 108,
-        "words": 189
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E777 to E779",
-        "page": 109,
-        "words": 193
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E791 to E794",
-        "page": 110,
-        "words": 204
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E795 to E808",
-        "page": 111,
-        "words": 197
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E815 to E816",
-        "page": 112,
-        "words": 243
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E820 to E822",
-        "page": 113,
-        "words": 244
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E834 to E860",
-        "page": 114,
-        "words": 196
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E863 to E869",
         "page": 115,
         "words": 193
       },
       {
         "graphics": 2,
-        "heading": "Minor L2 — Entomology — E876 to E878",
+        "heading": "Minor L2 — Entomology — E746 to E758",
         "page": 116,
+        "words": 189
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E760 to E762",
+        "page": 117,
+        "words": 197
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E767 to E769",
+        "page": 118,
+        "words": 186
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E770 to E771",
+        "page": 119,
+        "words": 189
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E777 to E779",
+        "page": 120,
+        "words": 193
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E791 to E794",
+        "page": 121,
+        "words": 204
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E795 to E808",
+        "page": 122,
+        "words": 206
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E815 to E816",
+        "page": 123,
+        "words": 243
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E820 to E822",
+        "page": 124,
+        "words": 244
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E834 to E860",
+        "page": 125,
+        "words": 198
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E863 to E869",
+        "page": 126,
+        "words": 193
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E876 to E878",
+        "page": 127,
         "words": 237
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E879 to E880",
-        "page": 117,
-        "words": 237
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E884 to E888",
-        "page": 118,
-        "words": 204
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E890 to E896",
-        "page": 119,
-        "words": 228
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E897 to E905",
-        "page": 120,
-        "words": 196
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E906 to E915",
-        "page": 121,
-        "words": 205
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E919 to E920",
-        "page": 122,
-        "words": 189
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E925 to E928",
-        "page": 123,
-        "words": 199
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E934 to E935",
-        "page": 124,
-        "words": 205
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E940 to E952",
-        "page": 125,
-        "words": 201
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E955 to E956",
-        "page": 126,
-        "words": 227
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E961 to E964",
-        "page": 127,
-        "words": 204
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E967 to E968",
         "page": 128,
         "words": 237
       },
       {
         "graphics": 2,
-        "heading": "Minor L2 — Entomology — E974 to E978",
+        "heading": "Minor L2 — Entomology — E884 to E888",
         "page": 129,
-        "words": 195
+        "words": 204
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E890 to E896",
+        "page": 130,
+        "words": 232
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E897 to E905",
+        "page": 131,
+        "words": 196
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E906 to E915",
+        "page": 132,
+        "words": 205
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E919 to E920",
+        "page": 133,
+        "words": 188
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E925 to E928",
+        "page": 134,
+        "words": 200
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E934 to E935",
+        "page": 135,
+        "words": 205
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E940 to E952",
+        "page": 136,
+        "words": 201
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E955 to E956",
+        "page": 137,
+        "words": 230
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E961 to E964",
+        "page": 138,
+        "words": 206
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E967 to E968",
+        "page": 139,
+        "words": 237
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E974 to E978",
+        "page": 140,
+        "words": 207
       },
       {
         "graphics": 1,
         "heading": "Minor L2 — Entomology — E982",
-        "page": 130,
+        "page": 141,
         "words": 141
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E985 to E990",
-        "page": 131,
+        "page": 142,
         "words": 237
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E991 to E1000",
-        "page": 132,
-        "words": 245
+        "page": 143,
+        "words": 252
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science",
-        "page": 133,
+        "page": 144,
         "words": 197
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M61 to M67",
-        "page": 134,
-        "words": 194
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M70 to M75",
-        "page": 135,
-        "words": 200
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M87 to M106",
-        "page": 136,
-        "words": 193
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M109 to M132",
-        "page": 137,
-        "words": 179
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M142 to M156",
-        "page": 138,
-        "words": 196
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M178 to M204",
-        "page": 139,
+        "page": 145,
         "words": 204
       },
       {
         "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M205 to M208",
-        "page": 140,
-        "words": 203
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M254 to M261",
-        "page": 141,
-        "words": 197
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M262 to M284",
-        "page": 142,
-        "words": 196
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M294 to M295",
-        "page": 143,
-        "words": 207
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M309 to M319",
-        "page": 144,
-        "words": 200
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M333 to M335",
-        "page": 145,
-        "words": 244
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M346 to M347",
+        "heading": "Minor L2 — Nature and Science — M70 to M75",
         "page": 146,
         "words": 200
       },
       {
         "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M357 to M362",
+        "heading": "Minor L2 — Nature and Science — M87 to M106",
         "page": 147,
+        "words": 193
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Nature and Science — M109 to M132",
+        "page": 148,
+        "words": 190
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Nature and Science — M142 to M156",
+        "page": 149,
+        "words": 196
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Nature and Science — M178 to M204",
+        "page": 150,
+        "words": 204
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Nature and Science — M205 to M208",
+        "page": 151,
+        "words": 203
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Nature and Science — M254 to M261",
+        "page": 152,
+        "words": 201
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Nature and Science — M262 to M284",
+        "page": 153,
+        "words": 196
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Nature and Science — M294 to M295",
+        "page": 154,
+        "words": 207
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Nature and Science — M309 to M319",
+        "page": 155,
+        "words": 200
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Nature and Science — M333 to M335",
+        "page": 156,
+        "words": 257
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Nature and Science — M346 to M347",
+        "page": 157,
+        "words": 200
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Nature and Science — M357 to M362",
+        "page": 158,
         "words": 197
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M366 to M377",
-        "page": 148,
-        "words": 244
+        "page": 159,
+        "words": 258
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M384 to M385",
-        "page": 149,
+        "page": 160,
         "words": 199
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M386 to M391",
-        "page": 150,
+        "page": 161,
         "words": 202
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M393 to M397",
-        "page": 151,
-        "words": 198
+        "page": 162,
+        "words": 207
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M403 to M417",
-        "page": 152,
-        "words": 191
+        "page": 163,
+        "words": 199
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M430 to M437",
-        "page": 153,
+        "page": 164,
         "words": 202
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M449 to M459",
-        "page": 154,
-        "words": 204
+        "page": 165,
+        "words": 211
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M465 to M469",
-        "page": 155,
-        "words": 224
+        "page": 166,
+        "words": 228
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M471 to M523",
-        "page": 156,
+        "page": 167,
         "words": 201
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M524 to M536",
-        "page": 157,
+        "page": 168,
         "words": 201
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M541 to M542",
-        "page": 158,
+        "page": 169,
         "words": 202
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M563 to M566",
-        "page": 159,
+        "page": 170,
         "words": 202
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M584 to M587",
-        "page": 160,
-        "words": 223
+        "page": 171,
+        "words": 237
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M593 to M601",
-        "page": 161,
-        "words": 197
+        "page": 172,
+        "words": 210
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M608 to M618",
-        "page": 162,
+        "page": 173,
         "words": 197
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M630 to M649",
-        "page": 163,
+        "page": 174,
         "words": 197
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M652 to M653",
-        "page": 164,
+        "page": 175,
         "words": 199
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M655 to M666",
-        "page": 165,
-        "words": 240
+        "page": 176,
+        "words": 243
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M668 to M674",
-        "page": 166,
+        "page": 177,
         "words": 201
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M677 to M687",
-        "page": 167,
-        "words": 204
+        "page": 178,
+        "words": 202
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M696 to M707",
-        "page": 168,
+        "page": 179,
         "words": 198
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M712 to M713",
-        "page": 169,
-        "words": 199
+        "page": 180,
+        "words": 197
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M724 to M726",
-        "page": 170,
-        "words": 226
+        "page": 181,
+        "words": 234
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M735 to M737",
-        "page": 171,
+        "page": 182,
         "words": 207
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M743 to M765",
-        "page": 172,
-        "words": 203
+        "page": 183,
+        "words": 215
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M771 to M787",
-        "page": 173,
-        "words": 200
+        "page": 184,
+        "words": 204
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M791 to M809",
-        "page": 174,
-        "words": 208
+        "page": 185,
+        "words": 214
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M812 to M813",
-        "page": 175,
+        "page": 186,
         "words": 230
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M815 to M830",
-        "page": 176,
+        "page": 187,
         "words": 210
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M837 to M850",
-        "page": 177,
+        "page": 188,
         "words": 209
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M873 to M877",
-        "page": 178,
+        "page": 189,
         "words": 207
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M886 to M888",
-        "page": 179,
-        "words": 239
+        "page": 190,
+        "words": 247
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M898 to M900",
-        "page": 180,
-        "words": 239
+        "page": 191,
+        "words": 243
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M907 to M909",
-        "page": 181,
-        "words": 242
+        "page": 192,
+        "words": 246
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M912 to M920",
-        "page": 182,
+        "page": 193,
         "words": 201
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M923 to M928",
-        "page": 183,
+        "page": 194,
         "words": 206
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M929 to M934",
-        "page": 184,
+        "page": 195,
         "words": 205
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M942 to M955",
-        "page": 185,
+        "page": 196,
         "words": 264
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M958 to M964",
-        "page": 186,
-        "words": 242
+        "page": 197,
+        "words": 252
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M979 to M980",
-        "page": 187,
-        "words": 197
+        "page": 198,
+        "words": 209
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M995 to M998",
-        "page": 188,
+        "page": 199,
         "words": 198
       },
       {
         "graphics": 0,
         "heading": "Discussion",
-        "page": 189,
+        "page": 200,
         "words": 519
       },
       {
         "graphics": 0,
         "heading": "References and source notes",
-        "page": 190,
+        "page": 201,
         "words": 489
       },
       {
         "graphics": 0,
         "heading": "References continued",
-        "page": 191,
+        "page": 202,
         "words": 553
       },
       {
         "graphics": 0,
         "heading": "References continued",
-        "page": 192,
+        "page": 203,
         "words": 556
       },
       {
         "graphics": 0,
         "heading": "References continued",
-        "page": 193,
+        "page": 204,
         "words": 521
       },
       {
         "graphics": 0,
         "heading": "References continued",
-        "page": 194,
-        "words": 524
-      },
-      {
-        "graphics": 0,
-        "heading": "References continued",
-        "page": 195,
-        "words": 510
-      },
-      {
-        "graphics": 0,
-        "heading": "References continued",
-        "page": 196,
-        "words": 523
-      },
-      {
-        "graphics": 0,
-        "heading": "References continued",
-        "page": 197,
-        "words": 518
-      },
-      {
-        "graphics": 0,
-        "heading": "References continued",
-        "page": 198,
-        "words": 518
-      },
-      {
-        "graphics": 0,
-        "heading": "References continued",
-        "page": 199,
-        "words": 532
-      },
-      {
-        "graphics": 0,
-        "heading": "References continued",
-        "page": 200,
-        "words": 518
-      },
-      {
-        "graphics": 0,
-        "heading": "References continued",
-        "page": 201,
-        "words": 524
-      },
-      {
-        "graphics": 0,
-        "heading": "References continued",
-        "page": 202,
-        "words": 562
-      },
-      {
-        "graphics": 0,
-        "heading": "References continued",
-        "page": 203,
-        "words": 543
-      },
-      {
-        "graphics": 0,
-        "heading": "References continued",
-        "page": 204,
-        "words": 525
-      },
-      {
-        "graphics": 0,
-        "heading": "References continued",
         "page": 205,
-        "words": 552
+        "words": 524
       },
       {
         "graphics": 0,
         "heading": "References continued",
         "page": 206,
-        "words": 543
+        "words": 510
       },
       {
         "graphics": 0,
         "heading": "References continued",
         "page": 207,
-        "words": 526
+        "words": 523
       },
       {
         "graphics": 0,
         "heading": "References continued",
         "page": 208,
-        "words": 530
+        "words": 518
       },
       {
         "graphics": 0,
         "heading": "References continued",
         "page": 209,
+        "words": 518
+      },
+      {
+        "graphics": 0,
+        "heading": "References continued",
+        "page": 210,
+        "words": 532
+      },
+      {
+        "graphics": 0,
+        "heading": "References continued",
+        "page": 211,
+        "words": 518
+      },
+      {
+        "graphics": 0,
+        "heading": "References continued",
+        "page": 212,
+        "words": 524
+      },
+      {
+        "graphics": 0,
+        "heading": "References continued",
+        "page": 213,
+        "words": 562
+      },
+      {
+        "graphics": 0,
+        "heading": "References continued",
+        "page": 214,
+        "words": 543
+      },
+      {
+        "graphics": 0,
+        "heading": "References continued",
+        "page": 215,
+        "words": 525
+      },
+      {
+        "graphics": 0,
+        "heading": "References continued",
+        "page": 216,
+        "words": 552
+      },
+      {
+        "graphics": 0,
+        "heading": "References continued",
+        "page": 217,
+        "words": 543
+      },
+      {
+        "graphics": 0,
+        "heading": "References continued",
+        "page": 218,
+        "words": 526
+      },
+      {
+        "graphics": 0,
+        "heading": "References continued",
+        "page": 219,
+        "words": 530
+      },
+      {
+        "graphics": 0,
+        "heading": "References continued",
+        "page": 220,
         "words": 476
       }
     ],
-    "pdf_sha256": "ca838acdefaf70bd18ffdc82b719a348f42d68be801fa488d6b249f37da7277c"
+    "pdf_sha256": "661ad4fbddbaa7bd53492d4951bf59cac8fbca5ba69a218e6524a72612b2f97b"
   },
   "register": {
     "minor_index": 313,
     "pages": 183,
     "papers": 2000
   },
-  "source_revision": "690171aa4d63fad52e6931e51f2e606c4b2dc422",
+  "source_revision": "23af61e2a9bce138d5fa48f56d80c3d6f6e526fc",
   "template_revision": "3eb31fe774097a36a3cef9d9e3ad386e1509669f",
   "validation": {
     "Artifact manifest": true,

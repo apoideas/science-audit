@@ -1,0 +1,2249 @@
+{
+  "E987": [
+    {
+      "counts": [
+        [
+          129,
+          167,
+          227,
+          253,
+          49
+        ],
+        [
+          31,
+          24,
+          47,
+          88,
+          19
+        ]
+      ],
+      "p": 0.0013993664189235304
+    },
+    {
+      "counts": [
+        [
+          57,
+          100,
+          153,
+          150,
+          38
+        ],
+        [
+          103,
+          91,
+          121,
+          191,
+          30
+        ]
+      ],
+      "p": 0.00021076712175203608
+    },
+    {
+      "counts": [
+        [
+          18,
+          32,
+          35,
+          39,
+          12
+        ],
+        [
+          142,
+          159,
+          239,
+          302,
+          56
+        ]
+      ],
+      "p": 0.30938920414257703
+    },
+    {
+      "counts": [
+        [
+          27,
+          32,
+          53,
+          48,
+          11
+        ],
+        [
+          132,
+          154,
+          217,
+          291,
+          56
+        ]
+      ],
+      "p": 0.5126677809273024
+    },
+    {
+      "counts": [
+        [
+          63,
+          56,
+          86,
+          69,
+          16
+        ],
+        [
+          96,
+          132,
+          186,
+          269,
+          52
+        ]
+      ],
+      "p": 0.0001356001621147956
+    },
+    {
+      "counts": [
+        [
+          44,
+          44,
+          82,
+          76,
+          13
+        ],
+        [
+          115,
+          143,
+          190,
+          262,
+          54
+        ]
+      ],
+      "p": 0.1461783718301215
+    },
+    {
+      "counts": [
+        [
+          27,
+          30,
+          54,
+          49,
+          10
+        ],
+        [
+          132,
+          157,
+          215,
+          286,
+          26
+        ]
+      ],
+      "p": 0.1907466994477711
+    },
+    {
+      "counts": [
+        [
+          92,
+          100,
+          142,
+          140,
+          37
+        ],
+        [
+          63,
+          86,
+          128,
+          193,
+          29
+        ]
+      ],
+      "p": 0.0024487726170403235
+    },
+    {
+      "counts": [
+        [
+          98,
+          116,
+          170,
+          174,
+          45
+        ],
+        [
+          58,
+          72,
+          98,
+          157,
+          18
+        ]
+      ],
+      "p": 0.010804966584853543
+    },
+    {
+      "counts": [
+        [
+          91,
+          132,
+          193,
+          253,
+          53
+        ],
+        [
+          22,
+          19,
+          31,
+          23,
+          7
+        ]
+      ],
+      "p": 0.04256436620613647
+    }
+  ],
+  "M311": [
+    {
+      "inputs": [
+        2.42,
+        3,
+        18
+      ],
+      "p": 0.0996170502728075
+    },
+    {
+      "inputs": [
+        2.22,
+        3,
+        16
+      ],
+      "p": 0.12535964790234022
+    },
+    {
+      "inputs": [
+        3.247,
+        3,
+        15
+      ],
+      "p": 0.05171870200844615
+    }
+  ],
+  "area": {
+    "minutes": [
+      0,
+      15,
+      30,
+      60,
+      90
+    ],
+    "plotted": 900,
+    "rank": "M513",
+    "ratio": 22.083333333333332,
+    "readings": [
+      150,
+      240,
+      280,
+      220,
+      150
+    ],
+    "segments": [
+      2925.0,
+      3900.0,
+      7500.0,
+      5550.0
+    ],
+    "total": 19875.0,
+    "unit_spacing": 890.0
+  },
+  "quantities": {
+    "E170": {
+      "doi": "10.7852/ijie.2012.25.1.093",
+      "issues": [
+        {
+          "issue": "Classification of omega-3 fatty acids",
+          "literals": [
+            "3",
+            "1.36",
+            "7",
+            "9",
+            "2.67",
+            "43.17",
+            "0.03",
+            "0.24",
+            "46.11",
+            "46.1",
+            "3"
+          ],
+          "locator": 3,
+          "source": "https://www.researchgate.net/publication/273554191_Nutritional_Value_of_Mealworm_Tenebrio_molitor_as_Food_Source",
+          "status": "recomputed",
+          "values": [
+            3,
+            1.36,
+            7,
+            9,
+            2.67,
+            43.17,
+            0.03,
+            0.24,
+            46.11,
+            46.1,
+            3
+          ]
+        }
+      ],
+      "source_url": "https://www.researchgate.net/publication/273554191_Nutritional_Value_of_Mealworm_Tenebrio_molitor_as_Food_Source"
+    },
+    "E174": {
+      "doi": "10.14411/eje.2013.061",
+      "issues": [
+        {
+          "issue": "Microscope calibration for ovaries and eggs",
+          "literals": [
+            "54.11",
+            "9.79",
+            "5.53"
+          ],
+          "locator": 3,
+          "source": "https://www.eje.cz/doi/10.14411/eje.2013.061.pdf",
+          "status": "recomputed",
+          "values": [
+            54.11,
+            9.79,
+            5.53
+          ]
+        }
+      ],
+      "source_url": "https://www.eje.cz/doi/10.14411/eje.2013.061.pdf"
+    },
+    "E180": {
+      "doi": "10.1038/srep14621",
+      "issues": [
+        {
+          "issue": "Queens sampled within colonies",
+          "literals": [
+            "37",
+            "4"
+          ],
+          "locator": 5,
+          "source": "https://www.nature.com/articles/srep14621.pdf",
+          "status": "reported",
+          "values": [
+            37,
+            4
+          ]
+        }
+      ],
+      "source_url": "https://www.nature.com/articles/srep14621.pdf"
+    },
+    "E196": {
+      "doi": "10.1186/1472-6882-13-43",
+      "issues": [
+        {
+          "issue": "Signs in the correlation matrix",
+          "literals": [
+            "5",
+            "0.782",
+            "0.848",
+            "0.066"
+          ],
+          "locator": 125,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3598513/unicode",
+          "status": "recomputed",
+          "values": [
+            5,
+            0.782,
+            0.848,
+            0.066
+          ]
+        }
+      ],
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3598513/unicode"
+    },
+    "E208": {
+      "doi": "10.1371/journal.pone.0206097",
+      "issues": [
+        {
+          "issue": "Survival denominators and fecundity",
+          "literals": [
+            "30",
+            "186.93",
+            "242.76",
+            "0.770",
+            "196.26",
+            "261.68",
+            "0.750"
+          ],
+          "locator": 20,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0206097&type=printable",
+          "status": "recomputed",
+          "values": [
+            30,
+            186.93,
+            242.76,
+            0.77,
+            196.26,
+            261.68,
+            0.75
+          ]
+        }
+      ],
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0206097&type=printable"
+    },
+    "E21": {
+      "doi": "10.1126/science.aaa1190",
+      "issues": [
+        {
+          "issue": "Overwintering and the chi-square test",
+          "literals": [
+            "1.47",
+            "6",
+            "0.01",
+            "0.9615"
+          ],
+          "locator": 4,
+          "source": "https://nora.nerc.ac.uk/id/eprint/518181/1/N518181PP.pdf",
+          "status": "recomputed",
+          "values": [
+            1.47,
+            6,
+            0.01,
+            0.9615
+          ]
+        }
+      ],
+      "source_url": "https://nora.nerc.ac.uk/id/eprint/518181/1/N518181PP.pdf"
+    },
+    "E215": {
+      "doi": "10.1007/s10526-009-9216-y",
+      "issues": [
+        {
+          "issue": "Growth contrasts in sterile soil",
+          "literals": [
+            "0.8",
+            "0.1",
+            "5.66"
+          ],
+          "locator": 5,
+          "source": "https://link.springer.com/content/pdf/10.1007/s10526-009-9216-y.pdf",
+          "status": "recomputed",
+          "values": [
+            0.8,
+            0.1,
+            5.66
+          ]
+        }
+      ],
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s10526-009-9216-y.pdf"
+    },
+    "E240": {
+      "doi": "10.1371/journal.pone.0118748",
+      "issues": [
+        {
+          "issue": "Corrected imidacloprid dose units",
+          "literals": [
+            "100",
+            "12",
+            "80",
+            "384",
+            "322.6",
+            "840"
+          ],
+          "locator": 8,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0118748&type=printable",
+          "status": "recomputed",
+          "values": [
+            100,
+            12,
+            80,
+            384,
+            322.6,
+            840
+          ]
+        }
+      ],
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0118748&type=printable"
+    },
+    "E259": {
+      "doi": "10.1371/journal.pone.0036765",
+      "issues": [
+        {
+          "issue": "Testing the respiratory quotient against unity",
+          "literals": [
+            "0.051",
+            "1.18",
+            "1",
+            "0.051",
+            "3.53",
+            "14",
+            "0.0033",
+            "0.229"
+          ],
+          "locator": 3,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0036765&type=printable",
+          "status": "recomputed",
+          "values": [
+            0.051,
+            1.18,
+            1,
+            0.051,
+            3.53,
+            14,
+            0.0033,
+            0.229
+          ]
+        }
+      ],
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0036765&type=printable"
+    },
+    "E267": {
+      "doi": "10.1371/journal.pone.0091686",
+      "issues": [
+        {
+          "issue": "Missing zeros in spreadsheet exports",
+          "literals": [
+            "76,978",
+            "14,166",
+            "156.274",
+            "1506.270"
+          ],
+          "locator": 1,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3960157.1/pone.0091686.s005.xlsx",
+          "status": "recomputed",
+          "values": [
+            76978,
+            14166,
+            156.274,
+            1506.27
+          ]
+        }
+      ],
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0091686&type=printable"
+    },
+    "E275": {
+      "doi": "10.1111/j.1365-2664.2011.02008.x",
+      "issues": [
+        {
+          "issue": "Sequential tests and adjusted slopes",
+          "literals": [
+            "0.068",
+            "0.034",
+            "4.00",
+            "0.60"
+          ],
+          "locator": 9,
+          "source": "https://repository.rothamsted.ac.uk/id/eprint/17963/1/Bohan_et_al-2011-Journal_of_Applied_Ecology.pdf",
+          "status": "recomputed",
+          "values": [
+            0.068,
+            0.034,
+            4.0,
+            0.6
+          ]
+        }
+      ],
+      "source_url": "https://repository.rothamsted.ac.uk/id/eprint/17963/1/Bohan_et_al-2011-Journal_of_Applied_Ecology.pdf"
+    },
+    "E307": {
+      "doi": "10.1038/ncomms13925",
+      "issues": [
+        {
+          "issue": "Proportional standard deviations",
+          "literals": [
+            "2",
+            "2.27",
+            "11.34",
+            "3.61",
+            "18.04",
+            "20",
+            "6",
+            "17.6"
+          ],
+          "locator": 23,
+          "source": "https://static-content.springer.com/esm/art%3A10.1038%2Fncomms13925/MediaObjects/41467_2017_BFncomms13925_MOESM613_ESM.pdf",
+          "status": "recomputed",
+          "values": [
+            2,
+            2.27,
+            11.34,
+            3.61,
+            18.04,
+            20,
+            6,
+            17.6
+          ]
+        },
+        {
+          "issue": "Five matching pairs across samples",
+          "literals": [
+            "2",
+            "5",
+            "4",
+            "0.30",
+            "0.10"
+          ],
+          "locator": 26,
+          "source": "https://static-content.springer.com/esm/art%3A10.1038%2Fncomms13925/MediaObjects/41467_2017_BFncomms13925_MOESM613_ESM.pdf",
+          "status": "recomputed",
+          "values": [
+            2,
+            5,
+            4,
+            0.3,
+            0.1
+          ]
+        },
+        {
+          "issue": "Leaf removal and the choice of contrast",
+          "literals": [
+            "6",
+            "8.32"
+          ],
+          "locator": 27,
+          "source": "https://static-content.springer.com/esm/art%3A10.1038%2Fncomms13925/MediaObjects/41467_2017_BFncomms13925_MOESM613_ESM.pdf",
+          "status": "unresolved",
+          "values": [
+            6,
+            8.32
+          ]
+        }
+      ],
+      "source_url": "https://www.nature.com/articles/ncomms13925.pdf"
+    },
+    "E328": {
+      "doi": "10.1186/1754-6834-2-25",
+      "issues": [
+        {
+          "issue": "Units of enzyme-specific activity",
+          "literals": [],
+          "locator": 122,
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2768689/",
+          "status": "reported",
+          "values": []
+        }
+      ],
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2768689/"
+    },
+    "E407": {
+      "doi": "10.1371/journal.pone.0043607",
+      "issues": [
+        {
+          "issue": "Standard errors for volatile compounds",
+          "literals": [
+            "2.2",
+            "11.56",
+            "4.6",
+            "23.78",
+            "25.9",
+            "134.44",
+            "19"
+          ],
+          "locator": 5,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0043607&type=printable",
+          "status": "recomputed",
+          "values": [
+            2.2,
+            11.56,
+            4.6,
+            23.78,
+            25.9,
+            134.44,
+            19
+          ]
+        }
+      ],
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0043607&type=printable"
+    },
+    "E411": {
+      "doi": "10.1186/1741-7007-7-11",
+      "issues": [
+        {
+          "issue": "Butterfly treatment contrasts and error bars",
+          "literals": [
+            "1",
+            "280.37",
+            "4"
+          ],
+          "locator": 20,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC2653032/unicode",
+          "status": "unresolved",
+          "values": [
+            1,
+            280.37,
+            4
+          ]
+        }
+      ],
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC2653032/unicode"
+    },
+    "E425": {
+      "doi": "10.1111/eea.12940",
+      "issues": [
+        {
+          "issue": "Mineral assays of a single specimen",
+          "literals": [],
+          "locator": 4,
+          "source": "https://edepot.wur.nl/528876",
+          "status": "reported",
+          "values": []
+        }
+      ],
+      "source_url": "https://edepot.wur.nl/528876"
+    },
+    "E43": {
+      "doi": "10.1007/s00114-011-0881-1",
+      "issues": [
+        {
+          "issue": "Experimental units in the laboratory and field",
+          "literals": [
+            "70",
+            "357",
+            "11"
+          ],
+          "locator": 16,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3264871/unicode",
+          "status": "reported",
+          "values": [
+            70,
+            357,
+            11
+          ]
+        }
+      ],
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3264871/unicode"
+    },
+    "E432": {
+      "doi": "10.1007/s13592-014-0307-0",
+      "issues": [
+        {
+          "issue": "Nectar concentration per unit mass",
+          "literals": [
+            "0.54",
+            "0.054",
+            "54"
+          ],
+          "locator": 9,
+          "source": "https://hal.science/hal-01284427v1/file/13592_2014_Article_307.pdf",
+          "status": "recomputed",
+          "values": [
+            0.54,
+            0.054,
+            54
+          ]
+        }
+      ],
+      "source_url": "https://hal.science/hal-01284427v1/file/13592_2014_Article_307.pdf"
+    },
+    "E441": {
+      "doi": "10.1007/s10340-013-0505-y",
+      "issues": [
+        {
+          "issue": "Compatibility of the reported correlations",
+          "literals": [
+            "14",
+            "0.373",
+            "0.19"
+          ],
+          "locator": 9,
+          "source": "https://link.springer.com/content/pdf/10.1007/s10340-013-0505-y.pdf",
+          "status": "recomputed",
+          "values": [
+            14,
+            0.373,
+            0.19
+          ]
+        },
+        {
+          "issue": "Repeated estimates and resistance ratios",
+          "literals": [
+            "2012",
+            "6.29",
+            "5.40",
+            "7.19",
+            "22.5",
+            "1.35"
+          ],
+          "locator": 7,
+          "source": "https://link.springer.com/content/pdf/10.1007/s10340-013-0505-y.pdf",
+          "status": "reported",
+          "values": [
+            2012,
+            6.29,
+            5.4,
+            7.19,
+            22.5,
+            1.35
+          ]
+        },
+        {
+          "issue": "Symmetry of the reported limits",
+          "literals": [
+            "16.59",
+            "29.17",
+            "22.88"
+          ],
+          "locator": 6,
+          "source": "https://link.springer.com/content/pdf/10.1007/s10340-013-0505-y.pdf",
+          "status": "qualified",
+          "values": [
+            16.59,
+            29.17,
+            22.88
+          ]
+        },
+        {
+          "issue": "Counting treated and control larvae",
+          "literals": [
+            "240"
+          ],
+          "locator": 3,
+          "source": "https://link.springer.com/content/pdf/10.1007/s10340-013-0505-y.pdf",
+          "status": "recomputed",
+          "values": [
+            240
+          ]
+        }
+      ],
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s10340-013-0505-y.pdf"
+    },
+    "E444": {
+      "doi": "10.3390/foods9050574",
+      "issues": [
+        {
+          "issue": "ANOVA tables and degrees of freedom",
+          "literals": [
+            "5",
+            "4",
+            "4",
+            "3",
+            "12",
+            "19"
+          ],
+          "locator": 8,
+          "source": "https://www.mdpi.com/2304-8158/9/5/574/pdf",
+          "status": "recomputed",
+          "values": [
+            5,
+            4,
+            4,
+            3,
+            12,
+            19
+          ]
+        }
+      ],
+      "source_url": "https://www.mdpi.com/2304-8158/9/5/574/pdf"
+    },
+    "E515": {
+      "doi": "10.3390/insects10040084",
+      "issues": [
+        {
+          "issue": "Zinc intake and axis units",
+          "literals": [
+            "100",
+            "8",
+            "0.1",
+            "100"
+          ],
+          "locator": 9,
+          "source": "https://www.mdpi.com/2075-4450/10/4/84/pdf",
+          "status": "recomputed",
+          "values": [
+            100,
+            8,
+            0.1,
+            100
+          ]
+        }
+      ],
+      "source_url": "https://www.mdpi.com/2075-4450/10/4/84/pdf"
+    },
+    "E523": {
+      "doi": "10.1186/s13071-015-0848-8",
+      "issues": [
+        {
+          "issue": "Observed variation in mortality",
+          "literals": [
+            "6",
+            "0",
+            "100"
+          ],
+          "locator": 11,
+          "source": "https://link.springer.com/content/pdf/10.1186/s13071-015-0848-8.pdf",
+          "status": "qualified",
+          "values": [
+            6,
+            0,
+            100
+          ]
+        },
+        {
+          "issue": "Reconstructing the transformed analysis",
+          "literals": [
+            "6"
+          ],
+          "locator": 6,
+          "source": "https://link.springer.com/content/pdf/10.1186/s13071-015-0848-8.pdf",
+          "status": "reported",
+          "values": [
+            6
+          ]
+        },
+        {
+          "issue": "Differences between spectral peak lists",
+          "literals": [
+            "0.88",
+            "130.0",
+            "130.2"
+          ],
+          "locator": 7,
+          "source": "https://link.springer.com/content/pdf/10.1186/s13071-015-0848-8.pdf",
+          "status": "qualified",
+          "values": [
+            0.88,
+            130.0,
+            130.2
+          ]
+        },
+        {
+          "issue": "The palmitic acid concentration estimate",
+          "literals": [
+            "3",
+            "36.36",
+            "34.50",
+            "1.86"
+          ],
+          "locator": 8,
+          "source": "https://link.springer.com/content/pdf/10.1186/s13071-015-0848-8.pdf",
+          "status": "recomputed",
+          "values": [
+            3,
+            36.36,
+            34.5,
+            1.86
+          ]
+        },
+        {
+          "issue": "Instrument and compound descriptions",
+          "literals": [
+            "400",
+            "100",
+            "7",
+            "13",
+            "600",
+            "150"
+          ],
+          "locator": 2,
+          "source": "https://link.springer.com/content/pdf/10.1186/s13071-015-0848-8.pdf",
+          "status": "reported",
+          "values": [
+            400,
+            100,
+            7,
+            13,
+            600,
+            150
+          ]
+        }
+      ],
+      "source_url": "https://link.springer.com/content/pdf/10.1186/s13071-015-0848-8.pdf"
+    },
+    "E536": {
+      "doi": "10.1186/s11671-016-1517-3",
+      "issues": [
+        {
+          "issue": "Reagent molarity after dilution",
+          "literals": [
+            "0.0118",
+            "0.100",
+            "0.118",
+            "394.32",
+            "0.299",
+            "3"
+          ],
+          "locator": 5,
+          "source": "https://link.springer.com/content/pdf/10.1186/s11671-016-1517-3.pdf",
+          "status": "recomputed",
+          "values": [
+            0.0118,
+            0.1,
+            0.118,
+            394.32,
+            0.299,
+            3
+          ]
+        }
+      ],
+      "source_url": "https://link.springer.com/content/pdf/10.1186/s11671-016-1517-3.pdf"
+    },
+    "E550": {
+      "doi": "10.1038/s41396-019-0541-6",
+      "issues": [
+        {
+          "issue": "Subsamples within hives",
+          "literals": [
+            "3"
+          ],
+          "locator": 2,
+          "source": "https://www.nature.com/articles/s41396-019-0541-6.pdf",
+          "status": "reported",
+          "values": [
+            3
+          ]
+        }
+      ],
+      "source_url": "https://www.nature.com/articles/s41396-019-0541-6.pdf"
+    },
+    "E561": {
+      "doi": "10.1186/1752-153x-7-138",
+      "issues": [
+        {
+          "issue": "Matrix symmetry and probability thresholds",
+          "literals": [
+            "0.542",
+            "1.12",
+            "3",
+            "0.35",
+            "0.05"
+          ],
+          "locator": 10,
+          "source": "https://link.springer.com/content/pdf/10.1186/1752-153X-7-138.pdf",
+          "status": "recomputed",
+          "values": [
+            0.542,
+            1.12,
+            3,
+            0.35,
+            0.05
+          ]
+        }
+      ],
+      "source_url": "https://link.springer.com/content/pdf/10.1186/1752-153X-7-138.pdf"
+    },
+    "E562": {
+      "doi": "10.1371/journal.ppat.1003035",
+      "issues": [
+        {
+          "issue": "Replication at the enclosure level",
+          "literals": [
+            "12",
+            "8",
+            "29",
+            "4"
+          ],
+          "locator": 8,
+          "source": "https://journals.plos.org/plospathogens/article/file?id=10.1371/journal.ppat.1003035&type=printable",
+          "status": "recomputed",
+          "values": [
+            12,
+            8,
+            29,
+            4
+          ]
+        }
+      ],
+      "source_url": "https://journals.plos.org/plospathogens/article/file?id=10.1371/journal.ppat.1003035&type=printable"
+    },
+    "E585": {
+      "doi": "10.1038/srep40568",
+      "issues": [
+        {
+          "issue": "Probabilities on excluded survival paths",
+          "literals": [
+            "2.32",
+            "0.0203",
+            "0.98",
+            "0.05"
+          ],
+          "locator": 3,
+          "source": "https://www.nature.com/articles/srep40568.pdf",
+          "status": "recomputed",
+          "values": [
+            2.32,
+            0.0203,
+            0.98,
+            0.05
+          ]
+        }
+      ],
+      "source_url": "https://www.nature.com/articles/srep40568.pdf"
+    },
+    "E621": {
+      "doi": "10.1038/s41598-018-20367-4",
+      "issues": [
+        {
+          "issue": "Reads from pooled samples",
+          "literals": [
+            "30",
+            "10"
+          ],
+          "locator": 2,
+          "source": "https://www.nature.com/articles/s41598-018-20367-4.pdf",
+          "status": "reported",
+          "values": [
+            30,
+            10
+          ]
+        }
+      ],
+      "source_url": "https://www.nature.com/articles/s41598-018-20367-4.pdf"
+    },
+    "E681": {
+      "doi": "10.1186/1472-6882-12-177",
+      "issues": [
+        {
+          "issue": "Technical repeats within honey samples",
+          "literals": [
+            "2",
+            "0.569",
+            "1.69",
+            "6",
+            "0.14"
+          ],
+          "locator": 8,
+          "source": "https://link.springer.com/content/pdf/10.1186/1472-6882-12-177.pdf",
+          "status": "recomputed",
+          "values": [
+            2,
+            0.569,
+            1.69,
+            6,
+            0.14
+          ]
+        }
+      ],
+      "source_url": "https://link.springer.com/content/pdf/10.1186/1472-6882-12-177.pdf"
+    },
+    "E683": {
+      "doi": "10.3896/ibra.1.53.1.03",
+      "issues": [
+        {
+          "issue": "Colony loss and survey denominators",
+          "literals": [
+            "48.8",
+            "24.2",
+            "92"
+          ],
+          "locator": 4,
+          "source": "https://repository.up.ac.za/bitstream/2263/42079/1/Pirk_Survey_2014.pdf",
+          "status": "recomputed",
+          "values": [
+            48.8,
+            24.2,
+            92
+          ]
+        }
+      ],
+      "source_url": "https://repository.up.ac.za/bitstream/2263/42079/1/Pirk_Survey_2014.pdf"
+    },
+    "E701": {
+      "doi": "10.1038/s41467-022-33366-x",
+      "issues": [
+        {
+          "issue": "Which cells contain independent measurements?",
+          "literals": [
+            "7"
+          ],
+          "locator": 4,
+          "source": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-022-33366-x/MediaObjects/41467_2022_33366_MOESM14_ESM.xlsx",
+          "status": "reported",
+          "values": [
+            7
+          ]
+        },
+        {
+          "issue": "Wild-type bar height and worksheet mean",
+          "literals": [
+            "7",
+            "0.442",
+            "0.1"
+          ],
+          "locator": 5,
+          "source": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-022-33366-x/MediaObjects/41467_2022_33366_MOESM14_ESM.xlsx",
+          "status": "recomputed",
+          "values": [
+            7,
+            0.442,
+            0.1
+          ]
+        },
+        {
+          "issue": "A common factor in shell weights",
+          "literals": [
+            "6",
+            "71",
+            "80",
+            "0.00115053"
+          ],
+          "locator": 2,
+          "source": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-022-33366-x/MediaObjects/41467_2022_33366_MOESM14_ESM.xlsx",
+          "status": "recomputed",
+          "values": [
+            6,
+            71,
+            80,
+            0.00115053
+          ]
+        },
+        {
+          "issue": "Panel lettering and scale bars",
+          "literals": [
+            "7",
+            "1",
+            "5"
+          ],
+          "locator": 8,
+          "source": "https://www.nature.com/articles/s41467-022-33366-x.pdf",
+          "status": "reported",
+          "values": [
+            7,
+            1,
+            5
+          ]
+        }
+      ],
+      "source_url": "https://www.nature.com/articles/s41467-022-33366-x.pdf"
+    },
+    "E719": {
+      "doi": "10.1007/s10526-008-9206-5",
+      "issues": [
+        {
+          "issue": "Feasibility of the reported standard errors",
+          "literals": [
+            "40",
+            "25",
+            "25",
+            "2.4",
+            "0.915",
+            "0.17"
+          ],
+          "locator": 5,
+          "source": "https://link.springer.com/content/pdf/10.1007/s10526-008-9206-5.pdf",
+          "status": "recomputed",
+          "values": [
+            40,
+            25,
+            25,
+            2.4,
+            0.915,
+            0.17
+          ]
+        }
+      ],
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s10526-008-9206-5.pdf"
+    },
+    "E745": {
+      "doi": "10.1016/j.aninu.2020.08.014",
+      "issues": [
+        {
+          "issue": "Signs of phosphorus digestibility estimates",
+          "literals": [],
+          "locator": 69,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC8379420/unicode",
+          "status": "reported",
+          "values": []
+        }
+      ],
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC8379420/unicode"
+    },
+    "E750": {
+      "doi": "10.1002/ece3.1917",
+      "issues": [
+        {
+          "issue": "Multiple effects from a single study",
+          "literals": [
+            "175",
+            "5.47",
+            "32"
+          ],
+          "locator": 23,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4725331/unicode",
+          "status": "recomputed",
+          "values": [
+            175,
+            5.47,
+            32
+          ]
+        }
+      ],
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4725331/unicode"
+    },
+    "E807": {
+      "doi": "10.1371/journal.pone.0187505",
+      "issues": [
+        {
+          "issue": "Reconciling counts and degrees of freedom",
+          "literals": [
+            "24",
+            "22",
+            "23",
+            "21",
+            "24",
+            "23",
+            "24"
+          ],
+          "locator": 1,
+          "source": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0187505.s001",
+          "status": "recomputed",
+          "values": [
+            24,
+            22,
+            23,
+            21,
+            24,
+            23,
+            24
+          ]
+        },
+        {
+          "issue": "Cages, wells and independent units",
+          "literals": [],
+          "locator": 1,
+          "source": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0187505.s001",
+          "status": "unresolved",
+          "values": []
+        },
+        {
+          "issue": "Missing time points and treatment effects",
+          "literals": [],
+          "locator": 1,
+          "source": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0187505.s003",
+          "status": "reported",
+          "values": []
+        }
+      ],
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0187505&type=printable"
+    },
+    "E821": {
+      "doi": "10.1038/s41598-017-08316-z",
+      "issues": [
+        {
+          "issue": "Clustering by field",
+          "literals": [],
+          "locator": 6,
+          "source": "https://www.nature.com/articles/s41598-017-08316-z.pdf",
+          "status": "qualified",
+          "values": []
+        }
+      ],
+      "source_url": "https://www.nature.com/articles/s41598-017-08316-z.pdf"
+    },
+    "E846": {
+      "doi": "10.1371/journal.pone.0011339",
+      "issues": [
+        {
+          "issue": "Probe selection and multiple testing",
+          "literals": [
+            "0.5"
+          ],
+          "locator": 2,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0011339&type=printable",
+          "status": "reported",
+          "values": [
+            0.5
+          ]
+        }
+      ],
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0011339&type=printable"
+    },
+    "E851": {
+      "doi": "10.1186/s13071-014-0604-5",
+      "issues": [
+        {
+          "issue": "Attribution of surveillance funding",
+          "literals": [],
+          "locator": 12,
+          "source": "https://link.springer.com/content/pdf/10.1186/s13071-014-0604-5.pdf",
+          "status": "qualified",
+          "values": []
+        }
+      ],
+      "source_url": "https://link.springer.com/content/pdf/10.1186/s13071-014-0604-5.pdf"
+    },
+    "E852": {
+      "doi": "10.1016/j.heliyon.2020.e05855",
+      "issues": [
+        {
+          "issue": "Treatment labels for dry weight",
+          "literals": [
+            "9.32",
+            "9.56",
+            "9.6",
+            "9.3"
+          ],
+          "locator": 15,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7785954/unicode",
+          "status": "recomputed",
+          "values": [
+            9.32,
+            9.56,
+            9.6,
+            9.3
+          ]
+        }
+      ],
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7785954/unicode"
+    },
+    "E861": {
+      "doi": "10.3390/ijerph13050498",
+      "issues": [
+        {
+          "issue": "Concentration units for glutathione",
+          "literals": [
+            "19.7",
+            "19700"
+          ],
+          "locator": 4,
+          "source": "https://www.mdpi.com/1660-4601/13/5/498/pdf",
+          "status": "recomputed",
+          "values": [
+            19.7,
+            19700
+          ]
+        }
+      ],
+      "source_url": "https://www.mdpi.com/1660-4601/13/5/498/pdf"
+    },
+    "E889": {
+      "doi": "10.1371/journal.pone.0055993",
+      "issues": [
+        {
+          "issue": "Comparison of ALT and AST panels",
+          "literals": [
+            "40",
+            "40",
+            "60"
+          ],
+          "locator": 9,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0055993&type=printable",
+          "status": "unresolved",
+          "values": [
+            40,
+            40,
+            60
+          ]
+        }
+      ],
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0055993&type=printable"
+    },
+    "E899": {
+      "doi": "10.1038/srep10989",
+      "issues": [
+        {
+          "issue": "Brood survival and the chi-square test",
+          "literals": [
+            "300",
+            "273",
+            "257",
+            "4.14",
+            "270",
+            "255",
+            "3.43"
+          ],
+          "locator": 2,
+          "source": "https://www.nature.com/articles/srep10989.pdf",
+          "status": "recomputed",
+          "values": [
+            300,
+            273,
+            257,
+            4.14,
+            270,
+            255,
+            3.43
+          ]
+        }
+      ],
+      "source_url": "https://www.nature.com/articles/srep10989.pdf"
+    },
+    "E92": {
+      "doi": "10.1038/s41598-019-46603-z",
+      "issues": [
+        {
+          "issue": "Dry matter missing from the balance",
+          "literals": [
+            "2",
+            "9.3",
+            "59.8",
+            "69.1",
+            "30.9",
+            "100"
+          ],
+          "locator": 3,
+          "source": "https://www.nature.com/articles/s41598-019-46603-z.pdf",
+          "status": "recomputed",
+          "values": [
+            2,
+            9.3,
+            59.8,
+            69.1,
+            30.9,
+            100
+          ]
+        }
+      ],
+      "source_url": "https://www.nature.com/articles/s41598-019-46603-z.pdf"
+    },
+    "E933": {
+      "doi": "10.3390/insects4020185",
+      "issues": [
+        {
+          "issue": "Fractions and percentages in larval exposure",
+          "literals": [
+            "2",
+            "16",
+            "23",
+            "82",
+            "23040",
+            "0.356",
+            "0.005"
+          ],
+          "locator": 10,
+          "source": "https://www.mdpi.com/2075-4450/4/2/185/pdf",
+          "status": "recomputed",
+          "values": [
+            2,
+            16,
+            23,
+            82,
+            23040,
+            0.356,
+            0.005
+          ]
+        }
+      ],
+      "source_url": "https://www.mdpi.com/2075-4450/4/2/185/pdf"
+    },
+    "E937": {
+      "doi": "10.1016/j.aninu.2017.10.002",
+      "issues": [
+        {
+          "issue": "Uncertainty in the weight gain contrast",
+          "literals": [
+            "53.37",
+            "77.03",
+            "53.37",
+            "1.44",
+            "0.15"
+          ],
+          "locator": 36,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6112335/unicode",
+          "status": "recomputed",
+          "values": [
+            53.37,
+            77.03,
+            53.37,
+            1.44,
+            0.15
+          ]
+        }
+      ],
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6112335/unicode"
+    },
+    "E939": {
+      "doi": "10.1002/fsn3.2006",
+      "issues": [
+        {
+          "issue": "Outcome and predictor in the survey model",
+          "literals": [
+            "32",
+            "3",
+            "4"
+          ],
+          "locator": 55,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7802571/unicode",
+          "status": "recomputed",
+          "values": [
+            32,
+            3,
+            4
+          ]
+        }
+      ],
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7802571/unicode"
+    },
+    "E944": {
+      "doi": "10.1016/j.arabjc.2021.103004",
+      "issues": [
+        {
+          "issue": "A retrospective fit to the dispersion values",
+          "literals": [
+            "149",
+            "154"
+          ],
+          "locator": 5,
+          "source": "https://arabjchem.org/?article=5f3afe8f92136698988e31b201a01c47tRmUzQ9GPO4%3D&embedded=true&view-pdf=1",
+          "status": "recomputed",
+          "values": [
+            149,
+            154
+          ]
+        },
+        {
+          "issue": "Why the thousandfold objection fails",
+          "literals": [
+            "2",
+            "100"
+          ],
+          "locator": 5,
+          "source": "https://arabjchem.org/?article=5f3afe8f92136698988e31b201a01c47tRmUzQ9GPO4%3D&embedded=true&view-pdf=1",
+          "status": "qualified",
+          "values": [
+            2,
+            100
+          ]
+        },
+        {
+          "issue": "Compound detections and sample labels",
+          "literals": [
+            "2",
+            "76.73"
+          ],
+          "locator": 6,
+          "source": "https://arabjchem.org/?article=5f3afe8f92136698988e31b201a01c47tRmUzQ9GPO4%3D&embedded=true&view-pdf=1",
+          "status": "reported",
+          "values": [
+            2,
+            76.73
+          ]
+        }
+      ],
+      "source_url": "https://arabjchem.org/?article=5f3afe8f92136698988e31b201a01c47tRmUzQ9GPO4%3D&embedded=true&view-pdf=1"
+    },
+    "E946": {
+      "doi": "10.1038/s41438-020-0275-7",
+      "issues": [
+        {
+          "issue": "Proposed matches across photographs",
+          "literals": [
+            "1.236",
+            "5",
+            "0.930"
+          ],
+          "locator": 4,
+          "source": "https://www.nature.com/articles/s41438-020-0275-7.pdf",
+          "status": "recomputed",
+          "values": [
+            1.236,
+            5,
+            0.93
+          ]
+        },
+        {
+          "issue": "Staining times and seedling ages",
+          "literals": [
+            "5",
+            "15",
+            "20",
+            "13",
+            "15"
+          ],
+          "locator": 6,
+          "source": "https://www.nature.com/articles/s41438-020-0275-7.pdf",
+          "status": "reported",
+          "values": [
+            5,
+            15,
+            20,
+            13,
+            15
+          ]
+        }
+      ],
+      "source_url": "https://www.nature.com/articles/s41438-020-0275-7.pdf"
+    },
+    "E962": {
+      "doi": "10.1093/jisesa/ieaa014",
+      "issues": [
+        {
+          "issue": "A rounding bound for vitamin B12",
+          "literals": [
+            "69",
+            "0.026",
+            "0.01",
+            "0.17"
+          ],
+          "locator": 68,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7136006/unicode",
+          "status": "recomputed",
+          "values": [
+            69,
+            0.026,
+            0.01,
+            0.17
+          ]
+        },
+        {
+          "issue": "Dry weights in a composite diet",
+          "literals": [
+            "9",
+            "1",
+            "21.16",
+            "17.5"
+          ],
+          "locator": 28,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7136006/unicode",
+          "status": "recomputed",
+          "values": [
+            9,
+            1,
+            21.16,
+            17.5
+          ]
+        },
+        {
+          "issue": "Diet means and technical replicates",
+          "literals": [],
+          "locator": 15,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7136006/unicode",
+          "status": "unresolved",
+          "values": []
+        },
+        {
+          "issue": "Nutrient rankings and percentage baselines",
+          "literals": [
+            "4",
+            "0.01",
+            "0.26"
+          ],
+          "locator": 66,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7136006/unicode",
+          "status": "reported",
+          "values": [
+            4,
+            0.01,
+            0.26
+          ]
+        }
+      ],
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7136006/unicode"
+    },
+    "E97": {
+      "doi": "10.1155/2015/595393",
+      "issues": [
+        {
+          "issue": "Concentration units for propolis and Trolox",
+          "literals": [
+            "4",
+            "275954",
+            "400",
+            "689.9",
+            "10",
+            "100"
+          ],
+          "locator": 68,
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4553316/",
+          "status": "recomputed",
+          "values": [
+            4,
+            275954,
+            400,
+            689.9,
+            10,
+            100
+          ]
+        }
+      ],
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4553316/"
+    },
+    "E970": {
+      "doi": "10.3389/fmicb.2017.00526",
+      "issues": [
+        {
+          "issue": "Mapping species to tree tips",
+          "literals": [
+            "3",
+            "12",
+            "11"
+          ],
+          "locator": 7,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5378795.1/PMC5378795.1.pdf",
+          "status": "reported",
+          "values": [
+            3,
+            12,
+            11
+          ]
+        }
+      ],
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5378795/unicode"
+    },
+    "E981": {
+      "doi": "10.1186/1756-3305-5-296",
+      "issues": [
+        {
+          "issue": "Host counts and correlation probabilities",
+          "literals": [
+            "388",
+            "0.025",
+            "0.49",
+            "386",
+            "0.62",
+            "0.001"
+          ],
+          "locator": 52,
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3533966/",
+          "status": "recomputed",
+          "values": [
+            388,
+            0.025,
+            0.49,
+            386,
+            0.62,
+            0.001
+          ]
+        }
+      ],
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3533966/"
+    },
+    "E987": {
+      "doi": "10.3390/ijerph192315756",
+      "issues": [
+        {
+          "issue": "Age-group comparisons in the supplement",
+          "literals": [
+            "12",
+            "68",
+            "17.6",
+            "18",
+            "160",
+            "11.3",
+            "0.309",
+            "0.001"
+          ],
+          "locator": 1,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9739510.1/ijerph-19-15756-s001.zip",
+          "status": "recomputed",
+          "values": [
+            12,
+            68,
+            17.6,
+            18,
+            160,
+            11.3,
+            0.309,
+            0.001
+          ]
+        }
+      ],
+      "source_url": "https://www.mdpi.com/1660-4601/19/23/15756/pdf"
+    },
+    "E992": {
+      "doi": "10.1186/1756-3305-4-129",
+      "issues": [
+        {
+          "issue": "Knockdown times and delayed mortality",
+          "literals": [
+            "6.70",
+            "27.71",
+            "5",
+            "11.29",
+            "19.34"
+          ],
+          "locator": 8,
+          "source": "https://link.springer.com/content/pdf/10.1186/1756-3305-4-129.pdf",
+          "status": "reported",
+          "values": [
+            6.7,
+            27.71,
+            5,
+            11.29,
+            19.34
+          ]
+        }
+      ],
+      "source_url": "https://link.springer.com/content/pdf/10.1186/1756-3305-4-129.pdf"
+    },
+    "E997": {
+      "doi": "10.1038/s41586-023-06197-z",
+      "issues": [
+        {
+          "issue": "A shared suffix in two cells",
+          "literals": [
+            "5",
+            "319856266"
+          ],
+          "locator": 2,
+          "source": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-023-06197-z/MediaObjects/41586_2023_6197_MOESM12_ESM.xlsx",
+          "status": "recomputed",
+          "values": [
+            5,
+            319856266
+          ]
+        },
+        {
+          "issue": "Design disclosures and the expression test",
+          "literals": [],
+          "locator": 14,
+          "source": "https://www.nature.com/articles/s41586-023-06197-z.pdf",
+          "status": "reported",
+          "values": []
+        }
+      ],
+      "source_url": "https://www.nature.com/articles/s41586-023-06197-z.pdf"
+    },
+    "M12": {
+      "doi": "10.1038/s41586-020-2008-3",
+      "issues": [
+        {
+          "issue": "Sequencing coverage and read counts",
+          "literals": [
+            "3",
+            "604.21",
+            "6.04",
+            "2",
+            "100.03"
+          ],
+          "locator": 10,
+          "source": "https://www.nature.com/articles/s41586-020-2008-3.pdf",
+          "status": "recomputed",
+          "values": [
+            3,
+            604.21,
+            6.04,
+            2,
+            100.03
+          ]
+        }
+      ],
+      "source_url": "https://www.nature.com/articles/s41586-020-2008-3.pdf"
+    },
+    "M253": {
+      "doi": "10.1038/nature15766",
+      "issues": [
+        {
+          "issue": "Independent units and residual degrees of freedom",
+          "literals": [
+            "567001",
+            "567009",
+            "753"
+          ],
+          "locator": 17,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4681099.1/PMC4681099.1.pdf",
+          "status": "recomputed",
+          "values": [
+            567001,
+            567009,
+            753
+          ]
+        }
+      ],
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4681099.1/PMC4681099.1.pdf"
+    },
+    "M311": {
+      "doi": "10.1038/nature10130",
+      "issues": [
+        {
+          "issue": "Omnibus tests for protein comparisons",
+          "literals": [
+            "2.42",
+            "2.22",
+            "3.247",
+            "3",
+            "18",
+            "16",
+            "15",
+            "0.0996",
+            "0.1254",
+            "0.0517",
+            "0.05"
+          ],
+          "locator": 8,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3172695.1/NIHMS313008-supplement-4.pdf",
+          "status": "recomputed",
+          "values": [
+            2.42,
+            2.22,
+            3.247,
+            3,
+            18,
+            16,
+            15,
+            0.0996,
+            0.1254,
+            0.0517,
+            0.05
+          ]
+        }
+      ],
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3172695/unicode"
+    },
+    "M446": {
+      "doi": "10.1038/s41586-018-0063-9",
+      "issues": [
+        {
+          "issue": "Legend categories in rice selection",
+          "literals": [
+            "3144",
+            "13149",
+            "800",
+            "4757",
+            "23.9",
+            "16.8"
+          ],
+          "locator": 18,
+          "source": "https://www.nature.com/articles/s41586-018-0063-9.pdf",
+          "status": "recomputed",
+          "values": [
+            3144,
+            13149,
+            800,
+            4757,
+            23.9,
+            16.8
+          ]
+        }
+      ],
+      "source_url": "https://www.nature.com/articles/s41586-018-0063-9.pdf"
+    },
+    "M513": {
+      "doi": "10.1038/nature21365",
+      "issues": [
+        {
+          "issue": "Integration of the glucose tolerance curve",
+          "literals": [
+            "150",
+            "240",
+            "280",
+            "220",
+            "150",
+            "0",
+            "15",
+            "30",
+            "60",
+            "90",
+            "19875",
+            "890",
+            "900"
+          ],
+          "locator": 24,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5330251.1/PMC5330251.1.pdf",
+          "status": "recomputed",
+          "values": [
+            150,
+            240,
+            280,
+            220,
+            150,
+            0,
+            15,
+            30,
+            60,
+            90,
+            19875,
+            890,
+            900
+          ]
+        }
+      ],
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5330251.1/PMC5330251.1.pdf"
+    },
+    "M596": {
+      "doi": "10.1038/nature18296",
+      "issues": [
+        {
+          "issue": "Technical replicates of a pooled sample",
+          "literals": [],
+          "locator": 40,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4902174/unicode",
+          "status": "reported",
+          "values": []
+        }
+      ],
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4902174/unicode"
+    },
+    "M716": {
+      "doi": "10.1038/nature04517",
+      "issues": [
+        {
+          "issue": "Lane boundaries and image assembly",
+          "literals": [
+            "3"
+          ],
+          "locator": 3,
+          "source": "https://avesis.bogazici.edu.tr/publication/details/2313a87a-a368-4ff6-ace3-722a0b1f43cb/oai/document.pdf",
+          "status": "unresolved",
+          "values": [
+            3
+          ]
+        }
+      ],
+      "source_url": "https://avesis.bogazici.edu.tr/publication/details/2313a87a-a368-4ff6-ace3-722a0b1f43cb/oai/document.pdf"
+    },
+    "M816": {
+      "doi": "10.1038/nature16460",
+      "issues": [
+        {
+          "issue": "Histological sections within mice",
+          "literals": [
+            "11",
+            "14",
+            "20",
+            "0.10"
+          ],
+          "locator": 75,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4720437/unicode",
+          "status": "recomputed",
+          "values": [
+            11,
+            14,
+            20,
+            0.1
+          ]
+        }
+      ],
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4720437/unicode"
+    },
+    "M869": {
+      "doi": "10.1038/nature10653",
+      "issues": [
+        {
+          "issue": "Agreement at the reported precision",
+          "literals": [
+            "3",
+            "0.01",
+            "0.43"
+          ],
+          "locator": 3,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3371761.1/NIHMS332755-supplement-1.pdf",
+          "status": "recomputed",
+          "values": [
+            3,
+            0.01,
+            0.43
+          ]
+        },
+        {
+          "issue": "Standard deviations or standard errors?",
+          "literals": [
+            "1"
+          ],
+          "locator": 1,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3371761.1/NIHMS332755-supplement-1.pdf",
+          "status": "qualified",
+          "values": [
+            1
+          ]
+        }
+      ],
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3371761/unicode"
+    },
+    "M985": {
+      "doi": "10.1038/nature06992",
+      "issues": [
+        {
+          "issue": "Figure versions in the archived manuscript",
+          "literals": [
+            "3"
+          ],
+          "locator": 12,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2823488.1/PMC2823488.1.pdf",
+          "status": "qualified",
+          "values": [
+            3
+          ]
+        }
+      ],
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC2823488/unicode"
+    }
+  },
+  "status": {
+    "qualified": 75,
+    "recomputed": 145,
+    "reported": 190,
+    "unresolved": 24
+  },
+  "supplemental_checks": 51,
+  "tests": [
+    {
+      "inputs": [
+        1.47,
+        6
+      ],
+      "issue": "Overwintering and the chi-square test",
+      "p": 0.9614623896087974,
+      "rank": "E21",
+      "test": "Chi-square"
+    },
+    {
+      "inputs": [
+        1.18,
+        1,
+        0.051,
+        14
+      ],
+      "issue": "Testing the respiratory quotient against unity",
+      "p": 0.0033345346761369937,
+      "rank": "E259",
+      "test": "One-sample t"
+    },
+    {
+      "inputs": [
+        0.542,
+        5
+      ],
+      "issue": "Matrix symmetry and probability thresholds",
+      "p": 0.3453636922777759,
+      "rank": "E561",
+      "test": "Pearson"
+    },
+    {
+      "inputs": [
+        2.32
+      ],
+      "issue": "Probabilities on excluded survival paths",
+      "p": 0.02034087733743936,
+      "rank": "E585",
+      "test": "Normal"
+    },
+    {
+      "inputs": [
+        0.569,
+        8
+      ],
+      "issue": "Technical repeats within honey samples",
+      "p": 0.1410337908748066,
+      "rank": "E681",
+      "test": "Pearson"
+    },
+    {
+      "inputs": [
+        77.03,
+        53.37
+      ],
+      "issue": "Uncertainty in the weight gain contrast",
+      "p": 0.1489302871347125,
+      "rank": "E937",
+      "test": "Normal ratio"
+    },
+    {
+      "inputs": [
+        -0.025,
+        388
+      ],
+      "issue": "Host counts and correlation probabilities",
+      "p": 0.6234753970631433,
+      "rank": "E981",
+      "test": "Pearson"
+    },
+    {
+      "inputs": [
+        3,
+        3
+      ],
+      "issue": "Histological sections within mice",
+      "p": 0.1,
+      "rank": "M816",
+      "test": "Minimum rank p"
+    }
+  ],
+  "tiers": {
+    "minor": {
+      "qualified": 67,
+      "recomputed": 93,
+      "reported": 169,
+      "unresolved": 18
+    },
+    "profiles": {
+      "qualified": 5,
+      "recomputed": 14,
+      "reported": 10,
+      "unresolved": 3
+    },
+    "serious": {
+      "qualified": 3,
+      "recomputed": 38,
+      "reported": 11,
+      "unresolved": 3
+    }
+  }
+}

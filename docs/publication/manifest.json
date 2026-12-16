@@ -1,13 +1,13 @@
 {
   "README.md": {
-    "bytes": 4643,
-    "sha256": "26b4d3f3098aa4dae88049722634a19901b34ba3e67e3709fe3b8cf280ee4a4f"
+    "bytes": 5027,
+    "sha256": "55c8e910b382405148e7565d557bf6c99769d19ad81b72ad0a45ee897347f606"
   },
   "Science-Audit.pdf": {
     "author": "Tucker Chambers; Daniel Ari Friedman",
-    "bytes": 20142944,
-    "pages": 209,
-    "sha256": "ca838acdefaf70bd18ffdc82b719a348f42d68be801fa488d6b249f37da7277c",
+    "bytes": 20337281,
+    "pages": 220,
+    "sha256": "661ad4fbddbaa7bd53492d4951bf59cac8fbca5ba69a218e6524a72612b2f97b",
     "title": "From screening signals to case review"
   },
   "all/analysis.json": {
@@ -23,8 +23,8 @@
     "sha256": "448e19ac0f8a3cdec696ae9b88c8ea1d06dc25fe329f8f292716713d43b19700"
   },
   "build.json": {
-    "bytes": 75663,
-    "sha256": "7a0b16af025f59de6ed4f51f8c7b9b50ff910db5fd476146b476a44320d803cc"
+    "bytes": 78069,
+    "sha256": "1128d4fd0c1b157bc9b23f4bf554f13725f9e1227fffad2c679e40073a8efa40"
   },
   "comparisons/analysis.json": {
     "bytes": 7319,
@@ -90,9 +90,16 @@
     "sha256": "a19edb7bd4934b1b23cfda854da6069c13eed21900b2b8d4257aa2b782a89764",
     "title": "From screening signals to case review"
   },
+  "history/visual-edition.pdf": {
+    "author": "Tucker Chambers; Daniel Ari Friedman",
+    "bytes": 20142944,
+    "pages": 209,
+    "sha256": "ca838acdefaf70bd18ffdc82b719a348f42d68be801fa488d6b249f37da7277c",
+    "title": "From screening signals to case review"
+  },
   "issues.csv": {
-    "bytes": 292836,
-    "sha256": "b084f931e4062f86098d07dd3ce9b97c283d966a0022c8717d822a3ce0f7e123"
+    "bytes": 355962,
+    "sha256": "4bb630169b96c035eab9755e8b26fe5bf245e9e8e01d412a8b17fbd8e898ad19"
   },
   "level3-minor/analysis.json": {
     "bytes": 6774,
@@ -115,8 +122,8 @@
     "sha256": "2e48715c38ad7297ad3f3b12e166cbe7052f70d563dd40693ed1d5d715abf480"
   },
   "minor/verification.json": {
-    "bytes": 158411,
-    "sha256": "ef053b6831d020b7d6ce7f046c4109f4e9878cd9e3f1d010134ca236d1d9469b"
+    "bytes": 198434,
+    "sha256": "40bc4e5dc35da26dfcf2a3647e0e0bb664f0600002384c0855c4c8e0f96218ba"
   },
   "paper-register.pdf": {
     "author": "Tucker Chambers and Daniel Ari Friedman",
@@ -124,6 +131,14 @@
     "pages": 183,
     "sha256": "d28a20c245fee66f57c8173ce5f59b9d452082588141e08fbd154e2232195c1a",
     "title": "Science Audit | Papers in the two audit cohorts"
+  },
+  "rechecks.json": {
+    "bytes": 55724,
+    "sha256": "26114e859bed1e1aa7ede0baa286cb6b9d55d0720233e18ec51e031f1701b17c"
+  },
+  "registration.json": {
+    "bytes": 416,
+    "sha256": "1b566b66ae6cb69f9d10a8c6588268e221a63ff9358885570d91bb98237e410d"
   },
   "sources/E1000.pdf": {
     "author": "",

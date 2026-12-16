@@ -240,14 +240,25 @@
         {
           "issue": "Identifiers in a spreadsheet denominator",
           "literals": [
-            "1.86",
-            "5.33"
+            "50",
+            "53",
+            "6",
+            "183",
+            "6",
+            "3.17",
+            "1.86"
           ],
-          "locator": 8,
-          "status": "unresolved",
+          "locator": 10,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8456714.1/elife-68583-supp7.xlsx",
+          "status": "recomputed",
           "values": [
-            1.86,
-            5.33
+            50,
+            53,
+            6,
+            183,
+            6,
+            3.17,
+            1.86
           ]
         }
       ],
@@ -263,6 +274,7 @@
             "0.152"
           ],
           "locator": 3,
+          "source": "https://link.springer.com/content/pdf/10.1186/1471-2148-6-4.pdf",
           "status": "qualified",
           "values": [
             0.004,
@@ -281,6 +293,7 @@
             "2"
           ],
           "locator": 8,
+          "source": "https://link.springer.com/content/pdf/10.1186/s40168-017-0236-z.pdf",
           "status": "reported",
           "values": [
             2
@@ -296,6 +309,7 @@
           "issue": "Concentration of untreated controls",
           "literals": [],
           "locator": 3,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0057540&type=printable",
           "status": "reported",
           "values": []
         }
@@ -316,6 +330,7 @@
             "0.6"
           ],
           "locator": 77,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4657471/unicode",
           "status": "recomputed",
           "values": [
             0.04,
@@ -345,6 +360,7 @@
             "0.031"
           ],
           "locator": 6,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0147791&type=printable",
           "status": "recomputed",
           "values": [
             2,
@@ -373,6 +389,7 @@
             "1.54"
           ],
           "locator": 8,
+          "source": "https://hal.science/hal-00891936v1/file/hal-00891936.pdf",
           "status": "recomputed",
           "values": [
             100,
@@ -396,6 +413,7 @@
             "3"
           ],
           "locator": 4,
+          "source": "https://link.springer.com/content/pdf/10.1186/1472-6882-10-47.pdf",
           "status": "reported",
           "values": [
             2,
@@ -412,12 +430,19 @@
         {
           "issue": "Algebra of the reversal potential",
           "literals": [
-            "3"
+            "1",
+            "4",
+            "1",
+            "2"
           ],
-          "locator": 58,
-          "status": "unresolved",
+          "locator": 12,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6129982.1/PMC6129982.1.pdf",
+          "status": "recomputed",
           "values": [
-            3
+            1,
+            4,
+            1,
+            2
           ]
         }
       ],
@@ -437,6 +462,7 @@
             "499"
           ],
           "locator": 2,
+          "source": "https://www.nature.com/articles/ejcn2015149.pdf",
           "status": "recomputed",
           "values": [
             15.2,
@@ -457,6 +483,7 @@
           "issue": "Bee mortality and cage dependence",
           "literals": [],
           "locator": 16,
+          "source": "https://repository.rothamsted.ac.uk/id/eprint/31667/2/Siviter_Bailes_et_al_Final_Published.pdf",
           "status": "qualified",
           "values": []
         }
@@ -483,6 +510,7 @@
             "0.012"
           ],
           "locator": 6,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0076548&type=printable",
           "status": "recomputed",
           "values": [
             5,
@@ -511,6 +539,7 @@
             "147"
           ],
           "locator": 155,
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2712991/",
           "status": "reported",
           "values": [
             147
@@ -529,6 +558,7 @@
             "100.00"
           ],
           "locator": 3,
+          "source": "https://www.alice.cnptia.embrapa.br/bitstream/doc/543207/1/Velinietal2008PestManagementScience.pdf",
           "status": "reported",
           "values": [
             1,
@@ -545,6 +575,7 @@
           "issue": "Repeated foraging observations",
           "literals": [],
           "locator": 7,
+          "source": "https://dspace.stir.ac.uk/bitstream/1893/19886/1/Feltham%20et%20al%20%20%282014%29%20Field%20Realistic%20Doses%20of%20Pesticide%20Imidacloprid%20Reduce%20Bumblebee%20Pollen%20Foraging%20Efficiency.pdf",
           "status": "qualified",
           "values": []
         }
@@ -561,6 +592,7 @@
             "50"
           ],
           "locator": 17,
+          "source": "https://link.springer.com/content/pdf/10.1186/1741-7007-8-152.pdf",
           "status": "reported",
           "values": [
             0.2,
@@ -581,6 +613,7 @@
             "80"
           ],
           "locator": 11,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0009607&type=printable",
           "status": "qualified",
           "values": [
             80,
@@ -606,6 +639,7 @@
             "15"
           ],
           "locator": 4,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0103891&type=printable",
           "status": "recomputed",
           "values": [
             2,
@@ -627,6 +661,7 @@
           "issue": "Hen counts and pooled samples",
           "literals": [],
           "locator": 8,
+          "source": "https://www.nature.com/articles/s41598-017-16560-6.pdf",
           "status": "reported",
           "values": []
         }
@@ -647,6 +682,7 @@
             "0.05"
           ],
           "locator": 43,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6221057/unicode",
           "status": "recomputed",
           "values": [
             6,
@@ -667,6 +703,7 @@
           "issue": "Bees clustered within colonies",
           "literals": [],
           "locator": 3,
+          "source": "https://hal.science/hal-00731655v1/file/51503_20120420060922456_1.pdf",
           "status": "reported",
           "values": []
         }
@@ -679,12 +716,27 @@
         {
           "issue": "Coefficient scales in supplementary equations",
           "literals": [
-            "2"
+            "2",
+            "-40.47",
+            "9.349",
+            "2",
+            "-1.57",
+            "0.35",
+            "25.78",
+            "26.71"
           ],
-          "locator": 9,
-          "status": "unresolved",
+          "locator": 7,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2856545.1/1756-3305-3-19-S2.PDF",
+          "status": "recomputed",
           "values": [
-            2
+            2,
+            -40.47,
+            9.349,
+            2,
+            -1.57,
+            0.35,
+            25.78,
+            26.71
           ]
         }
       ],
@@ -697,6 +749,7 @@
           "issue": "Changing survey samples during variable selection",
           "literals": [],
           "locator": 4,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0121157&type=printable",
           "status": "qualified",
           "values": []
         }
@@ -714,6 +767,7 @@
             "0.8"
           ],
           "locator": 10,
+          "source": "https://www.nature.com/articles/ncomms11629.pdf",
           "status": "reported",
           "values": [
             3,
@@ -731,6 +785,7 @@
           "issue": "Cage clustering and expression normalization",
           "literals": [],
           "locator": 12,
+          "source": "https://link.springer.com/content/pdf/10.1186/1471-2164-12-496.pdf",
           "status": "reported",
           "values": []
         }
@@ -750,6 +805,7 @@
             "17"
           ],
           "locator": 4,
+          "source": "https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1001159&type=printable",
           "status": "qualified",
           "values": [
             2,
@@ -772,6 +828,7 @@
             "11"
           ],
           "locator": 39,
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4416108/",
           "status": "reported",
           "values": [
             22,
@@ -788,6 +845,7 @@
           "issue": "Colony replication and pollen collection",
           "literals": [],
           "locator": 4,
+          "source": "https://hal.archives-ouvertes.fr/hal-01003536/file/hal-01003536.pdf",
           "status": "reported",
           "values": []
         }
@@ -803,6 +861,7 @@
             "33"
           ],
           "locator": 14,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC2733743/unicode",
           "status": "reported",
           "values": [
             33
@@ -824,6 +883,7 @@
             "0.001"
           ],
           "locator": 13,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6358713/unicode",
           "status": "recomputed",
           "values": [
             6.5,
@@ -845,6 +905,7 @@
             "500"
           ],
           "locator": 3,
+          "source": "https://link.springer.com/content/pdf/10.1186/1297-9716-44-25.pdf",
           "status": "reported",
           "values": [
             500
@@ -860,6 +921,7 @@
           "issue": "Post hoc tests for development times",
           "literals": [],
           "locator": 3,
+          "source": "https://www.mdpi.com/2075-4450/11/4/228/pdf",
           "status": "reported",
           "values": []
         }
@@ -882,6 +944,7 @@
             "20.32"
           ],
           "locator": 2,
+          "source": "https://www.nature.com/articles/s41598-017-01361-8.pdf",
           "status": "recomputed",
           "values": [
             1207,
@@ -913,6 +976,7 @@
             "60"
           ],
           "locator": 4,
+          "source": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2018.00025/pdf",
           "status": "recomputed",
           "values": [
             24,
@@ -935,15 +999,29 @@
           "issue": "Colony days as repeated measurements",
           "literals": [],
           "locator": 13,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4285803/unicode",
           "status": "reported",
           "values": []
         },
         {
           "issue": "Detection limit arithmetic",
-          "literals": [],
-          "locator": 41,
-          "status": "unresolved",
-          "values": []
+          "literals": [
+            "-3",
+            "25",
+            "1,000",
+            "25,000",
+            "2,500"
+          ],
+          "locator": 3,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4285803.1/PMC4285803.1.pdf",
+          "status": "recomputed",
+          "values": [
+            -3,
+            25,
+            1000,
+            25000,
+            2500
+          ]
         }
       ],
       "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4285803/unicode"
@@ -960,6 +1038,7 @@
             "0.00001"
           ],
           "locator": 2,
+          "source": "https://www.nature.com/articles/srep32108.pdf",
           "status": "recomputed",
           "values": [
             2126,
@@ -978,6 +1057,7 @@
           "issue": "Count models and relative abundance",
           "literals": [],
           "locator": 12,
+          "source": "https://www.nature.com/articles/s41467-019-08303-0.pdf",
           "status": "reported",
           "values": []
         }
@@ -991,6 +1071,7 @@
           "issue": "Independence of introduction records",
           "literals": [],
           "locator": 3,
+          "source": "https://link.springer.com/content/pdf/10.1007/s10530-017-1414-4.pdf",
           "status": "unresolved",
           "values": []
         }
@@ -1012,6 +1093,7 @@
             "0.0310"
           ],
           "locator": 10,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0013181&type=printable",
           "status": "recomputed",
           "values": [
             2.881,
@@ -1038,6 +1120,7 @@
             "0.001"
           ],
           "locator": 5,
+          "source": "https://www.nature.com/articles/s41467-018-07964-7.pdf",
           "status": "recomputed",
           "values": [
             0.00259,
@@ -1065,6 +1148,7 @@
             "11.8"
           ],
           "locator": 4,
+          "source": "https://link.springer.com/content/pdf/10.1186/1756-3305-4-113.pdf",
           "status": "recomputed",
           "values": [
             75,
@@ -1092,6 +1176,7 @@
             "0.001"
           ],
           "locator": 6,
+          "source": "https://link.springer.com/content/pdf/10.1007/s10646-014-1283-x.pdf",
           "status": "reported",
           "values": [
             3,
@@ -1110,6 +1195,7 @@
           "issue": "Reference identifiers across species",
           "literals": [],
           "locator": 16,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4491730/unicode",
           "status": "reported",
           "values": []
         }
@@ -1126,6 +1212,7 @@
             "0.1"
           ],
           "locator": 3,
+          "source": "https://www.nature.com/articles/srep11779.pdf",
           "status": "reported",
           "values": [
             0.05,
@@ -1142,6 +1229,7 @@
           "issue": "Volunteer selection and distant recall",
           "literals": [],
           "locator": 3,
+          "source": "https://link.springer.com/content/pdf/10.1186/1756-3305-5-8.pdf",
           "status": "reported",
           "values": []
         }
@@ -1160,6 +1248,7 @@
             "112"
           ],
           "locator": 7,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0126112&type=printable",
           "status": "reported",
           "values": [
             6,
@@ -1184,6 +1273,7 @@
             "0.001"
           ],
           "locator": 7,
+          "source": "https://www.nature.com/articles/s41467-017-00525-4.pdf",
           "status": "recomputed",
           "values": [
             5,
@@ -1203,6 +1293,7 @@
           "issue": "Standard error or standard deviation",
           "literals": [],
           "locator": 14,
+          "source": "https://journals.plos.org/plospathogens/article/file?id=10.1371/journal.ppat.1004067&type=printable",
           "status": "qualified",
           "values": []
         }
@@ -1214,14 +1305,11 @@
       "issues": [
         {
           "issue": "Currency scale in the introduction",
-          "literals": [
-            "14"
-          ],
+          "literals": [],
           "locator": 1,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0004071&type=printable",
           "status": "unresolved",
-          "values": [
-            14
-          ]
+          "values": []
         },
         {
           "issue": "Survey percentages and confidence limits",
@@ -1231,6 +1319,7 @@
             "19.44"
           ],
           "locator": 3,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0004071&type=printable",
           "status": "recomputed",
           "values": [
             474336,
@@ -1256,6 +1345,7 @@
             "3"
           ],
           "locator": 2,
+          "source": "https://www.nature.com/articles/srep33207.pdf",
           "status": "recomputed",
           "values": [
             39,
@@ -1285,6 +1375,7 @@
             "30"
           ],
           "locator": 5,
+          "source": "https://link.springer.com/content/pdf/10.1186/1741-7007-6-27.pdf",
           "status": "qualified",
           "values": [
             3,
@@ -1308,6 +1399,7 @@
             "63"
           ],
           "locator": 5,
+          "source": "https://www.nature.com/articles/s41586-023-06773-3.pdf",
           "status": "qualified",
           "values": [
             63
@@ -1334,6 +1426,7 @@
             "115"
           ],
           "locator": 11,
+          "source": "https://cdn.elifesciences.org/articles/00886/elife-00886-v1.pdf",
           "status": "recomputed",
           "values": [
             1,
@@ -1358,6 +1451,7 @@
           "issue": "Meal processing and supplier differences",
           "literals": [],
           "locator": 3,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0263924&type=printable",
           "status": "qualified",
           "values": []
         }
@@ -1371,6 +1465,7 @@
           "issue": "Multiple comparisons among treatments",
           "literals": [],
           "locator": 52,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC1761130/unicode",
           "status": "reported",
           "values": []
         }
@@ -1390,6 +1485,7 @@
             "0.03"
           ],
           "locator": 4,
+          "source": "https://www.nature.com/articles/srep32023.pdf",
           "status": "recomputed",
           "values": [
             0.83,
@@ -1409,6 +1505,7 @@
           "issue": "Colony turnover and null conclusions",
           "literals": [],
           "locator": 10,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0077193&type=printable",
           "status": "reported",
           "values": []
         }
@@ -1424,6 +1521,7 @@
             "3"
           ],
           "locator": 4,
+          "source": "https://www.nature.com/articles/s41598-020-67363-1.pdf",
           "status": "qualified",
           "values": [
             3
@@ -1439,6 +1537,7 @@
           "issue": "Host history and plant comparisons",
           "literals": [],
           "locator": 10,
+          "source": "https://link.springer.com/content/pdf/10.1007/s10886-008-9429-z",
           "status": "qualified",
           "values": []
         }
@@ -1454,6 +1553,7 @@
             "0.001"
           ],
           "locator": 4,
+          "source": "https://www.mdpi.com/1422-0067/13/9/11173/pdf",
           "status": "reported",
           "values": [
             0.001
@@ -1472,6 +1572,7 @@
             "0.007"
           ],
           "locator": 6,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0227264&type=printable",
           "status": "qualified",
           "values": [
             4.0,
@@ -1493,6 +1594,7 @@
             "148"
           ],
           "locator": 1,
+          "source": "https://link.springer.com/content/pdf/10.1186/1471-2164-9-301.pdf",
           "status": "recomputed",
           "values": [
             32,
@@ -1514,6 +1616,7 @@
             "62"
           ],
           "locator": 4,
+          "source": "https://www.mdpi.com/2075-4450/14/1/49/pdf",
           "status": "reported",
           "values": [
             250,
@@ -1533,6 +1636,7 @@
             "10"
           ],
           "locator": 4,
+          "source": "https://hal.science/hal-00891956v1/file/hal-00891956.pdf",
           "status": "reported",
           "values": [
             30,
@@ -1549,6 +1653,7 @@
           "issue": "Replication counts in figure captions",
           "literals": [],
           "locator": 5,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0211747&type=printable",
           "status": "reported",
           "values": []
         }
@@ -1560,15 +1665,23 @@
       "issues": [
         {
           "issue": "Attribution in a narrative review",
-          "literals": [],
+          "literals": [
+            "73",
+            "74"
+          ],
           "locator": 5,
+          "source": "https://benthamopen.com/contents/pdf/TONUTRAJ/TONUTRAJ-3-6.pdf",
           "status": "unresolved",
-          "values": []
+          "values": [
+            73,
+            74
+          ]
         },
         {
           "issue": "Chemical abbreviations and units",
           "literals": [],
           "locator": 3,
+          "source": "https://benthamopen.com/contents/pdf/TONUTRAJ/TONUTRAJ-3-6.pdf",
           "status": "reported",
           "values": []
         }
@@ -1584,6 +1697,7 @@
             "1000"
           ],
           "locator": 41,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC2847190/unicode",
           "status": "qualified",
           "values": [
             1000
@@ -1601,6 +1715,7 @@
             "20"
           ],
           "locator": 6,
+          "source": "https://www.nature.com/articles/ncomms1347.pdf",
           "status": "reported",
           "values": [
             20
@@ -1619,6 +1734,7 @@
             "52"
           ],
           "locator": 3,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0034601&type=printable",
           "status": "qualified",
           "values": [
             46,
@@ -1632,6 +1748,7 @@
             "2009"
           ],
           "locator": 6,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0034601&type=printable",
           "status": "reported",
           "values": [
             2008,
@@ -1648,6 +1765,7 @@
           "issue": "Alternative explanations for a genetic pattern",
           "literals": [],
           "locator": 7,
+          "source": "https://link.springer.com/content/pdf/10.1186/1756-3305-7-365.pdf",
           "status": "qualified",
           "values": []
         }
@@ -1663,6 +1781,7 @@
             "2"
           ],
           "locator": 3,
+          "source": "https://www.nature.com/articles/ncomms12459.pdf",
           "status": "reported",
           "values": [
             2
@@ -1684,6 +1803,7 @@
             "2"
           ],
           "locator": 6,
+          "source": "https://link.springer.com/content/pdf/10.1186/1471-2180-12-s1-s2.pdf",
           "status": "recomputed",
           "values": [
             2,
@@ -1707,6 +1827,7 @@
             "0.74"
           ],
           "locator": 4,
+          "source": "https://journals.plos.org/plosntds/article/file?id=10.1371/journal.pntd.0000516&type=printable",
           "status": "recomputed",
           "values": [
             0.83,
@@ -1724,6 +1845,7 @@
           "issue": "Colony dependence in rank comparisons",
           "literals": [],
           "locator": 3,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0049472&type=printable",
           "status": "reported",
           "values": []
         }
@@ -1750,6 +1872,7 @@
             "1"
           ],
           "locator": 8,
+          "source": "https://link.springer.com/content/pdf/10.1007/s10340-016-0793-0.pdf",
           "status": "recomputed",
           "values": [
             3,
@@ -1780,6 +1903,7 @@
             "135.38"
           ],
           "locator": 5,
+          "source": "https://www.nature.com/articles/ncomms4592.pdf",
           "status": "reported",
           "values": [
             103.8,
@@ -1797,6 +1921,7 @@
           "issue": "Baseline selection and subsequent infestation",
           "literals": [],
           "locator": 2,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0036285&type=printable",
           "status": "reported",
           "values": []
         }
@@ -1812,6 +1937,7 @@
             "95"
           ],
           "locator": 3,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0031051&type=printable",
           "status": "reported",
           "values": [
             95
@@ -1829,6 +1955,7 @@
             "1"
           ],
           "locator": 7,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0012708&type=printable",
           "status": "reported",
           "values": [
             1
@@ -1850,6 +1977,7 @@
             "100"
           ],
           "locator": 2,
+          "source": "https://www.frontiersin.org/articles/10.3389/fnut.2019.00106/pdf",
           "status": "recomputed",
           "values": [
             88,
@@ -1869,6 +1997,7 @@
           "issue": "Repeated dances within colonies",
           "literals": [],
           "locator": 3,
+          "source": "https://hal.science/hal-01284422v1/file/13592_2014_Article_302.pdf",
           "status": "reported",
           "values": []
         },
@@ -1883,6 +2012,7 @@
             "5484"
           ],
           "locator": 6,
+          "source": "https://hal.science/hal-01284422v1/file/13592_2014_Article_302.pdf",
           "status": "recomputed",
           "values": [
             888,
@@ -1913,6 +2043,7 @@
             "12.3"
           ],
           "locator": 54,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5066064/unicode",
           "status": "recomputed",
           "values": [
             697,
@@ -1936,6 +2067,7 @@
           "issue": "Definition of a combined effect",
           "literals": [],
           "locator": 30,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3491439/unicode",
           "status": "reported",
           "values": []
         }
@@ -1951,6 +2083,7 @@
             "80"
           ],
           "locator": 10,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0061126&type=printable",
           "status": "reported",
           "values": [
             80
@@ -1966,6 +2099,7 @@
           "issue": "Replication in follow-up measurements",
           "literals": [],
           "locator": 3,
+          "source": "https://link.springer.com/content/pdf/10.1007/s10886-008-9586-0.pdf",
           "status": "reported",
           "values": []
         }
@@ -1979,6 +2113,7 @@
           "issue": "Survival comparisons across cages",
           "literals": [],
           "locator": 45,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3500397/unicode",
           "status": "reported",
           "values": []
         }
@@ -1992,6 +2127,7 @@
           "issue": "Direction of the expression comparison",
           "literals": [],
           "locator": 5,
+          "source": "https://journals.plos.org/plosntds/article/file?id=10.1371/journal.pntd.0002965&type=printable",
           "status": "reported",
           "values": []
         }
@@ -2010,6 +2146,7 @@
             "9"
           ],
           "locator": 12,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0103073&type=printable",
           "status": "reported",
           "values": [
             6,
@@ -2028,6 +2165,7 @@
           "issue": "Developmental stages and library replication",
           "literals": [],
           "locator": 2,
+          "source": "https://www.frontiersin.org/articles/10.3389/fmicb.2017.00663/pdf",
           "status": "reported",
           "values": []
         }
@@ -2039,10 +2177,19 @@
       "issues": [
         {
           "issue": "Incomplete table discrepancy record",
-          "literals": [],
-          "locator": 1,
-          "status": "unresolved",
-          "values": []
+          "literals": [
+            "4",
+            "23",
+            "14"
+          ],
+          "locator": 8,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0077550&type=printable",
+          "status": "recomputed",
+          "values": [
+            4,
+            23,
+            14
+          ]
         }
       ],
       "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0077550&type=printable"
@@ -2056,6 +2203,7 @@
             "15"
           ],
           "locator": 6,
+          "source": "https://link.springer.com/content/pdf/10.1186/1741-7007-10-51.pdf",
           "status": "reported",
           "values": [
             15
@@ -2073,6 +2221,7 @@
             "0.29"
           ],
           "locator": 41,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6117250/unicode",
           "status": "qualified",
           "values": [
             0.29
@@ -2090,6 +2239,7 @@
             "0.33"
           ],
           "locator": 5,
+          "source": "https://zenodo.org/api/records/13257573/files/source.pdf/content",
           "status": "qualified",
           "values": [
             0.33
@@ -2111,6 +2261,7 @@
             "1.7"
           ],
           "locator": 4,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0072587&type=printable",
           "status": "reported",
           "values": [
             1,
@@ -2134,6 +2285,7 @@
             "11"
           ],
           "locator": 8,
+          "source": "https://cdn.elifesciences.org/articles/13254/elife-13254-v2.pdf",
           "status": "reported",
           "values": [
             11,
@@ -2151,6 +2303,7 @@
           "issue": "Expression comparisons between pooled libraries",
           "literals": [],
           "locator": 14,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4607527/unicode",
           "status": "reported",
           "values": []
         }
@@ -2170,6 +2323,7 @@
             "0.77"
           ],
           "locator": 9,
+          "source": "https://link.springer.com/content/pdf/10.1186/s13068-017-0986-7.pdf",
           "status": "recomputed",
           "values": [
             4,
@@ -2188,12 +2342,23 @@
         {
           "issue": "Directional tests of egg counts",
           "literals": [
-            "10"
+            "10",
+            "1.85",
+            "0.0487",
+            "0.0974",
+            "0.049",
+            "0.05"
           ],
           "locator": 5,
-          "status": "unresolved",
+          "source": "https://link.springer.com/content/pdf/10.1007/s10886-008-9434-2.pdf",
+          "status": "recomputed",
           "values": [
-            10
+            10,
+            1.85,
+            0.0487,
+            0.0974,
+            0.049,
+            0.05
           ]
         }
       ],
@@ -2206,6 +2371,7 @@
           "issue": "Dependence along cumulative event curves",
           "literals": [],
           "locator": 67,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3102769/unicode",
           "status": "reported",
           "values": []
         }
@@ -2219,6 +2385,7 @@
           "issue": "Female counts across reporting sections",
           "literals": [],
           "locator": 5,
+          "source": "https://www.nature.com/articles/ncomms4985.pdf",
           "status": "qualified",
           "values": []
         }
@@ -2237,6 +2404,7 @@
             "0.001"
           ],
           "locator": 2,
+          "source": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.1001392&type=printable",
           "status": "recomputed",
           "values": [
             4132,
@@ -2258,6 +2426,7 @@
             "79.5"
           ],
           "locator": 57,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC2887324/unicode",
           "status": "qualified",
           "values": [
             74.6,
@@ -2274,6 +2443,7 @@
           "issue": "Repeated observations in productivity comparisons",
           "literals": [],
           "locator": 2,
+          "source": "https://journals.plos.org/plosntds/article/file?id=10.1371/journal.pntd.0000748&type=printable",
           "status": "reported",
           "values": []
         }
@@ -2287,6 +2457,7 @@
           "issue": "Strain history and geographic origin",
           "literals": [],
           "locator": 8,
+          "source": "https://link.springer.com/content/pdf/10.1007/s10709-015-9829-2.pdf",
           "status": "qualified",
           "values": []
         }
@@ -2298,10 +2469,15 @@
       "issues": [
         {
           "issue": "Hatch outcomes in the abstract",
-          "literals": [],
-          "locator": 27,
-          "status": "unresolved",
-          "values": []
+          "literals": [
+            "4"
+          ],
+          "locator": 1,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3029228.1/PMC3029228.1.pdf",
+          "status": "reported",
+          "values": [
+            4
+          ]
         }
       ],
       "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3029228/unicode"
@@ -2313,7 +2489,8 @@
           "issue": "Comparability of genetic controls",
           "literals": [],
           "locator": 10,
-          "status": "unresolved",
+          "source": "https://cdn.elifesciences.org/articles/07956/elife-07956-v1.pdf",
+          "status": "reported",
           "values": []
         }
       ],
@@ -2328,6 +2505,7 @@
             "3"
           ],
           "locator": 3,
+          "source": "https://www.frontiersin.org/articles/10.3389/fmicb.2020.00993/pdf",
           "status": "reported",
           "values": [
             3
@@ -2347,6 +2525,7 @@
             "0.15"
           ],
           "locator": 9,
+          "source": "https://journals.plos.org/plospathogens/article/file?id=10.1371/journal.ppat.0020043&type=printable",
           "status": "qualified",
           "values": [
             4,
@@ -2369,6 +2548,7 @@
             "5,340.1"
           ],
           "locator": 12,
+          "source": "https://link.springer.com/content/pdf/10.1186/1756-3305-5-81.pdf",
           "status": "recomputed",
           "values": [
             5649.8,
@@ -2392,6 +2572,7 @@
             "0.001"
           ],
           "locator": 15,
+          "source": "https://cdn.elifesciences.org/articles/06930/elife-06930-v1.pdf",
           "status": "reported",
           "values": [
             0.001,
@@ -2415,6 +2596,7 @@
             "0.00005"
           ],
           "locator": 44,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3533796/unicode",
           "status": "recomputed",
           "values": [
             0.005,
@@ -2433,6 +2615,7 @@
           "issue": "Apiary and bee type",
           "literals": [],
           "locator": 4,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0072106&type=printable",
           "status": "reported",
           "values": []
         }
@@ -2446,6 +2629,7 @@
           "issue": "Iron uptake rankings",
           "literals": [],
           "locator": 10,
+          "source": "https://kclpure.kcl.ac.uk/ws/files/113034807/In_vitro_iron_availability_LATUNDE_DADA_Accepted_12_October_2016_GREEN_AAM.pdf",
           "status": "qualified",
           "values": []
         }
@@ -2457,10 +2641,15 @@
       "issues": [
         {
           "issue": "Pooling across trials",
-          "literals": [],
+          "literals": [
+            "4"
+          ],
           "locator": 4,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0015829&type=printable",
           "status": "unresolved",
-          "values": []
+          "values": [
+            4
+          ]
         },
         {
           "issue": "Multiplicity across contrasts",
@@ -2469,6 +2658,7 @@
             "0.001"
           ],
           "locator": 3,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0015829&type=printable",
           "status": "reported",
           "values": [
             4,
@@ -2487,6 +2677,7 @@
             "20"
           ],
           "locator": 87,
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3730098/",
           "status": "reported",
           "values": [
             20
@@ -2500,10 +2691,15 @@
       "issues": [
         {
           "issue": "Forage treatment and apiary",
-          "literals": [],
-          "locator": 3,
-          "status": "unresolved",
-          "values": []
+          "literals": [
+            "13"
+          ],
+          "locator": 2,
+          "source": "https://link.springer.com/content/pdf/10.1007/s13592-015-0386-6.pdf",
+          "status": "reported",
+          "values": [
+            13
+          ]
         },
         {
           "issue": "Overwinter survival claims",
@@ -2512,6 +2708,7 @@
             "0.07"
           ],
           "locator": 5,
+          "source": "https://link.springer.com/content/pdf/10.1007/s13592-015-0386-6.pdf",
           "status": "qualified",
           "values": [
             1.4,
@@ -2536,6 +2733,7 @@
             "0.00545"
           ],
           "locator": 4,
+          "source": "https://mdpi-res.com/d_attachment/insects/insects-08-00012/article_deploy/insects-08-00012.pdf",
           "status": "recomputed",
           "values": [
             1,
@@ -2565,6 +2763,7 @@
             "0.05"
           ],
           "locator": 6,
+          "source": "https://www.nature.com/articles/s41598-021-93518-9.pdf",
           "status": "recomputed",
           "values": [
             0.39,
@@ -2588,6 +2787,7 @@
             "2014"
           ],
           "locator": 2,
+          "source": "https://link.springer.com/content/pdf/10.1007/s13592-018-0565-3.pdf",
           "status": "qualified",
           "values": [
             2014
@@ -2609,6 +2809,7 @@
             "0.80"
           ],
           "locator": 67,
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4632588/",
           "status": "recomputed",
           "values": [
             3,
@@ -2630,6 +2831,7 @@
             "100"
           ],
           "locator": 3,
+          "source": "https://hal.science/hal-00892049v1/file/hal-00892049.pdf",
           "status": "reported",
           "values": [
             100
@@ -2654,6 +2856,7 @@
             "0.067"
           ],
           "locator": 49,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4586072/unicode",
           "status": "recomputed",
           "values": [
             244,
@@ -2680,6 +2883,7 @@
             "13"
           ],
           "locator": 8,
+          "source": "https://link.springer.com/content/pdf/10.1186/gb-2013-14-2-r20.pdf",
           "status": "qualified",
           "values": [
             4795,
@@ -2697,6 +2901,7 @@
           "issue": "Unequal variances in pesticide comparisons",
           "literals": [],
           "locator": 6,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0155411&type=printable",
           "status": "reported",
           "values": []
         }
@@ -2713,6 +2918,7 @@
             "10.31"
           ],
           "locator": 11,
+          "source": "https://www.mdpi.com/2076-3921/8/10/465/pdf",
           "status": "reported",
           "values": [
             22.29,
@@ -2723,6 +2929,7 @@
           "issue": "Enzyme names in the results",
           "literals": [],
           "locator": 11,
+          "source": "https://www.mdpi.com/2076-3921/8/10/465/pdf",
           "status": "reported",
           "values": []
         }
@@ -2736,6 +2943,7 @@
           "issue": "Error bars and significance markers",
           "literals": [],
           "locator": 7,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0036583&type=printable",
           "status": "qualified",
           "values": []
         }
@@ -2756,6 +2964,7 @@
             "2.627"
           ],
           "locator": 3,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0092453&type=printable",
           "status": "recomputed",
           "values": [
             2.624,
@@ -2778,6 +2987,7 @@
             "59"
           ],
           "locator": 3,
+          "source": "https://link.springer.com/content/pdf/10.1007/s10531-014-0750-2.pdf",
           "status": "reported",
           "values": [
             59
@@ -2796,6 +3006,7 @@
             "-0.608"
           ],
           "locator": 54,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6236019/unicode",
           "status": "qualified",
           "values": [
             5,
@@ -2817,6 +3028,7 @@
             "0.41"
           ],
           "locator": 8,
+          "source": "https://link.springer.com/content/pdf/10.1186/1756-3305-4-146.pdf",
           "status": "reported",
           "values": [
             0.49,
@@ -2837,6 +3049,7 @@
             "24"
           ],
           "locator": 6,
+          "source": "https://www.nature.com/articles/srep33846.pdf",
           "status": "reported",
           "values": [
             24
@@ -2851,12 +3064,21 @@
         {
           "issue": "Numerical summary in the discussion",
           "literals": [
-            "2.6"
+            "2.59",
+            "3.28",
+            "2.6",
+            "3.3",
+            "8"
           ],
-          "locator": 8,
-          "status": "unresolved",
+          "locator": 3,
+          "source": "https://www.nature.com/articles/hdy2013118.pdf",
+          "status": "qualified",
           "values": [
-            2.6
+            2.59,
+            3.28,
+            2.6,
+            3.3,
+            8
           ]
         }
       ],
@@ -2869,6 +3091,7 @@
           "issue": "Missing characters in extracted text",
           "literals": [],
           "locator": 2,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3061596/unicode",
           "status": "qualified",
           "values": []
         }
@@ -2882,6 +3105,7 @@
           "issue": "Overlapping hive pools",
           "literals": [],
           "locator": 9,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0068191&type=printable",
           "status": "reported",
           "values": []
         },
@@ -2889,6 +3113,7 @@
           "issue": "Uncertainty in expression contrasts",
           "literals": [],
           "locator": 2,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0068191&type=printable",
           "status": "qualified",
           "values": []
         }
@@ -2905,6 +3130,7 @@
             "0.00988"
           ],
           "locator": 9,
+          "source": "https://link.springer.com/content/pdf/10.1186/1756-3305-7-333.pdf",
           "status": "reported",
           "values": [
             6.656,
@@ -2921,6 +3147,7 @@
           "issue": "Absolute yield versus improvement",
           "literals": [],
           "locator": 31,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5932934/unicode",
           "status": "qualified",
           "values": []
         },
@@ -2930,6 +3157,7 @@
             "10"
           ],
           "locator": 35,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5932934/unicode",
           "status": "recomputed",
           "values": [
             10
@@ -2951,6 +3179,7 @@
             "54"
           ],
           "locator": 38,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7064951/unicode",
           "status": "recomputed",
           "values": [
             34,
@@ -2975,6 +3204,7 @@
             "5"
           ],
           "locator": 8,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0082231&type=printable",
           "status": "qualified",
           "values": [
             20,
@@ -2993,6 +3223,7 @@
           "issue": "Compound detection labels",
           "literals": [],
           "locator": 81,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4090494/unicode",
           "status": "reported",
           "values": []
         },
@@ -3004,6 +3235,7 @@
             "3273"
           ],
           "locator": 81,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4090494/unicode",
           "status": "recomputed",
           "values": [
             327.3,
@@ -3023,6 +3255,7 @@
             "20"
           ],
           "locator": 1,
+          "source": "https://parasitesandvectors.biomedcentral.com/counter/pdf/10.1186/s13071-014-0480-z",
           "status": "reported",
           "values": [
             20
@@ -3040,6 +3273,7 @@
             "20"
           ],
           "locator": 2,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0020656&type=printable",
           "status": "unresolved",
           "values": [
             20
@@ -3055,6 +3289,7 @@
           "issue": "Queen status and storage history",
           "literals": [],
           "locator": 3,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0123911&type=printable",
           "status": "reported",
           "values": []
         }
@@ -3067,14 +3302,27 @@
         {
           "issue": "Uncertainty in feeding durations",
           "literals": [
-            "11.28",
-            "10.03"
+            "3",
+            "4",
+            "8.52",
+            "4.81",
+            "1.77",
+            "7.69",
+            "3.44",
+            "2.24"
           ],
           "locator": 5,
-          "status": "unresolved",
+          "source": "https://link.springer.com/content/pdf/10.1007/s10340-013-0535-5.pdf",
+          "status": "recomputed",
           "values": [
-            11.28,
-            10.03
+            3,
+            4,
+            8.52,
+            4.81,
+            1.77,
+            7.69,
+            3.44,
+            2.24
           ]
         }
       ],
@@ -3085,10 +3333,27 @@
       "issues": [
         {
           "issue": "Pairing across unequal groups",
-          "literals": [],
-          "locator": 5,
-          "status": "unresolved",
-          "values": []
+          "literals": [
+            "2",
+            "8",
+            "14",
+            "12",
+            "9",
+            "6",
+            "3"
+          ],
+          "locator": 2,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4749221.1/pone.0147220.s001.xlsx",
+          "status": "recomputed",
+          "values": [
+            2,
+            8,
+            14,
+            12,
+            9,
+            6,
+            3
+          ]
         }
       ],
       "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0147220&type=printable"
@@ -3100,6 +3365,7 @@
           "issue": "Follow-up comparisons and multiplicity",
           "literals": [],
           "locator": 18,
+          "source": "https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1006946&type=printable",
           "status": "reported",
           "values": []
         }
@@ -3119,6 +3385,7 @@
             "16"
           ],
           "locator": 17,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5042180/unicode",
           "status": "qualified",
           "values": [
             24,
@@ -3138,6 +3405,7 @@
           "issue": "Recovery after heat treatment",
           "literals": [],
           "locator": 13,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0136459&type=printable",
           "status": "qualified",
           "values": []
         }
@@ -3151,6 +3419,7 @@
           "issue": "Colony coverage and pooled measurements",
           "literals": [],
           "locator": 5,
+          "source": "https://journals.plos.org/plospathogens/article/file?id=10.1371/journal.ppat.1004713&type=printable",
           "status": "reported",
           "values": []
         }
@@ -3166,6 +3435,7 @@
             "1"
           ],
           "locator": 4,
+          "source": "https://www.mdpi.com/2075-4450/11/9/604/pdf",
           "status": "reported",
           "values": [
             1
@@ -3181,6 +3451,7 @@
           "issue": "Evidence for an oxidative response",
           "literals": [],
           "locator": 5,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0002083&type=printable",
           "status": "qualified",
           "values": []
         }
@@ -3194,6 +3465,7 @@
           "issue": "Dance precision within individuals",
           "literals": [],
           "locator": 12,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0121731&type=printable",
           "status": "qualified",
           "values": []
         }
@@ -3213,6 +3485,7 @@
             "0.05"
           ],
           "locator": 6,
+          "source": "https://www.nature.com/articles/s41467-017-01935-0.pdf",
           "status": "recomputed",
           "values": [
             620,
@@ -3232,6 +3505,7 @@
           "issue": "Enclosure and pollen exposure",
           "literals": [],
           "locator": 5,
+          "source": "https://www.mdpi.com/2075-4450/4/1/71/pdf",
           "status": "reported",
           "values": []
         }
@@ -3247,6 +3521,7 @@
             "14"
           ],
           "locator": 75,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4217196/unicode",
           "status": "reported",
           "values": [
             14
@@ -3267,6 +3542,7 @@
             "71"
           ],
           "locator": 13,
+          "source": "https://www.frontiersin.org/articles/10.3389/fphys.2019.00152/pdf",
           "status": "qualified",
           "values": [
             2,
@@ -3283,10 +3559,15 @@
       "issues": [
         {
           "issue": "Baseline effects and bee contrasts",
-          "literals": [],
-          "locator": 6,
+          "literals": [
+            "80.06"
+          ],
+          "locator": 12,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0160333&type=printable",
           "status": "unresolved",
-          "values": []
+          "values": [
+            80.06
+          ]
         }
       ],
       "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0160333&type=printable"
@@ -3305,6 +3586,7 @@
             "5"
           ],
           "locator": 6,
+          "source": "https://link.springer.com/content/pdf/10.1186/s13071-017-2271-9.pdf",
           "status": "recomputed",
           "values": [
             2,
@@ -3332,6 +3614,7 @@
             "0.05"
           ],
           "locator": 3,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0036168&type=printable",
           "status": "recomputed",
           "values": [
             5,
@@ -3358,6 +3641,7 @@
             "895.67"
           ],
           "locator": 10,
+          "source": "https://www.mdpi.com/2075-4450/8/3/102/pdf",
           "status": "recomputed",
           "values": [
             1124,
@@ -3378,6 +3662,7 @@
             "1.5"
           ],
           "locator": 10,
+          "source": "https://www.mdpi.com/2075-4450/8/3/102/pdf",
           "status": "recomputed",
           "values": [
             1034.7,
@@ -3403,6 +3688,7 @@
             "20"
           ],
           "locator": 3,
+          "source": "https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1004775&type=printable",
           "status": "recomputed",
           "values": [
             1750,
@@ -3428,6 +3714,7 @@
             "0.001"
           ],
           "locator": 6,
+          "source": "https://link.springer.com/content/pdf/10.1186/s13071-014-0593-4.pdf",
           "status": "recomputed",
           "values": [
             2,
@@ -3457,6 +3744,7 @@
             "0.86"
           ],
           "locator": 5,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0002751&type=printable",
           "status": "recomputed",
           "values": [
             4,
@@ -3480,6 +3768,7 @@
             "72.17"
           ],
           "locator": 5,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0002751&type=printable",
           "status": "recomputed",
           "values": [
             7,
@@ -3500,6 +3789,7 @@
           "issue": "Supplementary panel references and labels",
           "literals": [],
           "locator": 11,
+          "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0960982220313518-mmc1.pdf",
           "status": "unresolved",
           "values": []
         }
@@ -3522,6 +3812,7 @@
             "32"
           ],
           "locator": 8,
+          "source": "https://link.springer.com/content/pdf/10.1186/1756-3305-4-60.pdf",
           "status": "recomputed",
           "values": [
             30,
@@ -3550,6 +3841,7 @@
             "0.91"
           ],
           "locator": 8,
+          "source": "https://www.nature.com/articles/srep29608.pdf",
           "status": "qualified",
           "values": [
             2,
@@ -3578,6 +3870,7 @@
             "0.14"
           ],
           "locator": 7,
+          "source": "https://www.nature.com/articles/srep46554.pdf",
           "status": "recomputed",
           "values": [
             1,
@@ -3603,6 +3896,7 @@
             "60"
           ],
           "locator": 10,
+          "source": "https://www.nature.com/articles/s41598-017-15308-6.pdf",
           "status": "qualified",
           "values": [
             2,
@@ -3624,6 +3918,7 @@
             "0.01"
           ],
           "locator": 7,
+          "source": "https://link.springer.com/content/pdf/10.1186/1756-3305-5-234.pdf",
           "status": "recomputed",
           "values": [
             2105,
@@ -3648,6 +3943,7 @@
             "66"
           ],
           "locator": 13,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC8262860/unicode",
           "status": "recomputed",
           "values": [
             15,
@@ -3667,6 +3963,7 @@
             "8.4595"
           ],
           "locator": 13,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC8262860/unicode",
           "status": "reported",
           "values": [
             5.5052,
@@ -3693,6 +3990,7 @@
             "15.9"
           ],
           "locator": 22,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6893297/unicode",
           "status": "reported",
           "values": [
             15.9,
@@ -3716,6 +4014,7 @@
             "3"
           ],
           "locator": 6,
+          "source": "https://www.nature.com/articles/srep27242.pdf",
           "status": "reported",
           "values": [
             5,
@@ -3736,6 +4035,7 @@
             "14"
           ],
           "locator": 2,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0182533&type=printable",
           "status": "reported",
           "values": [
             21,
@@ -3751,10 +4051,15 @@
       "issues": [
         {
           "issue": "Cage dependence in permutation tests",
-          "literals": [],
+          "literals": [
+            "15"
+          ],
           "locator": 25,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC2987206/unicode",
           "status": "unresolved",
-          "values": []
+          "values": [
+            15
+          ]
         }
       ],
       "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC2987206/unicode"
@@ -3769,6 +4074,7 @@
             "20"
           ],
           "locator": 2,
+          "source": "https://link.springer.com/content/pdf/10.1186/1756-3305-7-235.pdf",
           "status": "reported",
           "values": [
             35,
@@ -3783,6 +4089,7 @@
             "86,367"
           ],
           "locator": 3,
+          "source": "https://link.springer.com/content/pdf/10.1186/1756-3305-7-235.pdf",
           "status": "reported",
           "values": [
             107777,
@@ -3802,6 +4109,7 @@
             "1"
           ],
           "locator": 4,
+          "source": "https://www.mdpi.com/1660-4601/14/5/521/pdf",
           "status": "qualified",
           "values": [
             1
@@ -3817,6 +4125,7 @@
           "issue": "Technical repeats and biological variation",
           "literals": [],
           "locator": 73,
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3077776/",
           "status": "reported",
           "values": []
         }
@@ -3830,6 +4139,7 @@
           "issue": "Site and timing differences",
           "literals": [],
           "locator": 5,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0032151&type=printable",
           "status": "reported",
           "values": []
         },
@@ -3837,6 +4147,7 @@
           "issue": "Classification of queen failures",
           "literals": [],
           "locator": 2,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0032151&type=printable",
           "status": "reported",
           "values": []
         }
@@ -3852,6 +4163,7 @@
             "35"
           ],
           "locator": 3,
+          "source": "https://www.frontiersin.org/articles/10.3389/fphys.2013.00013/pdf",
           "status": "reported",
           "values": [
             35
@@ -3880,6 +4192,7 @@
             "96"
           ],
           "locator": 2,
+          "source": "https://www.nature.com/articles/s41598-021-83341-7.pdf",
           "status": "recomputed",
           "values": [
             1,
@@ -3906,6 +4219,7 @@
           "issue": "Repeated cage observations across weeks",
           "literals": [],
           "locator": 13,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6044407/unicode",
           "status": "reported",
           "values": []
         }
@@ -3919,6 +4233,7 @@
           "issue": "Pooled read counts and independence",
           "literals": [],
           "locator": 14,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5597968/unicode",
           "status": "unresolved",
           "values": []
         }
@@ -3935,6 +4250,7 @@
             "0.05"
           ],
           "locator": 12,
+          "source": "https://www.nature.com/articles/s41467-024-44915-x.pdf",
           "status": "reported",
           "values": [
             0.05,
@@ -3958,6 +4274,7 @@
             "25.1"
           ],
           "locator": 6,
+          "source": "https://www.mdpi.com/2075-4450/11/8/474/pdf",
           "status": "qualified",
           "values": [
             2,
@@ -3978,14 +4295,13 @@
           "issue": "Sample inclusion and identification counts",
           "literals": [
             "28",
-            "3",
             "20"
           ],
           "locator": 8,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0182814&type=printable",
           "status": "unresolved",
           "values": [
             28,
-            3,
             20
           ]
         }
@@ -4003,6 +4319,7 @@
             "76"
           ],
           "locator": 106,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4874610/unicode",
           "status": "recomputed",
           "values": [
             13,
@@ -4024,6 +4341,7 @@
             "3"
           ],
           "locator": 6,
+          "source": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41477-020-0656-9/MediaObjects/41477_2020_656_MOESM1_ESM.pdf",
           "status": "qualified",
           "values": [
             5,
@@ -4044,6 +4362,7 @@
             "0.46"
           ],
           "locator": 10,
+          "source": "https://link.springer.com/content/pdf/10.1186/1471-2164-9-1.pdf",
           "status": "reported",
           "values": [
             0.05,
@@ -4054,6 +4373,7 @@
           "issue": "Lineage and culture replication",
           "literals": [],
           "locator": 2,
+          "source": "https://link.springer.com/content/pdf/10.1186/1471-2164-9-1.pdf",
           "status": "reported",
           "values": []
         }
@@ -4070,6 +4390,7 @@
             "2011"
           ],
           "locator": 8,
+          "source": "https://link.springer.com/content/pdf/10.1186/1756-3305-7-380.pdf",
           "status": "reported",
           "values": [
             1267,
@@ -4091,6 +4412,7 @@
             "0.61"
           ],
           "locator": 5,
+          "source": "https://www.frontiersin.org/articles/10.3389/fphar.2017.00104/pdf",
           "status": "recomputed",
           "values": [
             3,
@@ -4113,6 +4435,7 @@
             "7"
           ],
           "locator": 15,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6218329/unicode",
           "status": "reported",
           "values": [
             4,
@@ -4128,6 +4451,7 @@
             "6"
           ],
           "locator": 92,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6218329/unicode",
           "status": "reported",
           "values": [
             5,
@@ -4144,8 +4468,9 @@
         {
           "issue": "Calorimetry equation and reported energy",
           "literals": [],
-          "locator": 16,
-          "status": "unresolved",
+          "locator": 3,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4215604.1/PMC4215604.1.pdf",
+          "status": "reported",
           "values": []
         }
       ],
@@ -4157,18 +4482,19 @@
         {
           "issue": "Hatch percentages in supporting data",
           "literals": [
-            "80",
-            "0.3",
-            "1.8",
-            "0"
+            "1",
+            "103.5714",
+            "101.9608",
+            "100"
           ],
-          "locator": 4,
-          "status": "unresolved",
+          "locator": 2,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5736235.1/ppat.1006751.s003.xlsx",
+          "status": "recomputed",
           "values": [
-            80,
-            0.3,
-            1.8,
-            0
+            1,
+            103.5714,
+            101.9608,
+            100
           ]
         }
       ],
@@ -4181,6 +4507,7 @@
           "issue": "Regional clustering in population correlations",
           "literals": [],
           "locator": 5,
+          "source": "https://link.springer.com/content/pdf/10.1186/s13071-015-0933-z.pdf",
           "status": "reported",
           "values": []
         }
@@ -4194,6 +4521,7 @@
           "issue": "Site contrasts and worker sampling",
           "literals": [],
           "locator": 18,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4137657/unicode",
           "status": "reported",
           "values": []
         }
@@ -4214,6 +4542,7 @@
             "0.05"
           ],
           "locator": 3,
+          "source": "https://www.nature.com/articles/s41598-019-40396-x.pdf",
           "status": "recomputed",
           "values": [
             2.003,
@@ -4228,6 +4557,7 @@
           "issue": "Order of antennal comparisons",
           "literals": [],
           "locator": 8,
+          "source": "https://www.nature.com/articles/s41598-019-40396-x.pdf",
           "status": "reported",
           "values": []
         }
@@ -4244,6 +4574,7 @@
             "2"
           ],
           "locator": 3,
+          "source": "https://link.springer.com/content/pdf/10.1186/1756-3305-3-40.pdf",
           "status": "qualified",
           "values": [
             3,
@@ -4259,14 +4590,29 @@
         {
           "issue": "Gene counts in overlapping sets",
           "literals": [
-            "68",
-            "32"
+            "8",
+            "4",
+            "3",
+            "1",
+            "8",
+            "1",
+            "3",
+            "2",
+            "5"
           ],
-          "locator": 54,
-          "status": "unresolved",
+          "locator": 12,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7379962.1/PMC7379962.1.pdf",
+          "status": "recomputed",
           "values": [
-            68,
-            32
+            8,
+            4,
+            3,
+            1,
+            8,
+            1,
+            3,
+            2,
+            5
           ]
         }
       ],
@@ -4279,6 +4625,7 @@
           "issue": "Geographic scope of sample comparisons",
           "literals": [],
           "locator": 3,
+          "source": "https://www.mdpi.com/2223-7747/11/9/1203/pdf",
           "status": "reported",
           "values": []
         },
@@ -4290,6 +4637,7 @@
             "3"
           ],
           "locator": 4,
+          "source": "https://www.mdpi.com/2223-7747/11/9/1203/pdf",
           "status": "qualified",
           "values": [
             0.325,
@@ -4310,6 +4658,7 @@
             "0.01"
           ],
           "locator": 9,
+          "source": "https://iris.unito.it/retrieve/e27ce434-fdb2-2581-e053-d805fe0acbaa/1-s2.0-S0269749121001445-main.pdf",
           "status": "reported",
           "values": [
             0.011,
@@ -4325,6 +4674,7 @@
             "2.59"
           ],
           "locator": 9,
+          "source": "https://iris.unito.it/retrieve/e27ce434-fdb2-2581-e053-d805fe0acbaa/1-s2.0-S0269749121001445-main.pdf",
           "status": "recomputed",
           "values": [
             15.3,
@@ -4349,6 +4699,7 @@
             "906"
           ],
           "locator": 12,
+          "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0226534&type=printable",
           "status": "recomputed",
           "values": [
             131,
@@ -4366,26 +4717,34 @@
       "issues": [
         {
           "issue": "Seasonal totals and monthly averages",
-          "literals": [],
-          "locator": 10,
-          "status": "unresolved",
-          "values": []
+          "literals": [
+            "8.7",
+            "1.24",
+            "8.7"
+          ],
+          "locator": 1,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6835679.1/insects-10-00324-s001.pdf",
+          "status": "recomputed",
+          "values": [
+            8.7,
+            1.24,
+            8.7
+          ]
         },
         {
           "issue": "Post hoc grouping letters",
           "literals": [
-            "4.4",
             "5.4",
-            "2016",
-            "2017"
+            "0.8",
+            "2.6"
           ],
-          "locator": 7,
-          "status": "unresolved",
+          "locator": 2,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6835679.1/insects-10-00324-s001.pdf",
+          "status": "qualified",
           "values": [
-            4.4,
             5.4,
-            2016,
-            2017
+            0.8,
+            2.6
           ]
         }
       ],
@@ -4400,6 +4759,7 @@
             "98"
           ],
           "locator": 33,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC2843437/unicode",
           "status": "reported",
           "values": [
             98
@@ -4417,6 +4777,7 @@
             "95"
           ],
           "locator": 92,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6883167/unicode",
           "status": "reported",
           "values": [
             95
@@ -4430,10 +4791,23 @@
       "issues": [
         {
           "issue": "Current amplitude and unit prefixes",
-          "literals": [],
-          "locator": 96,
-          "status": "unresolved",
-          "values": []
+          "literals": [
+            "2",
+            "8",
+            "12",
+            "700.2",
+            "532.7"
+          ],
+          "locator": 12,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2829121.1/NIHMS169004-supplement-2.pdf",
+          "status": "qualified",
+          "values": [
+            2,
+            8,
+            12,
+            700.2,
+            532.7
+          ]
         }
       ],
       "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC2829121/unicode"
@@ -4448,6 +4822,7 @@
             "5"
           ],
           "locator": 4,
+          "source": "https://arxiv.org/pdf/1412.0611",
           "status": "reported",
           "values": [
             30,
@@ -4464,6 +4839,7 @@
           "issue": "Wounds nested within animals",
           "literals": [],
           "locator": 65,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4845101/unicode",
           "status": "reported",
           "values": []
         }
@@ -4479,6 +4855,7 @@
             "5"
           ],
           "locator": 17,
+          "source": "https://arxiv.org/pdf/2303.10130",
           "status": "qualified",
           "values": [
             5
@@ -4501,6 +4878,7 @@
             "65.67"
           ],
           "locator": 5,
+          "source": "https://www.nature.com/articles/nature06536.pdf",
           "status": "recomputed",
           "values": [
             220,
@@ -4530,6 +4908,7 @@
             "15.05"
           ],
           "locator": 63,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3150836/unicode",
           "status": "recomputed",
           "values": [
             115,
@@ -4554,6 +4933,7 @@
             "10,000"
           ],
           "locator": 55,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3276682/unicode",
           "status": "reported",
           "values": [
             10000
@@ -4573,6 +4953,7 @@
             "0.00021"
           ],
           "locator": 13,
+          "source": "https://arxiv.org/pdf/1808.07865",
           "status": "reported",
           "values": [
             0.21,
@@ -4589,8 +4970,9 @@
         {
           "issue": "Technical repeats in expression tests",
           "literals": [],
-          "locator": 49,
-          "status": "unresolved",
+          "locator": 8,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2729443.1/NIHMS103056-supplement-1.pdf",
+          "status": "reported",
           "values": []
         }
       ],
@@ -4605,6 +4987,7 @@
             "7"
           ],
           "locator": 101,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC2953795/unicode",
           "status": "qualified",
           "values": [
             7
@@ -4620,6 +5003,7 @@
           "issue": "Cell counts and directional tests",
           "literals": [],
           "locator": 69,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4180099/unicode",
           "status": "reported",
           "values": []
         }
@@ -4633,6 +5017,7 @@
           "issue": "Donor counts and technical repeats",
           "literals": [],
           "locator": 5,
+          "source": "https://www.nature.com/articles/nature12005.pdf",
           "status": "reported",
           "values": []
         }
@@ -4649,6 +5034,7 @@
             "24"
           ],
           "locator": 9,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4409480/unicode",
           "status": "recomputed",
           "values": [
             450,
@@ -4668,6 +5054,7 @@
             "0.032"
           ],
           "locator": 5,
+          "source": "https://www.nature.com/articles/s41586-018-0617-x.pdf",
           "status": "reported",
           "values": [
             0.02,
@@ -4684,6 +5071,7 @@
           "issue": "Repeated measurements within patients",
           "literals": [],
           "locator": 3,
+          "source": "https://www.nature.com/articles/s41586-020-2588-y.pdf",
           "status": "reported",
           "values": []
         }
@@ -4697,6 +5085,7 @@
           "issue": "Consistency of materials identifiers",
           "literals": [],
           "locator": 50,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4355918/unicode",
           "status": "reported",
           "values": []
         }
@@ -4708,22 +5097,54 @@
       "issues": [
         {
           "issue": "Vaccination totals across clinical cohorts",
-          "literals": [],
-          "locator": 17,
-          "status": "unresolved",
-          "values": []
+          "literals": [
+            "18",
+            "16",
+            "21",
+            "21",
+            "31",
+            "20"
+          ],
+          "locator": 23,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3492754.1/NIHMS31044-supplement-2.pdf",
+          "status": "recomputed",
+          "values": [
+            18,
+            16,
+            21,
+            21,
+            31,
+            20
+          ]
         },
         {
           "issue": "Country of origin percentages",
           "literals": [
-            "21",
-            "31"
+            "12",
+            "3",
+            "9",
+            "25",
+            "75",
+            "5",
+            "95",
+            "1",
+            "20",
+            "21"
           ],
-          "locator": 3,
-          "status": "unresolved",
+          "locator": 22,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3492754.1/NIHMS31044-supplement-2.pdf",
+          "status": "recomputed",
           "values": [
-            21,
-            31
+            12,
+            3,
+            9,
+            25,
+            75,
+            5,
+            95,
+            1,
+            20,
+            21
           ]
         }
       ],
@@ -4742,6 +5163,7 @@
             "13"
           ],
           "locator": 87,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3918453/unicode",
           "status": "recomputed",
           "values": [
             3259,
@@ -4761,6 +5183,7 @@
           "issue": "Structural assumption in the isotope comparison",
           "literals": [],
           "locator": 3,
+          "source": "https://arxiv.org/pdf/1812.01561",
           "status": "reported",
           "values": []
         }
@@ -4774,6 +5197,7 @@
           "issue": "Sphericity corrections and printed degrees of freedom",
           "literals": [],
           "locator": 47,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3983066/unicode",
           "status": "reported",
           "values": []
         }
@@ -4789,6 +5213,7 @@
             "16"
           ],
           "locator": 44,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4662610/unicode",
           "status": "reported",
           "values": [
             16
@@ -4804,6 +5229,7 @@
           "issue": "Small samples and parametric inference",
           "literals": [],
           "locator": 47,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5933935/unicode",
           "status": "reported",
           "values": []
         }
@@ -4816,12 +5242,23 @@
         {
           "issue": "Significance marker for the behavioral comparison",
           "literals": [
-            "0.05"
+            "4",
+            "2",
+            "6",
+            "4.898",
+            "0.05",
+            "0.0548"
           ],
-          "locator": 42,
-          "status": "unresolved",
+          "locator": 4,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3331914.1/NIHMS364287-supplement-2.pdf",
+          "status": "recomputed",
           "values": [
-            0.05
+            4,
+            2,
+            6,
+            4.898,
+            0.05,
+            0.0548
           ]
         },
         {
@@ -4829,8 +5266,9 @@
           "literals": [
             "5"
           ],
-          "locator": 83,
-          "status": "unresolved",
+          "locator": 5,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3331914.1/NIHMS364287-supplement-2.pdf",
+          "status": "reported",
           "values": [
             5
           ]
@@ -4850,6 +5288,7 @@
             "15"
           ],
           "locator": 15,
+          "source": "https://www.nature.com/articles/nature12711.pdf",
           "status": "reported",
           "values": [
             3,
@@ -4870,6 +5309,7 @@
             "87"
           ],
           "locator": 31,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5870830/unicode",
           "status": "reported",
           "values": [
             87
@@ -4885,6 +5325,7 @@
           "issue": "Conductivity and resistivity notation",
           "literals": [],
           "locator": 5,
+          "source": "https://arxiv.org/pdf/1904.11468",
           "status": "reported",
           "values": []
         }
@@ -4898,6 +5339,7 @@
           "issue": "Colony representation across experiments",
           "literals": [],
           "locator": 4,
+          "source": "https://hal.science/hal-00731655v1/file/51503_20120420060922456_1.pdf",
           "status": "reported",
           "values": []
         }
@@ -4915,6 +5357,7 @@
             "0.05"
           ],
           "locator": 63,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4475637/unicode",
           "status": "qualified",
           "values": [
             31.5,
@@ -4931,12 +5374,23 @@
         {
           "issue": "Figure placement in the archived manuscript",
           "literals": [
-            "133"
+            "1875",
+            "2100",
+            "33",
+            "34",
+            "9",
+            "10"
           ],
-          "locator": 131,
-          "status": "unresolved",
+          "locator": 33,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4078027.1/PMC4078027.1.pdf",
+          "status": "recomputed",
           "values": [
-            133
+            1875,
+            2100,
+            33,
+            34,
+            9,
+            10
           ]
         }
       ],
@@ -4951,6 +5405,7 @@
             "300"
           ],
           "locator": 72,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3810415/unicode",
           "status": "reported",
           "values": [
             300
@@ -4965,12 +5420,31 @@
         {
           "issue": "Thresholds for supplementary F tests",
           "literals": [
-            "21"
+            "1",
+            "6",
+            "5.6",
+            "0.0558",
+            "18",
+            "4",
+            "56",
+            "2.4",
+            "0.0607",
+            "0.05"
           ],
-          "locator": 48,
-          "status": "unresolved",
+          "locator": 5,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3084370.1/NIHMS263528-supplement-6.pdf",
+          "status": "recomputed",
           "values": [
-            21
+            1,
+            6,
+            5.6,
+            0.0558,
+            18,
+            4,
+            56,
+            2.4,
+            0.0607,
+            0.05
           ]
         }
       ],
@@ -4985,6 +5459,7 @@
             "28"
           ],
           "locator": 41,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4850918/unicode",
           "status": "reported",
           "values": [
             28
@@ -5000,6 +5475,7 @@
           "issue": "Normalization in template matching",
           "literals": [],
           "locator": 35,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3602925/unicode",
           "status": "reported",
           "values": []
         }
@@ -5019,6 +5495,7 @@
             "0.0010"
           ],
           "locator": 207,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3498958/unicode",
           "status": "recomputed",
           "values": [
             3.401,
@@ -5047,6 +5524,7 @@
             "0.446"
           ],
           "locator": 13,
+          "source": "https://www.nature.com/articles/nature14222.pdf",
           "status": "recomputed",
           "values": [
             351,
@@ -5068,12 +5546,13 @@
         {
           "issue": "Adjusted contrasts after an omnibus test",
           "literals": [
-            "11"
+            "0.05"
           ],
-          "locator": 148,
-          "status": "unresolved",
+          "locator": 8,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3090611.1/NIHMS275551-supplement-2.pdf",
+          "status": "qualified",
           "values": [
-            11
+            0.05
           ]
         }
       ],
@@ -5086,6 +5565,7 @@
           "issue": "Scope of the control comparison",
           "literals": [],
           "locator": 2,
+          "source": "https://www.nature.com/articles/s41586-020-2622-0.pdf",
           "status": "reported",
           "values": []
         },
@@ -5093,6 +5573,7 @@
           "issue": "Allocation and masking",
           "literals": [],
           "locator": 6,
+          "source": "https://www.nature.com/articles/s41586-020-2622-0.pdf",
           "status": "reported",
           "values": []
         }
@@ -5105,11 +5586,22 @@
         {
           "issue": "Supplementary probability transcription",
           "literals": [
+            "1",
+            "20",
+            "0.2",
+            "0.660",
+            "0.3",
             "0.05"
           ],
-          "locator": 18,
-          "status": "unresolved",
+          "locator": 5,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3162077.1/NIHMS313013-supplement-5.pdf",
+          "status": "recomputed",
           "values": [
+            1,
+            20,
+            0.2,
+            0.66,
+            0.3,
             0.05
           ]
         }
@@ -5125,6 +5617,7 @@
             "20"
           ],
           "locator": 93,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5785464/unicode",
           "status": "reported",
           "values": [
             20
@@ -5143,6 +5636,7 @@
             "45"
           ],
           "locator": 44,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4873371/unicode",
           "status": "qualified",
           "values": [
             31,
@@ -5159,6 +5653,7 @@
           "issue": "Pooling across replicate measurements",
           "literals": [],
           "locator": 21,
+          "source": "https://www.nature.com/articles/s41586-020-2895-3.pdf",
           "status": "reported",
           "values": []
         }
@@ -5181,6 +5676,7 @@
             "1"
           ],
           "locator": 13,
+          "source": "https://arxiv.org/pdf/2012.12281",
           "status": "reported",
           "values": [
             -0.32,
@@ -5206,6 +5702,7 @@
             "6"
           ],
           "locator": 114,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4154594/unicode",
           "status": "qualified",
           "values": [
             1,
@@ -5229,6 +5726,7 @@
             "2.20"
           ],
           "locator": 111,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4035120/unicode",
           "status": "recomputed",
           "values": [
             19.009,
@@ -5249,6 +5747,7 @@
           "issue": "Inference over random seeds",
           "literals": [],
           "locator": 4,
+          "source": "https://www.nature.com/articles/s41586-023-06555-x.pdf",
           "status": "reported",
           "values": []
         }
@@ -5265,6 +5764,7 @@
             "10"
           ],
           "locator": 50,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC2846535/unicode",
           "status": "reported",
           "values": [
             30,
@@ -5281,6 +5781,7 @@
           "issue": "Sparse replication in xenograft and cell panels",
           "literals": [],
           "locator": 147,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5570667/unicode",
           "status": "reported",
           "values": []
         }
@@ -5292,10 +5793,17 @@
       "issues": [
         {
           "issue": "Serial comparisons after transplantation",
-          "literals": [],
-          "locator": 99,
-          "status": "unresolved",
-          "values": []
+          "literals": [
+            "4",
+            "16"
+          ],
+          "locator": 4,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3600153.1/NIHMS432923-supplement-1.pdf",
+          "status": "reported",
+          "values": [
+            4,
+            16
+          ]
         }
       ],
       "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3600153/unicode"
@@ -5307,20 +5815,24 @@
           "issue": "Longitudinal tumor measurements",
           "literals": [],
           "locator": 67,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6697206/unicode",
           "status": "reported",
           "values": []
         },
         {
           "issue": "Degrees of freedom in legends",
           "literals": [
-            "3",
-            "33"
+            "1,126",
+            "5.679",
+            "0.0187"
           ],
           "locator": 131,
-          "status": "unresolved",
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6697206/unicode",
+          "status": "recomputed",
           "values": [
-            3,
-            33
+            1126,
+            5.679,
+            0.0187
           ]
         }
       ],
@@ -5331,10 +5843,29 @@
       "issues": [
         {
           "issue": "Test statistics in figure legends",
-          "literals": [],
-          "locator": 72,
-          "status": "unresolved",
-          "values": []
+          "literals": [
+            "3",
+            "97",
+            "11.61",
+            "0.00000144",
+            "2,103",
+            "29.27",
+            "0.000000001",
+            "0.001"
+          ],
+          "locator": 89,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5805137/unicode",
+          "status": "recomputed",
+          "values": [
+            3,
+            97,
+            11.61,
+            1.44e-06,
+            2103,
+            29.27,
+            1e-09,
+            0.001
+          ]
         }
       ],
       "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5805137/unicode"
@@ -5344,14 +5875,11 @@
       "issues": [
         {
           "issue": "Parameter headers and predicted outcomes",
-          "literals": [
-            "1,000"
-          ],
+          "literals": [],
           "locator": 3,
+          "source": "https://arxiv.org/pdf/1105.2071",
           "status": "unresolved",
-          "values": [
-            1000
-          ]
+          "values": []
         }
       ],
       "source_url": "https://arxiv.org/pdf/1105.2071"
@@ -5363,6 +5891,7 @@
           "issue": "Glucose concentration unit prefix",
           "literals": [],
           "locator": 33,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4074244/unicode",
           "status": "reported",
           "values": []
         }
@@ -5378,6 +5907,7 @@
             "28"
           ],
           "locator": 110,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3522098/unicode",
           "status": "reported",
           "values": [
             28
@@ -5395,6 +5925,7 @@
             "6"
           ],
           "locator": 13,
+          "source": "https://arxiv.org/pdf/1912.05610",
           "status": "reported",
           "values": [
             6
@@ -5416,6 +5947,7 @@
             "6.29"
           ],
           "locator": 32,
+          "source": "https://www.nature.com/articles/s41586-023-05896-x.pdf",
           "status": "recomputed",
           "values": [
             3735605,
@@ -5435,6 +5967,7 @@
           "issue": "Sample planning and acquisition masking",
           "literals": [],
           "locator": 27,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7990682/unicode",
           "status": "reported",
           "values": []
         }
@@ -5448,6 +5981,7 @@
           "issue": "Scope of tumor growth comparisons",
           "literals": [],
           "locator": 39,
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4644103/",
           "status": "reported",
           "values": []
         }
@@ -5461,6 +5995,7 @@
           "issue": "Cultures nested within donors",
           "literals": [],
           "locator": 5,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3338985/unicode",
           "status": "reported",
           "values": []
         }
@@ -5474,13 +6009,15 @@
           "issue": "Pairing in unequal mouse groups",
           "literals": [],
           "locator": 33,
-          "status": "unresolved",
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7095315/unicode",
+          "status": "qualified",
           "values": []
         },
         {
           "issue": "Repeated time contrasts",
           "literals": [],
           "locator": 15,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7095315/unicode",
           "status": "unresolved",
           "values": []
         }
@@ -5494,6 +6031,7 @@
           "issue": "Volume denominators in the methods",
           "literals": [],
           "locator": 24,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3159048/unicode",
           "status": "reported",
           "values": []
         }
@@ -5507,6 +6045,7 @@
           "issue": "Documentation of cell line identity",
           "literals": [],
           "locator": 37,
+          "source": "https://www.nature.com/articles/s41586-020-2077-3.pdf",
           "status": "qualified",
           "values": []
         }
@@ -5519,12 +6058,17 @@
         {
           "issue": "Column labels in a supplementary table",
           "literals": [
-            "2"
+            "0.651",
+            "1.184",
+            "0.184"
           ],
-          "locator": 4,
-          "status": "unresolved",
+          "locator": 2,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3049919.1/NIHMS183311-supplement-2.pdf",
+          "status": "recomputed",
           "values": [
-            2
+            0.651,
+            1.184,
+            0.184
           ]
         }
       ],
@@ -5537,6 +6081,7 @@
           "issue": "Alignment of maturity estimates across phases",
           "literals": [],
           "locator": 144,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4189846/unicode",
           "status": "qualified",
           "values": []
         }
@@ -5550,6 +6095,7 @@
           "issue": "Consistency of the methods transcription",
           "literals": [],
           "locator": 12,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC9417302/unicode",
           "status": "unresolved",
           "values": []
         }
@@ -5569,6 +6115,7 @@
             "0.05"
           ],
           "locator": 37,
+          "source": "https://ousar.lib.okayama-u.ac.jp/files/public/5/53637/20160528122001540368/Nature-Shen%20manuscript%20for%20deposit(151002).pdf",
           "status": "qualified",
           "values": [
             2.65,
@@ -5588,6 +6135,7 @@
           "issue": "Directional tests across multiple comparisons",
           "literals": [],
           "locator": 3,
+          "source": "https://www.nature.com/articles/s41586-021-03324-6.pdf",
           "status": "reported",
           "values": []
         }
@@ -5605,6 +6153,7 @@
             "0.51"
           ],
           "locator": 19,
+          "source": "https://www.nature.com/articles/s41586-022-05473-8.pdf",
           "status": "reported",
           "values": [
             3,
@@ -5624,6 +6173,7 @@
             "0.000048"
           ],
           "locator": 2,
+          "source": "https://www.nature.com/articles/s41586-021-04387-1.pdf",
           "status": "reported",
           "values": [
             4.8e-05
@@ -5642,6 +6192,7 @@
             "11,430"
           ],
           "locator": 4,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC2884087/unicode",
           "status": "reported",
           "values": [
             52617,
@@ -5658,6 +6209,7 @@
           "issue": "Small strain inset and source curves",
           "literals": [],
           "locator": 3,
+          "source": "https://hal.sorbonne-universite.fr/hal-01516045v1/file/186.full.pdf",
           "status": "unresolved",
           "values": []
         }
@@ -5669,21 +6221,33 @@
       "issues": [
         {
           "issue": "Multiple tests across trials",
-          "literals": [
-            "0.05"
-          ],
-          "locator": 15,
-          "status": "unresolved",
-          "values": [
-            0.05
-          ]
+          "literals": [],
+          "locator": 2,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3057962.1/NIHMS245935-supplement-2.pdf",
+          "status": "reported",
+          "values": []
         },
         {
           "issue": "Supplementary probability transcription",
-          "literals": [],
-          "locator": 15,
-          "status": "unresolved",
-          "values": []
+          "literals": [
+            "3",
+            "92",
+            "1.656",
+            "0.1990",
+            "0.1820",
+            "0.05"
+          ],
+          "locator": 9,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3057962.1/NIHMS245935-supplement-2.pdf",
+          "status": "recomputed",
+          "values": [
+            3,
+            92,
+            1.656,
+            0.199,
+            0.182,
+            0.05
+          ]
         }
       ],
       "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3057962/unicode"
@@ -5695,6 +6259,7 @@
           "issue": "Dependence among prediction steps",
           "literals": [],
           "locator": 5,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6722431/unicode",
           "status": "reported",
           "values": []
         }
@@ -5715,6 +6280,7 @@
             "29"
           ],
           "locator": 90,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3554860/unicode",
           "status": "recomputed",
           "values": [
             12,
@@ -5739,6 +6305,7 @@
             "40"
           ],
           "locator": 4,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3495159/unicode",
           "status": "reported",
           "values": [
             -3.71,
@@ -5755,14 +6322,13 @@
         {
           "issue": "Naming the dispersion statistic",
           "literals": [
-            "0.25",
-            "241"
+            "0.25"
           ],
-          "locator": 8,
-          "status": "unresolved",
+          "locator": 64,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3683364/unicode",
+          "status": "reported",
           "values": [
-            0.25,
-            241
+            0.25
           ]
         }
       ],
@@ -5779,6 +6345,7 @@
             "18"
           ],
           "locator": 56,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4506234/unicode",
           "status": "reported",
           "values": [
             16,
@@ -5795,12 +6362,15 @@
         {
           "issue": "Extended figure panel references",
           "literals": [
-            "6"
+            "6",
+            "21"
           ],
-          "locator": 15,
-          "status": "unresolved",
+          "locator": 20,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5295821.1/PMC5295821.1.pdf",
+          "status": "reported",
           "values": [
-            6
+            6,
+            21
           ]
         }
       ],
@@ -5812,8 +6382,9 @@
         {
           "issue": "Technical repeats in a supplementary contrast",
           "literals": [],
-          "locator": 74,
-          "status": "unresolved",
+          "locator": 13,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3422863.1/NIHMS171766-supplement-1.pdf",
+          "status": "qualified",
           "values": []
         }
       ],
@@ -5826,6 +6397,7 @@
           "issue": "Cohort orientation in the paired plots",
           "literals": [],
           "locator": 5,
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6145146/",
           "status": "unresolved",
           "values": []
         }
@@ -5838,14 +6410,21 @@
         {
           "issue": "Extended figure placement in the archive",
           "literals": [
-            "2",
-            "2"
+            "15",
+            "16",
+            "360",
+            "240",
+            "0.987"
           ],
-          "locator": 6,
-          "status": "unresolved",
+          "locator": 16,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4104482.1/PMC4104482.1.pdf",
+          "status": "recomputed",
           "values": [
-            2,
-            2
+            15,
+            16,
+            360,
+            240,
+            0.987
           ]
         }
       ],
@@ -5861,6 +6440,7 @@
             "18"
           ],
           "locator": 26,
+          "source": "https://www.nature.com/articles/s41586-023-06373-1.pdf",
           "status": "reported",
           "values": [
             11,
@@ -5880,6 +6460,7 @@
             "20"
           ],
           "locator": 122,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3367390/unicode",
           "status": "reported",
           "values": [
             20,
@@ -5898,6 +6479,7 @@
             "50"
           ],
           "locator": 186,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4516396/unicode",
           "status": "reported",
           "values": [
             50
@@ -5910,6 +6492,7 @@
             "0.001"
           ],
           "locator": 188,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4516396/unicode",
           "status": "reported",
           "values": [
             0.005,
@@ -5926,6 +6509,7 @@
           "issue": "Dependence among ordered bird pairs",
           "literals": [],
           "locator": 1,
+          "source": "https://arxiv.org/pdf/1010.5394",
           "status": "reported",
           "values": []
         }
@@ -5948,6 +6532,7 @@
             "0.001"
           ],
           "locator": 1,
+          "source": "https://www.nature.com/articles/nature24265.pdf",
           "status": "recomputed",
           "values": [
             14,
@@ -5976,6 +6561,7 @@
             "0.001"
           ],
           "locator": 28,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4871315/unicode",
           "status": "qualified",
           "values": [
             0.25,
@@ -5995,6 +6581,7 @@
           "issue": "Degrees of freedom for session effects",
           "literals": [],
           "locator": 5,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3058375/unicode",
           "status": "qualified",
           "values": []
         }
@@ -6008,6 +6595,7 @@
           "issue": "Replication in validation panels",
           "literals": [],
           "locator": 125,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3877715/unicode",
           "status": "qualified",
           "values": []
         }
@@ -6031,6 +6619,7 @@
             "86"
           ],
           "locator": 57,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6906116/unicode",
           "status": "recomputed",
           "values": [
             6,
@@ -6054,6 +6643,7 @@
           "issue": "Rank correlation or linear correlation",
           "literals": [],
           "locator": 16,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7574914/unicode",
           "status": "reported",
           "values": []
         }
@@ -6066,11 +6656,14 @@
         {
           "issue": "Error bars and significance markers",
           "literals": [
+            "3",
             "0.001"
           ],
-          "locator": 18,
+          "locator": 3,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7223722.1/PMC7223722.1.pdf",
           "status": "unresolved",
           "values": [
+            3,
             0.001
           ]
         }
@@ -6086,6 +6679,7 @@
             "0.05"
           ],
           "locator": 87,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6707827/unicode",
           "status": "reported",
           "values": [
             0.05
@@ -6095,6 +6689,7 @@
           "issue": "Precision of small replicate comparisons",
           "literals": [],
           "locator": 188,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6707827/unicode",
           "status": "reported",
           "values": []
         }
@@ -6108,6 +6703,7 @@
           "issue": "Cohort effects in histology",
           "literals": [],
           "locator": 275,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7577179/unicode",
           "status": "unresolved",
           "values": []
         },
@@ -6117,6 +6713,7 @@
             "275"
           ],
           "locator": 140,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7577179/unicode",
           "status": "qualified",
           "values": [
             275
@@ -6134,6 +6731,7 @@
             "200"
           ],
           "locator": 101,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3343631/unicode",
           "status": "reported",
           "values": [
             200
@@ -6149,18 +6747,24 @@
           "issue": "Directional comparisons of serum amino acids",
           "literals": [],
           "locator": 44,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6485472/unicode",
           "status": "reported",
           "values": []
         },
         {
           "issue": "Changing serum sample counts",
           "literals": [
-            "3"
+            "3",
+            "10",
+            "8"
           ],
-          "locator": 5,
-          "status": "unresolved",
+          "locator": 3,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6485472.1/NIHMS50351-supplement-1.pdf",
+          "status": "qualified",
           "values": [
-            3
+            3,
+            10,
+            8
           ]
         }
       ],
@@ -6173,6 +6777,7 @@
           "issue": "Distributional assumptions for count ratios",
           "literals": [],
           "locator": 20,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3825626/unicode",
           "status": "reported",
           "values": []
         }
@@ -6186,6 +6791,7 @@
           "issue": "Group variances and pooled tests",
           "literals": [],
           "locator": 57,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4000264/unicode",
           "status": "qualified",
           "values": []
         }
@@ -6199,6 +6805,7 @@
           "issue": "Graphical summaries and median tests",
           "literals": [],
           "locator": 149,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6038912/unicode",
           "status": "reported",
           "values": []
         }
@@ -6212,6 +6819,7 @@
           "issue": "Direction of supplementary t tests",
           "literals": [],
           "locator": 79,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6522227/unicode",
           "status": "reported",
           "values": []
         }
@@ -6224,7 +6832,8 @@
         {
           "issue": "Sample counts in supplementary comparisons",
           "literals": [],
-          "locator": 17,
+          "locator": 6,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3637879.1/NIHMS443495-supplement-1.pdf",
           "status": "unresolved",
           "values": []
         }
@@ -6238,6 +6847,7 @@
           "issue": "Concentration prefix in cytometry reporting",
           "literals": [],
           "locator": 59,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4959813/unicode",
           "status": "reported",
           "values": []
         }
@@ -6251,6 +6861,7 @@
           "issue": "Matching donors across paired tests",
           "literals": [],
           "locator": 10,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7775736/unicode",
           "status": "qualified",
           "values": []
         }
@@ -6266,6 +6877,7 @@
             "36"
           ],
           "locator": 51,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6209448/unicode",
           "status": "qualified",
           "values": [
             36
@@ -6278,6 +6890,7 @@
             "16"
           ],
           "locator": 51,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6209448/unicode",
           "status": "reported",
           "values": [
             18,
@@ -6299,6 +6912,7 @@
             "20"
           ],
           "locator": 148,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3416931/unicode",
           "status": "recomputed",
           "values": [
             10,
@@ -6317,6 +6931,7 @@
           "issue": "Replicates drawn from a common pool",
           "literals": [],
           "locator": 130,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3057367/unicode",
           "status": "reported",
           "values": []
         },
@@ -6326,6 +6941,7 @@
             "0.05"
           ],
           "locator": 55,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3057367/unicode",
           "status": "reported",
           "values": [
             0.05
@@ -6340,12 +6956,33 @@
         {
           "issue": "Representative image across treatment panels",
           "literals": [
-            "50"
+            "4",
+            "4",
+            "8",
+            "5",
+            "94",
+            "102",
+            "934",
+            "471",
+            "936",
+            "1567",
+            "0.998"
           ],
-          "locator": 75,
-          "status": "unresolved",
+          "locator": 16,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5490984.1/PMC5490984.1.pdf",
+          "status": "recomputed",
           "values": [
-            50
+            4,
+            4,
+            8,
+            5,
+            94,
+            102,
+            934,
+            471,
+            936,
+            1567,
+            0.998
           ]
         }
       ],
@@ -6356,10 +6993,31 @@
       "issues": [
         {
           "issue": "Diploid counting and conditional probability",
-          "literals": [],
-          "locator": 5,
-          "status": "unresolved",
-          "values": []
+          "literals": [
+            "7",
+            "1",
+            "16",
+            "1",
+            "4",
+            "1",
+            "4",
+            "2",
+            "7"
+          ],
+          "locator": 2,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6239417.1/NIHMS972895-supplement-2.pdf",
+          "status": "recomputed",
+          "values": [
+            7,
+            1,
+            16,
+            1,
+            4,
+            1,
+            4,
+            2,
+            7
+          ]
         }
       ],
       "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6239417/unicode"
@@ -6369,14 +7027,11 @@
       "issues": [
         {
           "issue": "Evidence for the reported visual observation",
-          "literals": [
-            "4"
-          ],
-          "locator": 26,
-          "status": "unresolved",
-          "values": [
-            4
-          ]
+          "literals": [],
+          "locator": 5,
+          "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6522222.1/NIHMS977514-supplement-2.pdf",
+          "status": "reported",
+          "values": []
         }
       ],
       "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6522222/unicode"
@@ -6388,6 +7043,7 @@
           "issue": "Serial measurements in individual macaques",
           "literals": [],
           "locator": 26,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7243369/unicode",
           "status": "reported",
           "values": []
         }
@@ -6401,6 +7057,7 @@
           "issue": "Incomplete account of statistical limitations",
           "literals": [],
           "locator": 41,
+          "source": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5626019/unicode",
           "status": "qualified",
           "values": []
         }
@@ -6409,10 +7066,10 @@
     }
   },
   "status": {
-    "qualified": 60,
-    "recomputed": 69,
-    "reported": 158,
-    "unresolved": 60
+    "qualified": 67,
+    "recomputed": 93,
+    "reported": 169,
+    "unresolved": 18
   },
   "versions": {
     "acceptedVersion": 2,

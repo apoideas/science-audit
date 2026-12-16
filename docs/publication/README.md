@@ -12,10 +12,11 @@ The first six pages map every screening decision and illustrate selected checks.
 | [Discordant selections](level3-minor/papers.csv) and [counts](level3-minor/analysis.json) | Four level-three signals that ended at minor L2. |
 | [Minor L2](minor/papers.csv), [counts](minor/analysis.json) and [chart data](minor/contexts.json) | Complete tier with stage, text source, record digest and year-specific comparison. |
 | [Comparison selections](comparisons/papers.csv) and [counts](comparisons/analysis.json) | Historical sample of thirty minor L2 papers per cohort in citation order with a recorded headline. |
-| [Issues](issues.csv) | A row for each issue with section number, page, DOI, tier and archived copy when available. Minor L2 rows include the review prompt, source field, figure path, assessment, locator, version and inspected URL. |
+| [Issues](issues.csv) | A row for each issue with section number, page, DOI, tier and archived copy when available. All 434 rows link to assessments. Use PDF page for the issue heading and Assessment page for the evidence. For supplementary checks, Inspected source points to the additional file and Article source retains the base URL. Minor L2 rows include the screening prompt and source field. |
+| [Referral checks](rechecks.json) and [registration](registration.json) | Tier counts, selected conditional tests, time integration, pixel alignment and [primary observations](../referrals.json). |
 | [Source checks](minor/verification.json) and [ledger](../fulltext.json) | Coverage, issue outcomes and selected probability calculations. Read the [version and locator guide](../fulltext.md). |
 | [Source articles](sources/) | Unmodified publisher files stored by cohort and rank. |
-| [History](history/) | Superseded initial, illustrated, case atlas, Results, expanded, year-standardized and first complete minor L2 editions. Refer to the current edition for qualifications and corrections. |
+| [History](history/) | Superseded initial, illustrated, case atlas, Results, expanded, year-standardized and earlier minor L2, source review and visual editions. Refer to the current edition for qualifications and corrections. |
 | [Build record](build.json) and [checksums](manifest.json) | Source revision, renderer revision, validation results, input hashes, page counts, PDF metadata and SHA-256 digests. The manifest excludes itself. |
 
 ## Rights and provenance
