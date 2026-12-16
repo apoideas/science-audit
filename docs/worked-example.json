@@ -1,0 +1,17 @@
+{
+  "n": 37,
+  "reported_percent": 47.4,
+  "adjacent_counts": [
+    17,
+    18
+  ],
+  "adjacent_percentages": [
+    45.95,
+    48.65
+  ],
+  "feasible": false,
+  "degrees_of_freedom": 35,
+  "t": 1.42,
+  "reported_p": 0.008,
+  "two_sided_p": 0.1645
+}

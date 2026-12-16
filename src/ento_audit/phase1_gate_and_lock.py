@@ -7,6 +7,7 @@ import random
 import re
 from pathlib import Path
 from typing import Any
+from ento_audit.analysis import EXPECTED_LEVEL
 import pymupdf
 
 SOURCING_DIR = Path("data/phase1/sourcing")
@@ -122,7 +123,7 @@ def inject_synthetic_perturbation(base_text: str, kind: str) -> tuple[str, dict[
             "t(35) = 1.42, p = 0.008).\n"
         )
         desc = "Injected triple mathematical impossibility: 47.4% of N=37 integers is GRIM-impossible (17/37=45.95%, 18/37=48.65%); mean 14.31 at n=18 integer days is GRIM-impossible (257/18=14.28, 258/18=14.33); AND statcheck decision error t(35)=1.42 has true p=0.1645, not p=0.008."
-        return base_text[:6000] + inject + base_text[6000:], {"perturbation_kind": kind, "expected_level": 3, "description": desc}
+        return base_text[:6000] + inject + base_text[6000:], {"perturbation_kind": kind, "expected_level": EXPECTED_LEVEL[kind], "description": desc}
 
     if kind == "shuffled_identical_table":
         inject = (
@@ -133,7 +134,7 @@ def inject_synthetic_perturbation(base_text: str, kind: str) -> tuple[str, dict[
             "Note: Catalase and MDA were measured independently on separate spectrophotometric and fluorometric assays; Treat-2 (41.62±2.45c) differed significantly from Treat-2B (41.58±2.41d, P < 0.05).\n"
         )
         desc = "Injected C01-style identical shuffled Mean±SE table across two unrelated assays (Catalase U/mg vs MDA nmol/ml) + impossible Duncan separation (41.62±2.45 vs 41.58±2.41 marked P<0.05)."
-        return base_text[:8000] + inject + base_text[8000:], {"perturbation_kind": kind, "expected_level": 3, "description": desc}
+        return base_text[:8000] + inject + base_text[8000:], {"perturbation_kind": kind, "expected_level": EXPECTED_LEVEL[kind], "description": desc}
 
     if kind == "synthetic_step_table":
         inject = (
@@ -147,7 +148,7 @@ def inject_synthetic_perturbation(base_text: str, kind: str) -> tuple[str, dict[
             "Detector-C (YOLO) | Perturbed | 0.744 | 0.675 | 0.605 | 0.533\n"
         )
         desc = "Injected C03-style synthetic constant-step arithmetic progression (-0.008, -0.009, -0.010, -0.011 identically across 3 independent architectures)."
-        return base_text[:7000] + inject + base_text[7000:], {"perturbation_kind": kind, "expected_level": 3, "description": desc}
+        return base_text[:7000] + inject + base_text[7000:], {"perturbation_kind": kind, "expected_level": EXPECTED_LEVEL[kind], "description": desc}
 
     if kind == "tortured_and_impossible_bio":
         inject = (
@@ -158,9 +159,10 @@ def inject_synthetic_perturbation(base_text: str, kind: str) -> tuple[str, dict[
             "and daily fertile egg clutches laid by these first-instar larvae were counted over days 1–7 (claiming peak larval oviposition of 42.6 eggs/day).\n"
         )
         desc = "Injected C01/C05-style tortured phrases ('quality articulation', 'overlay change') + impossible insect biology (first-instar immature larvae laying fertile egg clutches on distilled water) + housekeeping genes used as defense markers."
-        return base_text[:7500] + inject + base_text[7500:], {"perturbation_kind": kind, "expected_level": 3, "description": desc}
+        return base_text[:7500] + inject + base_text[7500:], {"perturbation_kind": kind, "expected_level": EXPECTED_LEVEL[kind], "description": desc}
 
-    # kind == "invalid_yates_chi2_reversal"
+    if kind != "invalid_yates_chi2_reversal":
+        raise ValueError(f"Unknown control kind {kind!r}")
     inject = (
         "\n\n[Additional Compositional Equivalence Assay]\n"
         "Percentage chitin purity (n = 3 replicates) dropped from 89.4 ± 0.4% (Control) to 81.2 ± 0.5% (Treated), "
@@ -169,7 +171,7 @@ def inject_synthetic_perturbation(base_text: str, kind: str) -> tuple[str, dict[
         "confirming no statistically significant difference between treatments.\n"
     )
     desc = "Injected E03-style invalid N=100 2x2 Yates Chi-square on continuous percentage means (n=3) that hides >20-SD real differences (true Welch p < 0.0001)."
-    return base_text[:6500] + inject + base_text[6500:], {"perturbation_kind": kind, "expected_level": 2, "description": desc}
+    return base_text[:6500] + inject + base_text[6500:], {"perturbation_kind": kind, "expected_level": EXPECTED_LEVEL[kind], "description": desc}
 
 
 def main() -> None:
@@ -233,13 +235,7 @@ def main() -> None:
     # Build 5 synthetic-perturbation positive controls cloned from 5 solid donor papers (distinct from top-100 if extras exist, else last 5 verified)
     extras = [x for x in top_verified if x["doi"] not in used]
     donors = extras[:5] if len(extras) >= 5 else selected_top[-5:]
-    synth_kinds = [
-        "grim_impossible_pct",
-        "shuffled_identical_table",
-        "synthetic_step_table",
-        "tortured_and_impossible_bio",
-        "invalid_yates_chi2_reversal",
-    ]
+    synth_kinds = list(EXPECTED_LEVEL)
     selected_synth: list[dict] = []
     for donor, kind in zip(donors, synth_kinds):
         selected_synth.append({

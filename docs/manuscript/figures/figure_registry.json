@@ -1,0 +1,19 @@
+{
+  "schema_version": "template-infrastructure-figure-registry-v1",
+  "figures": [
+    {
+      "label": "fig:levels",
+      "filename": "levels.png",
+      "generated_by": "scripts/figures.py",
+      "caption": "Numerical evidence level by final triage for empirical entries.",
+      "metadata": {"alt_text": "Level three includes 4 minor L2, 23 serious L2 and 10 L3 decisions."}
+    },
+    {
+      "label": "fig:ranks",
+      "filename": "ranks.png",
+      "generated_by": "scripts/figures.py",
+      "caption": "Serious L2 and L3 counts per hundred entries in released citation order.",
+      "metadata": {"alt_text": "Entomology L3 counts peak at four in the final block. The sole multidisciplinary L3 entry falls in the ninth block."}
+    }
+  ]
+}

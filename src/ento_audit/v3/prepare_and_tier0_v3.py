@@ -17,6 +17,7 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from typing import Any
+from ento_audit.analysis import EXPECTED_LEVEL, split_control
 
 from ento_audit.checks.rawdata_forensics import analyze_supplementary_tables
 from ento_audit.checks.stats_forensics import analyze_paper_stats
@@ -223,13 +224,7 @@ def gate_lock_decompose_tier0(
     # Add 5 un-watermarked synthetic traps cloned from matched_peer_control or extra verified papers
     peers = [x for x in verified_main if x["cohort"] == "matched_peer_control"]
     donors = extras_for_synth[:5] if len(extras_for_synth) >= 5 else (peers[:5] if len(peers) >= 5 else verified_main[-5:])
-    synth_kinds = [
-        "grim_impossible_pct",
-        "shuffled_identical_table",
-        "synthetic_step_table",
-        "tortured_and_impossible_bio",
-        "invalid_yates_chi2_reversal",
-    ]
+    synth_kinds = list(EXPECTED_LEVEL)
     synths = [
         {
             **d,
@@ -310,7 +305,12 @@ def gate_lock_decompose_tier0(
         raw_text = load_paper_text(pdir)
         if not raw_text.strip():
             raise ValueError(f"Empty manuscript for {oid}")
-        blinded = build_zero_truncation_blinded_text(raw_text, item.get("title", ""), item.get("doi", ""))
+        doi = item.get("doi", "")
+        if item.get("is_synthetic"):
+            kind, doi = split_control(doi)
+            if kind != item["synthetic_kind"]:
+                raise ValueError(f"Control type mismatch for {oid}")
+        blinded = build_zero_truncation_blinded_text(raw_text, item.get("title", ""), doi)
         cov_pct = round(100.0 * len(blinded) / max(1, len(raw_text)), 1)
         if item.get("is_synthetic") and item.get("synthetic_kind"):
             res_syn = inject_synthetic_perturbation(blinded, item["synthetic_kind"])

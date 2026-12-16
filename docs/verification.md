@@ -23,3 +23,9 @@ CSV fields are compared in record order, with JSON null represented by an empty 
 3. Transcribe values independently. Check denominators, units, rounding, missing observations, paired versus independent samples, and whether an error bar is SD or SE. Recalculate before comparing with the supplied script.
 4. Run a selected script with `uv run --no-sync python path/to/verify.py`. The examples at entomology ranks 523 and 701 illustrate statistical assumptions. Rank 962 tests a conditional bound. None reads the original publisher files.
 5. Report the finding, alternatives, contradictory evidence and uncertainty. Use an unresolved outcome where evidence is unavailable. Submit a reproducible note as described in [AGENTS.md](../AGENTS.md). Avoid attributing intent from a numerical discrepancy.
+
+## Recompute the extended analysis
+
+The summary has one object per cohort and a pooled object. Within a cohort, `by_level` and `by_stage` are sparse cross-tabulations keyed by the numerical evidence field and last recorded review stage, respectively. An absent cell means zero. `rank_blocks` preserves the published order, with `split_tie` true when the next entry shares the cutoff's citation count.
+
+The synthetic identifier has the form `SYNTH/kind/donor-doi`. Split only twice because DOIs contain slashes. The [analysis module](../src/ento_audit/analysis.py) compares each kind with the intended level from the original [injection function](https://github.com/apoideas/science-audit/blob/aff9f9d5899d762e793c4ad3a94af0bce1fc9370/src/ento_audit/phase1_gate_and_lock.py#L115-L172). The summary counts agreement by final decision and by evidence level separately. Use `uv run --no-sync python scripts/worked_example.py` to recalculate the example directly from the injected passage.

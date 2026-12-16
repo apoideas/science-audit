@@ -1,6 +1,10 @@
 paper:
-  title: "Reading the Science Audit registries"
-  subtitle: "A reproducibility study of two highly cited cohorts"
+  title: "From screening signals to case review"
+  subtitle: "A reproducibility study of the Science Audit registries"
+  date: "December 2026"
+  cover:
+    image: "docs/manuscript/assets/graphical-abstract.png"
+    alt: "Of 37 empirical entries with numerical evidence level three, 10 received L3 triage, 23 serious L2 and 4 minor L2."
 authors:
   - name: "Tucker Chambers"
   - name: "Daniel Ari Friedman"
@@ -10,11 +14,15 @@ publication:
 metadata:
   language: "en"
 keywords:
-  - scientific integrity
-  - reproducibility
-  - triage
-  - research software
+  - computational reproducibility
+  - research integrity
+  - statistical reporting
+  - selective verification
+  - synthetic controls
 manuscript_dir: "docs/manuscript"
+rendering:
+  cover_height_fraction: 0.71
+  section_breaks: true
 render:
   formats:
     pdf: true

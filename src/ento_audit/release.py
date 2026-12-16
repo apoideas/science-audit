@@ -8,6 +8,8 @@ from collections import Counter
 from pathlib import Path
 from statistics import median
 
+from ento_audit.analysis import ROUTES, combine, describe
+
 COHORTS = {
     "entomology_top1000_2006": ("ento_top1000_since2006", 10, 15),
     "nature_science_top1000_2006": ("nature_science_top1000", 5, 3),
@@ -107,6 +109,12 @@ def check_cohort(folder):
             {k: "" if v is None else str(v) for k, v in row.items()} == exported,
             f"CSV differs at record {i}",
         )
+        level = row["final_evidence_level"]
+        require(
+            type(level) is int and 0 <= level <= 3,
+            f"invalid evidence level at record {i}",
+        )
+        require(row["adjudicated_by"] in ROUTES, f"invalid adjudicator at record {i}")
         require(row["final_triage_tier"] in TIERS, f"invalid tier at record {i}")
         require(
             (row["citation_rank"] is None) == (row["cohort"] in CONTROLS),
@@ -133,6 +141,7 @@ def check_cohort(folder):
         for r in papers
     }
     return records, {
+        "middle_counts": citations[len(citations) // 2 - 1 : len(citations) // 2 + 1],
         "median_ranks": [len(papers) // 2, len(papers) // 2 + 1],
         "percent": {k: 100 * v / len(papers) for k, v in tiers.items()},
         "registry_sha256": hashlib.sha256(raw).hexdigest(),
@@ -145,10 +154,7 @@ def check_cohort(folder):
             c: dict(Counter(r["final_triage_tier"] for r in rows if r["cohort"] == c))
             for c in CONTROLS
         },
-        "l3_by_decile": [
-            sum(r["final_triage_tier"] == "L3_misconduct" for r in papers[i : i + 100])
-            for i in range(0, 1000, 100)
-        ],
+        **describe(papers, rows),
         "scripts": check_cases(folder, papers),
     }
 
@@ -172,6 +178,7 @@ def summary(root):
     x, y = groups.values()
     evidence = sum(g["evidence_level_3"] for g in groups.values())
     return {
+        "pooled": combine(groups, a.keys() | b.keys()),
         "distinct_dois": len(a.keys() | b.keys()),
         "overlap": {
             doi: {name: rows[doi] for name, rows in records.items()}

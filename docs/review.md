@@ -6,8 +6,14 @@ Baseline [aff9f9d](https://github.com/apoideas/science-audit/tree/aff9f9d5899d76
 
 * Four shared DOIs leave 1,996 unique identifiers. One has different labels and two have different citation counts. See the overlap object in [summary.json](summary.json). Adding the two citation totals counts repeated papers twice.
 * The multidisciplinary median is 1,627. Some historical images may retain the earlier value of 1,629. Entomology has a median of 207.5. Its ten L3 counts by successive hundreds are 0, 0, 0, 1, 1, 1, 0, 1, 1, 4. The decline at ranks 601–700 contradicts a monotonic rise.
-* Across these releases, 15 of 15 synthetic entries reached serious L2 or L3 and 12 reached L3. This does not measure recognition of the specific perturbation. The previous five-audit claim requires three additional cohorts. Neither false-positive rates nor population prevalence can be inferred from this control set.
+* Across these releases, 15 of 15 synthetic entries reached serious L2 or L3 and 12 reached L3. The three serious L2 entries all used the control designed for level two. All 15 matched their intended broad triage level, while 14 matched on the separate numerical field. Five repeated templates do not measure general sensitivity or recognition of a particular defect. The previous five-audit claim requires three additional cohorts. Neither false-positive rates nor population prevalence can be inferred from this control set.
 * The reports sometimes infer motives, intentional changes or effects of prestige. Registry labels alone cannot resolve those questions. Grant entries and statements of blinding also need independent source checks.
+
+## What the cross-tabulation adds
+
+Numerical evidence level three includes ten L3 decisions, 23 serious L2 and four minor L2. All 27 entries with an L2 outcome ended at stage 2A. All ten L3 decisions ended at 2B. The last stage cannot reveal earlier votes or reviewer intent. The [decision analysis](manuscript/01_decisions.md) explains why software-derived levels at the initial screen complicate any agreement statistic.
+
+The [control analysis](manuscript/03_controls.md) compares intended levels with both recorded outcomes. A [separate calculation](worked-example.json) checks the inserted survival percentage and two-sided probability. The synthetic identifier encodes a donor DOI. The v3 preparation path now removes the donor DOI from the text before injection. This change cannot establish retrospective masking.
 
 ## Software findings and remedies
 

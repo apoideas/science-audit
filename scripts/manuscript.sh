@@ -7,8 +7,12 @@ revision=3eb31fe774097a36a3cef9d9e3ad386e1509669f
 cd "$root"
 mkdir -p output/reports
 summary=output/reports/registry_summary.json
-uv run --no-sync python -m ento_audit.release > "$summary"
+uv run --no-sync --python 3.12 python -m ento_audit.release > "$summary"
 cmp docs/summary.json "$summary"
+uv run --no-sync --python 3.12 python scripts/worked_example.py > output/reports/worked_example.json
+cmp docs/worked-example.json output/reports/worked_example.json
+mkdir -p output/figures
+cp docs/manuscript/figures/*.png docs/manuscript/figures/figure_registry.json output/figures/
 cd "$renderer"
 uv sync --locked
 mkdir -p projects/working
@@ -22,3 +26,8 @@ ln -s "$root" "$link"
 trap 'if [[ $(readlink "$link") == "$root" ]]; then unlink "$link"; fi' EXIT
 uv run --no-sync python scripts/pipeline/stage_03_render.py --project "$project"
 uv run --no-sync python scripts/pipeline/stage_04_validate.py --project "$project"
+(
+    cd "$root"
+    uv run --no-sync --python 3.12 python scripts/check_manuscript.py \
+        "output/pdf/${root##*/}_combined.pdf" > output/reports/page_checks.json
+)

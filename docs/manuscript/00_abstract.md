@@ -1,3 +1,26 @@
-# Abstract
+# What can a reader reproduce?
 
-How much of a scientific integrity audit can a reader reproduce from its public records? We reconciled two releases of Science Audit covering highly cited papers in entomology and in *Nature* and *Science*. The 2,000 empirical entries represent 1,996 distinct digital object identifiers (DOIs). Final triage assigned nine entomology entries and one multidisciplinary entry to the highest review category. Selecting records by numerical evidence level instead would return 33 and four, respectively. All 15 synthetic controls reached at least the serious-error category, but only 12 reached the highest category. These differences show why readers need both the unit of analysis and the decision rule to reproduce an audit. The records support a census of screening decisions. Establishing the validity of any individual decision requires the underlying publication and, where relevant, its supplementary files.
+**Abstract.** Science Audit uses L2 for analytical concerns and L3 for indicators that warrant case review. Neither category establishes intent. We asked whether a numerical score could recover the case list for two cohorts of highly cited research, one in entomology and one drawn from *Nature* and *Science*. Of 37 empirical entries assigned numerical evidence level three, ten received final L3 triage. The other 27 received L2 decisions. A query on the numerical field alone would therefore return a substantially different case series.
+
+We reconciled the public exports, reconstructed the decision counts and compared synthetic controls with their intended outcomes. The 2,000 empirical entries represent 1,996 distinct digital object identifiers (DOIs). All 15 synthetic entries matched their intended broad triage level, across five repeated challenges. These results establish what a reader can recover from the released files. They leave open how accurately the system detects naturally occurring errors.
+
+## The unit of analysis
+
+We studied the two Science Audit releases at revision `aff9f9d` [@release]. An entry is a paper as screened within one cohort. The same paper can appear in both cohorts with different ranks, citation counts or decisions. We retained those entries for cohort comparisons and used normalized DOIs to investigate overlap. No paper was assigned a new verdict.
+
+| Public material | Reproducible observation | Remaining question |
+|:---|:---|:---|
+| Registry exports | Identical fields across CSV and JSON | Were all eligible papers retrieved? |
+| Review metadata | Last recorded stage and final tier | What did earlier reviewers decide? |
+| Case index | Link from final L3 decision to dossier | Does the source support the claim? |
+| Synthetic controls | Agreement with a coded target | Would a natural defect be detected? |
+
+Table: Scope of verification. Each row identifies a different claim a reader might try to reproduce.
+
+## Reconciliation before interpretation
+
+The checker compared all 2,033 records in order, reading a blank CSV cell as an empty string when the corresponding JSON value was null. It separated 33 controls by cohort label, checked rank continuity and required unique DOIs within each empirical cohort. It also verified the ten case digests and matched each dossier to a DOI and rank.
+
+A match between files establishes that the same information survived export. It cannot detect an error shared by both versions. For example, a transcription mistake made before export could survive every comparison. A digest similarly detects a change relative to a trusted record, but cannot authenticate the original publisher material.
+
+This is a computational reproducibility study in the sense described by the National Academies [@nas]. It uses the same records and a new analysis of them. Independently replicating an underlying experiment would require new observations. Even a narrower review of a published discrepancy would require the relevant article, table or workbook.

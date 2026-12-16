@@ -4,6 +4,12 @@ Science Audit publishes screening decisions for two cohorts of highly cited empi
 
 [Documentation](docs/README.md) · [Methods manuscript](docs/manuscript/README.md) · [Recomputed results](docs/summary.json) · [Review findings](docs/review.md)
 
+## From screening signals to case review
+
+The [methods paper by Tucker Chambers and Daniel Ari Friedman](docs/manuscript/README.md) examines why queries on numerical evidence and final triage produce different case lists.
+
+![Of 37 empirical entries carrying numerical evidence level three, ten received L3 triage, 23 serious L2 and four minor L2.](docs/manuscript/assets/graphical-abstract.png)
+
 ## Published decisions
 
 | Cohort | Recorded citations | Median | Serious L2 | L3 indicators | Explore |
@@ -11,7 +17,7 @@ Science Audit publishes screening decisions for two cohorts of highly cited empi
 | Entomology | 269,587 | 207.5 | 46 (4.6%) | 9 (0.9%) | [CSV](audits/entomology_top1000_2006/registry.csv) · [Dashboard](audits/entomology_top1000_2006/dashboard.html) · [Cases](audits/entomology_top1000_2006/l3_cases/INDEX.json) |
 | Nature and Science | 2,350,420 | 1,627 | 9 (0.9%) | 1 (0.1%) | [CSV](audits/nature_science_top1000_2006/registry.csv) · [Dashboard](audits/nature_science_top1000_2006/dashboard.html) · [Cases](audits/nature_science_top1000_2006/l3_cases/INDEX.json) |
 
-Counts use final triage and exclude 33 controls. Of 15 synthetic controls, 12 reached L3 and three reached serious L2. The difference between cohorts is descriptive. Selection, availability of supporting data and repeated papers complicate comparisons. The [entomology](audits/entomology_top1000_2006/README.md) and [multidisciplinary](audits/nature_science_top1000_2006/README.md) reports and dashboards preserve historical interpretations. Read the [review notes](docs/review.md) before citing them.
+Counts use final triage and exclude 33 controls. Of 15 synthetic controls, 12 reached L3 and three reached serious L2. All matched the intended broad triage level across five repeated challenge types. The difference between cohorts is descriptive. Selection, availability of supporting data and repeated papers complicate comparisons. The [entomology](audits/entomology_top1000_2006/README.md) and [multidisciplinary](audits/nature_science_top1000_2006/README.md) reports and dashboards preserve historical interpretations. Read the [review notes](docs/review.md) before citing them.
 
 ## Reproduce the table
 

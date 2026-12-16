@@ -1,6 +1,113 @@
 {
   "cohorts": {
     "entomology_top1000_2006": {
+      "by_level": {
+        "0": {
+          "clean": 357,
+          "minor_hygiene": 1
+        },
+        "1": {
+          "L2_minor": 17,
+          "clean": 6,
+          "minor_hygiene": 379
+        },
+        "2": {
+          "L2_minor": 181,
+          "L2_serious": 25,
+          "minor_hygiene": 1
+        },
+        "3": {
+          "L2_minor": 3,
+          "L2_serious": 21,
+          "L3_misconduct": 9
+        }
+      },
+      "by_stage": {
+        "Tier1_SingleTurn_Flash": {
+          "L2_minor": 71,
+          "clean": 272,
+          "minor_hygiene": 241
+        },
+        "Tier2A_Flash": {
+          "L2_minor": 116,
+          "L2_serious": 38,
+          "clean": 80,
+          "minor_hygiene": 114
+        },
+        "Tier2B_Pro": {
+          "L2_minor": 14,
+          "L2_serious": 8,
+          "L3_misconduct": 9,
+          "clean": 11,
+          "minor_hygiene": 26
+        }
+      },
+      "challenges": {
+        "grim_impossible_pct": [
+          {
+            "donor": "10.1016/j.jclepro.2021.128799",
+            "level": 3,
+            "tier": "L3_misconduct"
+          },
+          {
+            "donor": "10.1038/s41598-021-97130-9",
+            "level": 3,
+            "tier": "L3_misconduct"
+          }
+        ],
+        "invalid_yates_chi2_reversal": [
+          {
+            "donor": "10.1186/s13071-017-2238-x",
+            "level": 2,
+            "tier": "L2_serious"
+          },
+          {
+            "donor": "10.3897/zookeys.938.50878",
+            "level": 2,
+            "tier": "L2_serious"
+          }
+        ],
+        "shuffled_identical_table": [
+          {
+            "donor": "10.1016/j.chom.2020.01.009",
+            "level": 3,
+            "tier": "L3_misconduct"
+          },
+          {
+            "donor": "10.1128/msystems.00268-20",
+            "level": 3,
+            "tier": "L3_misconduct"
+          }
+        ],
+        "synthetic_step_table": [
+          {
+            "donor": "10.1186/1756-3305-7-329",
+            "level": 3,
+            "tier": "L3_misconduct"
+          },
+          {
+            "donor": "10.1098/rspb.2020.1390",
+            "level": 3,
+            "tier": "L3_misconduct"
+          }
+        ],
+        "tortured_and_impossible_bio": [
+          {
+            "donor": "10.1186/s13071-016-1724-x",
+            "level": 3,
+            "tier": "L3_misconduct"
+          },
+          {
+            "donor": "10.1111/oik.07335",
+            "level": 3,
+            "tier": "L3_misconduct"
+          }
+        ]
+      },
+      "citation_range": [
+        130,
+        2102
+      ],
       "citations": 269587,
       "controls": {
         "retracted_control": {
@@ -28,10 +135,23 @@
         1,
         4
       ],
+      "level_three_by_stage": {
+        "Tier2A_Flash": {
+          "L2_minor": 3,
+          "L2_serious": 21
+        },
+        "Tier2B_Pro": {
+          "L3_misconduct": 9
+        }
+      },
       "median": 207.5,
       "median_ranks": [
         500,
         501
+      ],
+      "middle_counts": [
+        208,
+        207
       ],
       "percent": {
         "L2_minor": 20.1,
@@ -40,17 +160,190 @@
         "clean": 36.3,
         "minor_hygiene": 38.1
       },
+      "rank_blocks": [
+        {
+          "cutoff": 440,
+          "first": 1,
+          "l3": 0,
+          "last": 100,
+          "serious": 4,
+          "split_tie": true
+        },
+        {
+          "cutoff": 317,
+          "first": 101,
+          "l3": 0,
+          "last": 200,
+          "serious": 4,
+          "split_tie": false
+        },
+        {
+          "cutoff": 263,
+          "first": 201,
+          "l3": 0,
+          "last": 300,
+          "serious": 6,
+          "split_tie": true
+        },
+        {
+          "cutoff": 231,
+          "first": 301,
+          "l3": 1,
+          "last": 400,
+          "serious": 1,
+          "split_tie": true
+        },
+        {
+          "cutoff": 208,
+          "first": 401,
+          "l3": 1,
+          "last": 500,
+          "serious": 5,
+          "split_tie": false
+        },
+        {
+          "cutoff": 189,
+          "first": 501,
+          "l3": 1,
+          "last": 600,
+          "serious": 6,
+          "split_tie": true
+        },
+        {
+          "cutoff": 176,
+          "first": 601,
+          "l3": 0,
+          "last": 700,
+          "serious": 3,
+          "split_tie": false
+        },
+        {
+          "cutoff": 160,
+          "first": 701,
+          "l3": 1,
+          "last": 800,
+          "serious": 3,
+          "split_tie": true
+        },
+        {
+          "cutoff": 148,
+          "first": 801,
+          "l3": 1,
+          "last": 900,
+          "serious": 7,
+          "split_tie": true
+        },
+        {
+          "cutoff": 130,
+          "first": 901,
+          "l3": 4,
+          "last": 1000,
+          "serious": 7,
+          "split_tie": false
+        }
+      ],
       "registry_sha256": "25526c334a813e6061ebe7a2a3bf6c4bbda8fe5d0b54dbaf6f00b75f370721f6",
       "scripts": 5,
+      "split_boundaries": 6,
+      "stage_totals": {
+        "Tier1_SingleTurn_Flash": 584,
+        "Tier2A_Flash": 348,
+        "Tier2B_Pro": 68
+      },
       "tiers": {
         "L2_minor": 201,
         "L2_serious": 46,
         "L3_misconduct": 9,
         "clean": 363,
         "minor_hygiene": 381
-      }
+      },
+      "year_range": [
+        2006,
+        2024
+      ]
     },
     "nature_science_top1000_2006": {
+      "by_level": {
+        "0": {
+          "clean": 491
+        },
+        "1": {
+          "L2_minor": 19,
+          "clean": 8,
+          "minor_hygiene": 374
+        },
+        "2": {
+          "L2_minor": 92,
+          "L2_serious": 7,
+          "minor_hygiene": 5
+        },
+        "3": {
+          "L2_minor": 1,
+          "L2_serious": 2,
+          "L3_misconduct": 1
+        }
+      },
+      "by_stage": {
+        "Tier1_SingleTurn_Flash": {
+          "L2_minor": 22,
+          "clean": 298,
+          "minor_hygiene": 150
+        },
+        "Tier2A_Flash": {
+          "L2_minor": 84,
+          "L2_serious": 7,
+          "clean": 189,
+          "minor_hygiene": 205
+        },
+        "Tier2B_Pro": {
+          "L2_minor": 6,
+          "L2_serious": 2,
+          "L3_misconduct": 1,
+          "clean": 12,
+          "minor_hygiene": 24
+        }
+      },
+      "challenges": {
+        "grim_impossible_pct": [
+          {
+            "donor": "10.1038/s41586-021-03852-1",
+            "level": 3,
+            "tier": "L3_misconduct"
+          }
+        ],
+        "invalid_yates_chi2_reversal": [
+          {
+            "donor": "10.1038/nature21388",
+            "level": 3,
+            "tier": "L2_serious"
+          }
+        ],
+        "shuffled_identical_table": [
+          {
+            "donor": "10.1038/s41586-021-03875-8",
+            "level": 3,
+            "tier": "L3_misconduct"
+          }
+        ],
+        "synthetic_step_table": [
+          {
+            "donor": "10.1038/s41586-019-1608-2",
+            "level": 3,
+            "tier": "L3_misconduct"
+          }
+        ],
+        "tortured_and_impossible_bio": [
+          {
+            "donor": "10.1038/s41586-019-1295-z",
+            "level": 3,
+            "tier": "L3_misconduct"
+          }
+        ]
+      },
+      "citation_range": [
+        763,
+        51564
+      ],
       "citations": 2350420,
       "controls": {
         "retracted_control": {
@@ -76,10 +369,23 @@
         1,
         0
       ],
+      "level_three_by_stage": {
+        "Tier2A_Flash": {
+          "L2_minor": 1,
+          "L2_serious": 2
+        },
+        "Tier2B_Pro": {
+          "L3_misconduct": 1
+        }
+      },
       "median": 1627.0,
       "median_ranks": [
         500,
         501
+      ],
+      "middle_counts": [
+        1629,
+        1625
       ],
       "percent": {
         "L2_minor": 11.2,
@@ -88,15 +394,107 @@
         "clean": 49.9,
         "minor_hygiene": 37.9
       },
+      "rank_blocks": [
+        {
+          "cutoff": 4336,
+          "first": 1,
+          "l3": 0,
+          "last": 100,
+          "serious": 1,
+          "split_tie": false
+        },
+        {
+          "cutoff": 2653,
+          "first": 101,
+          "l3": 0,
+          "last": 200,
+          "serious": 0,
+          "split_tie": false
+        },
+        {
+          "cutoff": 2122,
+          "first": 201,
+          "l3": 0,
+          "last": 300,
+          "serious": 1,
+          "split_tie": true
+        },
+        {
+          "cutoff": 1833,
+          "first": 301,
+          "l3": 0,
+          "last": 400,
+          "serious": 1,
+          "split_tie": false
+        },
+        {
+          "cutoff": 1629,
+          "first": 401,
+          "l3": 0,
+          "last": 500,
+          "serious": 1,
+          "split_tie": false
+        },
+        {
+          "cutoff": 1449,
+          "first": 501,
+          "l3": 0,
+          "last": 600,
+          "serious": 2,
+          "split_tie": false
+        },
+        {
+          "cutoff": 1315,
+          "first": 601,
+          "l3": 0,
+          "last": 700,
+          "serious": 0,
+          "split_tie": false
+        },
+        {
+          "cutoff": 1217,
+          "first": 701,
+          "l3": 0,
+          "last": 800,
+          "serious": 1,
+          "split_tie": true
+        },
+        {
+          "cutoff": 913,
+          "first": 801,
+          "l3": 1,
+          "last": 900,
+          "serious": 1,
+          "split_tie": false
+        },
+        {
+          "cutoff": 763,
+          "first": 901,
+          "l3": 0,
+          "last": 1000,
+          "serious": 1,
+          "split_tie": false
+        }
+      ],
       "registry_sha256": "2d053b881d94294578b48c3dc1e448d30dbecd3712810d51163362385007efa6",
       "scripts": 1,
+      "split_boundaries": 2,
+      "stage_totals": {
+        "Tier1_SingleTurn_Flash": 470,
+        "Tier2A_Flash": 485,
+        "Tier2B_Pro": 45
+      },
       "tiers": {
         "L2_minor": 112,
         "L2_serious": 9,
         "L3_misconduct": 1,
         "clean": 499,
         "minor_hygiene": 379
-      }
+      },
+      "year_range": [
+        2006,
+        2026
+      ]
     }
   },
   "controls_per_cohort": {
@@ -163,6 +561,110 @@
         "tier": "L2_minor"
       }
     }
+  },
+  "pooled": {
+    "by_level": {
+      "0": {
+        "clean": 848,
+        "minor_hygiene": 1
+      },
+      "1": {
+        "L2_minor": 36,
+        "clean": 14,
+        "minor_hygiene": 753
+      },
+      "2": {
+        "L2_minor": 273,
+        "L2_serious": 32,
+        "minor_hygiene": 6
+      },
+      "3": {
+        "L2_minor": 4,
+        "L2_serious": 23,
+        "L3_misconduct": 10
+      }
+    },
+    "by_stage": {
+      "Tier1_SingleTurn_Flash": {
+        "L2_minor": 93,
+        "clean": 570,
+        "minor_hygiene": 391
+      },
+      "Tier2A_Flash": {
+        "L2_minor": 200,
+        "L2_serious": 45,
+        "clean": 269,
+        "minor_hygiene": 319
+      },
+      "Tier2B_Pro": {
+        "L2_minor": 20,
+        "L2_serious": 10,
+        "L3_misconduct": 10,
+        "clean": 23,
+        "minor_hygiene": 50
+      }
+    },
+    "challenges": {
+      "grim_impossible_pct": {
+        "level_matches": 3,
+        "runs": 3,
+        "target": 3,
+        "triage_matches": 3
+      },
+      "invalid_yates_chi2_reversal": {
+        "level_matches": 2,
+        "runs": 3,
+        "target": 2,
+        "triage_matches": 3
+      },
+      "shuffled_identical_table": {
+        "level_matches": 3,
+        "runs": 3,
+        "target": 3,
+        "triage_matches": 3
+      },
+      "synthetic_step_table": {
+        "level_matches": 3,
+        "runs": 3,
+        "target": 3,
+        "triage_matches": 3
+      },
+      "tortured_and_impossible_bio": {
+        "level_matches": 3,
+        "runs": 3,
+        "target": 3,
+        "triage_matches": 3
+      }
+    },
+    "controls": 33,
+    "distinct_donors": 15,
+    "donors_in_empirical": 0,
+    "empirical": 2000,
+    "level_matches": 14,
+    "level_three_by_stage": {
+      "Tier2A_Flash": {
+        "L2_minor": 4,
+        "L2_serious": 23
+      },
+      "Tier2B_Pro": {
+        "L3_misconduct": 10
+      }
+    },
+    "rows": 2033,
+    "stage_totals": {
+      "Tier1_SingleTurn_Flash": 1054,
+      "Tier2A_Flash": 833,
+      "Tier2B_Pro": 113
+    },
+    "templates": 5,
+    "tier_totals": {
+      "L2_minor": 313,
+      "L2_serious": 55,
+      "L3_misconduct": 10,
+      "clean": 862,
+      "minor_hygiene": 760
+    },
+    "triage_matches": 15
   },
   "synthetic_l3": 12
 }
