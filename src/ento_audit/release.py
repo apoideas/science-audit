@@ -8,20 +8,13 @@ from collections import Counter
 from pathlib import Path
 from statistics import median
 
-from ento_audit.analysis import ROUTES, combine, describe
+from ento_audit.analysis import ROUTES, TIERS, combine, describe
 
 COHORTS = {
     "entomology_top1000_2006": ("ento_top1000_since2006", 10, 15),
     "nature_science_top1000_2006": ("nature_science_top1000", 5, 3),
 }
 CONTROLS = ("synthetic_control", "retracted_control")
-TIERS = {
-    "clean": 0,
-    "minor_hygiene": 1,
-    "L2_minor": 2,
-    "L2_serious": 2,
-    "L3_misconduct": 3,
-}
 
 
 def evidence_digest(record):

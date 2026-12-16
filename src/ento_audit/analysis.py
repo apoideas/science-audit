@@ -10,6 +10,13 @@ EXPECTED_LEVEL = {
     "tortured_and_impossible_bio": 3,
     "invalid_yates_chi2_reversal": 2,
 }
+TIERS = {
+    "clean": 0,
+    "minor_hygiene": 1,
+    "L2_minor": 2,
+    "L2_serious": 2,
+    "L3_misconduct": 3,
+}
 ROUTES = ("Tier1_SingleTurn_Flash", "Tier2A_Flash", "Tier2B_Pro")
 
 
@@ -101,10 +108,7 @@ def combine(groups, identifiers):
         challenges[kind] = {
             "target": expected,
             "runs": len(runs),
-            "triage_matches": sum(
-                r["tier"] == ("L3_misconduct" if expected == 3 else "L2_serious")
-                for r in runs
-            ),
+            "triage_matches": sum(TIERS[r["tier"]] == expected for r in runs),
             "level_matches": sum(r["level"] == expected for r in runs),
         }
     by_stage = pool("by_stage")

@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 import unittest
 
-from ento_audit.analysis import EXPECTED_LEVEL, rank_profile, split_control
+from ento_audit.analysis import EXPECTED_LEVEL, combine, rank_profile, split_control
 from ento_audit.phase1_gate_and_lock import (
     build_zero_truncation_blinded_text,
     inject_synthetic_perturbation,
@@ -48,6 +48,18 @@ class AnalysisTests(unittest.TestCase):
             )
         with self.assertRaises(ValueError):
             inject_synthetic_perturbation("", "not-a-control")
+
+    def test_minor_l2_matches_level_two(self):
+        import copy
+
+        groups = copy.deepcopy(self.report["cohorts"])
+        control = next(iter(groups.values()))["challenges"][
+            "invalid_yates_chi2_reversal"
+        ][0]
+        control["tier"] = "L2_minor"
+        self.assertEqual(combine(groups, set())["triage_matches"], 15)
+        control["tier"] = "clean"
+        self.assertEqual(combine(groups, set())["triage_matches"], 14)
 
     def test_donor_identity(self):
         kind, doi = split_control("SYNTH/grim_impossible_pct/10.123/AB/CD")
