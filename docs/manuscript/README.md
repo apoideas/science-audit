@@ -4,11 +4,13 @@
 
 [Study scope](00_abstract.md) · [Decision fields](01_decisions.md) · [Cohorts and rank](02_cohorts.md) · [Controls](03_controls.md) · [Independent review](04_reuse.md) · [Year sensitivity](04_years.md) · [Results](05_atlas.md) · [Discussion](24_discussion.md) · [Case evidence](../atlas.md) · [Serious L2 register](16_register.md) · [References](references.bib)
 
-![Graphical abstract showing how 37 level-three signals split into 10 L3, 23 serious L2 and 4 minor L2 entries](assets/graphical-abstract.png)
+[Six graphical abstracts](assets/visual-abstracts.pdf) · [Complete manuscript](../publication/Science-Audit.pdf)
+
+![Cover showing the full distribution of screening decisions and scope of Results](assets/graphical-abstract.png)
 
 ## Reading and extending Results
 
-The automatic table of contents links to each opening section, the illustrated papers, the serious and minor L2 registers, the Discussion and the bibliography. The PDF outline includes each individual issue. The printed contents stays on one page by grouping the shorter reviews by citation rank.
+Pages 1–6 summarize both cohorts, all reviewed tiers, issue status and worked examples. In the manuscript, select an author line on pages 5 or 6 to jump to that paper. The automatic table of contents on page 7 links to each opening section, the illustrated papers, the serious and minor L2 registers, the Discussion and the bibliography. The PDF outline includes each individual issue. The printed contents stays on one page by grouping the shorter reviews by citation rank.
 
 Each paper starts with a second-level Markdown heading. Every identified issue has its own third-level heading and a separate account of the observation or proposed check. Keep the headings in the [finding index](../finding-index.json) in reading order. Add the citation inside the corresponding paper section. The renderer generates the section numbers. The layout check verifies all contents destinations, the full paper and issue bookmark hierarchy, and DOI links.
 
@@ -16,7 +18,7 @@ The [minor L2 guide](21_discordance.md) explains the charts. Edit [issue text](.
 
 ## Data and figures
 
-The [release summary](../summary.json) holds the counts behind the abstract, the cross-tabulation and the rank chart. Run `uv run --no-sync python scripts/figures.py` to regenerate the cover and four cohort graphics. The [worked example](../worked-example.json) comes from the original control text and a separate two-sided calculation in `scripts/worked_example.py`. The [figure registry](figures/figure_registry.json) supplies labels and alternatives for all numbered figures. The cover uses the title-page settings in [manuscript metadata](config.yaml).
+The [release summary](../summary.json) holds the counts behind the abstract, the cross-tabulation and the rank chart. Run `uv run --no-sync python scripts/figures.py` to regenerate the graphical abstracts and four cohort graphics. Use `uv run --no-sync python scripts/abstracts.py` for the six-page PDF and its PNG cover alone. The title page includes the vector PDF directly. Preserve the page sequence and update the navigation targets if examples move. The [worked example](../worked-example.json) comes from the original control text and a separate two-sided calculation in `scripts/worked_example.py`. The [figure registry](figures/figure_registry.json) supplies labels and alternatives for all numbered figures. The cover uses the title-page settings in [manuscript metadata](config.yaml).
 
 ## Numbering and case figures
 

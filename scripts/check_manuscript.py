@@ -12,6 +12,13 @@ import pymupdf
 import yaml
 from PIL import Image
 
+if __package__:
+    from . import abstracts
+else:
+    import abstracts
+
+FRONT = len(abstracts.HEADINGS)
+FIRST_BODY = FRONT + 1  # zero-based index following the printed contents
 SOURCE = Path("docs/manuscript")
 SECTIONS = [
     p for p in sorted(SOURCE.glob("[0-9][0-9]_*.md")) if not p.name.startswith("99_")
@@ -21,7 +28,7 @@ SECTIONS = [
 CHUNKS = [part.strip() for p in SECTIONS for part in p.read_text().split(r"\clearpage")]
 PAPER_PAGES = {
     heading: i
-    for i, chunk in enumerate(CHUNKS, 3)
+    for i, chunk in enumerate(CHUNKS, FIRST_BODY + 1)
     for heading in re.findall(r"^## (.+)$", chunk, re.M)
 }
 
@@ -32,6 +39,7 @@ def page_title(chunk):
 
 
 PAGES = [
+    *abstracts.HEADINGS[1:],
     "Table of contents",
     *[page_title(p) for p in CHUNKS],
     "References and source notes",
@@ -41,10 +49,16 @@ PAGES = [
 def check_navigation(doc):
     """Match every printed contents link and Results bookmark to its source page."""
     toc = doc.get_toc()
-    contents = doc[1]
+    contents = doc[FRONT]
+    if toc[:FRONT] != [[1, h, n] for n, h in enumerate(abstracts.HEADINGS, 1)]:
+        raise ValueError("Missing graphical abstract bookmarks")
     targets = {link.get("page") for link in contents.get_links()}
-    for number, heading in enumerate(PAGES[1:], 2):
-        if number - 2 < len(CHUNKS) and CHUNKS[number - 2].startswith(r"\MinorBand"):
+    if not set(range(FRONT)) <= targets:
+        raise ValueError("Missing contents links to graphical abstracts")
+    for number, heading in enumerate(PAGES[FRONT:], FIRST_BODY):
+        if number - FIRST_BODY < len(CHUNKS) and CHUNKS[number - FIRST_BODY].startswith(
+            r"\MinorBand"
+        ):
             continue
         if number not in targets or normalize(heading) not in normalize(
             contents.get_text()
@@ -61,6 +75,26 @@ def check_navigation(doc):
     if start is None:
         raise ValueError("Missing Results bookmark")
     major = toc[start][1].split()[0]
+    destinations = {
+        name.split()[0]: page - 1 for level, name, page in toc if level == 2
+    }
+    index = json.loads(Path("docs/finding-index.json").read_text())
+    entries = index["profiles"] + index["serious"] + index["minor"]
+    for sheet, ranks in [
+        (4, ["E523", "E807", "E240"]),
+        (5, ["E815", "E636", "E391", "M830"]),
+    ]:
+        expected_pages = [
+            destinations[f"{major}.{i}"]
+            for rank in ranks
+            for i, r in enumerate(entries, 1)
+            if r["rank"] == rank
+        ]
+        if [
+            link.get("page")
+            for link in sorted(doc[sheet].get_links(), key=lambda link: link["from"].y0)
+        ] != expected_pages:
+            raise ValueError(f"Example links differ on page {sheet + 1}")
     actual = []
     for level, name, page in toc[start + 1 :]:
         if level == 1:
@@ -161,6 +195,7 @@ def check_minor_graphics():
 
 
 def check_graphics():
+    abstracts.check()
     check_minor_graphics()
     expected = hashlib.sha256(Path("docs/summary.json").read_bytes()).hexdigest()
     data = json.loads(Path("docs/case-data.json").read_text())
@@ -198,7 +233,7 @@ def inspect_pdf(path):
     check_graphics()
     config = yaml.safe_load((SOURCE / "config.yaml").read_text())
     pages = []
-    with pymupdf.open(path) as doc:
+    with pymupdf.open(path) as doc, pymupdf.open(abstracts.ART) as plates:
         if len(doc) < len(PAGES) + 1:
             raise ValueError(
                 f"Expected cover, summary, atlas, register and references, found {len(doc)} pages"
@@ -232,17 +267,25 @@ def inspect_pdf(path):
             if any(not page.rect.contains(pymupdf.Rect(*word[:4])) for word in words):
                 raise ValueError(f"Text falls outside page {i + 1}")
             body = [w for w in words if w[1] > 48 and w[3] < page.rect.height - 48]
-            if 2 <= i <= 6 and (
+            if i < FRONT:
+                reference = plates[i]
+                if (
+                    normalize(reference.get_text()) != normalize(text)
+                    or len(page.get_drawings()) != len(reference.get_drawings())
+                    or max(w[3] for w in body) < 0.86 * page.rect.height
+                ):
+                    raise ValueError(
+                        f"Missing or underfilled graphical abstract on page {i + 1}"
+                    )
+            if FIRST_BODY <= i < FIRST_BODY + 5 and (
                 len(body) < 300 or max(w[3] for w in body) < 0.82 * page.rect.height
             ):
                 raise ValueError(f"Underfilled section on page {i + 1}")
             images = page.get_image_info()
             expected_images = (
-                1
-                if i == 0
-                else (
-                    CHUNKS[i - 2].count("](figures/") if 2 <= i < len(CHUNKS) + 2 else 0
-                )
+                CHUNKS[i - FIRST_BODY].count("](figures/")
+                if FIRST_BODY <= i < FIRST_BODY + len(CHUNKS)
+                else 0
             )
             if len(images) != expected_images:
                 raise ValueError(f"Expected graphic missing on page {i + 1}")
@@ -251,7 +294,7 @@ def inspect_pdf(path):
                     "page": i + 1,
                     "heading": terms[0] if terms else "References continued",
                     "words": len(body),
-                    "graphics": len(images),
+                    "graphics": len(images) + int(i < FRONT),
                 }
             )
     return {

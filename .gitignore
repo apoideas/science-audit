@@ -26,3 +26,4 @@ paper_ids.txt
 # Curated publications and attributable article copies belong to the release.
 !docs/publication/**/*.pdf
 !docs/publication/*.pdf
+!docs/manuscript/assets/visual-abstracts.pdf

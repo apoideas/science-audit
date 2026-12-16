@@ -1,8 +1,8 @@
 # Science Audit publication archive
 
-[Current manuscript](Science-Audit.pdf) · [Complete paper register](paper-register.pdf) · [Issue index](issues.csv) · [Article metadata and attribution](articles.json)
+[Visual summary](../manuscript/assets/visual-abstracts.pdf) · [Current manuscript](Science-Audit.pdf) · [Complete paper register](paper-register.pdf) · [Issue index](issues.csv) · [Article metadata and attribution](articles.json)
 
-The manuscript reviews 378 entries representing 377 distinct papers. The register covers all 2,000 empirical entries and keeps repeated papers in their respective cohorts. The two PDFs answer different questions. Consult the [selection rules](../explore.md) before drawing comparisons.
+The first six pages map every screening decision and illustrate selected checks. Use the linked contents on page 7 or select a citation line on pages 5 and 6 to reach Results. The manuscript reviews 378 entries representing 377 distinct papers. The register covers all 2,000 empirical entries and keeps repeated papers in their respective cohorts. The two PDFs answer different questions. Consult the [selection rules](../explore.md) before drawing comparisons.
 
 ## Tracked material
 

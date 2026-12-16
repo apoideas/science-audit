@@ -4,7 +4,7 @@ paper:
   date: "December 2026"
   cover:
     image: "docs/manuscript/assets/graphical-abstract.png"
-    alt: "Of 37 empirical entries with numerical evidence level three, 10 received L3 triage, 23 serious L2 and 4 minor L2."
+    alt: "Across 2,000 screenings, 862 were clean, 760 had reporting concerns, 313 reached minor L2, 55 reached serious L2 and 10 reached L3. The paper reviews 434 issues across 377 papers."
 authors:
   - name: "Tucker Chambers"
   - name: "Daniel Ari Friedman"

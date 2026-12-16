@@ -8,8 +8,8 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib.patches import PathPatch, Rectangle
-from matplotlib.path import Path as Curve
+from matplotlib.patches import Rectangle
+
 
 from ento_audit.release import COHORTS, TIERS, summary
 
@@ -56,79 +56,6 @@ def save(fig, path, **metadata):
         },
     )
     plt.close(fig)
-
-
-def cover(data):
-    pooled = data["pooled"]
-    fig, ax = canvas(652, INK)
-    label(ax, 29, 33, "GRAPHICAL ABSTRACT", 10, MINT, "bold")
-    label(ax, 691, 33, "SCIENCE AUDIT    /    LEAN V3", 9, LIGHT, "bold", "right")
-    rect(ax, 29, 56, 662, 1, "#456073")
-    for x, value, caption in [
-        (29, pooled["empirical"], "empirical entries"),
-        (270, data["distinct_dois"], "distinct DOIs"),
-        (515, pooled["controls"], "controls set aside"),
-    ]:
-        label(ax, x, 96, f"{value:,}", 27, WHITE, "bold")
-        label(ax, x, 130, caption, 10, LIGHT)
-    label(ax, 29, 184, "Which level-three signals became cases?", 18, WHITE, "bold")
-    label(
-        ax,
-        29,
-        215,
-        "Ribbon width represents the number of empirical entries.",
-        10,
-        LIGHT,
-    )
-    label(ax, 29, 257, "EVIDENCE FIELD", 9, MINT, "bold")
-    label(ax, 467, 257, "FINAL TRIAGE", 9, MINT, "bold")
-    counts = pooled["by_level"]["3"]
-    total = sum(counts.values())
-    label(ax, 29, 349, str(total), 37, WHITE, "bold")
-    label(ax, 29, 394, "Level 3", 12, LIGHT)
-    rect(ax, 142, 295, 8, total * 5, WHITE)
-    start = 295
-    for key, name, end, color in [
-        ("L3_misconduct", "L3 cases", 286, GOLD),
-        ("L2_serious", "Serious L2", 361, MINT),
-        ("L2_minor", "Minor L2", 501, LIGHT),
-    ]:
-        count = counts[key]
-        h = count * 5
-        verts = [
-            (150, start),
-            (280, start),
-            (298, end),
-            (439, end),
-            (439, end + h),
-            (298, end + h),
-            (280, start + h),
-            (150, start + h),
-            (150, start),
-        ]
-        ax.add_patch(
-            PathPatch(
-                Curve(verts, [1, 4, 4, 4, 2, 4, 4, 4, 79]),
-                facecolor=color,
-                edgecolor="none",
-                alpha=0.86,
-            )
-        )
-        rect(ax, 439, end, 7, h, color)
-        label(ax, 467, end + h / 2, str(count), 22, color, "bold")
-        label(ax, 535, end + h / 2, name, 13, WHITE, "bold")
-        start += h
-    rect(ax, 29, 560, 662, 1, "#456073")
-    label(ax, 29, 592, "The case index follows final triage.", 15, WHITE, "bold")
-    label(
-        ax,
-        29,
-        623,
-        "A screening label alone cannot establish the cause of a discrepancy.",
-        10,
-        LIGHT,
-    )
-    save(fig, ROOT / "assets/graphical-abstract.png")
 
 
 def matrix(data):
@@ -287,7 +214,12 @@ if __name__ == "__main__":
     report = summary(Path("audits"))
     if report != json.loads(Path("docs/summary.json").read_text()):
         raise SystemExit("Reconcile the registry summary before drawing figures.")
-    cover(report)
+    if __package__:
+        from .abstracts import render
+    else:
+        from abstracts import render
+
+    render()
     matrix(report)
     rank(report)
     signals(report)

@@ -25,7 +25,7 @@
 \setcounter{tocdepth}{1}
 \hypersetup{bookmarksdepth=3,bookmarksnumbered=true}
 \renewcommand{\tableofcontents}{%
-  \setcounter{page}{2}\thispagestyle{fancy}
+  \setcounter{page}{7}\thispagestyle{fancy}
   \hypertarget{tocstart}{}\pdfbookmark[1]{Table of contents}{contents}
   {\sffamily\bfseries\fontsize{24}{27}\selectfont Table of contents\par}
   \vspace{4pt}{\color{Sea}\hrule height 1pt}\vspace{7pt}
@@ -33,12 +33,17 @@
   \@starttoc{toc}\endgroup
   \vfill
   {\color{Sea}\hrule height 0.6pt}\vspace{7pt}
-  {\sffamily\bfseries\color{Sea}Principal findings\par}
-  Of 37 empirical entries at numerical level three, ten received final L3 decisions. The other 27 received L2 decisions. The minor L2 register includes all 313 screenings and 347 source checks.\par
-  All 15 synthetic controls matched their intended broad tier. Five repeated challenges cannot measure missed natural errors.\par
-  \vspace{5pt}
+  {\sffamily\bfseries\color{Sea}Graphical abstracts\par}
+  {\sffamily\small
+   \hyperlink{plate1}{01\quad Study overview}\hfill
+   \hyperlink{plate2}{02\quad Cohorts}\hfill
+   \hyperlink{plate3}{03\quad Referrals}\par
+   \hyperlink{plate4}{04\quad Source checks}\hfill
+   \hyperlink{plate5}{05\quad Examples}\hfill
+   \hyperlink{plate6}{06\quad Recalculations}\par}
+  \vspace{6pt}
   {\sffamily\bfseries\color{Sea}How to follow a finding\par}
-  Each paper has a numbered subsection in Results. Open its PDF bookmark to jump to an individual issue. Each minor L2 graphic identifies the version and location checked.\par
+  Open a Results bookmark to reach a paper or issue. The E and M prefixes identify the entomology and multidisciplinary cohorts. Each minor L2 graphic names the source version and locates the evidence for each assessment.\par
 }
 \renewcommand*\l@subsection{\@dottedtocline{2}{1.5em}{3em}}
 \makeatother
@@ -73,26 +78,26 @@
   \titlespacing*{\subsection}{0pt}{8pt}{2pt}%
 }
 \AtBeginEnvironment{thebibliography}{\phantomsection\addcontentsline{toc}{section}{References and source notes}}
-% Keep the template's title metadata and the project artwork without empty ID fields.
-\makeatletter
-\RenewEnviron{titlepage}{%
-  \thispagestyle{empty}
-  \noindent{\sffamily\bfseries\color{Sea}SCIENCE AUDIT\hfill METHODS PAPER\quad /\quad DECEMBER 2026}\par
-  \vspace{5pt}
-  {\color{Sea}\hrule height 1pt}
-  \vspace{17pt}
-  {\sffamily\bfseries\fontsize{25}{29}\selectfont\@title\par}
-  {\sffamily\fontsize{14}{18}\selectfont A reproducibility study of the Science Audit registries\par}
-  \vspace{7pt}
-  {\sffamily\bfseries\fontsize{12}{15}\selectfont Tucker Chambers\quad\textcolor{Sea}{/}\quad Daniel Ari Friedman\par}
-  \vfill
-  \noindent\includegraphics[width=\linewidth,alt={Of 37 level-three signals, 10 received final L3, 23 serious L2 and 4 minor L2.}]{../../docs/manuscript/assets/graphical-abstract.png}\par
-  \vfill
-  {\sffamily\bfseries\color{Sea}Reading guide\par}
-  {\sffamily\small Design and methods\hfill Results by paper\hfill Discussion\hfill Sources\par}
-  \clearpage
+% Keep the page artwork in vector form, with searchable text and direct navigation.
+\newcommand{\AuditPlate}[2]{%
+  \thispagestyle{empty}%
+  \hypertarget{plate#1}{}\pdfbookmark[1]{#2}{visual#1}%
+  \AddToHookNext{shipout/background}{%
+    \put(0,-\paperheight){\includegraphics[page=#1,width=\paperwidth,height=\paperheight]{../../docs/manuscript/assets/visual-abstracts.pdf}}}%
+  \null\clearpage
 }
-\makeatother
+\newcommand{\ResultJump}[2]{%
+  \put(39bp,-#1bp){\hyperlink{subsection.7.#2}{\XeTeXLinkBox{\phantom{\rule{534bp}{15bp}}}}}}
+\RenewEnviron{titlepage}{%
+  \AuditPlate{1}{From screening signals to case review}
+  \AuditPlate{2}{Two cohorts, one mark per entry}
+  \AuditPlate{3}{Which signals became referrals?}
+  \AuditPlate{4}{What the source checks established}
+  \AddToHookNext{shipout/foreground}{\ResultJump{169}{3}\ResultJump{357}{5}\ResultJump{582}{21}}
+  \AuditPlate{5}{Three ways to check a finding}
+  \AddToHookNext{shipout/foreground}{\ResultJump{399}{226}\ResultJump{478}{187}\ResultJump{593}{144}\ResultJump{675}{354}}
+  \AuditPlate{6}{When does the conclusion change?}
+}
 \pagestyle{fancy}
 \fancyhf{}
 \fancyhead[L]{\sffamily\bfseries\small\color{Sea}\hyperlink{tocstart}{SCIENCE AUDIT\quad /\quad Contents}}

@@ -7,6 +7,7 @@ revision=3eb31fe774097a36a3cef9d9e3ad386e1509669f
 cd "$root"
 mkdir -p output/reports
 uv run --no-sync --python 3.12 python -c 'from scripts.publication import render_start; render_start()'
+uv run --no-sync --python 3.12 python scripts/abstracts.py --check
 uv run --no-sync --python 3.12 python scripts/minor_sections.py --check
 uv run --no-sync --python 3.12 python -m ento_audit.minor > output/reports/minor.json
 uv run --no-sync --python 3.12 python -m ento_audit.fulltext > output/reports/fulltext.json
