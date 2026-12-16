@@ -84,5 +84,19 @@ def inspect_pdf(path):
     return {"pdf_sha256": hashlib.sha256(path.read_bytes()).hexdigest(), "pages": pages}
 
 
+def verify_manifest(root):
+    manifest = root / "output/reports/artifact_manifest.json"
+    entries = json.loads(manifest.read_text())["entries"]
+    if "output/reports/page_checks.json" not in {e["path"] for e in entries}:
+        raise ValueError("Missing page validation receipt")
+    for entry in entries:
+        path = root / entry["path"]
+        if hashlib.sha256(path.read_bytes()).hexdigest() != entry["sha256"]:
+            raise ValueError(f"Artifact changed after validation: {path}")
+
+
 if __name__ == "__main__":
-    print(json.dumps(inspect_pdf(Path(sys.argv[1])), indent=2))
+    if sys.argv[1] == "--verify-manifest":
+        verify_manifest(Path.cwd())
+    else:
+        print(json.dumps(inspect_pdf(Path(sys.argv[1])), indent=2))

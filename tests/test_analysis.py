@@ -9,7 +9,7 @@ from ento_audit.phase1_gate_and_lock import (
 )
 from ento_audit.release import summary
 from scripts.worked_example import calculate
-from scripts.check_manuscript import check_graphics
+from scripts.check_manuscript import check_graphics, verify_manifest
 
 
 class AnalysisTests(unittest.TestCase):
@@ -88,6 +88,28 @@ class AnalysisTests(unittest.TestCase):
         self.assertEqual(calculate(text)["two_sided_p"], 0.1645)
         with self.assertRaises(ValueError):
             calculate("not the challenge")
+
+    def test_stale_page_check(self):
+        import hashlib
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            directory = root / "output/reports"
+            directory.mkdir(parents=True)
+            page = directory / "page_checks.json"
+            page.write_text("{}")
+            record = {
+                "path": page.relative_to(root).as_posix(),
+                "sha256": hashlib.sha256(page.read_bytes()).hexdigest(),
+            }
+            (directory / "artifact_manifest.json").write_text(
+                json.dumps({"entries": [record]})
+            )
+            verify_manifest(root)
+            page.write_text("changed")
+            with self.assertRaisesRegex(ValueError, "changed after validation"):
+                verify_manifest(root)
 
     def test_figures(self):
         check_graphics()

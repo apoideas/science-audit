@@ -25,9 +25,13 @@ fi
 ln -s "$root" "$link"
 trap 'if [[ $(readlink "$link") == "$root" ]]; then unlink "$link"; fi' EXIT
 uv run --no-sync python scripts/pipeline/stage_03_render.py --project "$project"
-uv run --no-sync python scripts/pipeline/stage_04_validate.py --project "$project"
 (
     cd "$root"
     uv run --no-sync --python 3.12 python scripts/check_manuscript.py \
         "output/pdf/${root##*/}_combined.pdf" > output/reports/page_checks.json
+)
+uv run --no-sync python scripts/pipeline/stage_04_validate.py --project "$project"
+(
+    cd "$root"
+    uv run --no-sync --python 3.12 python scripts/check_manuscript.py --verify-manifest
 )
