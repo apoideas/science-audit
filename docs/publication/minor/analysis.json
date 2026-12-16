@@ -1,0 +1,319 @@
+{
+  "config_sha256": "7e70ec2fd70719b0531c37715a3e9da39318eed03910624ce21245f77dfc246d",
+  "groups": {
+    "adjudicated_by": [
+      {
+        "empirical": 1054,
+        "fraction": 0.08823529411764706,
+        "selected": 93,
+        "value": "Tier1_SingleTurn_Flash"
+      },
+      {
+        "empirical": 833,
+        "fraction": 0.24009603841536614,
+        "selected": 200,
+        "value": "Tier2A_Flash"
+      },
+      {
+        "empirical": 113,
+        "fraction": 0.17699115044247787,
+        "selected": 20,
+        "value": "Tier2B_Pro"
+      }
+    ],
+    "cohort": [
+      {
+        "empirical": 1000,
+        "fraction": 0.201,
+        "selected": 201,
+        "value": "E"
+      },
+      {
+        "empirical": 1000,
+        "fraction": 0.112,
+        "selected": 112,
+        "value": "M"
+      }
+    ],
+    "final_evidence_level": [
+      {
+        "empirical": 849,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 0
+      },
+      {
+        "empirical": 803,
+        "fraction": 0.0448318804483188,
+        "selected": 36,
+        "value": 1
+      },
+      {
+        "empirical": 311,
+        "fraction": 0.8778135048231511,
+        "selected": 273,
+        "value": 2
+      },
+      {
+        "empirical": 37,
+        "fraction": 0.10810810810810811,
+        "selected": 4,
+        "value": 3
+      }
+    ],
+    "publication_year": [
+      {
+        "empirical": 35,
+        "fraction": 0.08571428571428572,
+        "selected": 3,
+        "value": 2006
+      },
+      {
+        "empirical": 37,
+        "fraction": 0.02702702702702703,
+        "selected": 1,
+        "value": 2007
+      },
+      {
+        "empirical": 83,
+        "fraction": 0.1566265060240964,
+        "selected": 13,
+        "value": 2008
+      },
+      {
+        "empirical": 104,
+        "fraction": 0.0673076923076923,
+        "selected": 7,
+        "value": 2009
+      },
+      {
+        "empirical": 148,
+        "fraction": 0.17567567567567569,
+        "selected": 26,
+        "value": 2010
+      },
+      {
+        "empirical": 148,
+        "fraction": 0.0945945945945946,
+        "selected": 14,
+        "value": 2011
+      },
+      {
+        "empirical": 188,
+        "fraction": 0.1595744680851064,
+        "selected": 30,
+        "value": 2012
+      },
+      {
+        "empirical": 152,
+        "fraction": 0.20394736842105263,
+        "selected": 31,
+        "value": 2013
+      },
+      {
+        "empirical": 151,
+        "fraction": 0.2119205298013245,
+        "selected": 32,
+        "value": 2014
+      },
+      {
+        "empirical": 146,
+        "fraction": 0.18493150684931506,
+        "selected": 27,
+        "value": 2015
+      },
+      {
+        "empirical": 124,
+        "fraction": 0.1935483870967742,
+        "selected": 24,
+        "value": 2016
+      },
+      {
+        "empirical": 151,
+        "fraction": 0.1986754966887417,
+        "selected": 30,
+        "value": 2017
+      },
+      {
+        "empirical": 100,
+        "fraction": 0.14,
+        "selected": 14,
+        "value": 2018
+      },
+      {
+        "empirical": 114,
+        "fraction": 0.17543859649122806,
+        "selected": 20,
+        "value": 2019
+      },
+      {
+        "empirical": 161,
+        "fraction": 0.13043478260869565,
+        "selected": 21,
+        "value": 2020
+      },
+      {
+        "empirical": 60,
+        "fraction": 0.16666666666666666,
+        "selected": 10,
+        "value": 2021
+      },
+      {
+        "empirical": 41,
+        "fraction": 0.04878048780487805,
+        "selected": 2,
+        "value": 2022
+      },
+      {
+        "empirical": 34,
+        "fraction": 0.17647058823529413,
+        "selected": 6,
+        "value": 2023
+      },
+      {
+        "empirical": 17,
+        "fraction": 0.11764705882352941,
+        "selected": 2,
+        "value": 2024
+      },
+      {
+        "empirical": 4,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 2025
+      },
+      {
+        "empirical": 2,
+        "fraction": 0.0,
+        "selected": 0,
+        "value": 2026
+      }
+    ],
+    "rank_block": [
+      {
+        "empirical": 200,
+        "fraction": 0.095,
+        "selected": 19,
+        "value": 1
+      },
+      {
+        "empirical": 200,
+        "fraction": 0.125,
+        "selected": 25,
+        "value": 101
+      },
+      {
+        "empirical": 200,
+        "fraction": 0.165,
+        "selected": 33,
+        "value": 201
+      },
+      {
+        "empirical": 200,
+        "fraction": 0.205,
+        "selected": 41,
+        "value": 301
+      },
+      {
+        "empirical": 200,
+        "fraction": 0.135,
+        "selected": 27,
+        "value": 401
+      },
+      {
+        "empirical": 200,
+        "fraction": 0.145,
+        "selected": 29,
+        "value": 501
+      },
+      {
+        "empirical": 200,
+        "fraction": 0.155,
+        "selected": 31,
+        "value": 601
+      },
+      {
+        "empirical": 200,
+        "fraction": 0.185,
+        "selected": 37,
+        "value": 701
+      },
+      {
+        "empirical": 200,
+        "fraction": 0.155,
+        "selected": 31,
+        "value": 801
+      },
+      {
+        "empirical": 200,
+        "fraction": 0.2,
+        "selected": 40,
+        "value": 901
+      }
+    ]
+  },
+  "inputs": {
+    "E": {
+      "empirical": 1000,
+      "excluded_controls": {
+        "retracted_control": 15,
+        "synthetic_control": 10
+      },
+      "sha256": "25526c334a813e6061ebe7a2a3bf6c4bbda8fe5d0b54dbaf6f00b75f370721f6"
+    },
+    "M": {
+      "empirical": 1000,
+      "excluded_controls": {
+        "retracted_control": 3,
+        "synthetic_control": 5
+      },
+      "sha256": "2d053b881d94294578b48c3dc1e448d30dbecd3712810d51163362385007efa6"
+    }
+  },
+  "papers_csv_sha256": "2e48715c38ad7297ad3f3b12e166cbe7052f70d563dd40693ed1d5d715abf480",
+  "plan": {
+    "block_width": 100,
+    "cohorts": {
+      "E": "../audits/entomology_top1000_2006/registry.json",
+      "M": "../audits/nature_science_top1000_2006/registry.json"
+    },
+    "filters": {
+      "levels": null,
+      "rank_max": null,
+      "rank_min": 1,
+      "tiers": [
+        "L2_minor"
+      ],
+      "year_max": null,
+      "year_min": 1
+    },
+    "group_by": [
+      "cohort",
+      "publication_year",
+      "rank_block",
+      "final_evidence_level",
+      "adjudicated_by"
+    ]
+  },
+  "schema_version": 1,
+  "shared_dois": {
+    "10.1126/science.1215039": [
+      {
+        "cohort": "E",
+        "rank": 2,
+        "tier": "L2_minor"
+      },
+      {
+        "cohort": "M",
+        "rank": 386,
+        "tier": "L2_minor"
+      }
+    ]
+  },
+  "totals": {
+    "empirical": 2000,
+    "fraction": 0.1565,
+    "selected": 313
+  },
+  "unique_dois": 312
+}

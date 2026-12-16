@@ -1,13 +1,13 @@
 {
   "README.md": {
-    "bytes": 3847,
-    "sha256": "d6b360d4a6bd1d8d0ca2d283385d314c1076c3a525327a2c43c7725b7b4096e7"
+    "bytes": 4137,
+    "sha256": "b6895f107bf76ab99d927a3944635a460265d592d46ad3fccd63183f58f65ca4"
   },
   "Science-Audit.pdf": {
     "author": "Tucker Chambers; Daniel Ari Friedman",
-    "bytes": 1909646,
-    "pages": 40,
-    "sha256": "a19edb7bd4934b1b23cfda854da6069c13eed21900b2b8d4257aa2b782a89764",
+    "bytes": 16797503,
+    "pages": 153,
+    "sha256": "f97e6eb8e57e25405595654883026a43cbc716506f163bbbd5f42633ceecec11",
     "title": "From screening signals to case review"
   },
   "all/analysis.json": {
@@ -19,12 +19,12 @@
     "sha256": "dda5602c317d6e689fce651ffc9e1549c8e3a5ff2312527db6b4189d20516e1d"
   },
   "articles.json": {
-    "bytes": 105189,
-    "sha256": "3102cbae938cd206a480f987f13bbc2ae0c973dc38c4ba42c0725f9d8975454b"
+    "bytes": 272479,
+    "sha256": "cf22113912e32ec7cf7e006565eacf99f8c83ed6b5b34b77bc8b4aacf6acc04c"
   },
   "build.json": {
-    "bytes": 14574,
-    "sha256": "aeef18196097ce25a0acd7815f26da5dde06c4ed4a247d545996eb0f3a1816bc"
+    "bytes": 66724,
+    "sha256": "04f2a90da07bdb022678bf464bc87db662456b9f345245b2644d20c7e1438410"
   },
   "comparisons/analysis.json": {
     "bytes": 7319,
@@ -69,9 +69,16 @@
     "sha256": "66576c0682d2bf55d50c63100f8bbf9fc12efd4c6fccbe10375182bf5e0819d0",
     "title": "From screening signals to case review"
   },
+  "history/standardized.pdf": {
+    "author": "Tucker Chambers; Daniel Ari Friedman",
+    "bytes": 1909646,
+    "pages": 40,
+    "sha256": "a19edb7bd4934b1b23cfda854da6069c13eed21900b2b8d4257aa2b782a89764",
+    "title": "From screening signals to case review"
+  },
   "issues.csv": {
-    "bytes": 33979,
-    "sha256": "452294d8d1d59ea3f124fe5061ad1a6403a7f344b74842149ebe25c23b3afc3e"
+    "bytes": 170922,
+    "sha256": "b653b7a54ab26b9276f1a910b5475a7d34bc1cd52d1a3d630faf19d52e7d8002"
   },
   "level3-minor/analysis.json": {
     "bytes": 6774,
@@ -80,6 +87,18 @@
   "level3-minor/papers.csv": {
     "bytes": 885,
     "sha256": "a3232fdccfacb69bdcae52985fffaa97921d8fee057a303420aaf5426ffce2f7"
+  },
+  "minor/analysis.json": {
+    "bytes": 6652,
+    "sha256": "68031cb55783be23c53e501304cab097c1eb893b87032ff980b9c73b87cd07e7"
+  },
+  "minor/contexts.json": {
+    "bytes": 233441,
+    "sha256": "7beef094c5a4eb79989b0703ba580b0cba3b3500b7685f6ab56adc36a2b9cc0b"
+  },
+  "minor/papers.csv": {
+    "bytes": 63378,
+    "sha256": "2e48715c38ad7297ad3f3b12e166cbe7052f70d563dd40693ed1d5d715abf480"
   },
   "paper-register.pdf": {
     "author": "Tucker Chambers and Daniel Ari Friedman",
