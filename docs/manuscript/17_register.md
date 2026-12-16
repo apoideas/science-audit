@@ -1,12 +1,14 @@
 \RegisterGroup{Serious L2 · entomology ranks 267–561}
 
+\setlength{\parskip}{4pt}
+
 ## E267 — Aufauvre et al.
 
 ### Missing zeros in spreadsheet exports
 
 Trace condition means to source cells and check whether missing zero digits reflect a conversion or an export problem. [@e267] · [Published article](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0091686&type=printable)
 
-**Unresolved** · [PDF p. 10](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0091686&type=printable). Table S2 is listed separately. The article identifies the expression data but cannot establish how many spreadsheet cells changed or what operation caused them.
+**Recomputed** · [Supplement · Sheet 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC3960157.1/pone.0091686.s005.xlsx). Among 76,978 populated cells in R through Y, 14,166 differ at least twofold from the positive replicate mean. U4 gives 156.274 versus 1506.270. Missing zeros fit this example, but the editing operation is unknown.
 
 ## E275 — Bohan et al.
 
@@ -32,10 +34,6 @@ Check the relationship between means and reported standard errors across the con
 
 **Recomputed** · [PDF p. 5](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0043607&type=printable). Three control entries give 2.2/11.56, 4.6/23.78 and 25.9/134.44, all near 19%. This checks the proportional pattern in a subset without identifying its cause.
 
-\clearpage
-
-\MinorBand{Serious L2 · E411 to E444}
-
 ## E411 — Broderick et al.
 
 ### Butterfly treatment contrasts and error bars
@@ -52,6 +50,12 @@ Determine whether the replicates are separate biological samples or technical su
 
 **Reported** · [PDF p. 4](https://edepot.wur.nl/528876). Mineral measurements used three subsamples from one biological replicate. Their variation estimates technical precision but cannot measure between-replicate variation.
 
+\clearpage
+
+\MinorBand{Serious L2 · E432 to E561}
+
+\setlength{\parskip}{4pt}
+
 ## E432 — Somme et al.
 
 ### Nectar concentration per unit mass
@@ -67,10 +71,6 @@ Resolve the gram versus milligram numerator and reconcile concentrations with th
 Compare the main-text statistics and degrees of freedom with the corresponding supplementary analysis rows. [@e444] · [Published article](https://www.mdpi.com/2304-8158/9/5/574/pdf)
 
 **Recomputed** · [PDF p. 8](https://www.mdpi.com/2304-8158/9/5/574/pdf). With 5 processing levels and 4 species, a full factorial interaction has 4 times 3 = 12 df. The 19 printed for the interaction match the whole model instead.
-
-\clearpage
-
-\MinorBand{Serious L2 · E515 to E561}
 
 ## E515 — Kröncke et al.
 

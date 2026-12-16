@@ -5,7 +5,7 @@ import json
 import math
 from pathlib import Path
 import tomllib
-from scipy.stats import chi2, norm, t
+from scipy.stats import chi2, f, chi2_contingency, norm, t
 from .fulltext import reviews, numeric_index, referrals
 
 
@@ -60,6 +60,13 @@ def report(config=Path("configs/rechecks.toml")):
             raise ValueError(rank)
         tests.append(dict(rank=rank, test=test, inputs=x, p=p, issue=issue["issue"]))
     area = spec["area"]
+    if (
+        area["rank"] != "M513"
+        or entries["M513"]["issues"][0]["status"] != "recomputed"
+        or not math.isfinite(area["plotted"])
+        or area["plotted"] <= 0
+    ):
+        raise ValueError("Invalid M513 reference area")
     points = list(zip(area["minutes"], area["readings"], strict=True))
     if len(points) < 2 or any(b <= a for (a, _), (b, _) in zip(points, points[1:])):
         raise ValueError("Invalid time grid")
@@ -72,6 +79,11 @@ def report(config=Path("configs/rechecks.toml")):
     )
     area["ratio"] = area["total"] / area["plotted"]
     return dict(
+        M311=[dict(inputs=x, p=float(f.sf(*x))) for x in spec["M311"]["tests"]],
+        E987=[
+            dict(counts=x, p=float(chi2_contingency(x).pvalue))
+            for x in spec["E987"]["counts"]
+        ],
         tiers=tiers,
         status=totals,
         tests=tests,

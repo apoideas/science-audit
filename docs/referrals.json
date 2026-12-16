@@ -691,10 +691,18 @@
     },
     "issues": [
       {
-        "locator": 10,
-        "status": "unresolved",
-        "note": "Table S2 is listed separately. The article identifies the expression data but cannot establish how many spreadsheet cells changed or what operation caused them.",
-        "issue": "Missing zeros in spreadsheet exports"
+        "locator": 1,
+        "status": "recomputed",
+        "note": "Among 76,978 populated cells in R through Y, 14,166 differ at least twofold from the positive replicate mean. U4 gives 156.274 versus 1506.270. Missing zeros fit this example, but the editing operation is unknown.",
+        "issue": "Missing zeros in spreadsheet exports",
+        "article_locator": 10,
+        "additional_source": {
+          "version": "supplement",
+          "format": "XLSX",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3960157.1/pone.0091686.s005.xlsx",
+          "sha256": "f255519f9050030f97e6ea87268d12faa1cdd9ed02adbafa5be8b375128d2a12",
+          "last_passage": 1
+        }
       }
     ]
   },
@@ -1313,10 +1321,18 @@
     },
     "issues": [
       {
-        "locator": 35,
-        "status": "unresolved",
-        "note": "The caption specifies phylogenetic order and the adjacent captions identify 11 species. Caption text cannot establish a twelfth tip or prove row misalignment.",
-        "issue": "Mapping species to tree tips"
+        "locator": 7,
+        "status": "reported",
+        "note": "Figure 3 has 12 labeled tips including Chaoborus and 11 numeric rows. The top row aligns with the outgroup. Identifying the intended row for each mosquito requires a keyed abundance table.",
+        "issue": "Mapping species to tree tips",
+        "article_locator": 35,
+        "additional_source": {
+          "version": "repositoryPDF",
+          "format": "PDF",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5378795.1/PMC5378795.1.pdf",
+          "sha256": "669bbde3b12db37a456ff3f39f198c333130125d7d8c83dec2fb8b7225b80764",
+          "pages": 17
+        }
       }
     ]
   },
@@ -1357,10 +1373,20 @@
     },
     "issues": [
       {
-        "locator": 6,
-        "status": "unresolved",
-        "note": "The text attributes lower consumption among respondents over 60 to Supplementary Table S2. The article alone lacks the cells needed to test all seven contrasts.",
-        "issue": "Age-group comparisons in the supplement"
+        "locator": 1,
+        "status": "recomputed",
+        "note": "For prior consumption the oldest group gives 12 of 68 (17.6%) versus 18 of 160 (11.3%) in the youngest. Across five groups, Pearson p = 0.309 versus the printed bound below 0.001. The denominator changes by question.",
+        "issue": "Age-group comparisons in the supplement",
+        "article_locator": 6,
+        "additional_source": {
+          "version": "supplement",
+          "format": "PDF",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9739510.1/ijerph-19-15756-s001.zip",
+          "sha256": "6183a3e41d12bf718a24dd598780b877fbab85e70b785a88514d0e10b579362e",
+          "member": "Table S2.pdf",
+          "member_sha256": "b7147c4d6416a1c04600e49cd66bae6ac857565587a249631ea3a34e5247f52e",
+          "pages": 2
+        }
       }
     ]
   },
@@ -1439,10 +1465,18 @@
     },
     "issues": [
       {
-        "locator": 6,
-        "status": "unresolved",
-        "note": "The text cites Supplementary Figure 8c and 8d for treatment effects and page 7 cites panel e. The ANOVA results need the separate supplement for verification.",
-        "issue": "Omnibus tests for protein comparisons"
+        "locator": 8,
+        "status": "recomputed",
+        "note": "Figure S8c through e gives F statistics 2.42, 2.22 and 3.247 with numerator df 3 and residual df 18, 16 and 15. Upper tails are 0.0996, 0.1254 and 0.0517. None reaches 0.05. A post hoc contrast tests a different hypothesis.",
+        "issue": "Omnibus tests for protein comparisons",
+        "article_locator": 6,
+        "additional_source": {
+          "version": "supplement",
+          "format": "PDF",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3172695.1/NIHMS313008-supplement-4.pdf",
+          "sha256": "31fadfaf7d3fb4bb571d8502df8e34f92ff3c04fde9d1af901eb5ecbc4424e68",
+          "pages": 15
+        }
       }
     ]
   },
@@ -1567,10 +1601,18 @@
     },
     "issues": [
       {
-        "locator": 78,
-        "status": "unresolved",
-        "note": "The archived text describes five distinct Figure 3 panels. A mismatch between the draft artwork and caption requires comparison of the archived and published images.",
-        "issue": "Figure versions in the archived manuscript"
+        "locator": 12,
+        "status": "qualified",
+        "note": "The archived Figure 3 artwork labels eight panels a through h, while its caption describes five, a through e. Panel a shows immunoblots where the caption describes mRNA. This observation applies only to the repository version.",
+        "issue": "Figure versions in the archived manuscript",
+        "article_locator": 78,
+        "additional_source": {
+          "version": "repositoryPDF",
+          "format": "PDF",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2823488.1/PMC2823488.1.pdf",
+          "sha256": "43394f167d57e0fbebd6e7f3734feb4ff3e3818b42708698abc1acfcfcd83267",
+          "pages": 15
+        }
       }
     ]
   }

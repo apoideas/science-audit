@@ -1,5 +1,7 @@
 \RegisterGroup{Serious L2 · Nature and Science}
 
+\setlength{\parskip}{4pt}
+
 ## M12 — Wu et al.
 
 ### Sequencing coverage and read counts
@@ -22,7 +24,7 @@ Identify the independent units in the extended-data analysis and recalculate the
 
 Reconcile the stated significance of three comparisons with the omnibus tests shown in the supplement. [@m311] · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3172695/unicode)
 
-**Unresolved** · [Passage 6](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3172695/unicode). The text cites Supplementary Figure 8c and 8d for treatment effects and page 7 cites panel e. The ANOVA results need the separate supplement for verification.
+**Recomputed** · [Supplement · PDF p. 8](https://pmc-oa-opendata.s3.amazonaws.com/PMC3172695.1/NIHMS313008-supplement-4.pdf). Figure S8c through e gives F statistics 2.42, 2.22 and 3.247 with numerator df 3 and residual df 18, 16 and 15. Upper tails are 0.0996, 0.1254 and 0.0517. None reaches 0.05. A post hoc contrast tests a different hypothesis.
 
 ## M446 — Wang et al.
 
@@ -32,10 +34,6 @@ Check the legend against the plotted gene categories before inferring the direct
 
 **Recomputed** · [PDF p. 18](https://www.nature.com/articles/s41586-018-0063-9.pdf). Above-one ratios occur in 3144/13149 core and 800/4757 distributed genes, or 23.9% and 16.8%. These match the red bars labelled at most one, suggesting a reversed key.
 
-\clearpage
-
-\MinorBand{Serious L2 · M513 to M816}
-
 ## M513 — Thomou et al.
 
 ### Integration of the glucose tolerance curve
@@ -43,6 +41,12 @@ Check the legend against the plotted gene categories before inferring the direct
 Reintegrate the curve using actual time intervals and verify the units of the reported area. [@m513] [Erratum (2017)](https://doi.org/10.1038/nature22319) · [Accepted manuscript](https://pmc-oa-opendata.s3.amazonaws.com/PMC5330251.1/PMC5330251.1.pdf)
 
 **Recomputed** · [PDF p. 24](https://pmc-oa-opendata.s3.amazonaws.com/PMC5330251.1/PMC5330251.1.pdf). Approximate WT readings of 150, 240, 280, 220 and 150 at 0, 15, 30, 60 and 90 minutes give trapezoidal area 19875. Unit spacing gives 890, close to the plotted 900 but without the stated minute scale.
+
+\clearpage
+
+\MinorBand{Serious L2 · M596 to M985}
+
+\setlength{\parskip}{4pt}
 
 ## M596 — Cugola et al.
 
@@ -68,16 +72,12 @@ Preserve mouse identifiers when aggregating sections and check uncertainty at th
 
 **Recomputed** · [Passage 75](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4720437/unicode). The caption counts 11 and 14 sections from three mice each. At mouse level only 20 allocations exist, so an exact two-sided rank test has minimum p = 0.10.
 
-\clearpage
-
-\MinorBand{Serious L2 · M985 to M985}
-
 ## M985 — Wang et al.
 
 ### Figure versions in the archived manuscript
 
 Compare the archived manuscript with the publisher version to determine which panel and caption readers received. [@m985] · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC2823488/unicode)
 
-**Unresolved** · [Passage 78](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC2823488/unicode). The archived text describes five distinct Figure 3 panels. A mismatch between the draft artwork and caption requires comparison of the archived and published images.
+**Qualified** · [Repository · PDF p. 12](https://pmc-oa-opendata.s3.amazonaws.com/PMC2823488.1/PMC2823488.1.pdf). The archived Figure 3 artwork labels eight panels a through h, while its caption describes five, a through e. Panel a shows immunoblots where the caption describes mRNA. This observation applies only to the repository version.
 
 **Review note · Reading the notices.** Linked notices come from Crossref update records for the cited DOI. A notice may address an unrelated detail. Compare its scope with the specific review question before deciding whether the concern persists. An unlinked entry does not guarantee that the publication has never changed.

@@ -1,5 +1,7 @@
 \RegisterGroup{Serious L2 · entomology ranks 562–851}
 
+\setlength{\parskip}{4pt}
+
 ## E562 — Garbian et al.
 
 ### Replication at the enclosure level
@@ -32,10 +34,6 @@ Average technical repeats within sample and reassess the reported composition co
 
 **Recomputed** · [PDF p. 8](https://link.springer.com/content/pdf/10.1186/1472-6882-12-177.pdf). For the eight honeys described on page 2, phenolics versus proline at r = 0.569 gives t = 1.69 on 6 df and two-sided p about 0.14, inconsistent with two stars.
 
-\clearpage
-
-\MinorBand{Serious L2 · E683 to E750}
-
 ## E683 — Pirk et al.
 
 ### Colony loss and survey denominators
@@ -52,6 +50,12 @@ Check the attainable spread of the recorded measurements at the stated precision
 
 **Recomputed** · [PDF p. 5](https://link.springer.com/content/pdf/10.1007/s10526-008-9206-5.pdf). Across 40 plots of 25 by 25 cm, mean density 2.4 per square metre implies six earwigs. Even six singletons give a minimum pooled SEM of 0.915 versus 0.17.
 
+\clearpage
+
+\MinorBand{Serious L2 · E745 to E851}
+
+\setlength{\parskip}{4pt}
+
 ## E745 — de Souza Vilela et al.
 
 ### Signs of phosphorus digestibility estimates
@@ -67,10 +71,6 @@ Trace phosphorus signs and panel labels back to the balance equation and measure
 Account for multiple estimates per study when assessing uncertainty in the combined model. [@e750] · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4725331/unicode)
 
 **Recomputed** · [Passage 23](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4725331/unicode). The 175 effect sizes average 5.47 per study across 32 studies. The GLM description specifies neither study-level clustering nor inverse-variance weights.
-
-\clearpage
-
-\MinorBand{Serious L2 · E821 to E851}
 
 ## E821 — Dainese et al.
 

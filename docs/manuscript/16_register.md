@@ -1,5 +1,7 @@
 \RegisterGroup{Serious L2 · entomology ranks 21–259}
 
+\setlength{\parskip}{4pt}
+
 ## E21 — Woodcock et al.
 
 ### Overwintering and the chi-square test
@@ -32,10 +34,6 @@ Convert all concentrations to a common mass basis before comparing propolis extr
 
 **Recomputed** · [Passage 68](https://pmc.ncbi.nlm.nih.gov/articles/PMC4553316/). Table 4 gives 275954/400 = 689.9 for the extract-to-standard ratio. Its ORAC header says per 10 g while the footnote says per 100 g. Calibration remains unclear.
 
-\clearpage
-
-\MinorBand{Serious L2 · E170 to E196}
-
 ## E170 — Ravzanaadii et al.
 
 ### Classification of omega-3 fatty acids
@@ -52,6 +50,12 @@ Apply the image calibration to ovary and egg measurements before comparing dimen
 
 **Recomputed** · [PDF p. 3](https://www.eje.cz/doi/10.14411/eje.2013.061.pdf). The ovarian length is 54.11 for meat-meal flies. In mm this would exceed the largest female mean of 9.79 mm by a factor of 5.53. The scale needs clarification.
 
+\clearpage
+
+\MinorBand{Serious L2 · E180 to E259}
+
+\setlength{\parskip}{4pt}
+
 ## E180 — Williams et al.
 
 ### Queens sampled within colonies
@@ -67,10 +71,6 @@ Distinguish the queens measured from the colonies independently assigned to trea
 Compare the lower and upper triangles with raw coefficients. Check minus signs in the printed table and text extraction. [@e196] · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3598513/unicode)
 
 **Recomputed** · [Passage 125](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3598513/unicode). Table 5 pairs flavonoids and DPPH at 0.782 and 0.848 in opposite directions, a gap of 0.066. The table alone cannot establish which signs to restore.
-
-\clearpage
-
-\MinorBand{Serious L2 · E208 to E259}
 
 ## E208 — Chia et al.
 

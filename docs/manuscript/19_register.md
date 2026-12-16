@@ -1,5 +1,7 @@
 \RegisterGroup{Serious L2 · entomology ranks 852–992}
 
+\setlength{\parskip}{4pt}
+
 ## E852 — Menino et al.
 
 ### Treatment labels for dry weight
@@ -32,10 +34,6 @@ Rebuild the contingency table and recalculate the test using the correct indepen
 
 **Recomputed** · [PDF p. 2](https://www.nature.com/articles/srep10989.pdf). At 300 per arm, rounded sealing rates imply 273 versus 257, Pearson chi-square 4.14. Emergence gives 270 versus 255 and 3.43. Both ignore clustering by colony.
 
-\clearpage
-
-\MinorBand{Serious L2 · E933 to E970}
-
 ## E933 — Cuthbertson et al.
 
 ### Fractions and percentages in larval exposure
@@ -52,6 +50,12 @@ Recompute the treatment contrast from the estimate and its standard error under 
 
 **Recomputed** · [Passage 36](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6112335/unicode). If 53.37 g is the contrast SE, 77.03/53.37 = 1.44. Even a two-sided normal test gives p about 0.15. The contrast output would clarify the uncertainty measure.
 
+\clearpage
+
+\MinorBand{Serious L2 · E939 to E992}
+
+\setlength{\parskip}{4pt}
+
 ## E939 — Naranjo‐Guevara et al.
 
 ### Outcome and predictor in the survey model
@@ -66,11 +70,7 @@ Check which variable was the response in the demographic comparisons and whether
 
 Map abundance rows to tree tips by identifier before comparing bacterial composition across mosquitoes. [@e970] · [Repository text](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5378795/unicode)
 
-**Unresolved** · [Passage 35](https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5378795/unicode). The caption specifies phylogenetic order and the adjacent captions identify 11 species. Caption text cannot establish a twelfth tip or prove row misalignment.
-
-\clearpage
-
-\MinorBand{Serious L2 · E981 to E992}
+**Reported** · [Repository · PDF p. 7](https://pmc-oa-opendata.s3.amazonaws.com/PMC5378795.1/PMC5378795.1.pdf). Figure 3 has 12 labeled tips including Chaoborus and 11 numeric rows. The top row aligns with the outgroup. Identifying the intended row for each mosquito requires a keyed abundance table.
 
 ## E981 — Getachew et al.
 
@@ -86,7 +86,7 @@ Recompute the correlation probability from the observed host count and compare i
 
 Reconstruct the age-group comparisons from the supplementary sample sizes and dispersion measures. [@e987] · [Published article](https://www.mdpi.com/1660-4601/19/23/15756/pdf)
 
-**Unresolved** · [PDF p. 6](https://www.mdpi.com/1660-4601/19/23/15756/pdf). The text attributes lower consumption among respondents over 60 to Supplementary Table S2. The article alone lacks the cells needed to test all seven contrasts.
+**Recomputed** · [Table S2 in ZIP · PDF p. 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC9739510.1/ijerph-19-15756-s001.zip). For prior consumption the oldest group gives 12 of 68 (17.6%) versus 18 of 160 (11.3%) in the youngest. Across five groups, Pearson p = 0.309 versus the printed bound below 0.001. The denominator changes by question.
 
 ## E992 — Kweka et al.
 
