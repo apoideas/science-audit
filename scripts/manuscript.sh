@@ -6,6 +6,7 @@ revision=3eb31fe774097a36a3cef9d9e3ad386e1509669f
 [[ $(git -C "$renderer" rev-parse HEAD) == "$revision" ]] || { echo "Expected template $revision" >&2; exit 1; }
 cd "$root"
 mkdir -p output/reports
+uv run --no-sync --python 3.12 python -c 'from scripts.publication import render_start; render_start()'
 summary=output/reports/registry_summary.json
 uv run --no-sync --python 3.12 python -m ento_audit.release > "$summary"
 cmp docs/summary.json "$summary"
@@ -37,4 +38,5 @@ uv run --no-sync python scripts/pipeline/stage_04_validate.py --project "$projec
 (
     cd "$root"
     uv run --no-sync --python 3.12 python scripts/check_manuscript.py --verify-manifest
+    uv run --no-sync --python 3.12 python -c 'from scripts.publication import render_complete; render_complete()'
 )

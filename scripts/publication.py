@@ -153,6 +153,13 @@ def source_files():
     files = [
         *Path("docs/manuscript").rglob("*"),
         *Path("configs").glob("*.toml"),
+        *Path("audits").glob("*/registry.json"),
+        *Path("scripts").glob("*.py"),
+        Path("scripts/manuscript.sh"),
+        Path("src/ento_audit/explore.py"),
+        Path("src/ento_audit/analysis.py"),
+        Path("src/ento_audit/release.py"),
+        Path("uv.lock"),
         Path("docs/finding-index.json"),
         Path("docs/summary.json"),
         Path("docs/case-data.json"),
@@ -160,6 +167,40 @@ def source_files():
         Path("docs/worked-example.json"),
     ]
     return {str(p): digest(p) for p in files if p.is_file()}
+
+
+SNAPSHOT = Path("output/render-inputs.json")
+
+
+def render_start():
+    write(
+        SNAPSHOT,
+        {
+            "source_revision": subprocess.check_output(
+                ["git", "rev-parse", "HEAD"], text=True
+            ).strip(),
+            "files": source_files(),
+        },
+    )
+
+
+def verify_snapshot(snapshot, pdf):
+    atlas.require(
+        snapshot["files"] == source_files(),
+        "Render inputs changed. Rebuild the manuscript.",
+    )
+    atlas.require(
+        snapshot.get("pdf_sha256") == digest(pdf),
+        "PDF is not bound to the completed render",
+    )
+
+
+def render_complete():
+    snapshot = atlas.read(SNAPSHOT)
+    pdf = Path("output/pdf") / (Path.cwd().name + "_combined.pdf")
+    snapshot["pdf_sha256"] = digest(pdf)
+    verify_snapshot(snapshot, pdf)
+    write(SNAPSHOT, snapshot)
 
 
 def assemble(refresh=False):
@@ -177,6 +218,8 @@ def assemble(refresh=False):
                 "Stale manuscript source",
             )
         pdf = Path("output/pdf") / (Path.cwd().name + "_combined.pdf")
+        snapshot = atlas.read(SNAPSHOT)
+        verify_snapshot(snapshot, pdf)
         pages = atlas.read(REPORTS / "page_checks.json")
         atlas.require(
             digest(pdf) == pages["pdf_sha256"]
@@ -187,13 +230,11 @@ def assemble(refresh=False):
         write(
             ROOT / "build.json",
             dict(
-                source_revision=subprocess.check_output(
-                    ["git", "rev-parse", "HEAD"], text=True
-                ).strip(),
+                source_revision=snapshot["source_revision"],
                 template_revision=re.search(
                     r"revision=(\w+)", Path("scripts/manuscript.sh").read_text()
                 )[1],
-                files=source_files(),
+                files=snapshot["files"],
                 validation=validation["checks"],
                 page_checks=pages,
                 register=stats,

@@ -23,3 +23,19 @@ class PublicationTests(unittest.TestCase):
         ):
             with self.assertRaisesRegex(ValueError, "inventory differs"):
                 publication.check_articles()
+
+    def test_stale_render_and_incomplete_build(self):
+        snapshot = {"files": {"references.bib": "old"}}
+        with patch.object(
+            publication, "source_files", return_value={"references.bib": "new"}
+        ):
+            with self.assertRaisesRegex(ValueError, "Render inputs changed"):
+                publication.verify_snapshot(snapshot, None)
+        with (
+            patch.object(publication, "source_files", return_value=snapshot["files"]),
+            patch.object(publication, "digest", return_value="pdf"),
+        ):
+            with self.assertRaisesRegex(ValueError, "completed render"):
+                publication.verify_snapshot(snapshot, None)
+            snapshot["pdf_sha256"] = "pdf"
+            publication.verify_snapshot(snapshot, None)
