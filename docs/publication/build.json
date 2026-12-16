@@ -39,9 +39,10 @@
     "docs/manuscript/24_discussion.md": "fc8413f60c4f00e5adf167e0732a9d891f0d08c7b38a665a5e02b07a5a5a16af",
     "docs/manuscript/99_references.md": "bdaf0cb7e6e5178804448b09006f2ae23550d1bf5561025472d7bbf93924f913",
     "docs/manuscript/AGENTS.md": "dc333e2f03e83800eed6ce7480dca8ab4e2aa184caa19ad7a9f66e3ed3f51621",
-    "docs/manuscript/README.md": "a24be393297b26f675745cdf2144af3ee98a224a0e7dee4af76f364c21634355",
-    "docs/manuscript/assets/graphical-abstract.png": "9f6a6b9b3b7ee942afa0e997f3255cd43a29eca22fabffbeadc340b1ee3aa264",
-    "docs/manuscript/config.yaml": "64500c4137fe9ed5202e8f6fa4efa7d98f93fd85f8cc774ba7116a3cf5b35477",
+    "docs/manuscript/README.md": "9c3e7169a836866cba297735f86a392b55c3244bcb1ac9f0ed61d98e6e5e5d6b",
+    "docs/manuscript/assets/graphical-abstract.png": "39861b3715b4443f11404c04c6f31c1744e1eb68f6f7cdb9bd0e0a3e7f9207e8",
+    "docs/manuscript/assets/visual-abstracts.pdf": "350927823e6b0be74826f3f3b92012a5439fa87484262a6ac9f9f01b64fb6876",
+    "docs/manuscript/config.yaml": "2c390e80f138f63f21c57518024f32536fc7afab96740401ed7ec65a28f84f82",
     "docs/manuscript/figures/bee.png": "259111b27e64d9f028496fda36c106d705af0102811f589553def75dffb79961",
     "docs/manuscript/figures/cold.png": "3572729dd44073a338f043fb9ec0da98d496a65242309cb46a439b38b5267754",
     "docs/manuscript/figures/cricket.png": "465ad3c288addbcdc10601b067822cf1e8c2222d31acab64541704b86ed486bc",
@@ -371,7 +372,7 @@
     "docs/manuscript/figures/silkworm.png": "48050e947556207e88df77a04a5c78c0df566ac8ae931bf15f5969d45f38a8b0",
     "docs/manuscript/figures/tails.png": "731782048d6a50bd78c752025c081f186223055135b99185c0b0617d9b1d53e4",
     "docs/manuscript/figures/yearmix.png": "49a6b7456ba6aa7597a055c8eabf1bd243cd93105d5b61dc916f8b83eefa0e8b",
-    "docs/manuscript/preamble.md": "edea88770765d208f9df68237267161aaa2317ddc8e91cff9f6e68e07d676f6e",
+    "docs/manuscript/preamble.md": "4ae2faf2ff4a72a6a4730613c4b061409fdad3d9083f87698c5d77ec607a4070",
     "docs/manuscript/references.bib": "1125cea2976b62e896d72a4622ce60fc5e58aec49c822d030877030447814675",
     "docs/minor-issues.json": "be45e2e2055120756b2db6f225f056d973013a546d16fdaa38e1f7fdd53fee60",
     "docs/pollen-check.json": "0b1c44af9220e3b94b526e32a6427bfb775b28638d320bfcf6eded19f3a8f70b",
@@ -379,11 +380,12 @@
     "docs/standardized.json": "0758a290bda70eec5e7ace2296a0030c0335a8f243aacf92fa29932b7f9b55b8",
     "docs/summary.json": "953ce14db857d0656b7744ca3bd4d9600f6888de2d1a25bcc9bbd546f2d561cc",
     "docs/worked-example.json": "45cb0fdea423792ca00d0c26c015109e6cd3e647cf33806cc94a5056a44dbbf7",
+    "scripts/abstracts.py": "db43843b341d6fbd9477b6242b760cd092bf887c2e5d5a1293e99fbac3ca049f",
     "scripts/atlas.py": "b8714e19fc8fb5042f6ff8a26be331d7cdad6c81591fbdeed1c6cf455c06f26f",
     "scripts/case_figures.py": "e1f439d5f2f214516b5fc9196b74216ebfaba222c1d5c1a1b4bdcadc53b928ec",
-    "scripts/check_manuscript.py": "629eda9ce141c864889965ab334d566502951958048e4ef3f73e95baaea44306",
-    "scripts/figures.py": "c5f3932ea33a9c2284e099bf4c687bee94979f06dcfb5ab74c7f16bd00be13b6",
-    "scripts/manuscript.sh": "127af7df7cee47d786aa8e304d5ef04b411a9e6ef113d74be2b63744c04d585c",
+    "scripts/check_manuscript.py": "5b3f701421da2d93d25dd8d52f5cef180df43abc51da6fe0e5a25a95d890244f",
+    "scripts/figures.py": "4a3d57f810e4dfe6a065ff5d098db64f1510c15673841ef464988117d2fa354b",
+    "scripts/manuscript.sh": "34436cf0790e935c70fa9fbe414993bcbf3c85caaabadb0f7e124d631ef9bfa0",
     "scripts/minor_figures.py": "ed137fa80dfb6303cdcc7ddbec64d34d705f6cc74b778c13e6bcf2ef5834c5bc",
     "scripts/minor_sections.py": "e12345a8159a09ecefe18d45fbdce5e60b3f85e922cab81adaed51bdd855ffa4",
     "scripts/pollen.py": "27713ee9350fc3fe091cd6fb9632a0d143ded168a2c0da69151cb3561fcd1cb8",
@@ -400,7 +402,7 @@
   },
   "page_checks": {
     "navigation": {
-      "contents_destinations": 29,
+      "contents_destinations": 35,
       "entries": 378,
       "issues": 434,
       "papers": 377
@@ -417,1235 +419,1265 @@
         "graphics": 1,
         "heading": "From screening signals to case review",
         "page": 1,
-        "words": 37
+        "words": 88
+      },
+      {
+        "graphics": 1,
+        "heading": "Two cohorts, one mark per entry",
+        "page": 2,
+        "words": 157
+      },
+      {
+        "graphics": 1,
+        "heading": "Which signals became referrals?",
+        "page": 3,
+        "words": 180
+      },
+      {
+        "graphics": 1,
+        "heading": "What the source checks established",
+        "page": 4,
+        "words": 172
+      },
+      {
+        "graphics": 1,
+        "heading": "Three ways to check a finding",
+        "page": 5,
+        "words": 205
+      },
+      {
+        "graphics": 1,
+        "heading": "When does the conclusion change?",
+        "page": 6,
+        "words": 243
       },
       {
         "graphics": 0,
         "heading": "Table of contents",
-        "page": 2,
-        "words": 824
+        "page": 7,
+        "words": 798
       },
       {
         "graphics": 0,
         "heading": "Study scope and reproducibility",
-        "page": 3,
+        "page": 8,
         "words": 469
       },
       {
         "graphics": 1,
         "heading": "Screening signals and final decisions",
-        "page": 4,
+        "page": 9,
         "words": 383
       },
       {
         "graphics": 1,
         "heading": "Cohort composition and citation rank",
-        "page": 5,
+        "page": 10,
         "words": 360
       },
       {
         "graphics": 0,
         "heading": "Calibration with synthetic controls",
-        "page": 6,
+        "page": 11,
         "words": 475
       },
       {
         "graphics": 0,
         "heading": "Software and verification workflow",
-        "page": 7,
+        "page": 12,
         "words": 447
       },
       {
         "graphics": 1,
         "heading": "Sensitivity to publication year",
-        "page": 8,
+        "page": 13,
         "words": 388
       },
       {
         "graphics": 0,
         "heading": "Results",
-        "page": 9,
+        "page": 14,
         "words": 410
       },
       {
         "graphics": 1,
         "heading": "Mao et al. — Repeated values in leaf chemistry",
-        "page": 10,
+        "page": 15,
         "words": 279
       },
       {
         "graphics": 1,
         "heading": "Tong et al. — A correlation matrix under a common sample",
-        "page": 11,
+        "page": 16,
         "words": 261
       },
       {
         "graphics": 1,
         "heading": "Perumalsamy et al. — An estimate outside its interval",
-        "page": 12,
+        "page": 17,
         "words": 300
       },
       {
         "graphics": 1,
         "heading": "Tong et al. — Calculated means in sample columns",
-        "page": 13,
+        "page": 18,
         "words": 265
       },
       {
         "graphics": 1,
         "heading": "Li et al. — Group sizes implied by standard errors",
-        "page": 14,
+        "page": 19,
         "words": 299
       },
       {
         "graphics": 1,
         "heading": "Bayram et al. — A unit error in extracted text",
-        "page": 15,
+        "page": 20,
         "words": 288
       },
       {
         "graphics": 1,
         "heading": "Chen et al. — Comparing plant photographs",
-        "page": 16,
+        "page": 21,
         "words": 258
       },
       {
         "graphics": 1,
         "heading": "Bawa et al. — Bounding the spread of nutrient values",
-        "page": 17,
+        "page": 22,
         "words": 274
       },
       {
         "graphics": 1,
         "heading": "Guo et al. — Matching digits in a rice workbook",
-        "page": 18,
+        "page": 23,
         "words": 288
       },
       {
         "graphics": 1,
         "heading": "Nguyen et al. — Similarities across catecholamine measurements",
-        "page": 19,
+        "page": 24,
         "words": 245
       },
       {
         "graphics": 0,
         "heading": "Serious L2 · entomology ranks 21–259",
-        "page": 20,
+        "page": 25,
         "words": 424
       },
       {
         "graphics": 0,
         "heading": "Serious L2 · entomology ranks 267–561",
-        "page": 21,
+        "page": 26,
         "words": 423
       },
       {
         "graphics": 0,
         "heading": "Serious L2 · entomology ranks 562–851",
-        "page": 22,
+        "page": 27,
         "words": 387
       },
       {
         "graphics": 0,
         "heading": "Serious L2 · entomology ranks 852–992",
-        "page": 23,
+        "page": 28,
         "words": 395
       },
       {
         "graphics": 0,
         "heading": "Serious L2 · Nature and Science",
-        "page": 24,
+        "page": 29,
         "words": 349
       },
       {
         "graphics": 1,
         "heading": "Minor L2 — Coverage and interpretation",
-        "page": 25,
+        "page": 30,
         "words": 453
       },
       {
         "graphics": 1,
         "heading": "Minor L2 — Recomputing reported probabilities",
-        "page": 26,
+        "page": 31,
         "words": 276
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology",
-        "page": 27,
+        "page": 32,
         "words": 168
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E23 to E31",
-        "page": 28,
+        "page": 33,
         "words": 236
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E32 to E34",
-        "page": 29,
+        "page": 34,
         "words": 189
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E37 to E38",
-        "page": 30,
-        "words": 188
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E74 to E82",
-        "page": 31,
-        "words": 188
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E90 to E94",
-        "page": 32,
-        "words": 267
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E104 to E108",
-        "page": 33,
-        "words": 189
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E114 to E120",
-        "page": 34,
-        "words": 192
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E125 to E126",
         "page": 35,
         "words": 188
       },
       {
         "graphics": 2,
-        "heading": "Minor L2 — Entomology — E131 to E136",
+        "heading": "Minor L2 — Entomology — E74 to E82",
         "page": 36,
+        "words": 188
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E90 to E94",
+        "page": 37,
+        "words": 267
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E104 to E108",
+        "page": 38,
+        "words": 189
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E114 to E120",
+        "page": 39,
+        "words": 192
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E125 to E126",
+        "page": 40,
+        "words": 188
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E131 to E136",
+        "page": 41,
         "words": 185
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E137 to E140",
-        "page": 37,
+        "page": 42,
         "words": 206
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E142 to E145",
-        "page": 38,
+        "page": 43,
         "words": 206
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E160 to E165",
-        "page": 39,
+        "page": 44,
         "words": 187
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E177 to E181",
-        "page": 40,
+        "page": 45,
         "words": 209
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E183 to E192",
-        "page": 41,
+        "page": 46,
         "words": 211
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E193 to E202",
-        "page": 42,
+        "page": 47,
         "words": 203
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E204 to E209",
-        "page": 43,
+        "page": 48,
         "words": 209
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E213 to E217",
-        "page": 44,
+        "page": 49,
         "words": 206
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E226 to E227",
-        "page": 45,
+        "page": 50,
         "words": 188
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E228 to E230",
-        "page": 46,
+        "page": 51,
         "words": 185
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E231 to E236",
-        "page": 47,
+        "page": 52,
         "words": 204
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E246 to E247",
-        "page": 48,
+        "page": 53,
         "words": 267
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E252 to E255",
-        "page": 49,
+        "page": 54,
         "words": 208
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E262 to E271",
-        "page": 50,
+        "page": 55,
         "words": 196
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E272 to E278",
-        "page": 51,
+        "page": 56,
         "words": 208
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E281 to E283",
-        "page": 52,
+        "page": 57,
         "words": 186
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E285 to E289",
-        "page": 53,
+        "page": 58,
         "words": 187
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E291 to E302",
-        "page": 54,
+        "page": 59,
         "words": 199
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E309 to E313",
-        "page": 55,
+        "page": 60,
         "words": 195
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E331 to E338",
-        "page": 56,
+        "page": 61,
         "words": 200
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E339 to E341",
-        "page": 57,
+        "page": 62,
         "words": 198
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E346 to E347",
-        "page": 58,
+        "page": 63,
         "words": 190
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E348 to E349",
-        "page": 59,
+        "page": 64,
         "words": 186
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E351 to E353",
-        "page": 60,
+        "page": 65,
         "words": 181
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E354 to E358",
-        "page": 61,
+        "page": 66,
         "words": 188
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E368 to E369",
-        "page": 62,
+        "page": 67,
         "words": 220
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E373 to E375",
-        "page": 63,
+        "page": 68,
         "words": 227
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E376 to E383",
-        "page": 64,
+        "page": 69,
         "words": 198
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E384 to E386",
-        "page": 65,
+        "page": 70,
         "words": 184
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E391 to E393",
-        "page": 66,
+        "page": 71,
         "words": 196
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E413 to E420",
-        "page": 67,
+        "page": 72,
         "words": 194
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E421 to E423",
-        "page": 68,
+        "page": 73,
         "words": 196
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E437 to E442",
-        "page": 69,
+        "page": 74,
         "words": 219
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E445 to E447",
-        "page": 70,
+        "page": 75,
         "words": 190
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E448 to E461",
-        "page": 71,
+        "page": 76,
         "words": 178
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E468 to E474",
-        "page": 72,
+        "page": 77,
         "words": 196
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E481 to E482",
-        "page": 73,
+        "page": 78,
         "words": 191
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E486 to E495",
-        "page": 74,
+        "page": 79,
         "words": 178
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E496 to E498",
-        "page": 75,
+        "page": 80,
         "words": 197
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E503 to E507",
-        "page": 76,
+        "page": 81,
         "words": 189
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E514 to E527",
-        "page": 77,
+        "page": 82,
         "words": 197
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E540 to E542",
-        "page": 78,
+        "page": 83,
         "words": 182
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E552 to E556",
-        "page": 79,
+        "page": 84,
         "words": 196
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E560 to E563",
-        "page": 80,
+        "page": 85,
         "words": 189
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E564 to E570",
-        "page": 81,
+        "page": 86,
         "words": 183
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E571 to E572",
-        "page": 82,
+        "page": 87,
         "words": 201
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E574 to E582",
-        "page": 83,
+        "page": 88,
         "words": 191
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E596 to E599",
-        "page": 84,
+        "page": 89,
         "words": 185
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E600 to E601",
-        "page": 85,
+        "page": 90,
         "words": 226
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E603 to E610",
-        "page": 86,
-        "words": 236
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E632 to E636",
-        "page": 87,
-        "words": 242
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E649 to E650",
-        "page": 88,
-        "words": 193
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E652 to E654",
-        "page": 89,
-        "words": 193
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E656 to E662",
-        "page": 90,
-        "words": 199
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E663 to E667",
         "page": 91,
         "words": 236
       },
       {
         "graphics": 2,
-        "heading": "Minor L2 — Entomology — E682 to E692",
+        "heading": "Minor L2 — Entomology — E632 to E636",
         "page": 92,
+        "words": 242
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E649 to E650",
+        "page": 93,
+        "words": 193
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E652 to E654",
+        "page": 94,
+        "words": 193
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E656 to E662",
+        "page": 95,
+        "words": 199
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E663 to E667",
+        "page": 96,
+        "words": 236
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E682 to E692",
+        "page": 97,
         "words": 196
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E697 to E700",
-        "page": 93,
+        "page": 98,
         "words": 192
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E704 to E707",
-        "page": 94,
-        "words": 188
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E708 to E712",
-        "page": 95,
-        "words": 227
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E714 to E715",
-        "page": 96,
-        "words": 228
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E718 to E723",
-        "page": 97,
-        "words": 207
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E724 to E734",
-        "page": 98,
-        "words": 227
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E742 to E744",
         "page": 99,
         "words": 188
       },
       {
         "graphics": 2,
-        "heading": "Minor L2 — Entomology — E746 to E758",
+        "heading": "Minor L2 — Entomology — E708 to E712",
         "page": 100,
+        "words": 227
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E714 to E715",
+        "page": 101,
+        "words": 228
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E718 to E723",
+        "page": 102,
+        "words": 207
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E724 to E734",
+        "page": 103,
+        "words": 227
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E742 to E744",
+        "page": 104,
+        "words": 188
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E746 to E758",
+        "page": 105,
         "words": 181
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E760 to E762",
-        "page": 101,
-        "words": 197
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E767 to E769",
-        "page": 102,
-        "words": 186
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E770 to E771",
-        "page": 103,
-        "words": 189
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E777 to E779",
-        "page": 104,
-        "words": 193
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E791 to E794",
-        "page": 105,
-        "words": 204
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Entomology — E795 to E808",
         "page": 106,
         "words": 197
       },
       {
         "graphics": 2,
-        "heading": "Minor L2 — Entomology — E815 to E816",
+        "heading": "Minor L2 — Entomology — E767 to E769",
         "page": 107,
+        "words": 186
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E770 to E771",
+        "page": 108,
+        "words": 189
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E777 to E779",
+        "page": 109,
+        "words": 193
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E791 to E794",
+        "page": 110,
+        "words": 204
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E795 to E808",
+        "page": 111,
+        "words": 197
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Entomology — E815 to E816",
+        "page": 112,
         "words": 243
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E820 to E822",
-        "page": 108,
+        "page": 113,
         "words": 244
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E834 to E860",
-        "page": 109,
+        "page": 114,
         "words": 196
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E863 to E869",
-        "page": 110,
+        "page": 115,
         "words": 193
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E876 to E878",
-        "page": 111,
+        "page": 116,
         "words": 237
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E879 to E880",
-        "page": 112,
+        "page": 117,
         "words": 237
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E884 to E888",
-        "page": 113,
+        "page": 118,
         "words": 204
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E890 to E896",
-        "page": 114,
+        "page": 119,
         "words": 228
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E897 to E905",
-        "page": 115,
+        "page": 120,
         "words": 196
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E906 to E915",
-        "page": 116,
+        "page": 121,
         "words": 205
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E919 to E920",
-        "page": 117,
+        "page": 122,
         "words": 189
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E925 to E928",
-        "page": 118,
+        "page": 123,
         "words": 199
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E934 to E935",
-        "page": 119,
+        "page": 124,
         "words": 205
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E940 to E952",
-        "page": 120,
+        "page": 125,
         "words": 201
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E955 to E956",
-        "page": 121,
+        "page": 126,
         "words": 227
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E961 to E964",
-        "page": 122,
+        "page": 127,
         "words": 204
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E967 to E968",
-        "page": 123,
+        "page": 128,
         "words": 237
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E974 to E978",
-        "page": 124,
+        "page": 129,
         "words": 195
       },
       {
         "graphics": 1,
         "heading": "Minor L2 — Entomology — E982",
-        "page": 125,
+        "page": 130,
         "words": 141
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E985 to E990",
-        "page": 126,
+        "page": 131,
         "words": 237
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Entomology — E991 to E1000",
-        "page": 127,
+        "page": 132,
         "words": 245
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science",
-        "page": 128,
+        "page": 133,
         "words": 197
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M61 to M67",
-        "page": 129,
+        "page": 134,
         "words": 194
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M70 to M75",
-        "page": 130,
+        "page": 135,
         "words": 200
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M87 to M106",
-        "page": 131,
+        "page": 136,
         "words": 193
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M109 to M132",
-        "page": 132,
+        "page": 137,
         "words": 179
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M142 to M156",
-        "page": 133,
+        "page": 138,
         "words": 196
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M178 to M204",
-        "page": 134,
+        "page": 139,
         "words": 204
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M205 to M208",
-        "page": 135,
+        "page": 140,
         "words": 203
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M254 to M261",
-        "page": 136,
+        "page": 141,
         "words": 197
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M262 to M284",
-        "page": 137,
+        "page": 142,
         "words": 196
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M294 to M295",
-        "page": 138,
+        "page": 143,
         "words": 207
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M309 to M319",
-        "page": 139,
+        "page": 144,
         "words": 200
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M333 to M335",
-        "page": 140,
+        "page": 145,
         "words": 244
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M346 to M347",
-        "page": 141,
+        "page": 146,
         "words": 200
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M357 to M362",
-        "page": 142,
+        "page": 147,
         "words": 197
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M366 to M377",
-        "page": 143,
+        "page": 148,
         "words": 244
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M384 to M385",
-        "page": 144,
+        "page": 149,
         "words": 199
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M386 to M391",
-        "page": 145,
+        "page": 150,
         "words": 202
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M393 to M397",
-        "page": 146,
+        "page": 151,
         "words": 198
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M403 to M417",
-        "page": 147,
+        "page": 152,
         "words": 191
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M430 to M437",
-        "page": 148,
-        "words": 202
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M449 to M459",
-        "page": 149,
-        "words": 204
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M465 to M469",
-        "page": 150,
-        "words": 224
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M471 to M523",
-        "page": 151,
-        "words": 201
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M524 to M536",
-        "page": 152,
-        "words": 201
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M541 to M542",
         "page": 153,
         "words": 202
       },
       {
         "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M563 to M566",
+        "heading": "Minor L2 — Nature and Science — M449 to M459",
         "page": 154,
+        "words": 204
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Nature and Science — M465 to M469",
+        "page": 155,
+        "words": 224
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Nature and Science — M471 to M523",
+        "page": 156,
+        "words": 201
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Nature and Science — M524 to M536",
+        "page": 157,
+        "words": 201
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Nature and Science — M541 to M542",
+        "page": 158,
+        "words": 202
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Nature and Science — M563 to M566",
+        "page": 159,
         "words": 202
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M584 to M587",
-        "page": 155,
+        "page": 160,
         "words": 223
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M593 to M601",
-        "page": 156,
+        "page": 161,
         "words": 197
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M608 to M618",
-        "page": 157,
+        "page": 162,
         "words": 197
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M630 to M649",
-        "page": 158,
+        "page": 163,
         "words": 197
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M652 to M653",
-        "page": 159,
-        "words": 199
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M655 to M666",
-        "page": 160,
-        "words": 240
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M668 to M674",
-        "page": 161,
-        "words": 201
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M677 to M687",
-        "page": 162,
-        "words": 204
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M696 to M707",
-        "page": 163,
-        "words": 198
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M712 to M713",
         "page": 164,
         "words": 199
       },
       {
         "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M724 to M726",
+        "heading": "Minor L2 — Nature and Science — M655 to M666",
         "page": 165,
+        "words": 240
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Nature and Science — M668 to M674",
+        "page": 166,
+        "words": 201
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Nature and Science — M677 to M687",
+        "page": 167,
+        "words": 204
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Nature and Science — M696 to M707",
+        "page": 168,
+        "words": 198
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Nature and Science — M712 to M713",
+        "page": 169,
+        "words": 199
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Nature and Science — M724 to M726",
+        "page": 170,
         "words": 226
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M735 to M737",
-        "page": 166,
+        "page": 171,
         "words": 207
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M743 to M765",
-        "page": 167,
+        "page": 172,
         "words": 203
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M771 to M787",
-        "page": 168,
+        "page": 173,
         "words": 200
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M791 to M809",
-        "page": 169,
+        "page": 174,
         "words": 208
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M812 to M813",
-        "page": 170,
+        "page": 175,
         "words": 230
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M815 to M830",
-        "page": 171,
+        "page": 176,
         "words": 210
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M837 to M850",
-        "page": 172,
+        "page": 177,
         "words": 209
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M873 to M877",
-        "page": 173,
+        "page": 178,
         "words": 207
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M886 to M888",
-        "page": 174,
+        "page": 179,
         "words": 239
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M898 to M900",
-        "page": 175,
+        "page": 180,
         "words": 239
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M907 to M909",
-        "page": 176,
-        "words": 242
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M912 to M920",
-        "page": 177,
-        "words": 201
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M923 to M928",
-        "page": 178,
-        "words": 206
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M929 to M934",
-        "page": 179,
-        "words": 205
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M942 to M955",
-        "page": 180,
-        "words": 264
-      },
-      {
-        "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M958 to M964",
         "page": 181,
         "words": 242
       },
       {
         "graphics": 2,
-        "heading": "Minor L2 — Nature and Science — M979 to M980",
+        "heading": "Minor L2 — Nature and Science — M912 to M920",
         "page": 182,
+        "words": 201
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Nature and Science — M923 to M928",
+        "page": 183,
+        "words": 206
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Nature and Science — M929 to M934",
+        "page": 184,
+        "words": 205
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Nature and Science — M942 to M955",
+        "page": 185,
+        "words": 264
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Nature and Science — M958 to M964",
+        "page": 186,
+        "words": 242
+      },
+      {
+        "graphics": 2,
+        "heading": "Minor L2 — Nature and Science — M979 to M980",
+        "page": 187,
         "words": 197
       },
       {
         "graphics": 2,
         "heading": "Minor L2 — Nature and Science — M995 to M998",
-        "page": 183,
+        "page": 188,
         "words": 198
       },
       {
         "graphics": 0,
         "heading": "Discussion",
-        "page": 184,
+        "page": 189,
         "words": 519
       },
       {
         "graphics": 0,
         "heading": "References and source notes",
-        "page": 185,
+        "page": 190,
         "words": 489
       },
       {
         "graphics": 0,
         "heading": "References continued",
-        "page": 186,
+        "page": 191,
         "words": 553
       },
       {
         "graphics": 0,
         "heading": "References continued",
-        "page": 187,
+        "page": 192,
         "words": 556
       },
       {
         "graphics": 0,
         "heading": "References continued",
-        "page": 188,
+        "page": 193,
         "words": 521
       },
       {
         "graphics": 0,
         "heading": "References continued",
-        "page": 189,
-        "words": 524
-      },
-      {
-        "graphics": 0,
-        "heading": "References continued",
-        "page": 190,
-        "words": 510
-      },
-      {
-        "graphics": 0,
-        "heading": "References continued",
-        "page": 191,
-        "words": 523
-      },
-      {
-        "graphics": 0,
-        "heading": "References continued",
-        "page": 192,
-        "words": 518
-      },
-      {
-        "graphics": 0,
-        "heading": "References continued",
-        "page": 193,
-        "words": 518
-      },
-      {
-        "graphics": 0,
-        "heading": "References continued",
         "page": 194,
-        "words": 532
+        "words": 524
       },
       {
         "graphics": 0,
         "heading": "References continued",
         "page": 195,
-        "words": 518
+        "words": 510
       },
       {
         "graphics": 0,
         "heading": "References continued",
         "page": 196,
-        "words": 524
+        "words": 523
       },
       {
         "graphics": 0,
         "heading": "References continued",
         "page": 197,
-        "words": 562
+        "words": 518
       },
       {
         "graphics": 0,
         "heading": "References continued",
         "page": 198,
-        "words": 543
+        "words": 518
       },
       {
         "graphics": 0,
         "heading": "References continued",
         "page": 199,
-        "words": 525
+        "words": 532
       },
       {
         "graphics": 0,
         "heading": "References continued",
         "page": 200,
-        "words": 552
+        "words": 518
       },
       {
         "graphics": 0,
         "heading": "References continued",
         "page": 201,
-        "words": 543
+        "words": 524
       },
       {
         "graphics": 0,
         "heading": "References continued",
         "page": 202,
-        "words": 526
+        "words": 562
       },
       {
         "graphics": 0,
         "heading": "References continued",
         "page": 203,
-        "words": 530
+        "words": 543
       },
       {
         "graphics": 0,
         "heading": "References continued",
         "page": 204,
+        "words": 525
+      },
+      {
+        "graphics": 0,
+        "heading": "References continued",
+        "page": 205,
+        "words": 552
+      },
+      {
+        "graphics": 0,
+        "heading": "References continued",
+        "page": 206,
+        "words": 543
+      },
+      {
+        "graphics": 0,
+        "heading": "References continued",
+        "page": 207,
+        "words": 526
+      },
+      {
+        "graphics": 0,
+        "heading": "References continued",
+        "page": 208,
+        "words": 530
+      },
+      {
+        "graphics": 0,
+        "heading": "References continued",
+        "page": 209,
         "words": 476
       }
     ],
-    "pdf_sha256": "4e0a4a3066dbec227e08d202ef94daa0c93ae8ecd2dff2b3dda5da1cf19d17a2"
+    "pdf_sha256": "ca838acdefaf70bd18ffdc82b719a348f42d68be801fa488d6b249f37da7277c"
   },
   "register": {
     "minor_index": 313,
     "pages": 183,
     "papers": 2000
   },
-  "source_revision": "ead0ac56ea61efde25cca3d065584f02fc1da4b7",
+  "source_revision": "690171aa4d63fad52e6931e51f2e606c4b2dc422",
   "template_revision": "3eb31fe774097a36a3cef9d9e3ad386e1509669f",
   "validation": {
     "Artifact manifest": true,

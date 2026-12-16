@@ -1,13 +1,13 @@
 {
   "README.md": {
-    "bytes": 4404,
-    "sha256": "704b03f034e71d4b936fd9479628684dd839cf8216403cc4d38f7ea3d59d3dde"
+    "bytes": 4643,
+    "sha256": "26b4d3f3098aa4dae88049722634a19901b34ba3e67e3709fe3b8cf280ee4a4f"
   },
   "Science-Audit.pdf": {
     "author": "Tucker Chambers; Daniel Ari Friedman",
-    "bytes": 20040580,
-    "pages": 204,
-    "sha256": "4e0a4a3066dbec227e08d202ef94daa0c93ae8ecd2dff2b3dda5da1cf19d17a2",
+    "bytes": 20142944,
+    "pages": 209,
+    "sha256": "ca838acdefaf70bd18ffdc82b719a348f42d68be801fa488d6b249f37da7277c",
     "title": "From screening signals to case review"
   },
   "all/analysis.json": {
@@ -23,8 +23,8 @@
     "sha256": "448e19ac0f8a3cdec696ae9b88c8ea1d06dc25fe329f8f292716713d43b19700"
   },
   "build.json": {
-    "bytes": 74766,
-    "sha256": "cbe4e3e3a8604f4a0ccee7191aca988a1d5444ee60c3bd645e355adb22a63406"
+    "bytes": 75663,
+    "sha256": "7a0b16af025f59de6ed4f51f8c7b9b50ff910db5fd476146b476a44320d803cc"
   },
   "comparisons/analysis.json": {
     "bytes": 7319,
@@ -76,6 +76,13 @@
     "sha256": "66576c0682d2bf55d50c63100f8bbf9fc12efd4c6fccbe10375182bf5e0819d0",
     "title": "From screening signals to case review"
   },
+  "history/source-checks.pdf": {
+    "author": "Tucker Chambers; Daniel Ari Friedman",
+    "bytes": 20040580,
+    "pages": 204,
+    "sha256": "4e0a4a3066dbec227e08d202ef94daa0c93ae8ecd2dff2b3dda5da1cf19d17a2",
+    "title": "From screening signals to case review"
+  },
   "history/standardized.pdf": {
     "author": "Tucker Chambers; Daniel Ari Friedman",
     "bytes": 1909646,
@@ -84,8 +91,8 @@
     "title": "From screening signals to case review"
   },
   "issues.csv": {
-    "bytes": 292823,
-    "sha256": "35a7a5a3983ea9e434fee863ec2b31815d6abeda00d0b51988b0355efd26b287"
+    "bytes": 292836,
+    "sha256": "b084f931e4062f86098d07dd3ce9b97c283d966a0022c8717d822a3ce0f7e123"
   },
   "level3-minor/analysis.json": {
     "bytes": 6774,
