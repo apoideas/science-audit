@@ -37,7 +37,7 @@
   \noindent\includegraphics[width=\linewidth,alt={Of 37 level-three signals, 10 received final L3, 23 serious L2 and 4 minor L2.}]{../../docs/manuscript/assets/graphical-abstract.png}\par
   \vfill
   {\sffamily\bfseries\color{Sea}Reading guide\par}
-  {\sffamily\small Study design\quad 2\hfill Decisions\quad 3\hfill Cohorts\quad 4\hfill Controls\quad 5\hfill Reuse\quad 6\hfill Sources\quad 7\par}
+  {\sffamily\small Study design and results\hfill Illustrated case atlas\hfill Serious L2 register\hfill Sources\par}
   \clearpage
 }
 \makeatother
@@ -58,7 +58,8 @@
 \captionsetup{font={small,sf},labelfont={bf,color=Sea},justification=raggedright,singlelinecheck=false,skip=4pt}
 \setlength{\intextsep}{7pt}
 \setlength{\textfloatsep}{8pt}
-\setlength{\bibsep}{11pt}
+\setlength{\bibsep}{6pt}
+\renewcommand{\bibfont}{\fontsize{9.5}{12}\selectfont}
 \AtBeginDocument{\renewcommand{\refname}{References and source notes}}
 \providecommand{\doi}[1]{\href{https://doi.org/#1}{doi.org/#1}}
 \setlist{nosep,leftmargin=1.3em}

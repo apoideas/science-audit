@@ -43,12 +43,13 @@ def rect(ax, x, y, w, h, color):
     ax.add_patch(Rectangle((x, y), w, h, facecolor=color, edgecolor="none"))
 
 
-def save(fig, path):
+def save(fig, path, **metadata):
     fig.savefig(
         path,
         dpi=360,
         metadata={
             "Software": "Science Audit",
+            **metadata,
             "SummarySHA256": hashlib.sha256(
                 Path("docs/summary.json").read_bytes()
             ).hexdigest(),

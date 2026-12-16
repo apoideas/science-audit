@@ -6,6 +6,7 @@
 | Reconcile the two exports or evaluate one allegation | [Verification protocol and field guide](verification.md) |
 | Inspect counts, DOI overlap, control outcomes and hashes | [Machine-readable summary](summary.json) |
 | Adapt the pipeline for another cohort | [Stages and operating requirements](pipeline.md) |
+| Follow individual papers, calculations and corrections | [Case atlas](atlas.md) and [finding index](finding-index.json) |
 | Read or typeset the methods paper | [Manuscript and build instructions](manuscript/README.md) |
 
 The [root guide](../README.md) contains the quick start. The [agent guide](../AGENTS.md) describes how to submit independent replication notes.

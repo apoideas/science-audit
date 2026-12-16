@@ -6,7 +6,7 @@ Science Audit publishes screening decisions for two cohorts of highly cited empi
 
 ## From screening signals to case review
 
-The [methods paper by Tucker Chambers and Daniel Ari Friedman](docs/manuscript/README.md) examines why queries on numerical evidence and final triage produce different case lists.
+The [methods paper by Tucker Chambers and Daniel Ari Friedman](docs/manuscript/README.md) examines why queries on numerical evidence and final triage produce different case lists. Its [illustrated atlas](docs/atlas.md) follows all ten L3 dossiers and gives each serious L2 entry a cited review question. See the [unit correction](docs/manuscript/11_pollen.md) before using the archived pollen case.
 
 ![Of 37 empirical entries carrying numerical evidence level three, ten received L3 triage, 23 serious L2 and four minor L2.](docs/manuscript/assets/graphical-abstract.png)
 

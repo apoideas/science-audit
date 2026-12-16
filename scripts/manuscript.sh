@@ -11,6 +11,9 @@ uv run --no-sync --python 3.12 python -m ento_audit.release > "$summary"
 cmp docs/summary.json "$summary"
 uv run --no-sync --python 3.12 python scripts/worked_example.py > output/reports/worked_example.json
 cmp docs/worked-example.json output/reports/worked_example.json
+uv run --no-sync --python 3.12 python scripts/atlas.py > output/reports/atlas.json
+uv run --no-sync --python 3.12 python scripts/case_figures.py --check > output/reports/case-data.json
+cp docs/finding-index.json output/reports/
 mkdir -p output/figures
 cp docs/manuscript/figures/*.png docs/manuscript/figures/figure_registry.json output/figures/
 cd "$renderer"

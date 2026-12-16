@@ -11,18 +11,17 @@ We decoded the synthetic identifiers, matched each challenge to the expected lev
 | Repeated arithmetic steps | 3 | 3 of 3 | 3 of 3 |
 | Implausible biological claims | 3 | 3 of 3 | 3 of 3 |
 | Percentages treated as counts | 2 | 3 of 3 | 2 of 3 |
+: Agreement with the programmed level. These targets apply only to the inserted examples. {#tbl:targets}
 
-Table: Agreement with the programmed level. These targets apply only to the inserted examples.
-
-The synthetic entries used 15 distinct donor DOIs. None appears in the empirical groups. Twelve entries received L3 and three received serious L2, matching the intended level in all 15 instances. The numerical field matched in 14. The exception involved the use of a count test on continuous means. Counting only L3 outcomes would wrongly treat the three intended L2 decisions as failures.
+The synthetic entries in [@tbl:targets] used 15 distinct donor DOIs. None appears in the empirical groups. Twelve entries received L3 and three received serious L2, matching the intended level in all 15 instances. The numerical field matched in 14. The exception involved the use of a count test on continuous means. Counting only L3 outcomes would wrongly treat the three intended L2 decisions as failures.
 
 ## Worked example from a synthetic passage
 
-One inserted passage reports that 47.4% of 37 individuals reached a specified outcome. If each individual contributes one binary observation with equal weight, the numerator must be an integer. The two enclosing fractions are
+One inserted passage reports that 47.4% of 37 individuals reached a specified outcome. If each individual contributes one binary observation with equal weight, the numerator must be an integer. The enclosing fractions in [@eq:fractions] bracket the reported value.
 
 $$
 100(17/37) \approx 45.95\% \quad\text{and}\quad 100(18/37) \approx 48.65\% \quad\text{(rounded).}
-$$
+$$ {#eq:fractions}
 
 Neither rounds to the stated percentage. This is the same granularity principle that GRIM applies to means of integer observations [@grim]. The conclusion changes if the reported quantity is a weighted estimate or an average across groups with different denominators.
 

@@ -29,3 +29,7 @@ The [control analysis](manuscript/03_controls.md) compares intended levels with 
 ## Remaining limits
 
 The release lacks the full private source files and original agent exchanges. This review did not repeat model adjudication, reverify grant disclosures, reclassify papers or certify the older phase 1 and v2 pipelines. Model aliases may change. Always start a new run directory when inputs or harness versions change. Historical report builders embed cohort-specific narrative and chart annotations. Review them manually before any republication. A successful manuscript validation checks technical consistency and numeric support, not the meaning of a claim.
+
+## Changes after checking primary material
+
+The [illustrated case review](atlas.md) distinguishes the archived claims from what the published material supports. In E944, a visible microgram prefix was extracted as milligrams. The resulting thousandfold objection should be withdrawn. E240 has a publisher correction to the reported dose units. Neither observation changes the historical counts. The serious L2 register covers each principal concern, without treating the registry as a complete account of the paper.

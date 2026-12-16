@@ -1,8 +1,10 @@
-"""Check the contracted seven-page print edition after template validation."""
+"""Check the print edition before template validation."""
 
 import hashlib
 import json
+import re
 import sys
+import unicodedata
 from pathlib import Path
 
 import pymupdf
@@ -11,25 +13,62 @@ from PIL import Image
 
 SOURCE = Path("docs/manuscript")
 PAGES = [
-    "What can a reader reproduce?",
-    "Why 37 signals yielded ten cases",
-    "How the two cohorts differ",
-    "What the controls actually test",
-    "From a registry entry to a review",
-    "References and source notes",
-]
+    p.read_text().splitlines()[0].removeprefix("# ")
+    for p in sorted(SOURCE.glob("[0-9][0-9]_*.md"))
+    if not p.name.startswith("99_")
+] + ["References and source notes"]
+
+
+def normalize(text):
+    return re.sub(r"[^\w]+", "", unicodedata.normalize("NFKC", text))
+
+
+def check_numbers(directory):
+    from collections import Counter
+
+    labels = json.loads(Path("output/reports/atlas.json").read_text())
+    base = directory / "_combined_manuscript"
+    aux = base.with_suffix(".aux").read_text()
+    tex = base.with_suffix(".tex").read_text()
+    bbl = base.with_suffix(".bbl").read_text()
+    if bbl.count(r"\bibitem") != labels["bibliography"]:
+        raise ValueError("Bibliography count mismatch")
+    counts = Counter()
+    for key in labels["labels"]:
+        kind = key.split(":")[0]
+        counts[kind] += 1
+        number = counts[kind]
+        tag = r"\newlabel{" + key + "}{{"
+        if kind in {"def", "prop"}:
+            name = {"def": "Definition", "prop": "Proposition"}[kind]
+            link = r"\hyperref[" + key + "]{" + name + " " + str(number) + "}"
+            if (
+                link not in tex
+                or tag not in aux
+                or r"\textbf{" + name + " " + str(number) + " " not in tex
+            ):
+                raise ValueError(f"Formal reference mismatch for {key}")
+        elif tag + str(number) + "}" not in aux:
+            raise ValueError(f"Numbering mismatch for {key}")
+    return dict(counts)
 
 
 def check_graphics():
     expected = hashlib.sha256(Path("docs/summary.json").read_bytes()).hexdigest()
-    for path in (
-        "assets/graphical-abstract.png",
-        "figures/levels.png",
-        "figures/ranks.png",
-    ):
+    data = json.loads(Path("docs/case-data.json").read_text())
+    paths = ["assets/graphical-abstract.png", "figures/levels.png", "figures/ranks.png"]
+    for path in paths + [f"figures/{key}.png" for key in data]:
         with Image.open(SOURCE / path) as graphic:
             if graphic.info.get("SummarySHA256") != expected:
                 raise ValueError(f"Stale {path}. Regenerate with scripts/figures.py")
+            if path not in paths:
+                digest = hashlib.sha256(
+                    json.dumps(data[Path(path).stem], sort_keys=True).encode()
+                ).hexdigest()
+                if graphic.info.get("CaseSHA256") != digest:
+                    raise ValueError(
+                        f"Stale {path}. Regenerate with scripts/case_figures.py"
+                    )
             graphic.verify()
 
 
@@ -38,9 +77,9 @@ def inspect_pdf(path):
     config = yaml.safe_load((SOURCE / "config.yaml").read_text())
     pages = []
     with pymupdf.open(path) as doc:
-        if len(doc) != 7:
+        if len(doc) < len(PAGES) + 1:
             raise ValueError(
-                f"Expected cover, five sections and references, found {len(doc)} pages"
+                f"Expected cover, summary, atlas, register and references, found {len(doc)} pages"
             )
         authors = [a["name"] for a in config["authors"]]
         if doc.metadata["title"] != config["paper"]["title"] or any(
@@ -50,14 +89,14 @@ def inspect_pdf(path):
         for i, page in enumerate(doc):
             text = " ".join(page.get_text().split())
             terms = (
-                [PAGES[i - 1]]
+                PAGES[i - 1 : i]
                 if i
                 else [config["paper"]["title"], config["paper"]["subtitle"], *authors]
             )
             if (
-                any(term not in text for term in terms)
+                any(normalize(term) not in normalize(text) for term in terms)
                 or "not-provided" in text
-                or "[?]" in text
+                or any(mark in text for mark in ("[?]", "??", "(?)", "�"))
             ):
                 raise ValueError(
                     f"Page {i + 1} lacks its expected content or has unresolved fields"
@@ -71,17 +110,21 @@ def inspect_pdf(path):
             ):
                 raise ValueError(f"Underfilled section on page {i + 1}")
             images = page.get_image_info()
-            if i in (0, 2, 3) and not images:
+            if (i in (0, 2, 3) or 7 <= i <= 16) and len(images) != 1:
                 raise ValueError(f"Expected graphic missing on page {i + 1}")
             pages.append(
                 {
                     "page": i + 1,
-                    "heading": terms[0],
+                    "heading": terms[0] if terms else "References continued",
                     "words": len(body),
                     "graphics": len(images),
                 }
             )
-    return {"pdf_sha256": hashlib.sha256(path.read_bytes()).hexdigest(), "pages": pages}
+    return {
+        "numbered": check_numbers(path.parent),
+        "pdf_sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+        "pages": pages,
+    }
 
 
 def verify_manifest(root):

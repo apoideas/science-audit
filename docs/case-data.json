@@ -1,0 +1,264 @@
+{
+  "mao": {
+    "doi": "10.1038/ncomms13925",
+    "rank": 307,
+    "source": "audits/entomology_top1000_2006/l3_cases/01_rank307_nature_communications_2017_ncomms13925/evidence.json",
+    "sha256": "28204245df36e179641094dbc99d0fc49c1b4a492b30b32c469068aec1ebb00b",
+    "finding_count": 3,
+    "values": [
+      [
+        [
+          "3MSOP",
+          "0.32",
+          "0.06"
+        ],
+        [
+          "4MSOB",
+          "11.34",
+          "2.27"
+        ],
+        [
+          "5MSOP",
+          "0.70",
+          "0.14"
+        ],
+        [
+          "4MTB",
+          "2.13",
+          "0.43"
+        ],
+        [
+          "8MSOO",
+          "1.28",
+          "0.26"
+        ],
+        [
+          "I3M",
+          "3.11",
+          "0.62"
+        ],
+        [
+          "1MO-I3M",
+          "0.07",
+          "0.01"
+        ]
+      ],
+      [
+        [
+          "3MSOP",
+          "0.32",
+          "0.06"
+        ],
+        [
+          "4MSOB",
+          "11.64",
+          "2.33"
+        ],
+        [
+          "5MSOP",
+          "0.70",
+          "0.14"
+        ],
+        [
+          "4MTB",
+          "2.13",
+          "0.43"
+        ],
+        [
+          "8MSOO",
+          "1.28",
+          "0.26"
+        ],
+        [
+          "I3M",
+          "3.21",
+          "0.64"
+        ],
+        [
+          "1MO-I3M",
+          "0.07",
+          "0.01"
+        ]
+      ]
+    ],
+    "matches": 5
+  },
+  "resistance": {
+    "doi": "10.1007/s10340-013-0505-y",
+    "rank": 441,
+    "source": "audits/entomology_top1000_2006/l3_cases/02_rank441_journal_of_pest_scienc_2013_s10340_013_0505_y/evidence.json",
+    "sha256": "820df535e061299c00dbc9f4d053877ac15f72d8caa2abfc11327f8f77b49aef",
+    "finding_count": 4,
+    "eigenvalues": [
+      -0.2259,
+      0.1184,
+      0.3652,
+      0.5223,
+      0.663,
+      0.7446,
+      1.0549,
+      1.4032,
+      1.8073,
+      3.5471
+    ],
+    "r": -0.373,
+    "n": 14,
+    "p": 0.189,
+    "printed_p": 0.034
+  },
+  "interval": {
+    "doi": "10.1186/s13071-015-0848-8",
+    "rank": 523,
+    "source": "audits/entomology_top1000_2006/l3_cases/03_rank523_parasites_vectors_2015_s13071_015_0848_8/evidence.json",
+    "sha256": "a5350a39fcba50f15f12e52e1a52b0d5366c56e9eb89655fb54ed9ebbceb2de6",
+    "finding_count": 5,
+    "estimate": 34.5,
+    "lower": 36.36,
+    "upper": 40.72,
+    "gap": 1.86
+  },
+  "silkworm": {
+    "doi": "10.1038/s41467-022-33366-x",
+    "rank": 701,
+    "source": "audits/entomology_top1000_2006/l3_cases/04_rank701_nature_communications_2022_s41467_022_33366_x/evidence.json",
+    "sha256": "487e054303d19ff06942490eefaafda9ef0ece015b539e031b0e33a7a6e8b187",
+    "finding_count": 4,
+    "groups": [
+      [
+        0.062818,
+        0.0546999
+      ],
+      [
+        0.043,
+        0.0417577
+      ]
+    ],
+    "augmented": [
+      [
+        0.062818,
+        0.0546999,
+        0.058758950000000004
+      ],
+      [
+        0.043,
+        0.0417577,
+        0.042378849999999996
+      ]
+    ],
+    "p_values": [
+      0.05748,
+      0.0023
+    ]
+  },
+  "bee": {
+    "doi": "10.1371/journal.pone.0187505",
+    "rank": 807,
+    "source": "audits/entomology_top1000_2006/l3_cases/05_rank807_plos_one_2017_journal_pone_0187505/evidence.json",
+    "sha256": "6a6408c5b17753de1ea7079905976a805e1027142d5c6e07a105acfea7036510",
+    "finding_count": 3,
+    "printed": [
+      24,
+      24,
+      24,
+      24,
+      24,
+      24
+    ],
+    "implied": [
+      24,
+      22,
+      23,
+      21,
+      24,
+      23
+    ]
+  },
+  "pollen": {
+    "doi": "10.1016/j.arabjc.2021.103004",
+    "rank": 944,
+    "source": "audits/entomology_top1000_2006/l3_cases/06_rank944_arabian_journal_of_che_2021_j_arabjc_2021_103004/evidence.json",
+    "sha256": "66d78b0095765e69edc1a4796fbdbace14759ad13e058b49224ff2807cbb19dd",
+    "finding_count": 3,
+    "rutin_micrograms": 12613.49,
+    "rutin_mg": 12.61349,
+    "scale": 1000,
+    "conversion_exponent": -3,
+    "sections": [
+      3.1,
+      3.3
+    ],
+    "matches": 149,
+    "detections": 154
+  },
+  "plants": {
+    "doi": "10.1038/s41438-020-0275-7",
+    "rank": 946,
+    "source": "audits/entomology_top1000_2006/l3_cases/07_rank946_horticulture_research_2020_s41438_020_0275_7/evidence.json",
+    "sha256": "461132e56754fb1c11708f1f300ae339f0e28f0d312e6fcf9c95cb18d2ba82dc",
+    "finding_count": 2,
+    "proposed_pairs": [
+      [
+        "oeL2",
+        "WT"
+      ],
+      [
+        "oeL1",
+        "pL1-1"
+      ],
+      [
+        "opr3",
+        "pL2-5"
+      ]
+    ]
+  },
+  "cricket": {
+    "doi": "10.1093/jisesa/ieaa014",
+    "rank": 962,
+    "source": "audits/entomology_top1000_2006/l3_cases/08_rank962_journal_of_insect_scie_2020_ieaa014/evidence.json",
+    "sha256": "af099a49d6f5103b9c2350306d33015b75cad5c04778b7db31c8dfc035079c47",
+    "finding_count": 4,
+    "n": 3,
+    "mean": 0.01,
+    "sd": 0.17,
+    "upper": 0.026,
+    "lower": 0.165
+  },
+  "rice": {
+    "doi": "10.1038/s41586-023-06197-z",
+    "rank": 997,
+    "source": "audits/entomology_top1000_2006/l3_cases/09_rank997_nature_2023_s41586_023_06197_z/evidence.json",
+    "sha256": "4da5394f1695e93584502af4e9a0aa5d15f5fb866717c23d4f12060f0cd8309a",
+    "finding_count": 2,
+    "pair": [
+      "1.0524319856266",
+      "1.319856266"
+    ],
+    "shared": "319856266",
+    "digits": 9
+  },
+  "cold": {
+    "doi": "10.1038/nature10653",
+    "rank": 869,
+    "source": "audits/nature_science_top1000_2006/l3_cases/01_rank869_nature_2011_nature10653/evidence.json",
+    "sha256": "6ec931982dbd0eefd23632ad1e3f4e18693b9e80769fec7c5c93fc1dbdd4c151",
+    "finding_count": 2,
+    "deltas": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.01,
+        0.01
+      ],
+      [
+        0.01,
+        0.01,
+        0.43,
+        0.0,
+        0.01
+      ]
+    ],
+    "exact": 4,
+    "near": 5
+  }
+}

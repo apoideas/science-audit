@@ -1,5 +1,7 @@
 # Case 06: Phenolic and free amino acid profiles of bee bread and bee pollen with the same botanical origin – similarities and differences
 
+> **Correction to the archived unit claim.** The rendered Table 2 reads µg per 100 g. The extracted text misreads the prefix as m. The thousandfold objection based on that reading should be withdrawn. See the [illustrated recheck](../../../../docs/manuscript/11_pollen.md). The historical record follows unchanged.
+
 - **Audit Cohort:** Top 1,000 Entomology Papers Since 2006 (2006–2026)
 - **Journal & Year:** *Arabian Journal of Chemistry* (2021)
 - **Impact:** **139 citations** (Rank **#944** in cohort)

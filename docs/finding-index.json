@@ -1,0 +1,587 @@
+{
+  "profiles": [
+    {
+      "citation": "mao",
+      "doi": "10.1038/ncomms13925",
+      "section": "06_mao.md",
+      "figure": "mao",
+      "rank": "E307",
+      "findings": [
+        "Dispersion pattern · Supplementary Tables 1–6.",
+        "Shared values · Supplementary Tables 2 and 5.",
+        "Treatment contrast · Supplementary Table 6."
+      ],
+      "evidence": "audits/entomology_top1000_2006/l3_cases/01_rank307_nature_communications_2017_ncomms13925/evidence.json"
+    },
+    {
+      "citation": "resistance",
+      "doi": "10.1007/s10340-013-0505-y",
+      "section": "07_resistance.md",
+      "figure": "resistance",
+      "rank": "E441",
+      "findings": [
+        "Joint consistency · Table 4.",
+        "Repeated row · Table 3.",
+        "Interval shape · Tables 1–3.",
+        "Sample accounting · Methods."
+      ],
+      "evidence": "audits/entomology_top1000_2006/l3_cases/02_rank441_journal_of_pest_scienc_2013_s10340_013_0505_y/evidence.json"
+    },
+    {
+      "citation": "interval",
+      "doi": "10.1186/s13071-015-0848-8",
+      "section": "08_interval.md",
+      "figure": "interval",
+      "rank": "E523",
+      "findings": [
+        "Variation · Tables 3–6.",
+        "Test reconstruction · Table 6.",
+        "Spectra · Results.",
+        "Interval · Table 3.",
+        "Reporting details · Methods and captions."
+      ],
+      "evidence": "audits/entomology_top1000_2006/l3_cases/03_rank523_parasites_vectors_2015_s13071_015_0848_8/evidence.json"
+    },
+    {
+      "citation": "silkworm",
+      "doi": "10.1038/s41467-022-33366-x",
+      "section": "09_silkworm.md",
+      "figure": "silkworm",
+      "rank": "E701",
+      "findings": [
+        "Replicate status · Sheet 7b.",
+        "Plotted mean · Panel 7f.",
+        "Weight scale · Sheet 6d.",
+        "Panel labels · Supplement and panel 7g."
+      ],
+      "evidence": "audits/entomology_top1000_2006/l3_cases/04_rank701_nature_communications_2022_s41467_022_33366_x/evidence.json"
+    },
+    {
+      "citation": "bee",
+      "doi": "10.1371/journal.pone.0187505",
+      "section": "10_bee.md",
+      "figure": "bee",
+      "rank": "E807",
+      "findings": [
+        "Internal arithmetic · S1, S3 and S4.",
+        "Independence · Methods.",
+        "Time coverage · S3 and Results."
+      ],
+      "evidence": "audits/entomology_top1000_2006/l3_cases/05_rank807_plos_one_2017_journal_pone_0187505/evidence.json"
+    },
+    {
+      "citation": "pollen",
+      "doi": "10.1016/j.arabjc.2021.103004",
+      "section": "11_pollen.md",
+      "figure": "pollen",
+      "rank": "E944",
+      "findings": [
+        "Dispersion patterns · Table 2.",
+        "Unit claim contradicted · Table 2 and Results.",
+        "Detection labels · Sections 3.1 and 3.3."
+      ],
+      "evidence": "audits/entomology_top1000_2006/l3_cases/06_rank944_arabian_journal_of_che_2021_j_arabjc_2021_103004/evidence.json"
+    },
+    {
+      "citation": "plants",
+      "doi": "10.1038/s41438-020-0275-7",
+      "section": "12_plants.md",
+      "figure": "plants",
+      "rank": "E946",
+      "findings": [
+        "Image correspondence · Panels 3a and 5b.",
+        "Protocol labels · Methods and panel 5."
+      ],
+      "evidence": "audits/entomology_top1000_2006/l3_cases/07_rank946_horticulture_research_2020_s41438_020_0275_7/evidence.json"
+    },
+    {
+      "citation": "cricket",
+      "doi": "10.1093/jisesa/ieaa014",
+      "section": "13_cricket.md",
+      "figure": "cricket",
+      "rank": "E962",
+      "findings": [
+        "Spread and tests · Table 4.",
+        "Diet composition · Table 1.",
+        "Correlations · Tables 3 and 5.",
+        "Rankings · Results."
+      ],
+      "evidence": "audits/entomology_top1000_2006/l3_cases/08_rank962_journal_of_insect_scie_2020_ieaa014/evidence.json"
+    },
+    {
+      "citation": "rice",
+      "doi": "10.1038/s41586-023-06197-z",
+      "section": "14_rice.md",
+      "figure": "rice",
+      "rank": "E997",
+      "findings": [
+        "Repeated strings · Source data.",
+        "Design and inference · Methods and extended data."
+      ],
+      "evidence": "audits/entomology_top1000_2006/l3_cases/09_rank997_nature_2023_s41586_023_06197_z/evidence.json"
+    },
+    {
+      "citation": "cold",
+      "doi": "10.1038/nature10653",
+      "section": "15_cold.md",
+      "figure": "cold",
+      "rank": "M869",
+      "findings": [
+        "Similarity · Supplementary Table 3.",
+        "Error bars · Supplementary Table 1."
+      ],
+      "evidence": "audits/nature_science_top1000_2006/l3_cases/01_rank869_nature_2011_nature10653/evidence.json"
+    }
+  ],
+  "serious": [
+    {
+      "rank": "E21",
+      "citation": "e21",
+      "doi": "10.1126/science.aaa1190",
+      "topic": "Overwintering",
+      "section": "16_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E43",
+      "citation": "e43",
+      "doi": "10.1007/s00114-011-0881-1",
+      "topic": "Replication",
+      "section": "16_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E92",
+      "citation": "e92",
+      "doi": "10.1038/s41598-019-46603-z",
+      "topic": "Mass balance",
+      "section": "16_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E97",
+      "citation": "e97",
+      "doi": "10.1155/2015/595393",
+      "topic": "Antioxidant potency",
+      "section": "16_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E170",
+      "citation": "e170",
+      "doi": "10.7852/ijie.2012.25.1.093",
+      "topic": "Fatty acid classes",
+      "section": "16_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E174",
+      "citation": "e174",
+      "doi": "10.14411/eje.2013.061",
+      "topic": "Microscopy",
+      "section": "16_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E180",
+      "citation": "e180",
+      "doi": "10.1038/srep14621",
+      "topic": "Queen outcomes",
+      "section": "16_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E196",
+      "citation": "e196",
+      "doi": "10.1186/1472-6882-13-43",
+      "topic": "Correlation signs",
+      "section": "16_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E208",
+      "citation": "e208",
+      "doi": "10.1371/journal.pone.0206097",
+      "topic": "Life tables",
+      "section": "16_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E215",
+      "citation": "e215",
+      "doi": "10.1007/s10526-009-9216-y",
+      "topic": "Plant growth",
+      "section": "16_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E240",
+      "citation": "e240",
+      "doi": "10.1371/journal.pone.0118748",
+      "topic": "Dose units corrected",
+      "section": "16_register.md",
+      "updates": [
+        "10.1371/journal.pone.0181297",
+        "10.1371/journal.pone.0126043"
+      ]
+    },
+    {
+      "rank": "E259",
+      "citation": "e259",
+      "doi": "10.1371/journal.pone.0036765",
+      "topic": "Respiratory quotient",
+      "section": "16_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E267",
+      "citation": "e267",
+      "doi": "10.1371/journal.pone.0091686",
+      "topic": "Spreadsheet integrity",
+      "section": "17_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E275",
+      "citation": "e275",
+      "doi": "10.1111/j.1365-2664.2011.02008.x",
+      "topic": "Regression model",
+      "section": "17_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E328",
+      "citation": "e328",
+      "doi": "10.1186/1754-6834-2-25",
+      "topic": "Enzyme activity",
+      "section": "17_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E407",
+      "citation": "e407",
+      "doi": "10.1371/journal.pone.0043607",
+      "topic": "Volatile compounds",
+      "section": "17_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E411",
+      "citation": "e411",
+      "doi": "10.1186/1741-7007-7-11",
+      "topic": "Butterfly assay",
+      "section": "17_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E425",
+      "citation": "e425",
+      "doi": "10.1111/eea.12940",
+      "topic": "Mineral composition",
+      "section": "17_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E432",
+      "citation": "e432",
+      "doi": "10.1007/s13592-014-0307-0",
+      "topic": "Nectar concentration",
+      "section": "17_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E444",
+      "citation": "e444",
+      "doi": "10.3390/foods9050574",
+      "topic": "ANOVA records",
+      "section": "17_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E515",
+      "citation": "e515",
+      "doi": "10.3390/insects10040084",
+      "topic": "Dietary zinc",
+      "section": "17_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E536",
+      "citation": "e536",
+      "doi": "10.1186/s11671-016-1517-3",
+      "topic": "Reagent concentration",
+      "section": "17_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E550",
+      "citation": "e550",
+      "doi": "10.1038/s41396-019-0541-6",
+      "topic": "Hive experiments",
+      "section": "17_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E561",
+      "citation": "e561",
+      "doi": "10.1186/1752-153x-7-138",
+      "topic": "Correlation table",
+      "section": "17_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E562",
+      "citation": "e562",
+      "doi": "10.1371/journal.ppat.1003035",
+      "topic": "Enclosure effects",
+      "section": "18_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E585",
+      "citation": "e585",
+      "doi": "10.1038/srep40568",
+      "topic": "Survival paths",
+      "section": "18_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E621",
+      "citation": "e621",
+      "doi": "10.1038/s41598-018-20367-4",
+      "topic": "Pooled sequencing",
+      "section": "18_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E681",
+      "citation": "e681",
+      "doi": "10.1186/1472-6882-12-177",
+      "topic": "Honey samples",
+      "section": "18_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E683",
+      "citation": "e683",
+      "doi": "10.3896/ibra.1.53.1.03",
+      "topic": "Colony loss",
+      "section": "18_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E719",
+      "citation": "e719",
+      "doi": "10.1007/s10526-008-9206-5",
+      "topic": "Standard errors",
+      "section": "18_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E745",
+      "citation": "e745",
+      "doi": "10.1016/j.aninu.2020.08.014",
+      "topic": "Digestibility",
+      "section": "18_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E750",
+      "citation": "e750",
+      "doi": "10.1002/ece3.1917",
+      "topic": "Dependent effects",
+      "section": "18_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E821",
+      "citation": "e821",
+      "doi": "10.1038/s41598-017-08316-z",
+      "topic": "Field identity",
+      "section": "18_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E846",
+      "citation": "e846",
+      "doi": "10.1371/journal.pone.0011339",
+      "topic": "Screening threshold",
+      "section": "18_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E851",
+      "citation": "e851",
+      "doi": "10.1186/s13071-014-0604-5",
+      "topic": "Attribution",
+      "section": "18_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E852",
+      "citation": "e852",
+      "doi": "10.1016/j.heliyon.2020.e05855",
+      "topic": "Dry weight",
+      "section": "19_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E861",
+      "citation": "e861",
+      "doi": "10.3390/ijerph13050498",
+      "topic": "Glutathione",
+      "section": "19_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E889",
+      "citation": "e889",
+      "doi": "10.1371/journal.pone.0055993",
+      "topic": "Liver enzymes",
+      "section": "19_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E899",
+      "citation": "e899",
+      "doi": "10.1038/srep10989",
+      "topic": "Brood survival",
+      "section": "19_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E933",
+      "citation": "e933",
+      "doi": "10.3390/insects4020185",
+      "topic": "Larval exposure",
+      "section": "19_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E937",
+      "citation": "e937",
+      "doi": "10.1016/j.aninu.2017.10.002",
+      "topic": "Weight gain",
+      "section": "19_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E939",
+      "citation": "e939",
+      "doi": "10.1002/fsn3.2006",
+      "topic": "Survey model",
+      "section": "19_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E970",
+      "citation": "e970",
+      "doi": "10.3389/fmicb.2017.00526",
+      "topic": "Species alignment",
+      "section": "19_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E981",
+      "citation": "e981",
+      "doi": "10.1186/1756-3305-5-296",
+      "topic": "Parasite burden",
+      "section": "19_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E987",
+      "citation": "e987",
+      "doi": "10.3390/ijerph192315756",
+      "topic": "Age comparisons",
+      "section": "19_register.md",
+      "updates": []
+    },
+    {
+      "rank": "E992",
+      "citation": "e992",
+      "doi": "10.1186/1756-3305-4-129",
+      "topic": "Knockdown assay",
+      "section": "19_register.md",
+      "updates": []
+    },
+    {
+      "rank": "M12",
+      "citation": "m12",
+      "doi": "10.1038/s41586-020-2008-3",
+      "topic": "Sequencing depth",
+      "section": "20_register.md",
+      "updates": [
+        "10.1038/s41586-020-2202-3"
+      ]
+    },
+    {
+      "rank": "M253",
+      "citation": "m253",
+      "doi": "10.1038/nature15766",
+      "topic": "Degrees of freedom",
+      "section": "20_register.md",
+      "updates": [
+        "10.1038/nature22318"
+      ]
+    },
+    {
+      "rank": "M311",
+      "citation": "m311",
+      "doi": "10.1038/nature10130",
+      "topic": "Protein comparisons",
+      "section": "20_register.md",
+      "updates": []
+    },
+    {
+      "rank": "M446",
+      "citation": "m446",
+      "doi": "10.1038/s41586-018-0063-9",
+      "topic": "Rice selection",
+      "section": "20_register.md",
+      "updates": []
+    },
+    {
+      "rank": "M513",
+      "citation": "m513",
+      "doi": "10.1038/nature21365",
+      "topic": "Glucose tolerance",
+      "section": "20_register.md",
+      "updates": [
+        "10.1038/nature22319"
+      ]
+    },
+    {
+      "rank": "M596",
+      "citation": "m596",
+      "doi": "10.1038/nature18296",
+      "topic": "Pooled samples",
+      "section": "20_register.md",
+      "updates": []
+    },
+    {
+      "rank": "M716",
+      "citation": "m716",
+      "doi": "10.1038/nature04517",
+      "topic": "Image assembly",
+      "section": "20_register.md",
+      "updates": []
+    },
+    {
+      "rank": "M816",
+      "citation": "m816",
+      "doi": "10.1038/nature16460",
+      "topic": "Histological sections",
+      "section": "20_register.md",
+      "updates": []
+    },
+    {
+      "rank": "M985",
+      "citation": "m985",
+      "doi": "10.1038/nature06992",
+      "topic": "Archived figure",
+      "section": "20_register.md",
+      "updates": []
+    }
+  ]
+}

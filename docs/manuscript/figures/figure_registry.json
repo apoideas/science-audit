@@ -6,14 +6,108 @@
       "filename": "levels.png",
       "generated_by": "scripts/figures.py",
       "caption": "Numerical evidence level by final triage for empirical entries.",
-      "metadata": {"alt_text": "Level three includes 4 minor L2, 23 serious L2 and 10 L3 decisions."}
+      "metadata": {
+        "alt_text": "Level three includes 4 minor L2, 23 serious L2 and 10 L3 decisions."
+      }
     },
     {
       "label": "fig:ranks",
       "filename": "ranks.png",
       "generated_by": "scripts/figures.py",
       "caption": "Serious L2 and L3 counts per hundred entries in released citation order.",
-      "metadata": {"alt_text": "Entomology L3 counts peak at four in the final block. The sole multidisciplinary L3 entry falls in the ninth block."}
+      "metadata": {
+        "alt_text": "Entomology L3 counts peak at four in the final block. The sole multidisciplinary L3 entry falls in the ninth block."
+      }
+    },
+    {
+      "label": "fig:mao",
+      "filename": "mao.png",
+      "generated_by": "scripts/case_figures.py",
+      "caption": "Printed values for the same seven glucosinolates in two leaf samples. The labels identify the compounds in the supplement. SD denotes standard deviation.",
+      "metadata": {
+        "alt_text": "Printed values for the same seven glucosinolates in two leaf samples."
+      }
+    },
+    {
+      "label": "fig:resistance",
+      "filename": "resistance.png",
+      "generated_by": "scripts/case_figures.py",
+      "caption": "Eigenvalues in increasing order, recomputed from the ten-variable transcription of the published correlation table. Orange identifies the negative eigenvalue.",
+      "metadata": {
+        "alt_text": "Eigenvalues in increasing order, recomputed from the ten-variable transcription of the published correlation table."
+      }
+    },
+    {
+      "label": "fig:interval",
+      "filename": "interval.png",
+      "generated_by": "scripts/case_figures.py",
+      "caption": "The palmitic acid row in the original Table 3. The horizontal segment connects the printed limits. The dot is the printed concentration estimate.",
+      "metadata": {
+        "alt_text": "The palmitic acid row in the original Table 3."
+      }
+    },
+    {
+      "label": "fig:silkworm",
+      "filename": "silkworm.png",
+      "generated_by": "scripts/case_figures.py",
+      "caption": "Six-hour values from the source sheet for the original panel 7b. The calculated cells are shown to eight decimals. The second probability is a sensitivity calculation.",
+      "metadata": {
+        "alt_text": "Six-hour values from the source sheet for the original panel 7b."
+      }
+    },
+    {
+      "label": "fig:bee",
+      "filename": "bee.png",
+      "generated_by": "scripts/case_figures.py",
+      "caption": "Six groups in the publisher’s S1 table. Orange shows disagreement with the recorded count. The implied values assume ordinary independent observations.",
+      "metadata": {
+        "alt_text": "Six groups in the publisher’s S1 table."
+      }
+    },
+    {
+      "label": "fig:pollen",
+      "filename": "pollen.png",
+      "generated_by": "scripts/case_figures.py",
+      "caption": "Two readings of the same rutin entry in Table 2. The left-hand conversion uses the visible microgram symbol. The right-hand result illustrates the extraction error.",
+      "metadata": {
+        "alt_text": "Two readings of the same rutin entry in Table 2."
+      }
+    },
+    {
+      "label": "fig:plants",
+      "filename": "plants.png",
+      "generated_by": "scripts/case_figures.py",
+      "caption": "Proposed pair mapping between two panels in the dossier. Arrows encode a hypothesis about correspondence. This diagram contains no source photographs or registered pixel data.",
+      "metadata": {
+        "alt_text": "Proposed pair mapping between two panels in the dossier."
+      }
+    },
+    {
+      "label": "fig:cricket",
+      "filename": "cricket.png",
+      "generated_by": "scripts/case_figures.py",
+      "caption": "Rounding-aware upper bound for the sample SD and lower bound for the printed SD. Both values use the dry-matter basis shown in the article.",
+      "metadata": {
+        "alt_text": "Rounding-aware upper bound for the sample SD and lower bound for the printed SD."
+      }
+    },
+    {
+      "label": "fig:rice",
+      "filename": "rice.png",
+      "generated_by": "scripts/case_figures.py",
+      "caption": "Two numeric cells from the source workbook for the original panel 5e. The highlighted suffix is shared after conversion to decimal strings. Digits are aligned from the right.",
+      "metadata": {
+        "alt_text": "Two numeric cells from the source workbook for the original panel 5e."
+      }
+    },
+    {
+      "label": "fig:cold",
+      "filename": "cold.png",
+      "generated_by": "scripts/case_figures.py",
+      "caption": "Largest absolute difference within each mean and error pair, in the table’s units. The reference is noradrenaline in the first three columns and adrenaline in the last two.",
+      "metadata": {
+        "alt_text": "Largest absolute difference within each mean and error pair, in the table’s units."
+      }
     }
   ]
 }

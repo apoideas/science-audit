@@ -11,10 +11,9 @@ The package supports two kinds of review. A maintainer can test whether the file
 | Locate the source claim | `l3_cases/INDEX.json` | Case folder and evidence file |
 | Check the calculation | `verify.py` where present | Inputs, assumptions and alternative models |
 | Rebuild the paper | `scripts/manuscript.sh` | Evidence checks and provenance receipt |
+: The release checker runs without a model or a network connection. The renderer uses the separately versioned Research Project Template [@template]. {#tbl:package}
 
-Table: The release checker runs without a model or a network connection. The renderer uses the separately versioned Research Project Template [@template].
-
-Six dossiers include calculation scripts. Their scope varies. One compares the spread expected under a binomial model with possible sample spreads. Three identical counts give a sample standard deviation of zero even when the population variance is positive. A model expectation is therefore insufficient to establish a lower bound on the spread of an observed sample.
+As [@tbl:package] indicates, six dossiers include calculation scripts. Their scope varies. One compares the spread expected under a binomial model with possible sample spreads. Three identical counts give a sample standard deviation of zero even when the population variance is positive. A model expectation is therefore insufficient to establish a lower bound on the spread of an observed sample.
 
 ## What changed in the software
 
