@@ -1,13 +1,13 @@
 {
   "README.md": {
-    "bytes": 4137,
-    "sha256": "b6895f107bf76ab99d927a3944635a460265d592d46ad3fccd63183f58f65ca4"
+    "bytes": 4404,
+    "sha256": "704b03f034e71d4b936fd9479628684dd839cf8216403cc4d38f7ea3d59d3dde"
   },
   "Science-Audit.pdf": {
     "author": "Tucker Chambers; Daniel Ari Friedman",
-    "bytes": 16797503,
-    "pages": 153,
-    "sha256": "f97e6eb8e57e25405595654883026a43cbc716506f163bbbd5f42633ceecec11",
+    "bytes": 20040580,
+    "pages": 204,
+    "sha256": "4e0a4a3066dbec227e08d202ef94daa0c93ae8ecd2dff2b3dda5da1cf19d17a2",
     "title": "From screening signals to case review"
   },
   "all/analysis.json": {
@@ -19,12 +19,12 @@
     "sha256": "dda5602c317d6e689fce651ffc9e1549c8e3a5ff2312527db6b4189d20516e1d"
   },
   "articles.json": {
-    "bytes": 272479,
-    "sha256": "cf22113912e32ec7cf7e006565eacf99f8c83ed6b5b34b77bc8b4aacf6acc04c"
+    "bytes": 305862,
+    "sha256": "448e19ac0f8a3cdec696ae9b88c8ea1d06dc25fe329f8f292716713d43b19700"
   },
   "build.json": {
-    "bytes": 66724,
-    "sha256": "04f2a90da07bdb022678bf464bc87db662456b9f345245b2644d20c7e1438410"
+    "bytes": 74766,
+    "sha256": "cbe4e3e3a8604f4a0ccee7191aca988a1d5444ee60c3bd645e355adb22a63406"
   },
   "comparisons/analysis.json": {
     "bytes": 7319,
@@ -62,6 +62,13 @@
     "sha256": "91830c97f549d01d79053e8a90c6d503f9eda4965c275602bdf10a79da4254cf",
     "title": "Reading the Science Audit registries"
   },
+  "history/minor-register.pdf": {
+    "author": "Tucker Chambers; Daniel Ari Friedman",
+    "bytes": 16797503,
+    "pages": 153,
+    "sha256": "f97e6eb8e57e25405595654883026a43cbc716506f163bbbd5f42633ceecec11",
+    "title": "From screening signals to case review"
+  },
   "history/results.pdf": {
     "author": "Tucker Chambers; Daniel Ari Friedman",
     "bytes": 1695656,
@@ -77,8 +84,8 @@
     "title": "From screening signals to case review"
   },
   "issues.csv": {
-    "bytes": 170922,
-    "sha256": "b653b7a54ab26b9276f1a910b5475a7d34bc1cd52d1a3d630faf19d52e7d8002"
+    "bytes": 292823,
+    "sha256": "35a7a5a3983ea9e434fee863ec2b31815d6abeda00d0b51988b0355efd26b287"
   },
   "level3-minor/analysis.json": {
     "bytes": 6774,
@@ -100,6 +107,10 @@
     "bytes": 63378,
     "sha256": "2e48715c38ad7297ad3f3b12e166cbe7052f70d563dd40693ed1d5d715abf480"
   },
+  "minor/verification.json": {
+    "bytes": 158411,
+    "sha256": "ef053b6831d020b7d6ce7f046c4109f4e9878cd9e3f1d010134ca236d1d9469b"
+  },
   "paper-register.pdf": {
     "author": "Tucker Chambers and Daniel Ari Friedman",
     "bytes": 3454457,
@@ -107,12 +118,47 @@
     "sha256": "d28a20c245fee66f57c8173ce5f59b9d452082588141e08fbd154e2232195c1a",
     "title": "Science Audit | Papers in the two audit cohorts"
   },
+  "sources/E1000.pdf": {
+    "author": "",
+    "bytes": 12468662,
+    "pages": 23,
+    "sha256": "6f109f4948b2428c7269f62c51bd30168b4b5e6e0440d9006cc7ee442c135da2",
+    "title": "16487385815486 1..23"
+  },
+  "sources/E104.pdf": {
+    "author": "",
+    "bytes": 624744,
+    "pages": 10,
+    "sha256": "c8464010077981ae765325377a29d36bf4c9e70850c312512bb6bd1a668204e6",
+    "title": ""
+  },
+  "sources/E108.pdf": {
+    "author": "Daifeng Cheng",
+    "bytes": 1710678,
+    "pages": 12,
+    "sha256": "5323444d209a5c6cff88ba55db33f3ff6669f48caa236af052a6756221435e3a",
+    "title": "Gut symbiont enhances insecticide resistance in a significant pest, the oriental fruit fly Bactrocera dorsalis (Hendel)"
+  },
+  "sources/E114.pdf": {
+    "author": "",
+    "bytes": 940175,
+    "pages": 9,
+    "sha256": "84f0ab41d786e1cd30d013b72e219dc9bbb4238b86cc3319ed1cb1ac22f2cf7b",
+    "title": "pone.0057540 1..9"
+  },
   "sources/E125.pdf": {
     "author": "Xue Zhao, José Luis Vázquez-Gutiérrez, Daniel P. Johansson, Rikard Landberg, Maud Langton",
     "bytes": 3834990,
     "pages": 17,
     "sha256": "70a40b7ec2b552f37b53bfa90e0615894521868ae9703f157931e32a895d039b",
     "title": "Yellow Mealworm Protein for Food Purposes - Extraction and Functional Properties"
+  },
+  "sources/E131.pdf": {
+    "author": "",
+    "bytes": 242260,
+    "pages": 5,
+    "sha256": "ae481be7e4e55cc4e99880e040bc9fc6cfa9fc5bc4b58b6fc344a655ee2726ee",
+    "title": ""
   },
   "sources/E142.pdf": {
     "author": "",
@@ -149,6 +195,20 @@
     "sha256": "f6ceddaab15847d84b31f611731d8c18942b242434597c5c78c970ece78b93e0",
     "title": "pone.0103891 1..8"
   },
+  "sources/E192.pdf": {
+    "author": "Luca Borrelli",
+    "bytes": 2949717,
+    "pages": 11,
+    "sha256": "346a70d7024212b24d71c31751eb640efa0b209fce8739b3fd58b426067e8fe8",
+    "title": "Insect-based diet, a promising nutritional source, modulates gut microbiota composition and SCFAs production in laying hens"
+  },
+  "sources/E202.pdf": {
+    "author": "",
+    "bytes": 2959746,
+    "pages": 16,
+    "sha256": "89c03d736fbead75545c53d1039484696c3ca1ce7769cfdd3ea626f96b386c48",
+    "title": ""
+  },
   "sources/E204.pdf": {
     "author": "Rodolfo Jaffé, Nathaniel Pope, Airton Torres Carvalho, Ulysses Madureira Maia, Betina Blochtein, Carlos Alfredo Lopes de Carvalho, Gislene Almeida Carvalho-Zilse, Breno Magalhães Freitas, Cristiano Menezes, Márcia de Fátima Ribeiro, Giorgio Cristino Venturieri, Vera Lucia Imperatriz-Fonseca",
     "bytes": 3134112,
@@ -170,12 +230,33 @@
     "sha256": "d6b490e73a38ab94a1252c2214c50d7e045599781e70c4efba910074e5c2fb03",
     "title": "Non-cultivated plants present a season-long route of pesticide exposure for honey bees"
   },
+  "sources/E213.pdf": {
+    "author": "",
+    "bytes": 2330774,
+    "pages": 14,
+    "sha256": "9d3ab745271faadf07344c48a239710d1adef76339e47b8eda9318593eaea3a1",
+    "title": ""
+  },
   "sources/E217.pdf": {
     "author": "",
     "bytes": 3866887,
     "pages": 15,
     "sha256": "6f11c9f7a6aa8c4a22b5f10be7e94799696caef152a9539af38e82ffe11d7b6f",
     "title": "pgen.1001159 1..15"
+  },
+  "sources/E230.pdf": {
+    "author": "",
+    "bytes": 2356963,
+    "pages": 15,
+    "sha256": "000e0ed4704ea5c68fbe6a84d9beba5d5d08044cd1ebfb9d5d13d28eb3589ca3",
+    "title": ""
+  },
+  "sources/E231.pdf": {
+    "author": "Hannalene Du Plessis, Marie-Louise Schlemmer and Johnnie Van den Berg",
+    "bytes": 568931,
+    "pages": 11,
+    "sha256": "99c6d911526117a193da6275ffce9a4c889a022bc1ad51abfd74415300f9aab0",
+    "title": "The Effect of Temperature on the Development of Spodoptera frugiperda (Lepidoptera: Noctuidae)"
   },
   "sources/E236.pdf": {
     "author": "Simone Tosi",
@@ -219,6 +300,13 @@
     "sha256": "9430753eb6a5d969ef29bc57a29ffc14b1ddc4a3622ab2b9f52d4958989b35a3",
     "title": "hor_pone.0036765 1..7"
   },
+  "sources/E262.pdf": {
+    "author": "Marc Kenis",
+    "bytes": 944847,
+    "pages": 17,
+    "sha256": "9f4be4e42720adb381cd0b865f9601f9822884b54ba8c63c9539d3bebe6e0dbd",
+    "title": "Classical biological control of insect pests of trees: facts and figures"
+  },
   "sources/E267.pdf": {
     "author": "",
     "bytes": 430993,
@@ -247,6 +335,41 @@
     "sha256": "d0b9a740f1a8e59dce9c1acdc5fdac1befa655a3b339f18c1845b6b024524f95",
     "title": ""
   },
+  "sources/E281.pdf": {
+    "author": "",
+    "bytes": 637576,
+    "pages": 10,
+    "sha256": "58b410083589b6ed91e3dd3673341ef74ec950ccade3927709c12ac35d9d24e7",
+    "title": ""
+  },
+  "sources/E285.pdf": {
+    "author": "Esther E. du Rand",
+    "bytes": 1333878,
+    "pages": 11,
+    "sha256": "7684bb4b3e0578b4c2d8ed04970edc7fe4cc6f23d0b83daa6a81cdbd5d7b4347",
+    "title": "Detoxification mechanisms of honey bees (Apis mellifera) resulting in tolerance of dietary nicotine"
+  },
+  "sources/E289.pdf": {
+    "author": "",
+    "bytes": 1215144,
+    "pages": 15,
+    "sha256": "c3ffb499d7f55e7000838d900e89eac3b46ef074b2f25ba2988014d440e40e31",
+    "title": ""
+  },
+  "sources/E291.pdf": {
+    "author": "Pedro Giovâni da Silva, Malva Isabel Medina Hernández",
+    "bytes": 879029,
+    "pages": 18,
+    "sha256": "de4e96430f746d0fc647fa758d222946b629bb7a712bc5173958a12e733506a6",
+    "title": "Spatial Patterns of Movement of Dung Beetle Species in a Tropical Forest Suggest a New Trap Spacing for Dung Beetle Biodiversity Studies"
+  },
+  "sources/E302.pdf": {
+    "author": "Anil Rana",
+    "bytes": 5525612,
+    "pages": 14,
+    "sha256": "d5f0dd0763e939dad285b921e0f48665a3354d1d29817057ada49d8a2470ba5f",
+    "title": "Promoting Drp1-mediated mitochondrial fission in midlife prolongs healthy lifespan of Drosophila melanogaster"
+  },
   "sources/E307.pdf": {
     "author": "Ying-Bo Mao",
     "bytes": 1826550,
@@ -254,11 +377,109 @@
     "sha256": "124861a626d14b289350e7f0731579c9e05457f9ac97abe3b3fd801166b5f921",
     "title": "Jasmonate response decay and defense metabolite accumulation contributes to age-regulated dynamics of plant insect resistance"
   },
+  "sources/E309.pdf": {
+    "author": "",
+    "bytes": 8489821,
+    "pages": 15,
+    "sha256": "d82acef99730c2ec22d6594aa8ead3e325a1360a1570c39d0a3937f465754587",
+    "title": "ppat.1004067 1..15"
+  },
+  "sources/E313.pdf": {
+    "author": "Kirsten S. Traynor",
+    "bytes": 2179719,
+    "pages": 16,
+    "sha256": "da57800a956d415743cda87e0e06376182f0cc98a521c655c258c907469ab080",
+    "title": "In-hive Pesticide Exposome: Assessing risks to migratory honey bees from in-hive pesticide contamination in the Eastern United States"
+  },
   "sources/E32.pdf": {
     "author": "",
     "bytes": 362593,
     "pages": 12,
     "sha256": "56794e9ef546d5fab2ffb82816733e178ed8a0e1dc50cfd107ed52da5516d79a",
+    "title": ""
+  },
+  "sources/E331.pdf": {
+    "author": "Charlie C. Nicholson",
+    "bytes": 12080060,
+    "pages": 24,
+    "sha256": "40dc6e737ff3f297d323a4b4d65c798c3aa4efa393e9af0745423e30faa6ec06",
+    "title": "Pesticide use negatively affects bumble bees across European landscapes"
+  },
+  "sources/E338.pdf": {
+    "author": "",
+    "bytes": 4778245,
+    "pages": 19,
+    "sha256": "5f7019d6355fe573e47ad234dedaf5129fdb4a92d5e8512811af4f5b2d8da972",
+    "title": ""
+  },
+  "sources/E339.pdf": {
+    "author": "Nor Fatin Najihah Mohamad Zulkifli, Annita Yong Seok-Kian, Lim Leong Seng, Saleem Mustafa, Yang-Su Kim, Rossita Shapawi",
+    "bytes": 509204,
+    "pages": 14,
+    "sha256": "b417e832162087d94ca5c65fa441b9ee0b0ea8ee335954f60b683ca8c8aa7944",
+    "title": "Nutritional value of black soldier fly (Hermetia illucens) larvae processed by different methods"
+  },
+  "sources/E341.pdf": {
+    "author": "Michael Simone-Finstrom",
+    "bytes": 1448511,
+    "pages": 10,
+    "sha256": "ed2efc5d66fad42d367e3256f77a31333d5db51184b7c11a266accea34699ae8",
+    "title": "Migratory management and environmental conditions affect lifespan and oxidative stress in honey bees"
+  },
+  "sources/E346.pdf": {
+    "author": "",
+    "bytes": 635747,
+    "pages": 14,
+    "sha256": "06648154c51bb19b7b7c5fa21a89f408aba0b8c9c51cb26424ecce118884ea57",
+    "title": "pone.0077193 1..14"
+  },
+  "sources/E347.pdf": {
+    "author": "Christos I. Rumbos ",
+    "bytes": 1077356,
+    "pages": 10,
+    "sha256": "9f168219ea55b2b4a71190f886efb8768b32268ecb674a877d7e487701d40cd8",
+    "title": "Evaluation of various commodities for the development of the yellow mealworm, Tenebrio molitor"
+  },
+  "sources/E349.pdf": {
+    "author": "Carla Nogueira, Antonio Iglesias, Xesus Feás, Leticia M. Estevinho",
+    "bytes": 265355,
+    "pages": 15,
+    "sha256": "3b7327aa9afe2f85afdb14f58f463f12ac5ac2be6a0b8044d6061b6d3dd1ecfd",
+    "title": "Commercial Bee Pollen with Different Geographical Origins: "
+  },
+  "sources/E353.pdf": {
+    "author": "",
+    "bytes": 462904,
+    "pages": 11,
+    "sha256": "9005761822716ac8c33ed5cdb9247179b0fd39249a51692f5967a5db58589094",
+    "title": ""
+  },
+  "sources/E354.pdf": {
+    "author": "Gabriel Z. Laporta, Alexander M. Potter, Janeide F. A. Oliveira, Brian P. Bourke, David B. Pecor and Yvonne-Marie Linton",
+    "bytes": 3493551,
+    "pages": 18,
+    "sha256": "c85c812a432ea37138f21dfccafb8ce07a35acae0eab6c0a1a6c5e354ec65826",
+    "title": "Global Distribution of Aedes aegypti and Aedes albopictus in a Climate Change Scenario of Regional Rivalry"
+  },
+  "sources/E368.pdf": {
+    "author": "Andrea Roncolini, Vesna Milanovi#_#x0107;, Federica Cardinali, Andrea Osimani, Cristiana Garofalo, Riccardo Sabbatini, Francesca Clementi, Marina Pasquini, Massimo Mozzon, Roberta Foligni, Nadia Raffaelli, Federica Zamporlini, Gabriele Minazzato, Maria Federica Trombetta, Anse Van Buitenen, Leen Van Campenhout, Lucia Aquilanti",
+    "bytes": 2426254,
+    "pages": 29,
+    "sha256": "f0b41c2a002f04553e66f3a297711fcc9b11a50645418c66b7aca9c0fa16aabf",
+    "title": "Protein fortification with mealworm (Tenebrio molitor L.) powder: Effect on textural, microbiological, nutritional and sensory features of bread"
+  },
+  "sources/E375.pdf": {
+    "author": "",
+    "bytes": 231933,
+    "pages": 7,
+    "sha256": "a41ae23e9b51d032fad5f7a6b53f4bdbe8920fdafe20cdf760b5315cdd7f12cf",
+    "title": "pone.0034601 1..7"
+  },
+  "sources/E376.pdf": {
+    "author": "",
+    "bytes": 775214,
+    "pages": 11,
+    "sha256": "0252aee41e565bc6186de2c5e50adfafe2ca7cef0daa6f863531ff1656c6ed19",
     "title": ""
   },
   "sources/E38.pdf": {
@@ -268,12 +489,68 @@
     "sha256": "41d1ee7db4a1b4e8b54d43c506cd7ea31721213cb30e9efd582d1de0f98a9c35",
     "title": "Impacts of neonicotinoid use on long-term population changes in wild bees in England"
   },
+  "sources/E383.pdf": {
+    "author": "",
+    "bytes": 821992,
+    "pages": 8,
+    "sha256": "987204f4cc9ec1f5b54a6e14a005b0bec6f935c35cc1939f1d8281bcf52ee3a1",
+    "title": ""
+  },
+  "sources/E384.pdf": {
+    "author": "",
+    "bytes": 565943,
+    "pages": 6,
+    "sha256": "b4c3ef7e7a82529b1819625385e203a28bea30f1489a5f33553db81b3af1f3b3",
+    "title": "pntd.0000516 1..6"
+  },
+  "sources/E386.pdf": {
+    "author": "",
+    "bytes": 322132,
+    "pages": 8,
+    "sha256": "1d854e5386e8036d6dfde4fae55e96b36a3a36df02ca90167e9afb0dcf93f8bb",
+    "title": "pone.0049472 1..8"
+  },
+  "sources/E391.pdf": {
+    "author": "Daniele Cornara",
+    "bytes": 782073,
+    "pages": 10,
+    "sha256": "dd7e383ba06a88b9034f7983c7a333b25a82d89abdc5cf0585c2d3a5f6ae98de",
+    "title": "Spittlebugs as vectors of Xylella fastidiosa in olive orchards in Italy"
+  },
   "sources/E407.pdf": {
     "author": "",
     "bytes": 1174064,
     "pages": 13,
     "sha256": "21fb7085ca3b260cfcd512cbd6164c467e5f50dcfb471d300d5b8d35c640d965",
     "title": "pone.0043607 1..13"
+  },
+  "sources/E413.pdf": {
+    "author": "",
+    "bytes": 328848,
+    "pages": 8,
+    "sha256": "aa8d873d6bf773c171f917d783cecc69b0f2323291619c640b6cfa9d0d3d3f23",
+    "title": "pone.0036285 1..8"
+  },
+  "sources/E420.pdf": {
+    "author": "",
+    "bytes": 385646,
+    "pages": 9,
+    "sha256": "acafadcb8cdebff1191507ed1d0c699080420874ea6906b69462956a50418195",
+    "title": "pone.0031051 1..9"
+  },
+  "sources/E421.pdf": {
+    "author": "",
+    "bytes": 1003613,
+    "pages": 10,
+    "sha256": "46142c185c15fdf8287bbb2fb3757598c079e94190bec466955d695ca01367fc",
+    "title": "pone.0012708 1..10"
+  },
+  "sources/E423.pdf": {
+    "author": "Mauro Serafini",
+    "bytes": 646506,
+    "pages": 7,
+    "sha256": "5d66784bfccc4e4ad29ffa0fd28e1346f7930bda854836b1e21af88045554fd7",
+    "title": "Antioxidant Activities in vitro of Water and Liposoluble Extracts Obtained by Different Species of Edible Insects and Invertebrates"
   },
   "sources/E441.pdf": {
     "author": "",
@@ -288,6 +565,55 @@
     "pages": 16,
     "sha256": "e9bcc29e639e771771db97a638cbcbb148bfbb893edb91f3999123203c9047c6",
     "title": ""
+  },
+  "sources/E468.pdf": {
+    "author": "",
+    "bytes": 8467141,
+    "pages": 7,
+    "sha256": "baac1b4d7a00fe0a22c811fa4dfe1fdc8be9d0a1b7f82ee5b98f342b439c2d71",
+    "title": "pntd.0002965 1..7"
+  },
+  "sources/E474.pdf": {
+    "author": "",
+    "bytes": 573322,
+    "pages": 16,
+    "sha256": "a306b2000cb8d323b143e1899e0ed316d04fef85a9742343834c04305e0a5b50",
+    "title": "pone.0103073 1..16"
+  },
+  "sources/E482.pdf": {
+    "author": "",
+    "bytes": 207586,
+    "pages": 10,
+    "sha256": "586c4dbea2791c4ed73b66de3fe0716de080539722574d4bf2d181798382ce9a",
+    "title": ""
+  },
+  "sources/E486.pdf": {
+    "author": "",
+    "bytes": 693977,
+    "pages": 8,
+    "sha256": "109a57a6b25318f5101a86220099d24cc21356ccb5757c2b75577732e64e22b8",
+    "title": ""
+  },
+  "sources/E498.pdf": {
+    "author": "",
+    "bytes": 437524,
+    "pages": 6,
+    "sha256": "7aa610923e9db7e4287511be8a49f3ba377a547519488b5048c2c5eb1067104d",
+    "title": "pone.0072587 1..6"
+  },
+  "sources/E503.pdf": {
+    "author": "",
+    "bytes": 2090892,
+    "pages": 12,
+    "sha256": "5ee84a9c22973936b867f5c403ad256c48693e95695e1abf9793f602d8614337",
+    "title": "14620126240429 1..12"
+  },
+  "sources/E514.pdf": {
+    "author": "Hui Wang ",
+    "bytes": 1475829,
+    "pages": 13,
+    "sha256": "f8f865615eb3bfee9d5a58ae1d19c0c8c4dbbc8ad88e5f4d9b7557095a7d7549",
+    "title": "Insect biorefinery: a green approach for conversion of crop residues into biodiesel and protein"
   },
   "sources/E515.pdf": {
     "author": "Nina Kröncke, Sandra Grebenteuch, Claudia Keil, Sebastian Demtröder, Lothar Kroh, Andreas F. Thünemann, Rainer Benning and Hajo Haase",
@@ -317,6 +643,20 @@
     "sha256": "17983ed3884f470e8259ec7f7abd3a50391d8f9b8c58bbefae62233c815bafd9",
     "title": "Novel probiotic approach to counter Paenibacillus larvae infection in honey bees"
   },
+  "sources/E552.pdf": {
+    "author": "",
+    "bytes": 851338,
+    "pages": 13,
+    "sha256": "305ea32147403d4fbec742659be98238a88483f1a7cc5afe15107a074f897c5f",
+    "title": "pbio.1001392 1..13"
+  },
+  "sources/E560.pdf": {
+    "author": "",
+    "bytes": 215296,
+    "pages": 6,
+    "sha256": "2343239c03af1c125e68b0bf5ff0cccb60f0144af5229b8a7a390f9520202385",
+    "title": "pntd.0000748 1..6"
+  },
   "sources/E561.pdf": {
     "author": "",
     "bytes": 547427,
@@ -331,12 +671,68 @@
     "sha256": "3ae4233887f72470ba9f26564e6662b4130c3c410e6cde73f3b99eb77ce09ce1",
     "title": "ppat.1003035 1..9"
   },
+  "sources/E563.pdf": {
+    "author": "Pascaline Dumas",
+    "bytes": 976621,
+    "pages": 12,
+    "sha256": "f7522ea361fb970dfaf5750c87d37ebf520bf4cb50e868150a3dceaa17309184",
+    "title": "Spodoptera frugiperda (Lepidoptera: Noctuidae) host-plant variants: two host strains or two distinct species?"
+  },
+  "sources/E570.pdf": {
+    "author": "",
+    "bytes": 1681502,
+    "pages": 14,
+    "sha256": "38061ebcc223a144d50cd770559fbcc54acd9d941413aa56ef718890b7810a70",
+    "title": "ELIFE07956 1..14"
+  },
+  "sources/E571.pdf": {
+    "author": "Thomas Klammsteiner",
+    "bytes": 2073426,
+    "pages": 14,
+    "sha256": "db329974cf9fe5db9c21f23014b5ddef115ea3e048240c3b95e8d345e83cbf83",
+    "title": "The Core Gut Microbiome of Black Soldier Fly (Hermetia illucens) Larvae Raised on Low-Bioburden Diets"
+  },
+  "sources/E572.pdf": {
+    "author": "",
+    "bytes": 533340,
+    "pages": 10,
+    "sha256": "1adb3fa0e0a010ad7079befb262e99706e123d68b7100822542be9d7c9877600",
+    "title": "plpa-02-05-06 384..393"
+  },
+  "sources/E574.pdf": {
+    "author": "",
+    "bytes": 1971365,
+    "pages": 14,
+    "sha256": "969945d81da097cf459d29ac3705f7f5e39ca1ec24e8754daebc02f7c2665883",
+    "title": ""
+  },
+  "sources/E582.pdf": {
+    "author": "",
+    "bytes": 3023188,
+    "pages": 19,
+    "sha256": "3f8755fb06c5efceafee8dd485d4ba3f0e057f35911ee358f99e35897dd70f4a",
+    "title": "ELIFE06930 1..19"
+  },
   "sources/E585.pdf": {
     "author": "Cédric Alaux",
     "bytes": 1301516,
     "pages": 10,
     "sha256": "aa3b83d128bae5d100e07bda6a69e2541638032a1eb970f7274874d3cf98a4ca",
     "title": "A ‘Landscape physiology’ approach for assessing bee health highlights the benefits of floral landscape enrichment and semi-natural habitats"
+  },
+  "sources/E601.pdf": {
+    "author": "",
+    "bytes": 422324,
+    "pages": 9,
+    "sha256": "e5cbbfb6938931c2de85061db9549e966bf07815929b599acfe301445a133e90",
+    "title": "pone.0015829 1..9"
+  },
+  "sources/E610.pdf": {
+    "author": "",
+    "bytes": 355404,
+    "pages": 11,
+    "sha256": "a779f639c7d5ce50b69e69703be9c717c1443b0e9108b9934cb62aa8f95955f8",
+    "title": "13592_2015_386_Article 186..196"
   },
   "sources/E621.pdf": {
     "author": "Nsa Dada",
@@ -352,11 +748,67 @@
     "sha256": "38a710809eb5cd2a8fb4337044769d0e5f88b833b539c1d626ad942039c49947",
     "title": "Microbiological Load of Edible Insects Found in Belgium"
   },
+  "sources/E636.pdf": {
+    "author": "Ahmed F. Thabet ",
+    "bytes": 2398559,
+    "pages": 13,
+    "sha256": "29a9876690cb80901b23b9ae04d1b8c3c9fa2f394922242a6f6e9cd9bf061947",
+    "title": "Silica nanoparticles as pesticide against insects of different feeding types and their non-target attraction of predators"
+  },
+  "sources/E649.pdf": {
+    "author": "Dominic Clarke",
+    "bytes": 1565474,
+    "pages": 11,
+    "sha256": "80d31c29c838333c11bc17fd7f8d12d6f5275a9c9405740f9912e98b13cdf131",
+    "title": "Predictive modelling of honey bee foraging activity using local weather conditions"
+  },
+  "sources/E656.pdf": {
+    "author": "",
+    "bytes": 3438368,
+    "pages": 15,
+    "sha256": "8824a25eec938c598c7d5c38717da27823a3fce61e7723133e26e92d398aa210",
+    "title": ""
+  },
+  "sources/E663.pdf": {
+    "author": "Victor Udo Nna, Ainul Bahiyah Abu Bakar, Azlina Ahmad, Chinedum Ogbonnaya Eleazu and Mahaneem Mohamed",
+    "bytes": 4830331,
+    "pages": 23,
+    "sha256": "727c3268206f10b7df7ea505c5b0a776c8d5bf5185c61e91ec4f603c3a2817ad",
+    "title": "Oxidative Stress, NF-B-Mediated Inflammation and Apoptosis in the Testes of Streptozotocin–Induced Diabetic Rats: Combined Protective Effects of Malaysian Propolis and Metformin"
+  },
+  "sources/E667.pdf": {
+    "author": "",
+    "bytes": 427443,
+    "pages": 8,
+    "sha256": "c09b703d1f3dc1b773fa27704ac6ac0d0bbaa80cc0655a76f373ed534860cbe4",
+    "title": "pone.0036583 1..8"
+  },
   "sources/E681.pdf": {
     "author": "",
     "bytes": 457242,
     "pages": 10,
     "sha256": "db0697abb38d1694986738a82b5c81939640058091f44a7f83fa77519d3006c5",
+    "title": ""
+  },
+  "sources/E682.pdf": {
+    "author": "",
+    "bytes": 758094,
+    "pages": 7,
+    "sha256": "fa7f0a9e7b21e5d8bb91d926dbb8fc0189ebe59a781b35b705c3cd10c624aa25",
+    "title": "pone.0092453 1..7"
+  },
+  "sources/E692.pdf": {
+    "author": "",
+    "bytes": 398014,
+    "pages": 16,
+    "sha256": "cc64aba8c2f692f7bf1c5eac89d4b1a1549ab631fe3e4429adadca765ea7e9fe",
+    "title": ""
+  },
+  "sources/E700.pdf": {
+    "author": "",
+    "bytes": 409368,
+    "pages": 11,
+    "sha256": "66ac6703a98d4ffbacf581e624f8f2f12895c7d21e7f5c323492adc4fc25c9bc",
     "title": ""
   },
   "sources/E701.pdf": {
@@ -366,12 +818,159 @@
     "sha256": "63b06ee97f277b3c195f71f974f56507d96ec94d85c7eeddb58447b9ac42b778",
     "title": "High-resolution silkworm pan-genome provides genetic insights into artificial selection and ecological adaptation"
   },
+  "sources/E704.pdf": {
+    "author": "James W. Mains",
+    "bytes": 720148,
+    "pages": 7,
+    "sha256": "cb4c02fa2389b6e297fcee64d669f5aca63b3ec1b7610e7503db8172ae7120ce",
+    "title": "Female Adult Aedes albopictus Suppression by Wolbachia-Infected Male Mosquitoes"
+  },
+  "sources/E712.pdf": {
+    "author": "",
+    "bytes": 928889,
+    "pages": 11,
+    "sha256": "ece707965a9d502c31bb05be464f714a94c93183edf0ef05e2d66f45e6f12ffc",
+    "title": "pone.0068191 1..11"
+  },
+  "sources/E714.pdf": {
+    "author": "",
+    "bytes": 1813145,
+    "pages": 13,
+    "sha256": "3037b459e5398b9319da8d66cbc11285786a3834eb2732437150d193375b90af",
+    "title": ""
+  },
+  "sources/E723.pdf": {
+    "author": "",
+    "bytes": 1421273,
+    "pages": 10,
+    "sha256": "24c5f4b6d05558f57a8283f779fd945985048ca57c0fc25853c8cc9679710f09",
+    "title": ""
+  },
+  "sources/E734.pdf": {
+    "author": "",
+    "bytes": 1235563,
+    "pages": 12,
+    "sha256": "146717d9d971b22b2871bb29d12a8a602591185b0d56e481e72f5f58cd81ff96",
+    "title": ""
+  },
+  "sources/E74.pdf": {
+    "author": "",
+    "bytes": 1267840,
+    "pages": 18,
+    "sha256": "d91d3020114aeca976024c20fa330189db468e6e3ce860091942ebcef8b88a97",
+    "title": "pone.0020656 1..18"
+  },
+  "sources/E742.pdf": {
+    "author": "Karen M. Kapheim, Vikyath D. Rao, Carl J. Yeoman, Brenda A. Wilson, Bryan A. White, Nigel Goldenfeld, Gene E. Robinson",
+    "bytes": 787940,
+    "pages": 14,
+    "sha256": "bc5ca79039045a3f9224acdcedf975f49eed0f5f49cac10902e5204fafc83e25",
+    "title": "Caste-Specific Differences in Hindgut Microbial Communities of Honey Bees (Apis mellifera)"
+  },
+  "sources/E744.pdf": {
+    "author": "",
+    "bytes": 227473,
+    "pages": 8,
+    "sha256": "192aaab2084ab0b60d2163e0f96ccf372d8cc72d9f018522a8a9f1ec6ff0ebe6",
+    "title": ""
+  },
+  "sources/E758.pdf": {
+    "author": "Kegan Zhu, Minghui Liu, Zheng Fu, Zhen Zhou, Yan Kong, Hongwei Liang, Zheguang Lin, Jun Luo, Huoqing Zheng, Ping Wan, Junfeng Zhang, Ke Zen, Jiong Chen, Fuliang Hu, Chen-Yu Zhang, Jie Ren, Xi Chen",
+    "bytes": 4529958,
+    "pages": 23,
+    "sha256": "44d3280d2f8df55fa922c94e92aca715ed9faaa0dce93a52f1a549095c6dfd3a",
+    "title": "Plant microRNAs in larval food regulate honeybee caste development"
+  },
+  "sources/E762.pdf": {
+    "author": "Antonios A. Augustinos, Georgios A. Kyritsis, Nikos T. Papadopoulos, Adly M. M. Abd-Alla, Carlos Cáceres, Kostas Bourtzis",
+    "bytes": 836669,
+    "pages": 17,
+    "sha256": "23274e9d82873fb84c9bfcbbf5e0c2a9dfefc3204c99bec0d9dc341c69556eeb",
+    "title": "Exploitation of the Medfly Gut Microbiota for the Enhancement of Sterile Insect Technique: Use of Enterobacter sp. in Larval Diet-Based Probiotic Applications"
+  },
+  "sources/E767.pdf": {
+    "author": "David A. Galbraith, Xingyu Yang, Elina Lastro Niño, Soojin Yi, Christina Grozinger",
+    "bytes": 4824804,
+    "pages": 24,
+    "sha256": "9ce1fc5da2dc6ee115625040b60142176184eaa6432b8034b8e838e950ddb6c6",
+    "title": "Parallel Epigenomic and Transcriptomic Responses to Viral Infection in Honey Bees (Apis mellifera)"
+  },
+  "sources/E769.pdf": {
+    "author": "",
+    "bytes": 2238861,
+    "pages": 17,
+    "sha256": "c8beecc059097b0cb0d748091a2b149fe71f268eb4b09b51a26e894d6bbf4b0f",
+    "title": ""
+  },
+  "sources/E770.pdf": {
+    "author": "",
+    "bytes": 301915,
+    "pages": 8,
+    "sha256": "106f751788028555349fcfdf4e168ed49857e60ecf43e9d846889a547c1e8fb5",
+    "title": "pone.0002083 1..8"
+  },
+  "sources/E771.pdf": {
+    "author": "Hailey N. Scofield, Heather R. Mattila",
+    "bytes": 1065825,
+    "pages": 19,
+    "sha256": "22739463ba5d3c57e3aa86f46669d5fede2406974585cb04d049ec6d54170432",
+    "title": "Honey Bee Workers That Are Pollen Stressed as Larvae Become Poor Foragers and Waggle Dancers as Adults"
+  },
+  "sources/E777.pdf": {
+    "author": "Enric Frago",
+    "bytes": 657108,
+    "pages": 9,
+    "sha256": "625818082c7ca8f11cd2791671e180f1266c45a3d98dcc8da7db217a03893ae7",
+    "title": "Symbionts protect aphids from parasitic wasps by attenuating herbivore-induced plant volatiles"
+  },
+  "sources/E779.pdf": {
+    "author": "Gloria DeGrandi-Hoffman 1",
+    "bytes": 873740,
+    "pages": 19,
+    "sha256": "61de74ae1466bb708f874360dff98500767abd3e77e2456592bca982f67672b7",
+    "title": "The Effects of Pesticides on Queen Rearing and Virus Titers in Honey Bees (Apis mellifera L.)"
+  },
+  "sources/E794.pdf": {
+    "author": "Fernando Ariel Genta",
+    "bytes": 5244932,
+    "pages": 24,
+    "sha256": "d38f568f16ac99915d5b82701ba8702256840b9bcedadbf897cb69e1f6bfde22",
+    "title": "Microorganism-Based Larval Diets Affect Mosquito Development, Size and Nutritional Reserves in the Yellow Fever Mosquito Aedes aegypti (Diptera: Culicidae)"
+  },
+  "sources/E795.pdf": {
+    "author": "Joseph L. Woodgate, James C. Makinson, Ka S. Lim, Andrew M. Reynolds, Lars Chittka",
+    "bytes": 3860636,
+    "pages": 22,
+    "sha256": "225a5c9de634fbd8af27129b3bae5ae89c80e9820fc1aeec199af24525c4e2e7",
+    "title": "Life-Long Radar Tracking of Bumblebees"
+  },
   "sources/E807.pdf": {
     "author": "Jiang Hong Li, Jay D. Evans, Wen Feng Li, Ya Zhou Zhao, Gloria DeGrandi-Hoffman, Shao Kang Huang, Zhi Guo Li, Michele Hamilton, Yan Ping Chen",
     "bytes": 16924880,
     "pages": 18,
     "sha256": "1302db6dfc09cbb3b2836ad2bbf9719a974f9bb1365d051a3fc4420a954bd7d9",
     "title": "New evidence showing that the destruction of gut bacteria by antibiotic treatment could increase the honey bee’s vulnerability to Nosema infection"
+  },
+  "sources/E808.pdf": {
+    "author": "Harun N. Ngugi",
+    "bytes": 999970,
+    "pages": 12,
+    "sha256": "8550be95da71d46076fbea3e12c62af93cb2a22657fb7d7710fd5b6dccbba688",
+    "title": "Characterization and productivity profiles of Aedes aegypti (L.) breeding habitats across rural and urban landscapes in western and coastal Kenya"
+  },
+  "sources/E815.pdf": {
+    "author": "",
+    "bytes": 564564,
+    "pages": 11,
+    "sha256": "b542812bb48eabf3ae2470f1f25401f8a69abd40cde6c66857305fa29fb42b81",
+    "title": "pone.0036168 1..11"
+  },
+  "sources/E816.pdf": {
+    "author": "Forkwa Tengweh Fombong, Mik Van Der Borght and Jozef Vanden Broeck",
+    "bytes": 250441,
+    "pages": 14,
+    "sha256": "c78081bbe879b9b38c90d6855ec51ad1c482de9f76206e0f435b5f11bc2faecb",
+    "title": "Influence of Freeze-Drying and Oven-Drying Post Blanching on the Nutrient Composition of the Edible Insect Ruspolia differens"
   },
   "sources/E82.pdf": {
     "author": "",
@@ -380,12 +979,26 @@
     "sha256": "44dc2671bb81622227674a0573f31a9d84ac6a5e2a18ee9cb56517eb135e5bcd",
     "title": "pgen.1004775 1..19"
   },
+  "sources/E820.pdf": {
+    "author": "",
+    "bytes": 696077,
+    "pages": 12,
+    "sha256": "e9bd3893f86d0ba1efae3cbb7acdd2dbb8caa2fc8921b0af0b28a86c977b4609",
+    "title": ""
+  },
   "sources/E821.pdf": {
     "author": "Matteo Dainese",
     "bytes": 1761682,
     "pages": 8,
     "sha256": "5eda932a935a9ea5942ddede83d43f860cb5b2144d15ef8ef0628a18eb264f7b",
     "title": "Complementarity among natural enemies enhances pest suppression"
+  },
+  "sources/E822.pdf": {
+    "author": "",
+    "bytes": 521400,
+    "pages": 12,
+    "sha256": "31494aded8752633f5f54bc914a59de1e85169ba6c58fc8164aec6e89151d0b5",
+    "title": "pone.0002751 1..12"
   },
   "sources/E846.pdf": {
     "author": "",
@@ -401,12 +1014,33 @@
     "sha256": "a3257ca995439c979699086d9a105de832670c07e8b7599e87705e4fe9d9e788",
     "title": "Approaches to passive mosquito surveillance in the EU"
   },
+  "sources/E860.pdf": {
+    "author": "",
+    "bytes": 971812,
+    "pages": 11,
+    "sha256": "83596f04afa38936974e37d883c02d776dac885718cba2d8e764307c8a26034a",
+    "title": ""
+  },
   "sources/E861.pdf": {
     "author": "Liting Zhao, Lingling Pu, Jingyu Wei, Jinghua Li, Jianquan Wu, Zhonghao Xin, Weina Gao and Changjiang Guo",
     "bytes": 277925,
     "pages": 9,
     "sha256": "11dcc3dd8f118c9e9f9040e48ab7a0ab413986e867e2862d01bf95f708d70f88",
     "title": "Brazilian Green Propolis Improves Antioxidant Function in Patients with Type 2 Diabetes Mellitus"
+  },
+  "sources/E863.pdf": {
+    "author": "Christina L. Mogren",
+    "bytes": 1027885,
+    "pages": 10,
+    "sha256": "2111b68feb066dd6e3bb724a83c6a4591c9962e6569be489bc119e61fe6c3ad8",
+    "title": "Neonicotinoid-contaminated pollinator strips adjacent to cropland reduce honey bee nutritional status"
+  },
+  "sources/E869.pdf": {
+    "author": "Scott H. McArt",
+    "bytes": 1866850,
+    "pages": 10,
+    "sha256": "d99b7c9d0883e8f808ad2b53597f7d08c1f05e1c4119fe4021b4d4b90a2a788a",
+    "title": "High pesticide risk to honey bees despite low focal crop pollen collection during pollination of a mass blooming crop"
   },
   "sources/E876.pdf": {
     "author": "S. Tosi",
@@ -415,12 +1049,47 @@
     "sha256": "178d62bdca14a2087f0f019334866b20d5103ae2d42ab03f693f627fd097083f",
     "title": "A common neonicotinoid pesticide, thiamethoxam, alters honey bee activity, motor functions, and movement to light"
   },
+  "sources/E878.pdf": {
+    "author": "",
+    "bytes": 1055407,
+    "pages": 11,
+    "sha256": "1d56c8f0b132a0b31112961af77b07dfac675f1fe8df1efcaacf70eb7f6c0795",
+    "title": ""
+  },
+  "sources/E884.pdf": {
+    "author": "Gayle Overend",
+    "bytes": 3547197,
+    "pages": 11,
+    "sha256": "3e7cf37dd5aad03ad4f776989aba3e23b462d584088f08028e0e1c67dbc2b35a",
+    "title": "Molecular mechanism and functional significance of acid generation in the Drosophila midgut"
+  },
+  "sources/E888.pdf": {
+    "author": "Ilaria Varotto Boccazzi, Matteo Ottoboni, Elena Martin, Francesco Comandatore, Lisa Vallone, Thomas Spranghers, Mia Eeckhout, Valeria Mereghetti, Luciano Pinotti, Sara Epis",
+    "bytes": 7109797,
+    "pages": 15,
+    "sha256": "096f4628e4a5b04a586ef7e2346ff574388c7eee78a952e1aabc6647a8900885",
+    "title": "A survey of the mycobiota associated with larvae of the black soldier fly (Hermetia illucens) reared for feed production"
+  },
   "sources/E889.pdf": {
     "author": "",
     "bytes": 4399640,
     "pages": 14,
     "sha256": "075838563f06f9709230712e91dbd1e84f18eb1ab437cd44ada198b6f0643e53",
     "title": "pone.0055993 1..14"
+  },
+  "sources/E896.pdf": {
+    "author": "",
+    "bytes": 631764,
+    "pages": 7,
+    "sha256": "9a5fd62387f74419485045141d9bdb91b98ee44f85472e64faf744f395f8815a",
+    "title": ""
+  },
+  "sources/E897.pdf": {
+    "author": "Anna Adámková, Jiří Mlček, Lenka Kouřimská, Marie Borkovcová, Tomáš Bušina, Martin Adámek, Martina Bednářová and Jan Krajsa",
+    "bytes": 319250,
+    "pages": 10,
+    "sha256": "4bb6a275acf736b763634ee3c9a47ea08f9e2a721c94d4f4caff6b97ed02facf",
+    "title": "Nutritional Potential of Selected Insect Species Reared on the Island of Sumatra"
   },
   "sources/E899.pdf": {
     "author": "Ken Tan",
@@ -429,12 +1098,40 @@
     "sha256": "51e0ea368528c5f38b346b2b79bed5db06926638ff75cfeecfbc1bbb7ce54e8a",
     "title": "A neonicotinoid impairs olfactory learning in Asian honey bees (Apis cerana) exposed as larvae or as adults"
   },
+  "sources/E906.pdf": {
+    "author": "D. Susan Willis Chan ",
+    "bytes": 1181949,
+    "pages": 11,
+    "sha256": "6ee519350d7bb7722ebbdad58fb12ba77c57cb0a2245fa28f3c4330e985bc29d",
+    "title": "Population decline in a ground-nesting solitary squash bee (Eucera pruinosa) following exposure to a neonicotinoid insecticide treated crop (Cucurbita pepo)"
+  },
   "sources/E92.pdf": {
     "author": "Marwa Shumo",
     "bytes": 1175664,
     "pages": 13,
     "sha256": "abc9da197f72f769fed6bf36701443ef7b4d3ba452e19449db3351de6722aeff",
     "title": "The nutritive value of black soldier fly larvae reared on common organic waste streams in Kenya"
+  },
+  "sources/E920.pdf": {
+    "author": "Bin Han",
+    "bytes": 7150108,
+    "pages": 15,
+    "sha256": "a02dd4d84d75d2c45f5cae3f9370707af399e57e8d5a6bce9776108e6da36618",
+    "title": "Life-history stage determines the diet of ectoparasitic mites on their honey bee hosts"
+  },
+  "sources/E925.pdf": {
+    "author": "Yunho Yang, Murray B. Isman and Jun-Hyung Tak",
+    "bytes": 1520979,
+    "pages": 15,
+    "sha256": "ff5354cdaf22b38c1c3295b30f2643e659a6226e51247f6e4c9ea1ce5b3dbaab",
+    "title": "Insecticidal Activity of 28 Essential Oils and a Commercial Product Containing Cinnamomum cassia Bark Essential Oil against Sitophilus zeamais Motschulsky"
+  },
+  "sources/E928.pdf": {
+    "author": "William Glenny, Ian Cavigli, Katie F. Daughenbaugh, Rosemarie Radford, Susan E. Kegley, Michelle L. Flenniken",
+    "bytes": 3426821,
+    "pages": 24,
+    "sha256": "6be8b08e0c4292e7daffdadd6245d49f58ae64792350db83ca5bca6a697811d0",
+    "title": "Honey bee (Apis mellifera) colony health and pathogen composition in migratory beekeeping operations involved in California almond pollination"
   },
   "sources/E933.pdf": {
     "author": "Andrew G. S. Cuthbertson 1",
@@ -443,6 +1140,20 @@
     "sha256": "8abf6d5818bcaf0651c1f7f01a014e05f97c818af1ebd7ba351893335f412b64",
     "title": "Population Development of Tuta absoluta (Meyrick) (Lepidoptera: Gelechiidae) under Simulated UK "
   },
+  "sources/E94.pdf": {
+    "author": "",
+    "bytes": 1831576,
+    "pages": 12,
+    "sha256": "ab2dad3104f005198b0d5635e950d484a114b88b846c92a3fe9953d154ef231a",
+    "title": ""
+  },
+  "sources/E940.pdf": {
+    "author": "",
+    "bytes": 662441,
+    "pages": 13,
+    "sha256": "72e0fa475f0f898da46a49e4a7dbad3a6e46889d9c04c844cb37a6f67a38bca2",
+    "title": ""
+  },
   "sources/E946.pdf": {
     "author": "Shenglong Chen",
     "bytes": 1805048,
@@ -450,12 +1161,61 @@
     "sha256": "f5bdce566d1e40628120c59a2035c285249ef525025203a278b8958e2bc31625",
     "title": "(E)-Nerolidol is a volatile signal that induces defenses against insects and pathogens in tea plants"
   },
+  "sources/E961.pdf": {
+    "author": "Johanna E. Fraser, Jyotika Taneja De Bruyne, I#_#x00F1;aki Iturbe-Ormaetxe, Justin Stepnell, Rhiannon L. Burns, Heather A. Flores, Scott L. O#_#x2019;Neill",
+    "bytes": 4961614,
+    "pages": 19,
+    "sha256": "b972633d92b6695ebc2ad64e49382842da777127d9df9ab3601a51f2f56f15fc",
+    "title": "Novel Wolbachia-transinfected Aedes aegypti mosquitoes possess diverse fitness and vector competence phenotypes"
+  },
+  "sources/E964.pdf": {
+    "author": "Chun-Xiao Li",
+    "bytes": 1063145,
+    "pages": 9,
+    "sha256": "9689af813add5bf938ab599dd5be25a81a8f1500887682f07014b046ea4f9000",
+    "title": "Relationship between insecticide resistance and kdr mutations in the dengue vector Aedes aegypti in Southern China"
+  },
+  "sources/E968.pdf": {
+    "author": "Christina M. Burden",
+    "bytes": 1342026,
+    "pages": 10,
+    "sha256": "ac9fa5b4eff1d09887d3db02297b7254aa68c40cdce48ece35f7e68f3018fd60",
+    "title": "Acute sublethal exposure to toxic heavy metals alters honey bee (Apis mellifera) feeding behavior"
+  },
+  "sources/E974.pdf": {
+    "author": "",
+    "bytes": 654639,
+    "pages": 6,
+    "sha256": "154fc67e2254452798d36e7b279a83c8eb2507cef4826988755fd1edb6df239f",
+    "title": ""
+  },
+  "sources/E982.pdf": {
+    "author": "Anna Kurek-Górecka, Şaban Keskin, Otilia Bobis, Rafael Felitti, Michał Górecki, Michał Otręba, Jerzy Stojko, Paweł Olczyk, Sevgi Kolayli and Anna Rzepecka-Stojko",
+    "bytes": 2626597,
+    "pages": 17,
+    "sha256": "a992ee2e0a6832899fcc3053bee728cb5eaa4d25ad8f62b29bc5ef8b0dc76b6a",
+    "title": "Comparison of the Antioxidant Activity of Propolis Samples from Different Geographical Regions"
+  },
   "sources/E987.pdf": {
     "author": "Marta Ros-Baró, Violeida Sánchez-Socarrás, Maria Santos-Pagès, Anna Bach-Faig and Alicia Aguilar-Martínez",
     "bytes": 762722,
     "pages": 13,
     "sha256": "cd55b614f0137a40c3ad0faac64bcbefc37e09229710e5d596d0ecb1c86af29c",
     "title": "Consumers’ Acceptability and Perception of Edible Insects as an Emerging Protein Source"
+  },
+  "sources/E990.pdf": {
+    "author": "Hartwig H. Hochmair, Rudolf H. Scheffrahn, Mathieu Basille, Matthew Boone",
+    "bytes": 2893090,
+    "pages": 19,
+    "sha256": "5267cf90c834efa6db80a77a9b75c671fe52a0755a0a00c1af2ccf5fefecbb3d",
+    "title": "Evaluating the data quality of iNaturalist termite records"
+  },
+  "sources/E991.pdf": {
+    "author": "Vincenzo Cavalieri, Giuseppe Altamura, Giulio Fumarola, Michele di Carolo, Maria Saponari, Daniele Cornara, Domenico Bosco and Crescenza Dongiovanni",
+    "bytes": 2255289,
+    "pages": 12,
+    "sha256": "861823ff574ca56204d900296811ee093dbe9db926776793190fbece8c9758bc",
+    "title": "Transmission of Xylella fastidiosa Subspecies Pauca Sequence Type 53 by Different Insect Species"
   },
   "sources/E992.pdf": {
     "author": "",
@@ -492,11 +1252,46 @@
     "sha256": "5de2b7a49f9ca99601eb0ed21d7c2ac843758c12ce67223a655545b67d76837b",
     "title": ""
   },
+  "sources/M542.pdf": {
+    "author": "Yukun Zhou",
+    "bytes": 22132449,
+    "pages": 26,
+    "sha256": "fe4cdfb0aaa4fb539b89bfb0280731f2619820c2dc97440360e1bf74f3bee798",
+    "title": "A foundation model for generalizable disease detection from retinal images"
+  },
+  "sources/M630.pdf": {
+    "author": "Wen-Wei Liao",
+    "bytes": 26984481,
+    "pages": 63,
+    "sha256": "f850d6528541c068348f53497a9b8cf2f88db95b58c25bf1ed8ecb52bfb5972e",
+    "title": "A draft human pangenome reference"
+  },
+  "sources/M668.pdf": {
+    "author": "Eric L. Nostrand",
+    "bytes": 43252385,
+    "pages": 39,
+    "sha256": "28067c32b1ecea2a2f6b23bb396c85669c4c5be01c3c7c25c9cbed5a8cf45f3c",
+    "title": "A large-scale binding and functional map of human RNA-binding proteins"
+  },
   "sources/M70.pdf": {
     "author": "Mitja I. Kurki",
     "bytes": 11294217,
     "pages": 26,
     "sha256": "8b45920415591249d323d46eb7876a3e34da506138416be3d0fa360bd7d9cd9c",
     "title": "FinnGen provides genetic insights from a well-phenotyped isolated population"
+  },
+  "sources/M707.pdf": {
+    "author": "Sandile Cele",
+    "bytes": 4878863,
+    "pages": 14,
+    "sha256": "8c6f00eb5903b245531d9f8db5b501290bbb70393256e2e5eb44ee52d572a078",
+    "title": "Omicron extensively but incompletely escapes Pfizer BNT162b2 neutralization"
+  },
+  "sources/M809.pdf": {
+    "author": "Muhammet F. Gulen",
+    "bytes": 27902370,
+    "pages": 28,
+    "sha256": "cc45f8ffbaf2d980a09499cee39d3564ee7dfd042ce3ce21e84c268469ac2b40",
+    "title": "cGAS–STING drives ageing-related inflammation and neurodegeneration"
   }
 }
