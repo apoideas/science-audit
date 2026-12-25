@@ -2,7 +2,7 @@
 
 Science Audit publishes screening decisions for two cohorts of highly cited empirical papers selected from 2006–2026. Each cohort has 1,000 empirical entries. Four DOIs appear in both, giving **1,996 distinct DOIs**. A flag invites investigation. It cannot establish intent, fraud or the reliability of an entire paper.
 
-[Documentation](docs/README.md) · [Methods manuscript](docs/manuscript/README.md) · [Recomputed results](docs/summary.json) · [Review findings](docs/review.md)
+[Read the essay: Bug Hunt](docs/index.html) · [Documentation](docs/README.md) · [Methods manuscript](docs/manuscript/README.md) · [Recomputed results](docs/summary.json) · [Review findings](docs/review.md)
 
 ## Publication and analysis
 

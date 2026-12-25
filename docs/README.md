@@ -2,6 +2,7 @@
 
 | Goal | Start here |
 |---|---|
+| Read the plain-English research essay with overhauled vector graphics | [Bug Hunt: AI Audit of the Top Entomological Papers](index.html) (rebuild with `python3 scripts/bug_hunt_report.py`) |
 | Read the current PDFs and check their source records | [Publication files](publication/README.md) and [supplement](supplement.md) |
 | Check the 55 serious L2 and ten L3 entries | [Referral ledger](referrals.json), [calculations](publication/rechecks.json) and [panel registration](publication/registration.json) |
 | Trace all 347 minor L2 checks to their sources and rerun the F comparisons | [Source review](fulltext.md) and [issue ledger](fulltext.json) |
